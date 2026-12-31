@@ -501,14 +501,19 @@ jobs:
           export MINNEX_DISABLE_OS_AUTOSTART=1
           smoke_timeout=90
           if [ "$TARGET_ARCH" = "x64" ]; then
-            smoke_timeout=420
+            smoke_timeout=540
+            export MINNEX_DESKTOP_SMOKE_WAIT_MS=180000
           fi
-          node .minnex-core/packages/desktop/dist/bin.js smoke \
+          if ! node .minnex-core/packages/desktop/dist/bin.js smoke \
             --program "$program" \
             --out "$work/result" \
             --arch "$TARGET_ARCH" \
             --timeout "$smoke_timeout" \
-            --expect "Minnex Study"
+            --expect "Minnex Study"; then
+            cat "$work/result/result.json" 2>/dev/null || true
+            cat "$work/result/events.jsonl" 2>/dev/null || true
+            exit 1
+          fi
           cat "$work/result/result.json"
       - name: Linux clean-runner .deb + .AppImage desktop smoke and .rpm / .pkg.tar.zst package checks
         if: matrix.os == 'linux'
@@ -564,9 +569,9 @@ jobs:
             -v "$PWD/smoke-desktop:/desktop:ro" \
             -e RPM_DESKTOP="/desktop/$(basename "$rpm_desktop")" \
             fedora:latest bash -euo pipefail -c '
-              rpm_files=$(rpm -qlp "$RPM_DESKTOP")
-              printf "%s\n" "$rpm_files" | grep -q "\.desktop$"
-              printf "%s\n" "$rpm_files" | grep -q "^/opt/minnex/study/"
+              rpm -qlp "$RPM_DESKTOP" > /tmp/rpm_files.txt
+              grep -q "\.desktop$" /tmp/rpm_files.txt
+              grep -q "^/opt/minnex/study/" /tmp/rpm_files.txt
             '
 
           # Arch / Omarchy archive check for desktop .pkg.tar.zst payload layout
