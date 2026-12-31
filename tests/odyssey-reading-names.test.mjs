@@ -5,8 +5,8 @@
 
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
-import { resolve } from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 
 import { listZipEntries, readZipEntry } from '../server/archive.mjs'
 import { parsePerseusEdition } from '../server/corpus/perseus.mjs'
@@ -15,8 +15,8 @@ import { emptyGraph, normalizeEntityLabel } from '../server/graph/corpus-graph.m
 import { parseAllBookEntities, parseAllBookPlaces } from '../server/graph/odyssey-entities.mjs'
 import { buildOdysseyGraph, odysseyReadingEntityEntries } from '../server/graph/odyssey-graph.mjs'
 
-const FIXTURE_ZIP = resolve(new URL('./fixtures/ancient-geographies.zip', import.meta.url).pathname)
-const INSPECTOR_PATH = resolve(new URL('../src/components/study/ReadingInspector.tsx', import.meta.url).pathname)
+const FIXTURE_ZIP = fileURLToPath(new URL('./fixtures/ancient-geographies.zip', import.meta.url))
+const INSPECTOR_PATH = fileURLToPath(new URL('../src/components/study/ReadingInspector.tsx', import.meta.url))
 
 const GREEK_EDITION = 'urn:cts:greekLit:tlg0012.tlg002.perseus-grc2'
 const MURRAY_EDITION = 'urn:cts:greekLit:tlg0012.tlg002.perseus-eng3'

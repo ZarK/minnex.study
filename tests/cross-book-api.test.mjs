@@ -9,15 +9,16 @@ import { spawn } from 'node:child_process'
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { createServer } from 'node:net'
 import { tmpdir } from 'node:os'
-import { join, resolve } from 'node:path'
+import { join } from 'node:path'
 import test, { after } from 'node:test'
+import { fileURLToPath } from 'node:url'
 
 import { registerCorpus, unregisterCorpus } from '../server/corpus/corpus-registry.mjs'
 import { CROSS_BOOK_PEOPLE_FORMAT, clearCrossBookPeopleCache } from '../server/graph/cross-book-people.mjs'
 import { GraphService } from '../server/graph/graph-service.mjs'
 import { studyCookie, studyEnv } from './helpers/study-env.mjs'
 
-const REPO_ROOT = resolve(new URL('..', import.meta.url).pathname)
+const REPO_ROOT = fileURLToPath(new URL('..', import.meta.url))
 
 function makeRefs(workId, count) {
   return Array.from({ length: count }, (_, index) => ({
@@ -404,7 +405,21 @@ test('GET /api/graph/entity-cross-book validates id (400), enforces session/meth
     windowsHide: true,
   })
   context.after(async () => {
-    child.kill()
+    if (child.exitCode === null && child.signalCode === null) {
+      await new Promise((resolveExit) => {
+        const timer = setTimeout(() => {
+          try { child.kill('SIGKILL') } catch { /* ignore */ }
+          resolveExit()
+        }, 5_000)
+        child.once('exit', () => {
+          clearTimeout(timer)
+          resolveExit()
+        })
+        try { child.kill() } catch { resolveExit() }
+      })
+    }
+    child.stdout?.destroy()
+    child.stderr?.destroy()
     await rm(applicationData, { recursive: true, force: true })
   })
   const errors = []
