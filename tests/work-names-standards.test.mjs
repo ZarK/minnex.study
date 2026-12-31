@@ -190,9 +190,19 @@ test('a schema file that is not the pinned file stops the export', () => {
   assert.throws(() => readStandards(folder), /lpf_v2.0.jsonld is not the pinned file/u)
 })
 
+// Run the full 254-pack schema-validated export once per test file invocation and reuse the
+// read-only scratch output across both full-corpus verification tests without skipping any check.
+let freshStandardsExportPromise = null
+function getFreshStandardsExport() {
+  if (!freshStandardsExportPromise) {
+    const out = scratch()
+    freshStandardsExportPromise = exportWorkNamesStandards({ out }).then((results) => ({ out, results }))
+  }
+  return freshStandardsExportPromise
+}
+
 test('every released pack exports to a TEI file and an LPF file valid against the pinned schemas, the same bytes each time', async () => {
-  const out = scratch()
-  const results = await exportWorkNamesStandards({ out })
+  const { out, results } = await getFreshStandardsExport()
   assert.deepEqual(results.map((result) => result.workId), Object.keys(WORK_NAME_PINS).sort())
   assert.match(WORK_NAMES_RELEASE, /^names-\d{4}-\d{2}-\d{2}$/u)
   for (const { workId, files } of results) {
@@ -257,8 +267,7 @@ test('every released pack exports to a TEI file and an LPF file valid against th
 
 test('every released pack has its TEI and LPF file committed next to it, equal to a fresh export byte for byte, and pinned', async () => {
   const folder = new URL('../reviewed-sources/work-names/', import.meta.url)
-  const out = scratch()
-  await exportWorkNamesStandards({ out })
+  const { out } = await getFreshStandardsExport()
   const files = readdirSync(folder).filter((name) => /\.(names\.tei\.xml|places\.lpf\.json)$/u.test(name)).sort()
   const expected = Object.keys(WORK_NAME_PINS).flatMap((workId) => [TEI_FILE(workId), LPF_FILE(workId)]).sort()
   assert.deepEqual(files, expected, 'no pack lacks a file and no file lacks a pack')
