@@ -721,7 +721,7 @@ test('CLI `minnex-study world import-azgaar` writes offline artifacts while live
   assert.equal(cliJson.ok, true)
   assert.equal(cliJson.worldId, 'crown-cli')
   assert.equal(cliJson.title, 'Crown From CLI')
-  assert.ok(realpathSync(cliJson.installDir).startsWith(realpathSync(join(folders.data, 'local-packs'))))
+  assert.ok(realpathSync.native(cliJson.installDir).startsWith(realpathSync.native(join(folders.data, 'local-packs'))))
 
   // Negative CLI check: missing --out / --install-local exits 2
   const badCli = await runCli(env, ['world', 'import-azgaar', jsonFile, '--json'])

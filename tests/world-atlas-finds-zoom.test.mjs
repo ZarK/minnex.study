@@ -101,7 +101,10 @@ function shapefileZip(baseName, shapeType, records, fields = [{ name: 'name', ty
 
 test('archaeological finds remain 100% preserved across every zoom z0..z18 via calibrated 95% intervals', async (context) => {
   const directory = await mkdtemp(join(tmpdir(), 'minnex-finds-zoom-'))
-  context.after(() => rm(directory, { recursive: true, force: true }))
+  let engine = null
+  context.after(async () => {
+    try { engine?.close() } finally { await rm(directory, { recursive: true, force: true }) }
+  })
   const databasePath = join(directory, 'atlas.sqlite')
   const database = new DatabaseSync(databasePath)
   createWorldAtlasSchema(database)
@@ -134,8 +137,7 @@ test('archaeological finds remain 100% preserved across every zoom z0..z18 via c
   createWorldAtlasIndexes(database)
   database.close()
 
-  const engine = new WorldAtlasQueryEngine(databasePath)
-  context.after(() => engine.close())
+  engine = new WorldAtlasQueryEngine(databasePath)
   const sNorway = { west: 4.5, south: 57.5, east: 12.5, north: 64.0, crossesAntimeridian: false }
 
   for (const zoom of [0, 2, 4, 6, 8, 10, 12, 14, 18]) {
@@ -152,7 +154,10 @@ test('archaeological finds remain 100% preserved across every zoom z0..z18 via c
 
 test('ensureRadiocarbonIntervalIndex upgrades an existing DB cleanly in place without rebuilding', async (context) => {
   const directory = await mkdtemp(join(tmpdir(), 'minnex-finds-idx-'))
-  context.after(() => rm(directory, { recursive: true, force: true }))
+  let verify = null
+  context.after(async () => {
+    try { verify?.close() } finally { await rm(directory, { recursive: true, force: true }) }
+  })
   const databasePath = join(directory, 'atlas.sqlite')
   const database = new DatabaseSync(databasePath)
   createWorldAtlasSchema(database)
@@ -164,15 +169,17 @@ test('ensureRadiocarbonIntervalIndex upgrades an existing DB cleanly in place wi
   assert.equal(ensureRadiocarbonIntervalIndex(databasePath), true, 'missing index is created on open')
   assert.equal(ensureRadiocarbonIntervalIndex(databasePath), false, 'subsequent open is a fast no-op')
 
-  const verify = new DatabaseSync(databasePath, { readOnly: true })
-  context.after(() => verify.close())
+  verify = new DatabaseSync(databasePath, { readOnly: true })
   const row = verify.prepare("SELECT name FROM sqlite_master WHERE type = 'index' AND name = 'radiocarbon_interval'").get()
   assert.equal(row?.name, 'radiocarbon_interval')
 })
 
 test('radiocarbon samples with null calendar_from/calendar_to fall back to zoom-invariant ±150y window', async (context) => {
   const directory = await mkdtemp(join(tmpdir(), 'minnex-finds-nullbounds-'))
-  context.after(() => rm(directory, { recursive: true, force: true }))
+  let engine = null
+  context.after(async () => {
+    try { engine?.close() } finally { await rm(directory, { recursive: true, force: true }) }
+  })
   const databasePath = join(directory, 'atlas.sqlite')
   const database = new DatabaseSync(databasePath)
   createWorldAtlasSchema(database)
@@ -189,8 +196,7 @@ test('radiocarbon samples with null calendar_from/calendar_to fall back to zoom-
   createWorldAtlasIndexes(database)
   database.close()
 
-  const engine = new WorldAtlasQueryEngine(databasePath)
-  context.after(() => engine.close())
+  engine = new WorldAtlasQueryEngine(databasePath)
   const viewport = { west: 8, south: 58, east: 12, north: 61, crossesAntimeridian: false }
   for (const zoom of [2, 10, 14]) {
     const hit = engine.scene({ year: 500 + ACTIVITY_FALLBACK_WINDOW, viewport, zoom, layers: ['activity'] })
@@ -202,7 +208,10 @@ test('radiocarbon samples with null calendar_from/calendar_to fall back to zoom-
 
 test('activity tile queries snap outward to grid cell boundaries so straddling clusters never split across adjacent tiles at z5, z10, and z14', async (context) => {
   const directory = await mkdtemp(join(tmpdir(), 'minnex-finds-seam-'))
-  context.after(() => rm(directory, { recursive: true, force: true }))
+  let engine = null
+  context.after(async () => {
+    try { engine?.close() } finally { await rm(directory, { recursive: true, force: true }) }
+  })
   const databasePath = join(directory, 'atlas.sqlite')
   const database = new DatabaseSync(databasePath)
   createWorldAtlasSchema(database)
@@ -266,8 +275,7 @@ test('activity tile queries snap outward to grid cell boundaries so straddling c
   createWorldAtlasIndexes(database)
   database.close()
 
-  const engine = new WorldAtlasQueryEngine(databasePath)
-  context.after(() => engine.close())
+  engine = new WorldAtlasQueryEngine(databasePath)
 
   for (const { z, xLeft, xRight, y, cellX, cellY } of cases) {
     const expectedId = `activity:1000:${z}:${cellX}:${cellY}`
@@ -302,12 +310,14 @@ test('live installed atlas.sqlite preserves 100% of Southern Norway and global f
   skip: !existsSync(liveAtlasDb),
 }, async (context) => {
   const dir = await mkdtemp(join(tmpdir(), 'minnex-live-finds-check-'))
-  context.after(() => rm(dir, { recursive: true, force: true }))
+  let engine = null
+  context.after(async () => {
+    try { engine?.close() } finally { await rm(dir, { recursive: true, force: true }) }
+  })
   const copyPath = join(dir, 'atlas.sqlite')
   await copyFile(liveAtlasDb, copyPath)
 
-  const engine = new WorldAtlasQueryEngine(copyPath)
-  context.after(() => engine.close())
+  engine = new WorldAtlasQueryEngine(copyPath)
   const sNorway = { west: 4.5, south: 57.5, east: 12.5, north: 62.5, crossesAntimeridian: false }
   const baselineScene = engine.scene({ year: 1000, viewport: sNorway, zoom: 2, layers: ['activity'] })
   const baselineCounts = engine.worldCounts({ year: 1000, zoom: 2 })
