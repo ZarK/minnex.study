@@ -186,7 +186,10 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "22"
-      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+      - uses: actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7 # v5.2.0
+        env:
+          # A folder of its own, so newer preinstalled runner SDKs cannot override 10.0.405.
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet
         with:
           dotnet-version: "10.0.405"
       - name: Checkout minnex.core packaging tools (pinned SHA)
@@ -253,7 +256,7 @@ jobs:
 
           node_ort_args=()
           if [ "$TARGET_RID" = "osx-x64" ]; then
-            ort_out="build/onnxruntime-osx-x64"
+            ort_out="$PWD/build/onnxruntime-osx-x64"
             rm -rf "$ort_out"
             mkdir -p "$ort_out"
             ort_url="$(node -p 'JSON.parse(require("node:fs").readFileSync(".minnex-node/tools/packaging/onnxruntime-osx-x64.json","utf8")).url')"
@@ -270,10 +273,14 @@ jobs:
           fi
 
           rm -rf build/carried-node build/carried-user build/user-runtime-cache
-          node .minnex-node/tools/package.mjs \
-            --target "$TARGET_RID" \
-            --out build/carried-node \
-            ${node_ort_args[@]+"${node_ort_args[@]}"}
+          (
+            cd .minnex-node
+            test "$(dotnet --version)" = "10.0.405"
+            node tools/package.mjs \
+              --target "$TARGET_RID" \
+              --out ../build/carried-node \
+              ${node_ort_args[@]+"${node_ort_args[@]}"}
+          )
           (
             cd .minnex-user
             pnpm install --frozen-lockfile --ignore-scripts
