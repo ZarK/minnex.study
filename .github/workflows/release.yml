@@ -200,7 +200,7 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           repository: ${{ github.repository_owner }}/minnex.node
-          ref: 400c5f966a02163d69899d1785322897d86de83f
+          ref: bd8ea4c765d048d7c951056d09984697c492a78d
           path: .minnex-node
           persist-credentials: false
       - name: Checkout minnex.user for carried service (pinned SHA)
