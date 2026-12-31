@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-08-25",
+  "purpose": "Exact offline build inputs for engraved world-map relief and water art. The built pack embeds these fingerprints and refuses substitutions.",
+  "sources": [
+    {
+      "id": "resolve-ecoregions",
+      "label": "RESOLVE Ecoregions 2017",
+      "version": "2017 GCS generation 1557190379773656",
+      "publisher": "RESOLVE and Google Cloud Storage",
+      "publisherPage": "https://ecoregions.appspot.com/",
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "RESOLVE Ecoregions 2017; Dinerstein et al.",
+      "retrievedAt": "2026-08-16",
+      "asset": {
+        "id": "resolve-ecoregions",
+        "name": "Ecoregions2017.zip",
+        "url": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+        "bytes": 149248653,
+        "sha256": "be36d6209e443038d02e309f0447c6e7f2a62f5fe60c605ffe90d064952f2a60",
+        "immutableRevision": "gcs-generation-1557190379773656",
+        "requiredMembers": ["Ecoregions2017.shp", "Ecoregions2017.shx", "Ecoregions2017.dbf", "Ecoregions2017.prj"]
+      }
+    },
+    {
+      "id": "hyde-landuse",
+      "label": "HYDE 3.3 period land use",
+      "version": "yoda-2023-11-30-c7-base-mrt2023",
+      "publisher": "Utrecht University",
+      "publisherPage": "https://doi.org/10.24416/UU01-AEZZIT",
+      "licenseId": "CC-BY-NC-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "History Database of the Global Environment (HYDE) 3.3, Klein Goldewijk and Beusen, Utrecht University",
+      "retrievedAt": "2026-08-16",
+      "requiredMemberTemplates": ["cropland{yearToken}.asc", "grazing{yearToken}.asc", "pasture{yearToken}.asc", "rangeland{yearToken}.asc", "ir_rice{yearToken}.asc", "rf_rice{yearToken}.asc", "ir_norice{yearToken}.asc", "rf_norice{yearToken}.asc"],
+      "assets": [
+        {"id":"hyde-landuse-10000bc","yearToken":"10000BC","internalYear":-9999,"name":"10000BC_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/10000BC_lu.zip","bytes":2187613,"sha256":"b27a2ca31d1a37e3edf835d0833e7426cba6f7d5f6a5b16eabfdb8af6d48530d"},
+        {"id":"hyde-landuse-5000bc","yearToken":"5000BC","internalYear":-4999,"name":"5000BC_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/5000BC_lu.zip","bytes":8202063,"sha256":"9380f397bcf85b6bf8f8838448d2b66ae7e8f1f497c219812b37cd799c9c443b"},
+        {"id":"hyde-landuse-3000bc","yearToken":"3000BC","internalYear":-2999,"name":"3000BC_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/3000BC_lu.zip","bytes":14667238,"sha256":"ce0840a5c8887985adc395c3f5b309afb8df7a1f9398efc8a7c6d8ab70f0e852"},
+        {"id":"hyde-landuse-1000bc","yearToken":"1000BC","internalYear":-999,"name":"1000BC_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1000BC_lu.zip","bytes":24464153,"sha256":"7b9a0e47193688058d2654fa7e0d12651dd7a6ae637cc1b4102bbe4cf82bfa41"},
+        {"id":"hyde-landuse-0ad","yearToken":"0AD","internalYear":0,"name":"0AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/0AD_lu.zip","bytes":29425740,"sha256":"7414be5cfb9ae54d0d0b4404601a5ab04f9b54753f18d634ea232d5f8d754c63"},
+        {"id":"hyde-landuse-500ad","yearToken":"500AD","internalYear":500,"name":"500AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/500AD_lu.zip","bytes":30813443,"sha256":"cbefb923e3a914eba317baad1ee10b2e8fc82ea69207bd8340bf46055b73d507"},
+        {"id":"hyde-landuse-1000ad","yearToken":"1000AD","internalYear":1000,"name":"1000AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1000AD_lu.zip","bytes":34699192,"sha256":"2b4ed13e7c5c96982ab979eaea425734c0f8b4094fd9dd9ff5e61de4aec21b6a"},
+        {"id":"hyde-landuse-1500ad","yearToken":"1500AD","internalYear":1500,"name":"1500AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1500AD_lu.zip","bytes":36977767,"sha256":"c7316561cf68d1765c3ffd6add4c5b1180bf1e9c37619180881691ddc17e00bb"},
+        {"id":"hyde-landuse-1700ad","yearToken":"1700AD","internalYear":1700,"name":"1700AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1700AD_lu.zip","bytes":42761756,"sha256":"4d963991c17aef0069e9c78b8c98c53b74bafdd1aad7ac1805965ac402725994"},
+        {"id":"hyde-landuse-1850ad","yearToken":"1850AD","internalYear":1850,"name":"1850AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1850AD_lu.zip","bytes":50906276,"sha256":"8d6c0b956b84c5ee1c4ce607c48616a8f922e27a75f6cf572e322aea2a714679"},
+        {"id":"hyde-landuse-1950ad","yearToken":"1950AD","internalYear":1950,"name":"1950AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1950AD_lu.zip","bytes":55942427,"sha256":"0f04d84b1bd8a951f4e16240ed71db0e7e76813935a0a316ce3707636aee6504"},
+        {"id":"hyde-landuse-2023ad","yearToken":"2023AD","internalYear":2023,"name":"2023AD_lu.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/2023AD_lu.zip","bytes":56018286,"sha256":"b1092109f415fc6dd2a4a45d5fa04d75c8e2c5c00ffecb135c08a3945830db2f"}
+      ]
+    },
+    {
+      "id": "hyde-population",
+      "label": "HYDE 3.3 population and built-up area",
+      "version": "yoda-2023-11-30-c7-base-mrt2023",
+      "publisher": "Utrecht University",
+      "publisherPage": "https://doi.org/10.24416/UU01-AEZZIT",
+      "licenseId": "CC-BY-NC-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
+      "attribution": "History Database of the Global Environment (HYDE) 3.3, Kees Klein Goldewijk and Arthur Beusen, Utrecht University",
+      "retrievedAt": "2026-08-24",
+      "assets": [
+        {"id":"hyde-population-10000bc","yearToken":"10000BC","internalYear":-9999,"name":"10000BC_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/10000BC_pop.zip","bytes":34126897,"sha256":"8581c3f2d7b21f4ef572d4016366160a9d81992f47bb12a2624d101e285c0e10","requiredMember":"uopp_10000BC.asc","memberBytes":65786379,"memberSha256":"a0291d99e40d62fb6aaea63c9f191d167cd0fc2af20fe73c8df26789d6b7eecf"},
+        {"id":"hyde-population-5000bc","yearToken":"5000BC","internalYear":-4999,"name":"5000BC_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/5000BC_pop.zip","bytes":36255518,"sha256":"14d20c52f8560018a28c62779b7a054d6dab7be5fffe0e982e9c6947c0165806","requiredMember":"uopp_5000BC.asc","memberBytes":65841513,"memberSha256":"0a9f095b3e8d0e12b8083d1cccce01338fb13b81a5710de22afa8d4cd5cd6c13"},
+        {"id":"hyde-population-3000bc","yearToken":"3000BC","internalYear":-2999,"name":"3000BC_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/3000BC_pop.zip","bytes":36899402,"sha256":"b0cae0452acd72d34bad8cddd8bdc6b8d7275017ddb322e9579eac625f0741c9","requiredMember":"uopp_3000BC.asc","memberBytes":65843477,"memberSha256":"e08ab7b02cb3519d616ef5e5b5e02175e9551c1fbb53a490388ca1800cfa3121"},
+        {"id":"hyde-population-1000bc","yearToken":"1000BC","internalYear":-999,"name":"1000BC_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1000BC_pop.zip","bytes":37403729,"sha256":"93a5fce6f5d2a1fab01b6cac821d967ddff92b598a42b67bc7520ffb185d61aa","requiredMember":"uopp_1000BC.asc","memberBytes":65847158,"memberSha256":"524bcdb7b02272a8f91f2e6b0fecc9379827827e5b27e495b739f292b9004e3e"},
+        {"id":"hyde-population-0ad","yearToken":"0AD","internalYear":0,"name":"0AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/0AD_pop.zip","bytes":37951032,"sha256":"2b3e97bf64ab93f2de47fe219ece25289f1ff4fbeff8609349e5502e09194fbc","requiredMember":"uopp_0AD.asc","memberBytes":65865306,"memberSha256":"8c0a178cb592d212e5de345b2313992818a7b6a8345fc627b84b77f935f8c810"},
+        {"id":"hyde-population-500ad","yearToken":"500AD","internalYear":500,"name":"500AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/500AD_pop.zip","bytes":38098879,"sha256":"2cb46cd02d01466e0a559fdc6c01fd160e97d806525494fdeb2e1bccb9483889","requiredMember":"uopp_500AD.asc","memberBytes":65889187,"memberSha256":"8333fd673ecadbdd013821be345d91e1c03e0d2d899e163c1ce761d37440417e"},
+        {"id":"hyde-population-1000ad","yearToken":"1000AD","internalYear":1000,"name":"1000AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1000AD_pop.zip","bytes":38207590,"sha256":"1e066b3018ee9c7aea956c3743b2b14f7d8bb6ef98c4feb3e906821d6df0eec8","requiredMember":"uopp_1000AD.asc","memberBytes":65927582,"memberSha256":"e0a1824d07204cbc7744ed3b183c830cdfb8088b460e5f8f8dd7b09f2a75d0e2"},
+        {"id":"hyde-population-1500ad","yearToken":"1500AD","internalYear":1500,"name":"1500AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1500AD_pop.zip","bytes":38569781,"sha256":"83d9ccba8cba2de08baa155f459c920a8b9c7a0f2ce05bcd9346a163382964d1","requiredMember":"uopp_1500AD.asc","memberBytes":65969128,"memberSha256":"58631a3a1bc2a3fcb142e100611e93600bd10633f712a4e421b777599cf309a9"},
+        {"id":"hyde-population-1700ad","yearToken":"1700AD","internalYear":1700,"name":"1700AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1700AD_pop.zip","bytes":38728577,"sha256":"c44b4fb177e1ad008fa6d0919b639f2c82e455603b991655839055659ca99221","requiredMember":"uopp_1700AD.asc","memberBytes":66091674,"memberSha256":"c531e2d72f3257947b1109f9084788450b9ba21ea7db69e787d1c409d3ea3480"},
+        {"id":"hyde-population-1850ad","yearToken":"1850AD","internalYear":1850,"name":"1850AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1850AD_pop.zip","bytes":39189853,"sha256":"213b49fc71c9c3c097aaacc196a2f1695ff958f6aa8ee6c665a199a6ea0453e2","requiredMember":"uopp_1850AD.asc","memberBytes":66074753,"memberSha256":"e5aeb3479ba221d8a7f1e033f126d552d298707bcbafb4f59997ae810799c9c0"},
+        {"id":"hyde-population-1950ad","yearToken":"1950AD","internalYear":1950,"name":"1950AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/1950AD_pop.zip","bytes":39735170,"sha256":"8442855587d456931998f395536752376358e235cc94348c73e52458d2a6ef11","requiredMember":"uopp_1950AD.asc","memberBytes":66443923,"memberSha256":"aad82708164422230ebbc466366f911fbf79cb37895fa3294bc2ae836b21ad18"},
+        {"id":"hyde-population-2023ad","yearToken":"2023AD","internalYear":2023,"name":"2023AD_pop.zip","url":"https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/zip/2023AD_pop.zip","bytes":39593315,"sha256":"d82f2ea6462e378b5dda2f382ca457c45f8404728a530d89a131fb78d5868c6b","requiredMember":"uopp_2023AD.asc","memberBytes":68176971,"memberSha256":"c23b3a90ffed386704d2f8902ff5fbbc8666960a8cf3670fd4a8e4ee54db2eaa"}
+      ]
+    },
+    {
+      "id": "etopo-2022",
+      "label": "ETOPO 2022 global relief",
+      "version": "v1 30 arc-second ice-surface elevation",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "publisherPage": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "doi": "https://doi.org/10.25921/fd45-gt74",
+      "licenseId": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "NOAA National Centers for Environmental Information, ETOPO 2022 Global Relief Model",
+      "retrievedAt": "2026-08-24",
+      "asset": {
+        "id": "etopo-surface-30s-geotiff",
+        "name": "ETOPO_2022_v1_30s_N90W180_surface.tif",
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/30s/30s_surface_elev_gtif/ETOPO_2022_v1_30s_N90W180_surface.tif",
+        "bytes": 1585813987,
+        "sha256": "8630abc401cc6bdd30b507a68d3eb9eda5b65f5636f7199e4b1eefd476b5a9e2",
+        "lastModified": "2022-10-04T21:54:53Z",
+        "format": "GeoTIFF",
+        "width": 43200,
+        "height": 21600,
+        "horizontalCrs": "EPSG:4326",
+        "verticalDatum": "EPSG:3855",
+        "nodata": -99999
+      }
+    },
+    {
+      "id": "natural-earth-land",
+      "label": "Natural Earth 1:50m land",
+      "version": "5.1.2",
+      "publisher": "Natural Earth",
+      "publisherPage": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
+      "licenseId": "Public-Domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth",
+      "retrievedAt": "2026-08-25",
+      "asset": {
+        "id": "natural-earth-land-50m",
+        "name": "ne_50m_land.zip",
+        "url": "https://naciscdn.org/naturalearth/5.1.2/50m/physical/ne_50m_land.zip",
+        "bytes": 457183,
+        "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+        "format": "ESRI Shapefile ZIP",
+        "requiredMembers": [
+          "ne_50m_land.shp",
+          "ne_50m_land.dbf",
+          "ne_50m_land.prj",
+          "ne_50m_land.shx",
+          "ne_50m_land.cpg",
+          "ne_50m_land.VERSION.txt",
+          "ne_50m_land.README.html"
+        ],
+        "expectedRecords": 1420
+      }
+    },
+    {
+      "id": "natural-earth-lakes",
+      "label": "Natural Earth 1:50m lakes",
+      "version": "5.1.2",
+      "publisher": "Natural Earth",
+      "publisherPage": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/",
+      "licenseId": "Public-Domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth",
+      "retrievedAt": "2026-08-25",
+      "asset": {
+        "id": "natural-earth-lakes-50m",
+        "name": "ne_50m_lakes.zip",
+        "url": "https://naciscdn.org/naturalearth/5.1.2/50m/physical/ne_50m_lakes.zip",
+        "bytes": 252615,
+        "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+        "format": "ESRI Shapefile ZIP",
+        "requiredMembers": [
+          "ne_50m_lakes.shp",
+          "ne_50m_lakes.dbf",
+          "ne_50m_lakes.prj",
+          "ne_50m_lakes.shx",
+          "ne_50m_lakes.cpg",
+          "ne_50m_lakes.VERSION.txt",
+          "ne_50m_lakes.README.html"
+        ],
+        "expectedRecords": 412
+      }
+    },
+    {
+      "id": "natural-earth-bathymetry",
+      "label": "Natural Earth 1:10m bathymetry",
+      "version": "4.1.0",
+      "publisher": "Natural Earth",
+      "publisherPage": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-bathymetry/",
+      "licenseId": "Public-Domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth",
+      "retrievedAt": "2026-08-24",
+      "asset": {
+        "id": "natural-earth-bathymetry-10m",
+        "name": "ne_10m_bathymetry_all.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_bathymetry_all.zip?versionId=WsZJun1WoaxAfCw93QlczNaQraJTtlnv",
+        "bytes": 15577186,
+        "sha256": "9c5ea31402e5eb322a49f56136bfdc2732ab4e60c85720a4f83606f08088e5c2",
+        "lastModified": "2021-03-24T06:23:56Z",
+        "s3VersionId": "WsZJun1WoaxAfCw93QlczNaQraJTtlnv",
+        "format": "ESRI Shapefile ZIP",
+        "depthLayersMeters": [10000, 9000, 8000, 7000, 6000, 5000, 4000, 3000, 2000, 1000, 200, 0]
+      }
+    },
+    {
+      "id": "natural-earth-rivers",
+      "label": "Natural Earth 1:50m rivers and lake centerlines",
+      "version": "5.1.2",
+      "publisher": "Natural Earth",
+      "publisherPage": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-physical-labels/",
+      "licenseId": "Public-Domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth",
+      "retrievedAt": "2026-08-24",
+      "asset": {
+        "id": "natural-earth-rivers-50m",
+        "name": "ne_50m_rivers_lake_centerlines.zip",
+        "url": "https://naciscdn.org/naturalearth/5.1.2/50m/physical/ne_50m_rivers_lake_centerlines.zip",
+        "bytes": 504454,
+        "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+        "format": "ESRI Shapefile ZIP",
+        "requiredMembers": [
+          "ne_50m_rivers_lake_centerlines.shp",
+          "ne_50m_rivers_lake_centerlines.dbf",
+          "ne_50m_rivers_lake_centerlines.prj",
+          "ne_50m_rivers_lake_centerlines.shx"
+        ],
+        "expectedRecords": 478,
+        "expectedGeometryRecords": 477
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+appId: app.minnex.study
+productName: Minnex Study
+asar: true
+directories:
+  output: release
+  buildResources: icons
+files:
+  - src/**/*.mjs
+  - package.json
+  - icons/**/*
+  - '!**/*.map'
+extraResources:
+  - from: ../server
+    to: server
+    filter:
+      - '**/*'
+  - from: ../bin
+    to: bin
+    filter:
+      - '**/*'
+  - from: ../dist
+    to: dist
+    filter:
+      - '**/*'
+      - '!library/**'
+  - from: ../reviewed-sources
+    to: reviewed-sources
+    filter:
+      - '**/*'
+      - '!**/*.names.tei.xml'
+      - '!**/*.places.lpf.json'
+      - '!**/decisions.jsonl'
+  - from: build/server-runtime/node_modules
+    to: node_modules
+    filter:
+      - '**/*'
+  - from: build/server-runtime
+    to: .
+    filter:
+      - package.json
+      - THIRD-PARTY-NOTICES.md
+win:
+  icon: icons/icon.ico
+  signAndEditExecutable: false
+  target:
+    - target: dir
+      arch:
+        - x64
+mac:
+  icon: icons/icon.icns
+  target:
+    - target: dir
+linux:
+  icon: icons
+  target:
+    - target: dir

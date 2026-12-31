@@ -1,0 +1,41 @@
+node_modules/
+dist/
+build/
+desktop/build/
+desktop/release/
+*.log
+.DS_Store
+
+# Local agent tooling configuration (per-machine launch/preview settings)
+.claude/
+
+# Shared Executor config: .qube/aie/config.json and .qube/aiq/config.json
+.qube/aie/config.local.json
+.qube/aie/reviews/
+.qube/aie/runs/
+.qube/aie/acceptance/
+.qube/aie/gates/
+.qube/aiq/out/
+.qube/aiq/progress.json
+
+# Local agent run state
+.qube/runs/
+.qube/aib/
+.qube/aiu/state/
+
+# Art generation scratch: raw queues, contact sheets, audits and trial batches.
+# Accepted art that the app ships is added on purpose; these never are.
+design/art/generated/_*/
+design/art/units/batches/
+__pycache__/
+
+# Packaged desktop build output
+desktop/packaged/
+
+# Mail exports are private records and never belong in the repository
+*.eml
+
+# QUBE: the repository policy (.qube/<tool>/config.json) is committed; checkout settings and run records are not.
+.qube/**
+!.qube/*/
+!.qube/*/config.json

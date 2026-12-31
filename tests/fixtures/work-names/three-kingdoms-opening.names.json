@@ -1,0 +1,787 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "three-kingdoms",
+ "editionId": "chinese-gutenberg",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "model": {
+  "id": "gemma4:26b-a4b-it-qat",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-14",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-14",
+ "setting": {
+  "startYear": 184,
+  "endYear": 280
+ },
+ "counts": {
+  "people": 45,
+  "places": 2,
+  "events": 0,
+  "groups": 1,
+  "identified": 41,
+  "located": 1
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma4:31b-it-qat through Memex Node, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma4:31b-it-qat judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c61",
+   "c120"
+  ],
+  "reference": {
+   "names": 262,
+   "recurring": 187
+  },
+  "coverage": 0.9732,
+  "correctness": 0.9581,
+  "checkedEntries": 287
+ },
+ "people": [
+  {
+   "key": "司馬懿",
+   "label": "司馬懿",
+   "matchNames": [
+    "司馬仲達",
+    "司馬懿",
+    "宣帝"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q353698"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 197
+  },
+  {
+   "key": "張讓",
+   "label": "張讓",
+   "matchNames": [
+    "張讓"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q197281"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 14
+  },
+  {
+   "key": "靈帝",
+   "label": "靈帝",
+   "matchNames": [
+    "太子辯",
+    "靈帝"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7299"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 7
+  },
+  {
+   "key": "曹節",
+   "label": "曹節",
+   "matchNames": [
+    "曹節"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q180920"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 3
+  },
+  {
+   "key": "竇武",
+   "label": "竇武",
+   "matchNames": [
+    "竇武"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 2
+  },
+  {
+   "key": "陳蕃",
+   "label": "陳蕃",
+   "matchNames": [
+    "陳蕃"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q717497"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 1
+  },
+  {
+   "key": "劉備",
+   "label": "劉備",
+   "matchNames": [
+    "平原劉玄德",
+    "孝景皇帝",
+    "宜城亭侯",
+    "昭烈皇帝",
+    "樓桑玄德",
+    "劉使君",
+    "劉玄德",
+    "劉皇叔",
+    "劉豫州",
+    "劉備",
+    "劉公",
+    "玄德"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q245315"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 789
+  },
+  {
+   "key": "孔明",
+   "label": "孔明",
+   "matchNames": [
+    "武廂侯",
+    "諸葛亮",
+    "孔明",
+    "機先",
+    "玄機",
+    "諸葛"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q198211"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 729
+  },
+  {
+   "key": "曹操",
+   "label": "曹操",
+   "matchNames": [
+    "曹丞相",
+    "曹孟德",
+    "曹阿瞞",
+    "吉利",
+    "太祖",
+    "曹操",
+    "曹賊",
+    "阿瞞"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q204077"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 688
+  },
+  {
+   "key": "趙雲",
+   "label": "趙雲",
+   "matchNames": [
+    "常山趙子龍",
+    "趙子龍",
+    "子龍",
+    "趙雲"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q197481"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 228
+  },
+  {
+   "key": "孫權",
+   "label": "孫權",
+   "matchNames": [
+    "吳主孫權",
+    "仲謀",
+    "孫權"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q313327"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 225
+  },
+  {
+   "key": "張飛",
+   "label": "張飛",
+   "matchNames": [
+    "燕人張翼德",
+    "張飛",
+    "翼德"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q197183"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 223
+  },
+  {
+   "key": "雲長",
+   "label": "雲長",
+   "matchNames": [
+    "雲長"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 222
+  },
+  {
+   "key": "關公",
+   "label": "關公",
+   "matchNames": [
+    "壽長",
+    "關公",
+    "關羽"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q222797"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 214
+  },
+  {
+   "key": "呂布",
+   "label": "呂布",
+   "matchNames": [
+    "溫侯呂布",
+    "呂溫侯",
+    "呂布",
+    "奉先",
+    "溫侯"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q317846"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 188
+  },
+  {
+   "key": "姜維",
+   "label": "姜維",
+   "matchNames": [
+    "姜伯約",
+    "姜維"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q280866"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 183
+  },
+  {
+   "key": "袁紹",
+   "label": "袁紹",
+   "matchNames": [
+    "袁本初",
+    "本初",
+    "袁紹"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q337013"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 178
+  },
+  {
+   "key": "魏延",
+   "label": "魏延",
+   "matchNames": [
+    "魏延"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378539"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 176
+  },
+  {
+   "key": "周瑜",
+   "label": "周瑜",
+   "matchNames": [
+    "周將軍",
+    "周瑜",
+    "子布"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q198048"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 157
+  },
+  {
+   "key": "張郃",
+   "label": "張郃",
+   "matchNames": [
+    "河間張郃",
+    "張郃"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q197191"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 107
+  },
+  {
+   "key": "鄧艾",
+   "label": "鄧艾",
+   "matchNames": [
+    "兗州刺史鄧艾",
+    "鄧艾"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q550368"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 104
+  },
+  {
+   "key": "張遼",
+   "label": "張遼",
+   "matchNames": [
+    "張遼",
+    "文遠"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q65913366"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 103
+  },
+  {
+   "key": "徐晃",
+   "label": "徐晃",
+   "matchNames": [
+    "徐公明",
+    "公明",
+    "徐晃"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q468763"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 101
+  },
+  {
+   "key": "馬超",
+   "label": "馬超",
+   "matchNames": [
+    "錦馬超",
+    "馬超"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q468743"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 99
+  },
+  {
+   "key": "曹仁",
+   "label": "曹仁",
+   "matchNames": [
+    "子孝",
+    "曹仁"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378439"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 97
+  },
+  {
+   "key": "魯肅",
+   "label": "魯肅",
+   "matchNames": [
+    "魯子敬",
+    "魯肅"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q559744"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 97
+  },
+  {
+   "key": "黃忠",
+   "label": "黃忠",
+   "matchNames": [
+    "黃漢升",
+    "漢升",
+    "黃忠"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378547"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 96
+  },
+  {
+   "key": "劉表",
+   "label": "劉表",
+   "matchNames": [
+    "劉表"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q470117"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 90
+  },
+  {
+   "key": "董卓",
+   "label": "董卓",
+   "matchNames": [
+    "董丞相",
+    "仲顈",
+    "董卓"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q334081"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 88
+  },
+  {
+   "key": "夏侯惇",
+   "label": "夏侯惇",
+   "matchNames": [
+    "夏侯惇",
+    "元讓"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378433"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 86
+  },
+  {
+   "key": "馬岱",
+   "label": "馬岱",
+   "matchNames": [
+    "平北將軍馬岱",
+    "馬岱"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q735429"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 80
+  },
+  {
+   "key": "孫乾",
+   "label": "孫乾",
+   "matchNames": [
+    "公祐",
+    "孫乾"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 76
+  },
+  {
+   "key": "許褚",
+   "label": "許褚",
+   "matchNames": [
+    "許仲康",
+    "仲康",
+    "虎侯",
+    "虎痴",
+    "許褚"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q559736"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 76
+  },
+  {
+   "key": "司馬昭",
+   "label": "司馬昭",
+   "matchNames": [
+    "司馬昭",
+    "子尚"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q532884"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 74
+  },
+  {
+   "key": "袁術",
+   "label": "袁術",
+   "matchNames": [
+    "袁術"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q450370"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 72
+  },
+  {
+   "key": "夏侯淵",
+   "label": "夏侯淵",
+   "matchNames": [
+    "夏侯淵"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378510"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 71
+  },
+  {
+   "key": "曹洪",
+   "label": "曹洪",
+   "matchNames": [
+    "子廉",
+    "文烈",
+    "曹洪"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q740917"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 71
+  },
+  {
+   "key": "陸遜",
+   "label": "陸遜",
+   "matchNames": [
+    "陸遜"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q378492"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 70
+  },
+  {
+   "key": "孫策",
+   "label": "孫策",
+   "matchNames": [
+    "孫策",
+    "孫郎"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q380598"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 69
+  },
+  {
+   "key": "劉璋",
+   "label": "劉璋",
+   "matchNames": [
+    "劉璋"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q550358"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 66
+  },
+  {
+   "key": "張翼",
+   "label": "張翼",
+   "matchNames": [
+    "張翼二將",
+    "張翼"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 66
+  },
+  {
+   "key": "關興",
+   "label": "關興",
+   "matchNames": [
+    "關興"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q672993"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 65
+  },
+  {
+   "key": "曹真",
+   "label": "曹真",
+   "matchNames": [
+    "曹真"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q559711"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 64
+  },
+  {
+   "key": "呂蒙",
+   "label": "呂蒙",
+   "matchNames": [
+    "呂蒙"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q470080"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 63
+  },
+  {
+   "key": "孟獲",
+   "label": "孟獲",
+   "matchNames": [
+    "孟獲"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q467375"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name",
+   "count": 63
+  }
+ ],
+ "places": [
+  {
+   "key": "洛陽",
+   "label": "洛陽",
+   "matchNames": [
+    "帝都",
+    "洛陽"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q123576086"
+   },
+   "point": {
+    "lon": 112.60638888888889,
+    "lat": 34.72611111111111,
+    "featureId": "wikidata:Q123576086",
+    "source": "wikidata"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name",
+   "count": 95
+  },
+  {
+   "key": "溫德殿",
+   "label": "溫德殿",
+   "matchNames": [
+    "溫德殿"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 1
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "十常侍",
+   "label": "十常侍",
+   "matchNames": [
+    "十常侍"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind",
+   "count": 15
+  }
+ ],
+ "removed": []
+}

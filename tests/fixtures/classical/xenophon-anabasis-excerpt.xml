@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="eng">
+        <fileDesc>
+            <titleStmt>
+                <title>Anabasis</title>
+                <author>Xenophon</author>
+                <editor role="translator">Carleton L. Brownson</editor>
+                <sponsor>Perseus Project, Tufts University</sponsor>
+                <principal>Gregory Crane</principal>
+                <respStmt>
+                    <resp>Prepared under the supervision of</resp>
+                    <name>Lisa Cerrato</name>
+                    <name>William Merrill</name>
+                    <name>Elli Mylonas</name>
+                    <name>David Smith</name>
+                </respStmt>
+                <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+            </titleStmt>
+            <extent>about 531Kb</extent>
+            <publicationStmt>
+                <publisher>Trustees of Tufts University</publisher>
+                <pubPlace>Medford, MA</pubPlace>
+                <authority>Perseus Project</authority>
+                <date type="release" when="1996">Perseus 2.0</date> 
+                <idno type="filename">tlg0032.tlg006.perseus-eng2.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+                    <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>   
+                </availability>
+            </publicationStmt>
+            <notesStmt>
+                <note anchored="true">Text scanned at St. Olaf 1990.</note>
+            </notesStmt>
+                <sourceDesc>
+                    <biblStruct>
+                        <monogr>
+                            <author>Xenophon</author>
+                            <title>Xenophon in Seven Volumes</title>
+                            <editor role="translator">Carleton L. Brownson</editor>
+                            <imprint>
+                                <pubPlace>Cambridge, MA</pubPlace>
+                                <publisher>Harvard University Press</publisher>
+                                <pubPlace>London</pubPlace>							
+                                <publisher>William Heinemann Ltd.</publisher>
+                                <date>1921-1922</date>
+                                <biblScope unit="volume">2-3</biblScope>
+                            </imprint>
+                        </monogr>
+                        <series>
+                            <title>Loeb Classical Library</title>
+                        </series>
+                        <ref target="https://hdl.handle.net/2027/nnc1.cu02419971?urlappend=%3Bseq=254%3Bownerid=112776976-258" n="Vol 2">HathiTrust</ref>
+                        <ref target="https://archive.org/details/xenophonwithengl03xenouoft/xenophonwithengl03xenouoft/page/2/mode/2up" n="Vol. 3">Internet Archive</ref>
+                    </biblStruct>
+                </sourceDesc>
+
+        </fileDesc>
+
+        <encodingDesc>
+            <refsDecl n="CTS">
+                <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                    <p>This pointer pattern extracts book and chapter and section</p>
+                </cRefPattern>
+                <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts book and chapter</p>
+                </cRefPattern>
+                <cRefPattern n="book" matchPattern="(\w+)"
+                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts book</p>
+                </cRefPattern>
+            </refsDecl>
+            <refsDecl>
+                <refState unit="book" delim="."/>
+                <refState unit="chapter" delim="."/>
+                <refState unit="section"/>
+            </refsDecl>
+            <!--refsDecl doctype="TEI.2">
+<state unit="book"/>
+<state unit="chapter"/>
+<state unit="section"/>
+</refsDecl>-->
+            <editorialDecl>
+                <quotation marks="none"/>
+            </editorialDecl>
+                <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+              <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+                <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+              </citeStructure>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+
+        <profileDesc>
+            <langUsage>
+                <language ident="eng">English</language>
+                <language ident="grc">Greek</language>
+            </langUsage>
+        </profileDesc>
+
+        <revisionDesc>
+          <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+            <change when="2026-07-27" who="Alison Babeu">Updated header and other metadata</change>
+            <change when="2016-11-14" who="Lisa Cerrato">EpiDoc and CTS conversion work</change>
+            <change when="1992-08-11" who="DAS">changed chapters to div2s</change>
+            <change when="1992-06-01" who="EM and WPM">tagged text to conform with prose.e dtd.
+                Entered sections.</change>
+        </revisionDesc>
+    </teiHeader>
+<text><body>
+<div n="urn:cts:greekLit:tlg0032.tlg006.perseus-eng2" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1">
+
+<div type="textpart" subtype="chapter" n="1">
+                        <div type="textpart" subtype="section" n="1">
+                            <p>
+                                <milestone unit="para" ed="P"/>Darius and Parysatis had two sons
+                                born to them, of whom the elder was Artaxerxes and the younger
+                                    <persName>Cyrus</persName>.<note anchored="true" resp="Loeb">In
+                                    regard to the persons mentioned and the events sketched in
+                                    sections 1-4, see Introduction, pp. 231 sqq.</note> Now when
+                                Darius lay sick and suspected that the end of his life was near, he
+                                wished to have both his sons with him.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="2">
+                            <p>The elder, as it chanced, was with him already; but
+                                    <persName>Cyrus</persName> he summoned from the province over
+                                which he had made him satrap, and he had also appointed him
+                                commander of all the forces that muster in the plain of
+                                    Castolus.<note anchored="true" resp="Loeb">Castolus was the
+                                    mustering place for all the Persian forces of western <placeName
+                                        key="tgn,7002294">Asia Minor</placeName>. See Introd. p.
+                                    232.</note>
+                                <persName>Cyrus</persName> accordingly went up<note anchored="true"
+                                    resp="Loeb">See Introd. p. vii, note 1.</note> to his father,
+                                taking with him Tissaphernes as a friend and accompanied by three
+                                hundred Greek hoplites,<note anchored="true" resp="Loeb">i.e.
+                                    heavy-armed infantrymen, the regular <q type="emph">troops of
+                                        the line</q> in Greek warfare. In this instance, of course,
+                                    they are serving <persName>Cyrus</persName> as a
+                                    bodyguard.</note> under the command of Xenias of <placeName
+                                    key="tgn,7017080">Parrhasia</placeName>.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="3">
+                            <p><milestone unit="para" ed="P"/>When Darius had died and Artaxerxes
+                                had become established as king, Tissaphernes falsely accused
+                                    <persName>Cyrus</persName> to his brother of plotting against
+                                him. And Artaxerxes, believing the accusation, arrested
+                                    <persName>Cyrus</persName>, with the intention of putting him to
+                                death; his mother, however, made intercession for him, and sent him
+                                back again to his province.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="4">
+                            <p>Now when <persName>Cyrus</persName> had thus returned, after his
+                                danger and disgrace, he set about planning that he might never again
+                                be in the power of his brother, but, if possible, might be king in
+                                his stead. He had, in the first place, the support of Parysatis, his
+                                mother, for she loved him better than the son who was king,
+                                Artaxerxes.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="5">
+                            <p>Again, when any of the King’s court came to visit him, he treated
+                                them all in such a way that when he sent them back they were more
+                                devoted to him than to the King. He also took care that the
+                                    barbarians<note anchored="true" resp="Loeb"
+                                        ><gloss>Barbarians</gloss> is a convenient, but not an
+                                    accurate, translation for <foreign xml:lang="grc"
+                                        >βάρβαροι,</foreign> which was simply the name the Greeks
+                                    gave, without implying reproach, to all peoples who were not
+                                    Greeks. In general, then, it meant <gloss>foreigners</gloss>; in
+                                    most cases in the <title>Anabasis</title> (as here) it could be
+                                    translated <gloss>Persians.</gloss></note> of his own province
+                                should be capable soldiers and should feel kindly toward him.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="6">
+                            <p>Lastly, as regards his Greek force, he proceeded to collect it with
+                                the utmost secrecy, so that he might take the King as completely
+                                unprepared as possible.<milestone unit="para" ed="P"/>It was in the
+                                following way, then, that he gathered this force: In the first
+                                place, he sent orders to the commanders of all the garrisons he had
+                                in the cities to enlist as many Peloponnesian soldiers of the best
+                                sort as they severally could, on the plea that Tissaphernes had
+                                designs upon their cities. For, in fact, the Ionian cities had
+                                originally belonged to Tissaphernes, by gift of the King,<note
+                                    anchored="true" resp="Loeb">See Introd. p. viii.</note> but at
+                                that time all of them except <placeName key="perseus,Miletus"
+                                    >Miletus</placeName> had revolted and gone over to
+                                    <persName>Cyrus</persName>.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="7">
+                            <p>The people of <placeName key="perseus,Miletus">Miletus</placeName>
+                                also were planning to do the very same thing, namely, to go over to
+                                    <persName>Cyrus</persName>, but Tissaphernes, finding out about
+                                it in time, put some of them to death and banished others.
+                                    <persName>Cyrus</persName> thereupon took the exiles under his
+                                protection, collected an army, and laid siege to <placeName
+                                    key="perseus,Miletus">Miletus</placeName> both by land and by
+                                sea, and endeavoured to restore the exiles to their city; and this,
+                                again, made him another pretext for gathering an army.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="8">
+                            <p>Meanwhile he sent to the King and urged, on the ground that he was
+                                his brother, that these Ionian cities should be given to him instead
+                                of remaining under the rule of Tissaphernes, and his mother
+                                co-operated with him in this. The result was that the King failed to
+                                perceive the plot against himself, but believed that
+                                    <persName>Cyrus</persName> was spending money on his troops
+                                because he was at war with Tissaphernes. Consequently he was not at
+                                all displeased at their being at war, the less so because
+                                    <persName>Cyrus</persName> regularly remitted to the King the
+                                tribute which came in from the cities he chanced to have that
+                                belonged to Tissaphernes.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="9">
+                            <p><milestone unit="para" ed="P"/>Still another army was being collected
+                                for him in the <placeName key="tgn,1012789">Chersonese</placeName>
+                                which is opposite <placeName key="perseus,Abydos,Mysia"
+                                    >Abydus</placeName>, in the following manner: Clearchus<note
+                                    anchored="true" resp="Loeb">For the reason for his banishment
+                                    see <bibl n="Xen. Anab. 2.6.2">Xen. Anab. 2.6.2-4</bibl>.</note>
+                                was a Lacedaemonian exile; <persName>Cyrus</persName>, making his
+                                acquaintance, came to admire him, and gave him ten thousand
+                                    darics.<note anchored="true" resp="Loeb">The daric was a Persian
+                                    gold coin, equivalent in weight of gold to 1 2s. 2 1/2d. or
+                                    $5.40, but in purchasing power to a much larger sum.</note> And
+                                Clearchus, taking the gold, collected an army by means of this
+                                money, and using the <placeName key="tgn,1012789"
+                                    >Chersonese</placeName> as a base of operations, proceeded to
+                                make war upon the Thracians who dwell beyond the <placeName
+                                    key="tgn,7002638">Hellespont</placeName>, thereby aiding the
+                                    Greeks.<note anchored="true" resp="Loeb">i.e. the Greeks on the
+                                    European side of the Hellespont, who suffered from the
+                                    incursions of their Thracian neighbours.</note> Consequently,
+                                the Hellespontine cities of their own free will sent Clearchus
+                                contributions of money for the support of his troops. So it was that
+                                this army also was being secretly maintained for
+                                    <persName>Cyrus</persName>.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="10">
+                            <p><milestone unit="para" ed="P"/>Again, Aristippus the Thessalian
+                                chanced to be a friend of <persName>Cyrus</persName>, and since he
+                                was hard pressed by his political opponents at home, he came to
+                                    <persName>Cyrus</persName> and asked him for three months’ pay
+                                for two thousand mercenaries, urging that in this way he should get
+                                the better of his opponents. And <persName>Cyrus</persName> gave him
+                                six months’ pay for four thousand, and requested him not to come to
+                                terms with his opponents until he had consulted with him. Thus the
+                                army in <placeName key="tgn,7001399">Thessaly</placeName>, again,
+                                was being secretly maintained for him.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="11">
+                            <p><milestone unit="para" ed="P"/>Furthermore,
+                                    <persName>Cyrus</persName> directed Proxenus the Boeotian, who
+                                was a friend of his, to come to him with as many men as he could
+                                get, saying that he wished to undertake a campaign against the
+                                Pisidians, because, as he said, they were causing trouble to his
+                                province. He also directed Sophaenetus the Stymphalian and Socrates
+                                the Achaean, who were likewise friends of his, to come with as many
+                                men as they could get, saying that he intended to make war upon
+                                Tissaphernes with the aid of the Milesian exiles; and they proceeded
+                                to carry out his directions.</p>
+                        </div>
+
+                    </div>
+</div>
+<div type="textpart" subtype="book" n="2">
+
+<div type="textpart" subtype="chapter" n="6">
+
+                        <div type="textpart" subtype="section" n="1">
+                            <p><milestone unit="para" ed="P"/>The generals, then, after being thus
+                                seized, were taken to the King and put to death by being beheaded.
+                                One of them, Clearchus, by common consent of all who were personally
+                                acquainted with him, seemed to have shown himself a man who was both
+                                fitted for war and fond of war to the last degree.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="2">
+                            <p>For, in the first place, as long as the Lacedaemonians were at war
+                                with the Athenians, he bore his part with them; then, as soon as
+                                peace had come, he persuaded his state that the Thracians were
+                                injuring the Greek,<note anchored="true" resp="Loeb">i.e. the Greek
+                                    colonists in the Thracian Chersonese.</note> and, after gaining
+                                his point as best he could from the ephors,<note anchored="true"
+                                    resp="Loeb">The ephors, five in number, were the ruling
+                                    officials at <placeName key="perseus,Sparta"
+                                    >Sparta</placeName>.</note> set sail with the intention of
+                                making war upon the Thracians who dwelt beyond the <placeName
+                                    key="tgn,1012789">Chersonese</placeName> and Perinthus.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="3">
+                            <p>When, however, the ephors changed their minds for some reason or
+                                other and, after he had already gone, tried to turn him back from
+                                the Isthmus of <placeName key="perseus,Corinth">Corinth</placeName>,
+                                at that point he declined to render further obedience, but went
+                                sailing off to the <placeName key="tgn,7002638"
+                                    >Hellespont</placeName>.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="4">
+                            <p>As a result he was condemned to death by the authorities at
+                                    <placeName key="perseus,Sparta">Sparta</placeName> on the ground
+                                of disobedience to orders. Being now an exile he came to
+                                    <persName>Cyrus</persName>, and the arguments whereby he
+                                persuaded <persName>Cyrus</persName> as recorded elsewhere;<note
+                                    anchored="true" resp="Loeb">But not in the
+                                        <title>Anabasis</title> or in any of Xenophon’s other works.
+                                    Perhaps the author was writing under the impression that he had
+                                    stated these arguments in <bibl n="Xen. Anab. 1.1.9">Xen. Anab.
+                                        1.1.9</bibl>.</note> at any rate, <persName>Cyrus</persName>
+                                gave him ten thousand darics,</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="5">
+                            <p>and he, upon receiving this money, did not turn his thoughts to
+                                comfortable idleness, but used it to collect an army and proceeded
+                                to make war upon the Thracians. He defeated them in battle and from
+                                that time on plundered them in every way, and he kept up the war
+                                until <persName>Cyrus</persName> wanted his army; then he returned,
+                                still for the purpose of making war, this time in company with
+                                    <persName>Cyrus</persName>.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="6">
+                            <p><milestone unit="para" ed="P"/>Now such conduct as this, in my
+                                opinion, reveals a man fond of war. When he may enjoy peace without
+                                dishonour or harm, he chooses war; when he may live in idleness, he
+                                prefers toil, provided it be the toil of war; when he may keep his
+                                money without risk, he elects to diminish it by carrying on war. As
+                                for Clearchus, just as one spends upon a loved one or upon any other
+                                pleasure, so he wanted to spend upon war—</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="7">
+                            <p>such a lover he was of war. On the other hand, he seemed to be fitted
+                                for war in that he was fond of danger, ready by day or night to lead
+                                his troops against the enemy, and self-possessed amid terrors, as
+                                all who were with him on all occasions agreed.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="8">
+                            <p>He was likewise said to be fitted for command, so far as that was
+                                possible for a man of such a disposition as his was. For example, he
+                                was competent, if ever a man was, in devising ways by which his army
+                                might get provisions and in procuring them, and he was competent
+                                also to impress it upon those who were with him that Clearchus must
+                                be obeyed.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="9">
+                            <p>This result he accomplished by being severe; for he was gloomy in
+                                appearance and harsh in voice, and he used to punish severely,
+                                sometimes in anger, so that on occasion he would be sorry
+                                afterwards.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="10">
+                            <p>Yet he also punished on principle, for he believed there was no good
+                                in an army that went without punishment; in fact, he used to say, it
+                                was reported, that a soldier must fear his commander more than the
+                                enemy if he were to perform guard duty or keep his hands from
+                                friends or without making excuses advance against the enemy.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="11">
+                            <p>In the midst of dangers, therefore, the troops were ready to obey him
+                                implicitly and would choose no other to command them; for they said
+                                that at such times his gloominess appeared to be brightness, and his
+                                severity seemed to be resolution against the enemy, so that it
+                                appeared to betoken safety and to be no longer severity.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="12">
+                            <p>But when they had got past the danger and could go off to serve under
+                                another commander, many would desert him; for there was no
+                                attractiveness about him, but he was always severe and rough, so
+                                that the soldiers had the same feeling toward him that boys have
+                                toward a schoolmaster.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="13">
+                            <p>For this reason, also, he never had men following him out of
+                                friendship and good-will, but such as were under him because they
+                                had been put in his hands by a government or by their own need or
+                                were under the compulsion of any other necessity, yielded him
+                                implicit obedience.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="14">
+                            <p>And as soon as they began in his service to overcome the enemy, from
+                                that moment there were weighty reasons which made his soldiers
+                                efficient; for they had the feeling of confidence in the face of the
+                                enemy, and their fear of punishment at his hands kept them in a fine
+                                state of discipline.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="15">
+                            <p>Such he was as a commander, but being commanded by others was not
+                                especially to his liking, so people said. He was about fifty years
+                                old at the time of his death.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="16">
+                            <p><milestone unit="para" ed="P"/>Proxenus the Boeotian cherished from
+                                his earliest youth an eager desire to become a man capable of
+                                dealing with great affairs, and because of this desire he paid money
+                                to Gorgias of Leontini.<note anchored="true" resp="Loeb">A
+                                    celebrated rhetorician and orator, whose enormous fee of 100
+                                    minae ( 375 or $1,800) was almost as famous as
+                                himself.</note></p>
+                        </div>
+                        <div type="textpart" subtype="section" n="17">
+                            <p>After having studied under him and reaching the conclusion that he
+                                had now become competent to rule and, through friendship with the
+                                foremost men of his day, to hold his own in conferring benefits, he
+                                embarked upon this enterprise with <persName>Cyrus</persName>,
+                                expecting to gain therefrom a famous name, great power, and abundant
+                                wealth;</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="18">
+                            <p>but while vehemently desiring these great ends, he nevertheless made
+                                it evident also that he would not care to gain any one of them
+                                unjustly; rather, he thought that he must secure them justly and
+                                honourably, or not at all.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="19">
+                            <p>As a leader, he was qualified to command gentlemen, but he was not
+                                capable of inspiring his soldiers with either respect for himself or
+                                fear; on the contrary, he really stood in greater awe of his men
+                                than they, whom he commanded, did of him, and it was manifest that
+                                he was more afraid of incurring the hatred of his soldiers than they
+                                were of disobeying him.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="20">
+                            <p>His idea was that, for a man to be and to be thought fit to command,
+                                it was enough that he should praise the one who did right and
+                                withhold praise from the one who did wrong. Consequently all among
+                                his associates who were gentlemen were attached to him, but the
+                                unprincipled would plot against him in the thought that he was easy
+                                to deal with. At the time of his death he was about thirty years
+                                old.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="21">
+                            <p><milestone unit="para" ed="P"/>Menon the Thessalian was manifestly
+                                eager for enormous wealth—eager for command in order to get more
+                                wealth and eager for honour in order to increase his gains; and he
+                                desired to be a friend to the men who possessed greatest power in
+                                order that he might commit unjust deeds without suffering the
+                                penalty.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="22">
+                            <p>Again, for the accomplishment of the objects upon which his heart was
+                                set, he imagined that the shortest route was by way of perjury and
+                                falsehood and deception, while he counted straightforwardness and
+                                truth the same thing as folly.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="23">
+                            <p>Affection he clearly felt for nobody, and if he said that he was a
+                                friend to anyone, it would become plain that this man was the one he
+                                was plotting against. He would never ridicule an enemy, but he
+                                always gave the impression in conversation of ridiculing all his
+                                associates.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="24">
+                            <p>Neither would he devise schemes against his enemies’ property, for he
+                                saw difficulty in getting hold of the possessions of people who were
+                                on their guard; but he thought he was the only one who knew that it
+                                was easiest to get hold of the property of friends—just because it
+                                was unguarded.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="25">
+                            <p>Again, all whom he found to be perjurers and wrongdoers he would
+                                fear, regarding them as well armed, while those who were pious and
+                                practised truth he would try to make use of, regarding them as
+                                weaklings.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="26">
+                            <p>And just as a man prides himself upon piety, truthfulness, and
+                                justice, so Menon prided himself upon ability to deceive, the
+                                fabrication of lies, and the mocking of friends; but the man who was
+                                not a rascal he always thought of as belonging to the uneducated.
+                                Again, if he were attempting to be first in the friendship of
+                                anybody, he thought that slandering those who were already first was
+                                the proper way of gaining this end.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="27">
+                            <p>As for making his soldiers obedient, he managed that by bearing a
+                                share in their wrongdoing. He expected, indeed, to gain honour and
+                                attention by showing that he had the ability and would have the
+                                readiness to do the most wrongs; and he set it down as a kindness,
+                                whenever anyone broke off with him, that he had not, while still on
+                                terms with such a one, destroyed him.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="28">
+                            <p><milestone unit="para" ed="P"/>To be sure, in matters that are
+                                doubtful one may be mistaken about him, but the facts which
+                                everybody knows are the following. From Aristippus<note
+                                    anchored="true" resp="Loeb">See <bibl n="Xen. Anab. 1.1.10">Xen.
+                                        Anab. 1.1.10</bibl>, <bibl n="Xen. Anab. 1.2.1">Xen. Anab.
+                                        1.2.1</bibl>, and note on <bibl n="Xen. Anab. 1.2.6">Xen.
+                                        Anab. 1.2.6</bibl>.</note> he secured, while still in the
+                                bloom of youth, an appointment as general of his mercenaries; with
+                                Ariaeus, who was a barbarian, he became extremely intimate for the
+                                reason that Ariaeus was fond of beautiful youths; and, lastly, he
+                                himself, while still beardless, had a bearded favourite named
+                                Tharypas.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="29">
+                            <p>Now when his fellow-generals were put to death for joining
+                                    <persName>Cyrus</persName> in his expedition against the King,
+                                he, who had done the same thing, was not so treated, but it was
+                                after the execution of the other generals that the King visited the
+                                punishment of death upon him; and he was not, like Clearchus and the
+                                rest of the generals, beheaded—a manner of death which is counted
+                                speediest—but, report says, was tortured alive for a year and so met
+                                the death of a scoundrel.</p>
+                        </div>
+                        <div type="textpart" subtype="section" n="30">
+                            <p><milestone unit="para" ed="P"/>Agias the Arcadian and
+                                        <persName><surname>Socrates</surname></persName> the Achaean
+                                were the two others who were put to death. No one ever laughed at
+                                these men as weaklings in war or found fault with them in the matter
+                                of friendship. They were both about thirty-five years of age.</p>
+                        </div>
+                    </div>
+</div>
+</div>
+</body></text>
+</TEI>

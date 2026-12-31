@@ -1,0 +1,7101 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "sallust-catiline-jugurtha",
+ "editionId": "watson-gutenberg-sallust",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": -112,
+  "endYear": -62
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 169,
+  "places": 65,
+  "events": 10,
+  "groups": 39,
+  "identified": 43,
+  "located": 37,
+  "relations": 196
+ },
+ "quality": {
+  "method": "An independent reading of all 2 narrative chapters by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "conspiracy-of-catiline",
+   "jugurthine-war"
+  ],
+  "narrativeChapters": 2,
+  "reference": {
+   "names": 234,
+   "recurring": 97
+  },
+  "coverage": 1,
+  "correctness": 0.9964,
+  "checkedEntries": 283
+ },
+ "people": [
+  {
+   "key": "jugurtha",
+   "label": "Jugurtha",
+   "matchNames": [
+    "Jugurtha"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/14",
+    "jugurthine-war/15",
+    "jugurthine-war/16",
+    "jugurthine-war/17",
+    "jugurthine-war/18",
+    "jugurthine-war/19",
+    "jugurthine-war/20",
+    "jugurthine-war/21",
+    "jugurthine-war/22",
+    "jugurthine-war/23",
+    "jugurthine-war/24",
+    "jugurthine-war/26",
+    "jugurthine-war/27",
+    "jugurthine-war/28",
+    "jugurthine-war/29",
+    "jugurthine-war/30",
+    "jugurthine-war/31",
+    "jugurthine-war/32",
+    "jugurthine-war/33",
+    "jugurthine-war/34",
+    "jugurthine-war/35",
+    "jugurthine-war/36",
+    "jugurthine-war/38",
+    "jugurthine-war/39",
+    "jugurthine-war/41",
+    "jugurthine-war/44",
+    "jugurthine-war/45",
+    "jugurthine-war/46",
+    "jugurthine-war/47",
+    "jugurthine-war/56",
+    "jugurthine-war/57",
+    "jugurthine-war/58",
+    "jugurthine-war/59",
+    "jugurthine-war/60",
+    "jugurthine-war/61",
+    "jugurthine-war/64",
+    "jugurthine-war/65",
+    "jugurthine-war/66",
+    "jugurthine-war/67",
+    "jugurthine-war/68",
+    "jugurthine-war/69",
+    "jugurthine-war/70",
+    "jugurthine-war/71",
+    "jugurthine-war/72",
+    "jugurthine-war/75",
+    "jugurthine-war/83",
+    "jugurthine-war/87",
+    "jugurthine-war/88",
+    "jugurthine-war/89",
+    "jugurthine-war/90",
+    "jugurthine-war/91",
+    "jugurthine-war/92",
+    "jugurthine-war/93",
+    "jugurthine-war/95",
+    "jugurthine-war/96",
+    "jugurthine-war/97",
+    "jugurthine-war/98",
+    "jugurthine-war/100",
+    "jugurthine-war/101",
+    "jugurthine-war/109",
+    "jugurthine-war/110",
+    "jugurthine-war/112",
+    "jugurthine-war/114",
+    "jugurthine-war/118",
+    "jugurthine-war/119",
+    "jugurthine-war/120",
+    "jugurthine-war/121",
+    "jugurthine-war/124",
+    "jugurthine-war/125",
+    "jugurthine-war/126",
+    "jugurthine-war/127",
+    "jugurthine-war/128",
+    "jugurthine-war/129",
+    "jugurthine-war/130",
+    "jugurthine-war/132",
+    "jugurthine-war/133",
+    "jugurthine-war/134",
+    "jugurthine-war/135",
+    "jugurthine-war/136",
+    "jugurthine-war/137",
+    "jugurthine-war/138",
+    "jugurthine-war/142",
+    "jugurthine-war/143",
+    "jugurthine-war/145",
+    "jugurthine-war/146",
+    "jugurthine-war/149",
+    "jugurthine-war/150",
+    "jugurthine-war/151",
+    "jugurthine-war/152",
+    "jugurthine-war/155",
+    "jugurthine-war/156",
+    "jugurthine-war/157",
+    "jugurthine-war/158",
+    "jugurthine-war/159",
+    "jugurthine-war/160",
+    "jugurthine-war/162",
+    "jugurthine-war/167",
+    "jugurthine-war/168",
+    "jugurthine-war/169",
+    "jugurthine-war/170",
+    "jugurthine-war/172",
+    "jugurthine-war/173",
+    "jugurthine-war/177",
+    "jugurthine-war/186",
+    "jugurthine-war/189",
+    "jugurthine-war/191",
+    "jugurthine-war/192",
+    "jugurthine-war/196",
+    "jugurthine-war/199",
+    "jugurthine-war/203",
+    "jugurthine-war/208",
+    "jugurthine-war/214",
+    "jugurthine-war/215",
+    "jugurthine-war/216",
+    "jugurthine-war/218",
+    "jugurthine-war/219",
+    "jugurthine-war/220",
+    "jugurthine-war/223",
+    "jugurthine-war/225",
+    "jugurthine-war/226",
+    "jugurthine-war/228",
+    "jugurthine-war/229",
+    "jugurthine-war/233",
+    "jugurthine-war/234",
+    "jugurthine-war/235",
+    "jugurthine-war/236",
+    "jugurthine-war/237",
+    "jugurthine-war/238"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q156173"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marius",
+   "label": "Marius",
+   "matchNames": [
+    "C. Marius",
+    "Marius"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/117",
+    "jugurthine-war/128",
+    "jugurthine-war/130",
+    "jugurthine-war/131",
+    "jugurthine-war/132",
+    "jugurthine-war/134",
+    "jugurthine-war/141",
+    "jugurthine-war/142",
+    "jugurthine-war/143",
+    "jugurthine-war/144",
+    "jugurthine-war/154",
+    "jugurthine-war/155",
+    "jugurthine-war/170",
+    "jugurthine-war/171",
+    "jugurthine-war/174",
+    "jugurthine-war/187",
+    "jugurthine-war/188",
+    "jugurthine-war/189",
+    "jugurthine-war/191",
+    "jugurthine-war/192",
+    "jugurthine-war/197",
+    "jugurthine-war/199",
+    "jugurthine-war/200",
+    "jugurthine-war/202",
+    "jugurthine-war/203",
+    "jugurthine-war/204",
+    "jugurthine-war/206",
+    "jugurthine-war/207",
+    "jugurthine-war/209",
+    "jugurthine-war/210",
+    "jugurthine-war/211",
+    "jugurthine-war/212",
+    "jugurthine-war/213",
+    "jugurthine-war/215",
+    "jugurthine-war/216",
+    "jugurthine-war/217",
+    "jugurthine-war/219",
+    "jugurthine-war/220",
+    "jugurthine-war/221",
+    "jugurthine-war/224",
+    "jugurthine-war/235",
+    "jugurthine-war/237",
+    "jugurthine-war/238"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "metellus",
+   "label": "Metellus",
+   "matchNames": [
+    "Metellus"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/106",
+    "jugurthine-war/108",
+    "jugurthine-war/109",
+    "jugurthine-war/110",
+    "jugurthine-war/111",
+    "jugurthine-war/112",
+    "jugurthine-war/115",
+    "jugurthine-war/118",
+    "jugurthine-war/119",
+    "jugurthine-war/120",
+    "jugurthine-war/123",
+    "jugurthine-war/124",
+    "jugurthine-war/125",
+    "jugurthine-war/126",
+    "jugurthine-war/127",
+    "jugurthine-war/128",
+    "jugurthine-war/131",
+    "jugurthine-war/132",
+    "jugurthine-war/135",
+    "jugurthine-war/137",
+    "jugurthine-war/139",
+    "jugurthine-war/141",
+    "jugurthine-war/142",
+    "jugurthine-war/143",
+    "jugurthine-war/144",
+    "jugurthine-war/146",
+    "jugurthine-war/148",
+    "jugurthine-war/149",
+    "jugurthine-war/151",
+    "jugurthine-war/154",
+    "jugurthine-war/155",
+    "jugurthine-war/157",
+    "jugurthine-war/158",
+    "jugurthine-war/160",
+    "jugurthine-war/161",
+    "jugurthine-war/162",
+    "jugurthine-war/167",
+    "jugurthine-war/169",
+    "jugurthine-war/170",
+    "jugurthine-war/173",
+    "jugurthine-war/190",
+    "jugurthine-war/192"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "catiline",
+   "label": "Catiline",
+   "matchNames": [
+    "Catiline"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/28",
+    "conspiracy-of-catiline/29",
+    "conspiracy-of-catiline/31",
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/34",
+    "conspiracy-of-catiline/36",
+    "conspiracy-of-catiline/42",
+    "conspiracy-of-catiline/43",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/46",
+    "conspiracy-of-catiline/47",
+    "conspiracy-of-catiline/54",
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/62",
+    "conspiracy-of-catiline/63",
+    "conspiracy-of-catiline/65",
+    "conspiracy-of-catiline/66",
+    "conspiracy-of-catiline/67",
+    "conspiracy-of-catiline/68",
+    "conspiracy-of-catiline/72",
+    "conspiracy-of-catiline/73",
+    "conspiracy-of-catiline/76",
+    "conspiracy-of-catiline/77",
+    "conspiracy-of-catiline/78",
+    "conspiracy-of-catiline/81",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/87",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/104",
+    "conspiracy-of-catiline/110",
+    "conspiracy-of-catiline/114",
+    "conspiracy-of-catiline/119",
+    "conspiracy-of-catiline/120",
+    "conspiracy-of-catiline/121",
+    "conspiracy-of-catiline/122",
+    "conspiracy-of-catiline/123",
+    "conspiracy-of-catiline/130",
+    "conspiracy-of-catiline/131",
+    "conspiracy-of-catiline/132"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q75826"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "sylla",
+   "label": "Sylla",
+   "matchNames": [
+    "Sylla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/12",
+    "conspiracy-of-catiline/23",
+    "conspiracy-of-catiline/31",
+    "conspiracy-of-catiline/42",
+    "conspiracy-of-catiline/50",
+    "conspiracy-of-catiline/69",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/102",
+    "jugurthine-war/2",
+    "jugurthine-war/205",
+    "jugurthine-war/206",
+    "jugurthine-war/211",
+    "jugurthine-war/213",
+    "jugurthine-war/214",
+    "jugurthine-war/216",
+    "jugurthine-war/217",
+    "jugurthine-war/219",
+    "jugurthine-war/220",
+    "jugurthine-war/221",
+    "jugurthine-war/222",
+    "jugurthine-war/224",
+    "jugurthine-war/225",
+    "jugurthine-war/226",
+    "jugurthine-war/227",
+    "jugurthine-war/228",
+    "jugurthine-war/229",
+    "jugurthine-war/230",
+    "jugurthine-war/231",
+    "jugurthine-war/234",
+    "jugurthine-war/235",
+    "jugurthine-war/236",
+    "jugurthine-war/237"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q483783"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "bocchus",
+   "label": "Bocchus",
+   "matchNames": [
+    "Bocchus"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/56",
+    "jugurthine-war/137",
+    "jugurthine-war/156",
+    "jugurthine-war/167",
+    "jugurthine-war/168",
+    "jugurthine-war/169",
+    "jugurthine-war/172",
+    "jugurthine-war/173",
+    "jugurthine-war/191",
+    "jugurthine-war/199",
+    "jugurthine-war/208",
+    "jugurthine-war/215",
+    "jugurthine-war/216",
+    "jugurthine-war/217",
+    "jugurthine-war/218",
+    "jugurthine-war/219",
+    "jugurthine-war/220",
+    "jugurthine-war/221",
+    "jugurthine-war/222",
+    "jugurthine-war/223",
+    "jugurthine-war/224",
+    "jugurthine-war/225",
+    "jugurthine-war/227",
+    "jugurthine-war/228",
+    "jugurthine-war/229",
+    "jugurthine-war/230",
+    "jugurthine-war/234",
+    "jugurthine-war/235",
+    "jugurthine-war/236",
+    "jugurthine-war/237"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adherbal",
+   "label": "Adherbal",
+   "matchNames": [
+    "Adherbal"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/15",
+    "jugurthine-war/23",
+    "jugurthine-war/26",
+    "jugurthine-war/28",
+    "jugurthine-war/32",
+    "jugurthine-war/34",
+    "jugurthine-war/44",
+    "jugurthine-war/45",
+    "jugurthine-war/46",
+    "jugurthine-war/47",
+    "jugurthine-war/57",
+    "jugurthine-war/58",
+    "jugurthine-war/59",
+    "jugurthine-war/60",
+    "jugurthine-war/62",
+    "jugurthine-war/63",
+    "jugurthine-war/67",
+    "jugurthine-war/69",
+    "jugurthine-war/70",
+    "jugurthine-war/92",
+    "jugurthine-war/113"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q356616"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cicero",
+   "label": "Cicero",
+   "matchNames": [
+    "Cicero"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/43",
+    "conspiracy-of-catiline/46",
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/49",
+    "conspiracy-of-catiline/51",
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/66",
+    "conspiracy-of-catiline/75",
+    "conspiracy-of-catiline/77",
+    "conspiracy-of-catiline/78",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/83",
+    "conspiracy-of-catiline/87",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/89",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1541"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lentulus",
+   "label": "Lentulus",
+   "matchNames": [
+    "Lentulus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/56",
+    "conspiracy-of-catiline/73",
+    "conspiracy-of-catiline/77",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/81",
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/91",
+    "conspiracy-of-catiline/96",
+    "conspiracy-of-catiline/110",
+    "conspiracy-of-catiline/113",
+    "conspiracy-of-catiline/118",
+    "conspiracy-of-catiline/121",
+    "conspiracy-of-catiline/125"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "micipsa",
+   "label": "Micipsa",
+   "matchNames": [
+    "Micipsa"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/15",
+    "jugurthine-war/17",
+    "jugurthine-war/19",
+    "jugurthine-war/21",
+    "jugurthine-war/22",
+    "jugurthine-war/27",
+    "jugurthine-war/29",
+    "jugurthine-war/32",
+    "jugurthine-war/35",
+    "jugurthine-war/38",
+    "jugurthine-war/46",
+    "jugurthine-war/60",
+    "jugurthine-war/64",
+    "jugurthine-war/143"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q54223"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "manlius",
+   "label": "Manlius",
+   "matchNames": [
+    "Manlius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/50",
+    "conspiracy-of-catiline/51",
+    "conspiracy-of-catiline/56",
+    "conspiracy-of-catiline/65",
+    "conspiracy-of-catiline/66",
+    "conspiracy-of-catiline/119",
+    "conspiracy-of-catiline/131",
+    "jugurthine-war/2",
+    "jugurthine-war/217",
+    "jugurthine-war/219"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cethegus",
+   "label": "Cethegus",
+   "matchNames": [
+    "Cethegus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/56",
+    "conspiracy-of-catiline/78",
+    "conspiracy-of-catiline/79",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/91",
+    "conspiracy-of-catiline/113",
+    "conspiracy-of-catiline/118",
+    "conspiracy-of-catiline/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hiempsal",
+   "label": "Hiempsal",
+   "matchNames": [
+    "Hiempsal"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/15",
+    "jugurthine-war/23",
+    "jugurthine-war/26",
+    "jugurthine-war/28",
+    "jugurthine-war/30",
+    "jugurthine-war/31",
+    "jugurthine-war/44",
+    "jugurthine-war/45",
+    "jugurthine-war/50",
+    "jugurthine-war/65",
+    "jugurthine-war/72"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q523301"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "bomilcar",
+   "label": "Bomilcar",
+   "matchNames": [
+    "Bomilcar"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/93",
+    "jugurthine-war/114",
+    "jugurthine-war/121",
+    "jugurthine-war/136",
+    "jugurthine-war/137",
+    "jugurthine-war/150",
+    "jugurthine-war/151",
+    "jugurthine-war/152",
+    "jugurthine-war/153",
+    "jugurthine-war/154"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q891961"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "albinus",
+   "label": "Albinus",
+   "matchNames": [
+    "Albinus"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/92",
+    "jugurthine-war/93",
+    "jugurthine-war/94",
+    "jugurthine-war/95",
+    "jugurthine-war/96",
+    "jugurthine-war/99",
+    "jugurthine-war/107",
+    "jugurthine-war/162",
+    "jugurthine-war/179"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aulus",
+   "label": "Aulus",
+   "matchNames": [
+    "Aulus"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/96",
+    "jugurthine-war/97",
+    "jugurthine-war/98",
+    "jugurthine-war/99",
+    "jugurthine-war/106",
+    "jugurthine-war/107",
+    "jugurthine-war/127"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bestia",
+   "label": "Bestia",
+   "matchNames": [
+    "Bestia"
+   ],
+   "units": [
+    "jugurthine-war/72",
+    "jugurthine-war/75",
+    "jugurthine-war/76",
+    "jugurthine-war/88",
+    "jugurthine-war/92",
+    "jugurthine-war/102",
+    "jugurthine-war/162",
+    "jugurthine-war/179"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q6587844"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "caius-caesar",
+   "label": "Caius Caesar",
+   "matchNames": [
+    "Caius Caesar",
+    "Caesar"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/90",
+    "conspiracy-of-catiline/92",
+    "conspiracy-of-catiline/105",
+    "conspiracy-of-catiline/109",
+    "conspiracy-of-catiline/116",
+    "conspiracy-of-catiline/117"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1048"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "gabinius",
+   "label": "Gabinius",
+   "matchNames": [
+    "Gabinius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/78",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/113",
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "masinissa",
+   "label": "Masinissa",
+   "matchNames": [
+    "Masinissa"
+   ],
+   "units": [
+    "jugurthine-war/15",
+    "jugurthine-war/21",
+    "jugurthine-war/35",
+    "jugurthine-war/41",
+    "jugurthine-war/66",
+    "jugurthine-war/92",
+    "jugurthine-war/143",
+    "jugurthine-war/229"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q314685"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "volturcius",
+   "label": "Volturcius",
+   "matchNames": [
+    "Volturcius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/81",
+    "conspiracy-of-catiline/83",
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antonius",
+   "label": "Antonius",
+   "matchNames": [
+    "Antonius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/46",
+    "conspiracy-of-catiline/66",
+    "conspiracy-of-catiline/120",
+    "conspiracy-of-catiline/122",
+    "conspiracy-of-catiline/123"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "memmius",
+   "label": "Memmius",
+   "matchNames": [
+    "Memmius"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/76",
+    "jugurthine-war/87",
+    "jugurthine-war/89",
+    "jugurthine-war/91",
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scaurus",
+   "label": "Scaurus",
+   "matchNames": [
+    "Scaurus"
+   ],
+   "units": [
+    "jugurthine-war/47",
+    "jugurthine-war/69",
+    "jugurthine-war/73",
+    "jugurthine-war/75",
+    "jugurthine-war/76",
+    "jugurthine-war/87"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "volux",
+   "label": "Volux",
+   "matchNames": [
+    "Volux"
+   ],
+   "units": [
+    "jugurthine-war/215",
+    "jugurthine-war/224",
+    "jugurthine-war/225",
+    "jugurthine-war/226",
+    "jugurthine-war/227",
+    "jugurthine-war/228"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11955055"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "calpurnius",
+   "label": "Calpurnius",
+   "matchNames": [
+    "Calpurnius"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/71",
+    "jugurthine-war/73",
+    "jugurthine-war/74",
+    "jugurthine-war/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coeparius",
+   "label": "Coeparius",
+   "matchNames": [
+    "Coeparius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/113",
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "piso",
+   "label": "Piso",
+   "matchNames": [
+    "Piso"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/34",
+    "conspiracy-of-catiline/35",
+    "conspiracy-of-catiline/42",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "statilius",
+   "label": "Statilius",
+   "matchNames": [
+    "Statilius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/78",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aulus-manlius",
+   "label": "Aulus Manlius",
+   "matchNames": [
+    "Aulus Manlius"
+   ],
+   "units": [
+    "jugurthine-war/187",
+    "jugurthine-war/193",
+    "jugurthine-war/213",
+    "jugurthine-war/217"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-manlius",
+   "label": "Caius Manlius",
+   "matchNames": [
+    "Caius Manlius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/57",
+    "conspiracy-of-catiline/128"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-marius",
+   "label": "Caius Marius",
+   "matchNames": [
+    "Caius Marius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/128",
+    "jugurthine-war/110",
+    "jugurthine-war/132",
+    "jugurthine-war/140"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q177975"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cato",
+   "label": "Cato",
+   "matchNames": [
+    "Cato"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/115",
+    "conspiracy-of-catiline/117",
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crassus",
+   "label": "Crassus",
+   "matchNames": [
+    "Crassus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/35",
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/89"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q175121"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "fulvia",
+   "label": "Fulvia",
+   "matchNames": [
+    "Fulvia"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/46",
+    "conspiracy-of-catiline/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-tullius",
+   "label": "Marcus Tullius",
+   "matchNames": [
+    "Marcus Tullius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/54",
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/103"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "massiva",
+   "label": "Massiva",
+   "matchNames": [
+    "Massiva"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/92",
+    "jugurthine-war/93",
+    "jugurthine-war/136"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11936129"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "nabdalsa",
+   "label": "Nabdalsa",
+   "matchNames": [
+    "Nabdalsa"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/150",
+    "jugurthine-war/151",
+    "jugurthine-war/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pompey",
+   "label": "Pompey",
+   "matchNames": [
+    "Pompey"
+   ],
+   "units": [
+    "conspiracy-of-catiline/31",
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/35",
+    "conspiracy-of-catiline/72"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q125414"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "publius-autronius",
+   "label": "Publius Autronius",
+   "matchNames": [
+    "Publius Autronius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/34",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/89"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-scipio",
+   "label": "Publius Scipio",
+   "matchNames": [
+    "Publius Scipio"
+   ],
+   "units": [
+    "jugurthine-war/11",
+    "jugurthine-war/15",
+    "jugurthine-war/18",
+    "jugurthine-war/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-scipio-nasica",
+   "label": "Publius Scipio Nasica",
+   "matchNames": [
+    "Publius Scipio Nasica",
+    "Scipio"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/20",
+    "jugurthine-war/22",
+    "jugurthine-war/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turpilius",
+   "label": "Turpilius",
+   "matchNames": [
+    "Turpilius"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/146",
+    "jugurthine-war/147",
+    "jugurthine-war/149"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aspar",
+   "label": "Aspar",
+   "matchNames": [
+    "Aspar"
+   ],
+   "units": [
+    "jugurthine-war/229",
+    "jugurthine-war/230",
+    "jugurthine-war/235"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11906919"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "caius-antonius",
+   "label": "Caius Antonius",
+   "matchNames": [
+    "Caius Antonius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/42",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/129"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cassius",
+   "label": "Cassius",
+   "matchNames": [
+    "Cassius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/80",
+    "jugurthine-war/89",
+    "jugurthine-war/90"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q207370"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "cneius-pompey",
+   "label": "Cneius Pompey",
+   "matchNames": [
+    "Cneius Pompey"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/35",
+    "conspiracy-of-catiline/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dabar",
+   "label": "Dabar",
+   "matchNames": [
+    "Dabar"
+   ],
+   "units": [
+    "jugurthine-war/229",
+    "jugurthine-war/230",
+    "jugurthine-war/235"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-vargunteius",
+   "label": "Lucius Vargunteius",
+   "matchNames": [
+    "Lucius Vargunteius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/49",
+    "conspiracy-of-catiline/85"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11934176"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marcus-crassus",
+   "label": "Marcus Crassus",
+   "matchNames": [
+    "Marcus Crassus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/71",
+    "conspiracy-of-catiline/86",
+    "conspiracy-of-catiline/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-catulus",
+   "label": "Quintus Catulus",
+   "matchNames": [
+    "Quintus Catulus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/63",
+    "conspiracy-of-catiline/64",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-curius",
+   "label": "Quintus Curius",
+   "matchNames": [
+    "Quintus Curius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/46"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3655756"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "quintus-metellus-celer",
+   "label": "Quintus Metellus Celer",
+   "matchNames": [
+    "Quintus Metellus Celer"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/76",
+    "conspiracy-of-catiline/122"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q505341"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "rutilius",
+   "label": "Rutilius",
+   "matchNames": [
+    "Rutilius"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/116",
+    "jugurthine-war/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sempronia",
+   "label": "Sempronia",
+   "matchNames": [
+    "Sempronia"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/45",
+    "conspiracy-of-catiline/74"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q432130"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "titus-volturcius",
+   "label": "Titus Volturcius",
+   "matchNames": [
+    "Titus Volturcius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/81",
+    "conspiracy-of-catiline/91",
+    "conspiracy-of-catiline/114"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-baebius",
+   "label": "Caius Baebius",
+   "matchNames": [
+    "Caius Baebius"
+   ],
+   "units": [
+    "jugurthine-war/90",
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-cornelius",
+   "label": "Caius Cornelius",
+   "matchNames": [
+    "Caius Cornelius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-gracchus",
+   "label": "Caius Gracchus",
+   "matchNames": [
+    "Caius Gracchus"
+   ],
+   "units": [
+    "jugurthine-war/46",
+    "jugurthine-war/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-memmius",
+   "label": "Caius Memmius",
+   "matchNames": [
+    "Caius Memmius"
+   ],
+   "units": [
+    "jugurthine-war/71",
+    "jugurthine-war/76"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q2472899"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "catulus",
+   "label": "Catulus",
+   "matchNames": [
+    "Catulus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "decimus-silanus",
+   "label": "Decimus Silanus",
+   "matchNames": [
+    "Decimus Silanus",
+    "Silanus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/99",
+    "conspiracy-of-catiline/100"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gauda",
+   "label": "Gauda",
+   "matchNames": [
+    "Gauda"
+   ],
+   "units": [
+    "jugurthine-war/143",
+    "jugurthine-war/144"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q340116"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "gulussa",
+   "label": "Gulussa",
+   "matchNames": [
+    "Gulussa"
+   ],
+   "units": [
+    "jugurthine-war/15",
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q376669"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hercules",
+   "label": "Hercules",
+   "matchNames": [
+    "Hercules"
+   ],
+   "units": [
+    "jugurthine-war/51",
+    "jugurthine-war/192"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-bestia",
+   "label": "Lucius Bestia",
+   "matchNames": [
+    "Lucius Bestia"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/77"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-cassius",
+   "label": "Lucius Cassius",
+   "matchNames": [
+    "Lucius Cassius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/92",
+    "jugurthine-war/87"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-catiline",
+   "label": "Lucius Catiline",
+   "matchNames": [
+    "Lucius Catiline"
+   ],
+   "units": [
+    "conspiracy-of-catiline/11",
+    "conspiracy-of-catiline/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-sylla",
+   "label": "Lucius Sylla",
+   "matchNames": [
+    "Lucius Sylla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/23",
+    "jugurthine-war/204"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-tarquinius",
+   "label": "Lucius Tarquinius",
+   "matchNames": [
+    "Lucius Tarquinius",
+    "Tarquinius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/88",
+    "conspiracy-of-catiline/89"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-fulvius-flaccus",
+   "label": "Marcus Fulvius Flaccus",
+   "matchNames": [
+    "Marcus Fulvius Flaccus"
+   ],
+   "units": [
+    "jugurthine-war/46",
+    "jugurthine-war/104"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q712202"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marcus-porcius-laeca",
+   "label": "Marcus Porcius Laeca",
+   "matchNames": [
+    "Marcus Porcius Laeca"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-scaurus",
+   "label": "Marcus Scaurus",
+   "matchNames": [
+    "Marcus Scaurus"
+   ],
+   "units": [
+    "jugurthine-war/68",
+    "jugurthine-war/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mastanabal",
+   "label": "Mastanabal",
+   "matchNames": [
+    "Mastanabal"
+   ],
+   "units": [
+    "jugurthine-war/15",
+    "jugurthine-war/143"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q94621"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "metullus",
+   "label": "Metullus",
+   "matchNames": [
+    "Metullus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "jugurthine-war/187"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perses",
+   "label": "Perses",
+   "matchNames": [
+    "Perses"
+   ],
+   "units": [
+    "conspiracy-of-catiline/95",
+    "jugurthine-war/168"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "petreius",
+   "label": "Petreius",
+   "matchNames": [
+    "Petreius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/129",
+    "conspiracy-of-catiline/131"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "philaeni",
+   "label": "Philaeni",
+   "matchNames": [
+    "Philaeni"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/166"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-umbrenus",
+   "label": "Publius Umbrenus",
+   "matchNames": [
+    "Publius Umbrenus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-annius",
+   "label": "Quintus Annius",
+   "matchNames": [
+    "Quintus Annius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-marcius-rex",
+   "label": "Quintus Marcius Rex",
+   "matchNames": [
+    "Quintus Marcius Rex"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/57"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q568498"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "servius-sylla",
+   "label": "Servius Sylla",
+   "matchNames": [
+    "Servius Sylla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33",
+    "conspiracy-of-catiline/85"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "syphax",
+   "label": "Syphax",
+   "matchNames": [
+    "Syphax"
+   ],
+   "units": [
+    "jugurthine-war/15",
+    "jugurthine-war/37"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q353141"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "aemilius-scaurus",
+   "label": "Aemilius Scaurus",
+   "matchNames": [
+    "Aemilius Scaurus"
+   ],
+   "units": [
+    "jugurthine-war/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aeneas",
+   "label": "Aeneas",
+   "matchNames": [
+    "Aeneas"
+   ],
+   "units": [
+    "conspiracy-of-catiline/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aulus-fulvius",
+   "label": "Aulus Fulvius",
+   "matchNames": [
+    "Aulus Fulvius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/73"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aurelia-orestilla",
+   "label": "Aurelia Orestilla",
+   "matchNames": [
+    "Aurelia Orestilla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/29"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q544988"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "brutus",
+   "label": "Brutus",
+   "matchNames": [
+    "Brutus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius",
+   "label": "Caius",
+   "matchNames": [
+    "Caius"
+   ],
+   "units": [
+    "jugurthine-war/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-annius",
+   "label": "Caius Annius",
+   "matchNames": [
+    "Caius Annius"
+   ],
+   "units": [
+    "jugurthine-war/162"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-cethegus",
+   "label": "Caius Cethegus",
+   "matchNames": [
+    "Caius Cethegus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-figulus",
+   "label": "Caius Figulus",
+   "matchNames": [
+    "Caius Figulus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-flaminius-flamma",
+   "label": "Caius Flaminius Flamma",
+   "matchNames": [
+    "Caius Flaminius Flamma"
+   ],
+   "units": [
+    "conspiracy-of-catiline/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-julius",
+   "label": "Caius Julius",
+   "matchNames": [
+    "Caius Julius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-mamilius-limetanus",
+   "label": "Caius Mamilius Limetanus",
+   "matchNames": [
+    "Caius Mamilius Limetanus"
+   ],
+   "units": [
+    "jugurthine-war/101"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-muraena",
+   "label": "Caius Muraena",
+   "matchNames": [
+    "Caius Muraena"
+   ],
+   "units": [
+    "conspiracy-of-catiline/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-piso",
+   "label": "Caius Piso",
+   "matchNames": [
+    "Caius Piso"
+   ],
+   "units": [
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caius-pomtinus",
+   "label": "Caius Pomtinus",
+   "matchNames": [
+    "Caius Pomtinus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cinna",
+   "label": "Cinna",
+   "matchNames": [
+    "Cinna"
+   ],
+   "units": [
+    "conspiracy-of-catiline/85"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cneius-piso",
+   "label": "Cneius Piso",
+   "matchNames": [
+    "Cneius Piso"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cneius-terentius",
+   "label": "Cneius Terentius",
+   "matchNames": [
+    "Cneius Terentius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrus",
+   "label": "Cyrus",
+   "matchNames": [
+    "Cyrus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "damasippus",
+   "label": "Damasippus",
+   "matchNames": [
+    "Damasippus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "decimus-brutus",
+   "label": "Decimus Brutus",
+   "matchNames": [
+    "Decimus Brutus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "decimus-junius-silanus",
+   "label": "Decimus Junius Silanus",
+   "matchNames": [
+    "Decimus Junius Silanus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/92"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q518928"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hamilcar",
+   "label": "Hamilcar",
+   "matchNames": [
+    "Hamilcar"
+   ],
+   "units": [
+    "jugurthine-war/162"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hannibal",
+   "label": "Hannibal",
+   "matchNames": [
+    "Hannibal"
+   ],
+   "units": [
+    "jugurthine-war/15"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q36456"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "jupiter",
+   "label": "Jupiter",
+   "matchNames": [
+    "Jupiter"
+   ],
+   "units": [
+    "jugurthine-war/227"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-annius",
+   "label": "Lucius Annius",
+   "matchNames": [
+    "Lucius Annius"
+   ],
+   "units": [
+    "jugurthine-war/97"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11934034"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lucius-bellienus",
+   "label": "Lucius Bellienus",
+   "matchNames": [
+    "Lucius Bellienus"
+   ],
+   "units": [
+    "jugurthine-war/221"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-bestia-calpurnius",
+   "label": "Lucius Bestia Calpurnius",
+   "matchNames": [
+    "Lucius Bestia Calpurnius"
+   ],
+   "units": [
+    "jugurthine-war/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-caesar",
+   "label": "Lucius Caesar",
+   "matchNames": [
+    "Lucius Caesar"
+   ],
+   "units": [
+    "conspiracy-of-catiline/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-cassius-longinus",
+   "label": "Lucius Cassius Longinus",
+   "matchNames": [
+    "Lucius Cassius Longinus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q553282"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lucius-cotta",
+   "label": "Lucius Cotta",
+   "matchNames": [
+    "Lucius Cotta"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-opimius",
+   "label": "Lucius Opimius",
+   "matchNames": [
+    "Lucius Opimius"
+   ],
+   "units": [
+    "jugurthine-war/46"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q921693"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lucius-paullus",
+   "label": "Lucius Paullus",
+   "matchNames": [
+    "Lucius Paullus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-saenius",
+   "label": "Lucius Saenius",
+   "matchNames": [
+    "Lucius Saenius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-sisenna",
+   "label": "Lucius Sisenna",
+   "matchNames": [
+    "Lucius Sisenna"
+   ],
+   "units": [
+    "jugurthine-war/205"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-statilius",
+   "label": "Lucius Statilius",
+   "matchNames": [
+    "Lucius Statilius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-torquatus",
+   "label": "Lucius Torquatus",
+   "matchNames": [
+    "Lucius Torquatus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-tullus",
+   "label": "Lucius Tullus",
+   "matchNames": [
+    "Lucius Tullus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucius-valerius-flaccus",
+   "label": "Lucius Valerius Flaccus",
+   "matchNames": [
+    "Lucius Valerius Flaccus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/83"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1159623"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "mamilius",
+   "label": "Mamilius",
+   "matchNames": [
+    "Mamilius"
+   ],
+   "units": [
+    "jugurthine-war/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manilius-mancinus",
+   "label": "Manilius Mancinus",
+   "matchNames": [
+    "Manilius Mancinus"
+   ],
+   "units": [
+    "jugurthine-war/155"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcius",
+   "label": "Marcius",
+   "matchNames": [
+    "Marcius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcius-porcius-cato",
+   "label": "Marcius Porcius Cato",
+   "matchNames": [
+    "Marcius Porcius Cato"
+   ],
+   "units": [
+    "conspiracy-of-catiline/105"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-cato",
+   "label": "Marcus Cato",
+   "matchNames": [
+    "Marcus Cato"
+   ],
+   "units": [
+    "conspiracy-of-catiline/116"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-fulvius",
+   "label": "Marcus Fulvius",
+   "matchNames": [
+    "Marcus Fulvius"
+   ],
+   "units": [
+    "jugurthine-war/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-fulvius-nobilior",
+   "label": "Marcus Fulvius Nobilior",
+   "matchNames": [
+    "Marcus Fulvius Nobilior"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-lepidus",
+   "label": "Marcus Lepidus",
+   "matchNames": [
+    "Marcus Lepidus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-licinius-crassus",
+   "label": "Marcus Licinius Crassus",
+   "matchNames": [
+    "Marcus Licinius Crassus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q175121"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marcus-manlius",
+   "label": "Marcus Manlius",
+   "matchNames": [
+    "Marcus Manlius"
+   ],
+   "units": [
+    "jugurthine-war/238"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-petreius",
+   "label": "Marcus Petreius",
+   "matchNames": [
+    "Marcus Petreius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/129"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q720798"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marcus-silanus",
+   "label": "Marcus Silanus",
+   "matchNames": [
+    "Marcus Silanus"
+   ],
+   "units": [
+    "jugurthine-war/106"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marcus-tullius-cicero",
+   "label": "Marcus Tullius Cicero",
+   "matchNames": [
+    "Marcus Tullius Cicero"
+   ],
+   "units": [
+    "conspiracy-of-catiline/44"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1541"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "marina",
+   "label": "Marina",
+   "matchNames": [
+    "Marina"
+   ],
+   "units": [
+    "jugurthine-war/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "minucius",
+   "label": "Minucius",
+   "matchNames": [
+    "Minucius"
+   ],
+   "units": [
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oneius-octavius-rufus",
+   "label": "Oneius Octavius Rufus",
+   "matchNames": [
+    "Oneius Octavius Rufus"
+   ],
+   "units": [
+    "jugurthine-war/222"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orestilla",
+   "label": "Orestilla",
+   "matchNames": [
+    "Orestilla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius",
+   "label": "Publius",
+   "matchNames": [
+    "Publius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-furius",
+   "label": "Publius Furius",
+   "matchNames": [
+    "Publius Furius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/92"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q20101572"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "publius-gabinius-capito",
+   "label": "Publius Gabinius Capito",
+   "matchNames": [
+    "Publius Gabinius Capito"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q11037393"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "publius-lentulus-spinther",
+   "label": "Publius Lentulus Spinther",
+   "matchNames": [
+    "Publius Lentulus Spinther"
+   ],
+   "units": [
+    "conspiracy-of-catiline/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-lentulus-sura",
+   "label": "Publius Lentulus Sura",
+   "matchNames": [
+    "Publius Lentulus Sura"
+   ],
+   "units": [
+    "conspiracy-of-catiline/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-lucullus",
+   "label": "Publius Lucullus",
+   "matchNames": [
+    "Publius Lucullus"
+   ],
+   "units": [
+    "jugurthine-war/97"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-rutilius",
+   "label": "Publius Rutilius",
+   "matchNames": [
+    "Publius Rutilius"
+   ],
+   "units": [
+    "jugurthine-war/187"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-sittius-nucerinus",
+   "label": "Publius Sittius Nucerinus",
+   "matchNames": [
+    "Publius Sittius Nucerinus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "publius-sylla",
+   "label": "Publius Sylla",
+   "matchNames": [
+    "Publius Sylla"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-caepio",
+   "label": "Quintus Caepio",
+   "matchNames": [
+    "Quintus Caepio"
+   ],
+   "units": [
+    "jugurthine-war/238"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-coeparius",
+   "label": "Quintus Coeparius",
+   "matchNames": [
+    "Quintus Coeparius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/84"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-cornificius",
+   "label": "Quintus Cornificius",
+   "matchNames": [
+    "Quintus Cornificius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-fabius-sanga",
+   "label": "Quintus Fabius Sanga",
+   "matchNames": [
+    "Quintus Fabius Sanga",
+    "Sanga"
+   ],
+   "units": [
+    "conspiracy-of-catiline/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-marcius",
+   "label": "Quintus Marcius",
+   "matchNames": [
+    "Quintus Marcius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-maximus",
+   "label": "Quintus Maximus",
+   "matchNames": [
+    "Quintus Maximus"
+   ],
+   "units": [
+    "jugurthine-war/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-metellus",
+   "label": "Quintus Metellus",
+   "matchNames": [
+    "Quintus Metellus"
+   ],
+   "units": [
+    "jugurthine-war/106"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-metellus-creticus",
+   "label": "Quintus Metellus Creticus",
+   "matchNames": [
+    "Quintus Metellus Creticus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-minucius-rufus",
+   "label": "Quintus Minucius Rufus",
+   "matchNames": [
+    "Quintus Minucius Rufus"
+   ],
+   "units": [
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "quintus-pompeius-rufus",
+   "label": "Quintus Pompeius Rufus",
+   "matchNames": [
+    "Quintus Pompeius Rufus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1399121"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "septimius",
+   "label": "Septimius",
+   "matchNames": [
+    "Septimius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sextus",
+   "label": "Sextus",
+   "matchNames": [
+    "Sextus"
+   ],
+   "units": [
+    "jugurthine-war/75"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "slatilius",
+   "label": "Slatilius",
+   "matchNames": [
+    "Slatilius"
+   ],
+   "units": [
+    "conspiracy-of-catiline/113"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spurius-albinus",
+   "label": "Spurius Albinus",
+   "matchNames": [
+    "Spurius Albinus"
+   ],
+   "units": [
+    "jugurthine-war/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiberius",
+   "label": "Tiberius",
+   "matchNames": [
+    "Tiberius"
+   ],
+   "units": [
+    "jugurthine-war/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiberius-and-caius-gracchus",
+   "label": "Tiberius and Caius Gracchus",
+   "matchNames": [
+    "Tiberius and Caius Gracchus"
+   ],
+   "units": [
+    "jugurthine-war/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tiberius-gracchus",
+   "label": "Tiberius Gracchus",
+   "matchNames": [
+    "Tiberius Gracchus"
+   ],
+   "units": [
+    "jugurthine-war/80"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q212109"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "tiberius-nero",
+   "label": "Tiberius Nero",
+   "matchNames": [
+    "Tiberius Nero"
+   ],
+   "units": [
+    "conspiracy-of-catiline/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "titus-manlius-torquatus",
+   "label": "Titus Manlius Torquatus",
+   "matchNames": [
+    "Titus Manlius Torquatus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/113"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "titus-turpilius-silanus",
+   "label": "Titus Turpilius Silanus",
+   "matchNames": [
+    "Titus Turpilius Silanus"
+   ],
+   "units": [
+    "jugurthine-war/146"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valerius-flaccus",
+   "label": "Valerius Flaccus",
+   "matchNames": [
+    "Valerius Flaccus"
+   ],
+   "units": [
+    "conspiracy-of-catiline/84"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/14",
+    "conspiracy-of-catiline/21",
+    "conspiracy-of-catiline/34",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/51",
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/57",
+    "conspiracy-of-catiline/59",
+    "conspiracy-of-catiline/61",
+    "conspiracy-of-catiline/66",
+    "conspiracy-of-catiline/67",
+    "conspiracy-of-catiline/69",
+    "conspiracy-of-catiline/73",
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/77",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/109",
+    "conspiracy-of-catiline/116",
+    "conspiracy-of-catiline/118",
+    "conspiracy-of-catiline/119",
+    "conspiracy-of-catiline/120",
+    "conspiracy-of-catiline/121",
+    "conspiracy-of-catiline/126",
+    "conspiracy-of-catiline/127",
+    "jugurthine-war/2",
+    "jugurthine-war/19",
+    "jugurthine-war/20",
+    "jugurthine-war/32",
+    "jugurthine-war/33",
+    "jugurthine-war/34",
+    "jugurthine-war/37",
+    "jugurthine-war/40",
+    "jugurthine-war/41",
+    "jugurthine-war/47",
+    "jugurthine-war/57",
+    "jugurthine-war/59",
+    "jugurthine-war/60",
+    "jugurthine-war/62",
+    "jugurthine-war/69",
+    "jugurthine-war/71",
+    "jugurthine-war/72",
+    "jugurthine-war/75",
+    "jugurthine-war/76",
+    "jugurthine-war/80",
+    "jugurthine-war/84",
+    "jugurthine-war/87",
+    "jugurthine-war/88",
+    "jugurthine-war/90",
+    "jugurthine-war/91",
+    "jugurthine-war/92",
+    "jugurthine-war/93",
+    "jugurthine-war/96",
+    "jugurthine-war/99",
+    "jugurthine-war/101",
+    "jugurthine-war/103",
+    "jugurthine-war/109",
+    "jugurthine-war/127",
+    "jugurthine-war/132",
+    "jugurthine-war/136",
+    "jugurthine-war/139",
+    "jugurthine-war/144",
+    "jugurthine-war/155",
+    "jugurthine-war/162",
+    "jugurthine-war/167",
+    "jugurthine-war/170",
+    "jugurthine-war/190",
+    "jugurthine-war/204",
+    "jugurthine-war/220",
+    "jugurthine-war/221",
+    "jugurthine-war/222",
+    "jugurthine-war/223",
+    "jugurthine-war/238"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "numidia",
+   "label": "Numidia",
+   "matchNames": [
+    "Numidia"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/19",
+    "jugurthine-war/32",
+    "jugurthine-war/35",
+    "jugurthine-war/43",
+    "jugurthine-war/47",
+    "jugurthine-war/53",
+    "jugurthine-war/55",
+    "jugurthine-war/56",
+    "jugurthine-war/57",
+    "jugurthine-war/66",
+    "jugurthine-war/71",
+    "jugurthine-war/74",
+    "jugurthine-war/75",
+    "jugurthine-war/88",
+    "jugurthine-war/91",
+    "jugurthine-war/92",
+    "jugurthine-war/93",
+    "jugurthine-war/98",
+    "jugurthine-war/100",
+    "jugurthine-war/106",
+    "jugurthine-war/110",
+    "jugurthine-war/113",
+    "jugurthine-war/125",
+    "jugurthine-war/135",
+    "jugurthine-war/137",
+    "jugurthine-war/139",
+    "jugurthine-war/143",
+    "jugurthine-war/164",
+    "jugurthine-war/170",
+    "jugurthine-war/174",
+    "jugurthine-war/186",
+    "jugurthine-war/208",
+    "jugurthine-war/219",
+    "jugurthine-war/234",
+    "jugurthine-war/238"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q102679"
+   },
+   "point": {
+    "lon": 7.3,
+    "lat": 35.5,
+    "featureId": "wikidata:Q102679",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/32",
+    "jugurthine-war/48",
+    "jugurthine-war/49",
+    "jugurthine-war/50",
+    "jugurthine-war/51",
+    "jugurthine-war/53",
+    "jugurthine-war/55",
+    "jugurthine-war/56",
+    "jugurthine-war/57",
+    "jugurthine-war/59",
+    "jugurthine-war/60",
+    "jugurthine-war/61",
+    "jugurthine-war/67",
+    "jugurthine-war/68",
+    "jugurthine-war/71",
+    "jugurthine-war/74",
+    "jugurthine-war/76",
+    "jugurthine-war/92",
+    "jugurthine-war/94",
+    "jugurthine-war/100",
+    "jugurthine-war/107",
+    "jugurthine-war/146",
+    "jugurthine-war/155",
+    "jugurthine-war/163",
+    "jugurthine-war/166",
+    "jugurthine-war/187",
+    "jugurthine-war/192",
+    "jugurthine-war/206",
+    "jugurthine-war/208",
+    "jugurthine-war/222"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q181238"
+   },
+   "point": {
+    "lon": 12.74,
+    "lat": 31.8,
+    "featureId": "wikidata:Q181238",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cirta",
+   "label": "Cirta",
+   "matchNames": [
+    "Cirta"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/58",
+    "jugurthine-war/60",
+    "jugurthine-war/61",
+    "jugurthine-war/62",
+    "jugurthine-war/69",
+    "jugurthine-war/70",
+    "jugurthine-war/92",
+    "jugurthine-war/169",
+    "jugurthine-war/170",
+    "jugurthine-war/191",
+    "jugurthine-war/214",
+    "jugurthine-war/217",
+    "jugurthine-war/221"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1093156"
+   },
+   "point": {
+    "lon": 6.61194444,
+    "lat": 36.3675,
+    "featureId": "wikidata:Q1093156",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "italy",
+   "label": "Italy",
+   "matchNames": [
+    "Italy"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/31",
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/109",
+    "jugurthine-war/2",
+    "jugurthine-war/14",
+    "jugurthine-war/15",
+    "jugurthine-war/71",
+    "jugurthine-war/72",
+    "jugurthine-war/74",
+    "jugurthine-war/93",
+    "jugurthine-war/238"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q145694"
+   },
+   "point": {
+    "lon": 14,
+    "lat": 42,
+    "featureId": "wikidata:Q145694",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gaul",
+   "label": "Gaul",
+   "matchNames": [
+    "Gaul"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/76",
+    "conspiracy-of-catiline/90",
+    "conspiracy-of-catiline/120",
+    "conspiracy-of-catiline/121",
+    "conspiracy-of-catiline/122",
+    "conspiracy-of-catiline/125",
+    "conspiracy-of-catiline/126",
+    "jugurthine-war/238"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q38060"
+   },
+   "point": {
+    "lon": 2.9,
+    "lat": 46.5,
+    "featureId": "wikidata:Q38060",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "carthage",
+   "label": "Carthage",
+   "matchNames": [
+    "Carthage"
+   ],
+   "units": [
+    "conspiracy-of-catiline/21",
+    "jugurthine-war/37",
+    "jugurthine-war/53",
+    "jugurthine-war/54",
+    "jugurthine-war/56",
+    "jugurthine-war/103",
+    "jugurthine-war/166"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2429397"
+   },
+   "point": {
+    "lon": 10.32644723,
+    "lat": 36.84391668,
+    "featureId": "wikidata:Q2429397",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "numantia",
+   "label": "Numantia",
+   "matchNames": [
+    "Numantia"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/20",
+    "jugurthine-war/21",
+    "jugurthine-war/24",
+    "jugurthine-war/44",
+    "jugurthine-war/57",
+    "jugurthine-war/215"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q623407"
+   },
+   "point": {
+    "lon": -2.444447,
+    "lat": 41.809392,
+    "featureId": "wikidata:Q623407",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thala",
+   "label": "Thala",
+   "matchNames": [
+    "Thala"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/158",
+    "jugurthine-war/159",
+    "jugurthine-war/161",
+    "jugurthine-war/162",
+    "jugurthine-war/167",
+    "jugurthine-war/192"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q136368801"
+   },
+   "point": {
+    "lon": 8.669901697357455,
+    "lat": 35.57553581905642,
+    "featureId": "wikidata:Q136368801",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "capsa",
+   "label": "Capsa",
+   "matchNames": [
+    "Capsa"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/192",
+    "jugurthine-war/195",
+    "jugurthine-war/198",
+    "jugurthine-war/199",
+    "jugurthine-war/208"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zama",
+   "label": "Zama",
+   "matchNames": [
+    "Zama"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/129",
+    "jugurthine-war/131",
+    "jugurthine-war/132",
+    "jugurthine-war/134",
+    "jugurthine-war/135"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1892445"
+   },
+   "point": {
+    "lon": 9.284444,
+    "lat": 36.115,
+    "featureId": "wikidata:Q1892445",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "faesulae",
+   "label": "Faesulae",
+   "matchNames": [
+    "Faesulae"
+   ],
+   "units": [
+    "conspiracy-of-catiline/44",
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/77",
+    "conspiracy-of-catiline/128"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11921497"
+   },
+   "point": {
+    "lon": 11.2929,
+    "lat": 43.808431,
+    "featureId": "wikidata:Q11921497",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "leptis",
+   "label": "Leptis",
+   "matchNames": [
+    "Leptis"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/54",
+    "jugurthine-war/55",
+    "jugurthine-war/162",
+    "jugurthine-war/165"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "jugurthine-war/18",
+    "jugurthine-war/24",
+    "jugurthine-war/51",
+    "jugurthine-war/52",
+    "jugurthine-war/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "utica",
+   "label": "Utica",
+   "matchNames": [
+    "Utica"
+   ],
+   "units": [
+    "jugurthine-war/68",
+    "jugurthine-war/140",
+    "jugurthine-war/142",
+    "jugurthine-war/187",
+    "jugurthine-war/221"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q166523"
+   },
+   "point": {
+    "lon": 10.062258333333,
+    "lat": 37.056527777778,
+    "featureId": "wikidata:Q166523",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "apulia",
+   "label": "Apulia",
+   "matchNames": [
+    "Apulia"
+   ],
+   "units": [
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/76",
+    "conspiracy-of-catiline/84"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1447"
+   },
+   "point": {
+    "lon": 16.512777777778,
+    "lat": 41.008611111111,
+    "featureId": "wikidata:Q1447",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vacca",
+   "label": "Vacca",
+   "matchNames": [
+    "Vacca"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/146",
+    "jugurthine-war/148",
+    "jugurthine-war/149"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q814982"
+   },
+   "point": {
+    "lon": 9.1816666666667,
+    "lat": 36.725555555556,
+    "featureId": "wikidata:Q814982",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "conspiracy-of-catiline/6",
+    "conspiracy-of-catiline/23",
+    "jugurthine-war/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q210718"
+   },
+   "point": {
+    "lon": 28.3,
+    "lat": 38.4,
+    "featureId": "wikidata:Q210718",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "etruria",
+   "label": "Etruria",
+   "matchNames": [
+    "Etruria"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/48",
+    "conspiracy-of-catiline/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q206730"
+   },
+   "point": {
+    "lon": 11.838912,
+    "lat": 42.227871,
+    "featureId": "wikidata:Q206730",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mauretania",
+   "label": "Mauretania",
+   "matchNames": [
+    "Mauretania"
+   ],
+   "units": [
+    "jugurthine-war/47",
+    "jugurthine-war/55",
+    "jugurthine-war/137"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q309272"
+   },
+   "point": {
+    "lon": -6.59179688,
+    "lat": 32.06,
+    "featureId": "wikidata:Q309272",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "suthul",
+   "label": "Suthul",
+   "matchNames": [
+    "Suthul"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/97",
+    "jugurthine-war/98"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capitol",
+   "label": "Capitol",
+   "matchNames": [
+    "Capitol"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34",
+    "conspiracy-of-catiline/85"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34925"
+   },
+   "point": {
+    "lon": 12.483055555556,
+    "lat": 41.893333333333,
+    "featureId": "wikidata:Q34925",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "catabathmos",
+   "label": "Catabathmos",
+   "matchNames": [
+    "Catabathmos"
+   ],
+   "units": [
+    "jugurthine-war/49",
+    "jugurthine-war/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greece",
+   "label": "Greece",
+   "matchNames": [
+    "Greece"
+   ],
+   "units": [
+    "conspiracy-of-catiline/6",
+    "conspiracy-of-catiline/104"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11772"
+   },
+   "point": {
+    "lon": 23,
+    "lat": 38.5,
+    "featureId": "wikidata:Q11772",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hither-spain",
+   "label": "Hither Spain",
+   "matchNames": [
+    "Hither Spain"
+   ],
+   "units": [
+    "conspiracy-of-catiline/35",
+    "conspiracy-of-catiline/42"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "latium",
+   "label": "Latium",
+   "matchNames": [
+    "Latium"
+   ],
+   "units": [
+    "jugurthine-war/149",
+    "jugurthine-war/174"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1282"
+   },
+   "point": {
+    "lon": 12.716666666667,
+    "lat": 41.9,
+    "featureId": "wikidata:Q1282",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mauritania",
+   "label": "Mauritania",
+   "matchNames": [
+    "Mauritania"
+   ],
+   "units": [
+    "conspiracy-of-catiline/42",
+    "jugurthine-war/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q309272"
+   },
+   "point": {
+    "lon": -6.59179688,
+    "lat": 32.06,
+    "featureId": "wikidata:Q309272",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mulucha",
+   "label": "Mulucha",
+   "matchNames": [
+    "Mulucha"
+   ],
+   "units": [
+    "jugurthine-war/56",
+    "jugurthine-war/199"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "picenum",
+   "label": "Picenum",
+   "matchNames": [
+    "Picenum"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52",
+    "conspiracy-of-catiline/122"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sicca",
+   "label": "Sicca",
+   "matchNames": [
+    "Sicca"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/130"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2281073"
+   },
+   "point": {
+    "lon": 8.704167,
+    "lat": 36.173611,
+    "featureId": "wikidata:Q2281073",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "syrtes",
+   "label": "Syrtes",
+   "matchNames": [
+    "Syrtes"
+   ],
+   "units": [
+    "jugurthine-war/55",
+    "jugurthine-war/163"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "temple-of-concord",
+   "label": "Temple of Concord",
+   "matchNames": [
+    "Temple of Concord"
+   ],
+   "units": [
+    "conspiracy-of-catiline/84",
+    "conspiracy-of-catiline/90"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q828143"
+   },
+   "point": {
+    "lon": 12.484244444444,
+    "lat": 41.892930555556,
+    "featureId": "wikidata:Q828143",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vaga",
+   "label": "Vaga",
+   "matchNames": [
+    "Vaga"
+   ],
+   "units": [
+    "jugurthine-war/75",
+    "jugurthine-war/111"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q814982"
+   },
+   "point": {
+    "lon": 9.1816666666667,
+    "lat": 36.725555555556,
+    "featureId": "wikidata:Q814982",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "adrumetum",
+   "label": "Adrumetum",
+   "matchNames": [
+    "Adrumetum"
+   ],
+   "units": [
+    "jugurthine-war/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "altars-of-the-philaeni",
+   "label": "Altars of the Philaeni",
+   "matchNames": [
+    "Altars of the Philaeni"
+   ],
+   "units": [
+    "jugurthine-war/55"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arpinum",
+   "label": "Arpinum",
+   "matchNames": [
+    "Arpinum"
+   ],
+   "units": [
+    "jugurthine-war/140"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3914222"
+   },
+   "point": {
+    "lon": 13.6167,
+    "lat": 41.65,
+    "featureId": "wikidata:Q3914222",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "arretium",
+   "label": "Arretium",
+   "matchNames": [
+    "Arretium"
+   ],
+   "units": [
+    "conspiracy-of-catiline/65"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q13378"
+   },
+   "point": {
+    "lon": 11.878055555556,
+    "lat": 43.463055555556,
+    "featureId": "wikidata:Q13378",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "capua",
+   "label": "Capua",
+   "matchNames": [
+    "Capua"
+   ],
+   "units": [
+    "conspiracy-of-catiline/52"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3136685"
+   },
+   "point": {
+    "lon": 14.25,
+    "lat": 41.083333333333336,
+    "featureId": "wikidata:Q3136685",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "carinum",
+   "label": "Carinum",
+   "matchNames": [
+    "Carinum"
+   ],
+   "units": [
+    "conspiracy-of-catiline/48"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crotona",
+   "label": "Crotona",
+   "matchNames": [
+    "Crotona"
+   ],
+   "units": [
+    "conspiracy-of-catiline/81"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrene",
+   "label": "Cyrene",
+   "matchNames": [
+    "Cyrene"
+   ],
+   "units": [
+    "jugurthine-war/55"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q44112"
+   },
+   "point": {
+    "lon": 21.85,
+    "lat": 32.816666666667,
+    "featureId": "wikidata:Q44112",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "matchNames": [
+    "Egypt"
+   ],
+   "units": [
+    "jugurthine-war/55"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q79"
+   },
+   "point": {
+    "lon": 29,
+    "lat": 27,
+    "featureId": "wikidata:Q79",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "jugurthine-war/49"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "forum",
+   "label": "Forum",
+   "matchNames": [
+    "Forum"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hippo",
+   "label": "Hippo",
+   "matchNames": [
+    "Hippo"
+   ],
+   "units": [
+    "jugurthine-war/54"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hither-and-further-gaul",
+   "label": "Hither and Further Gaul",
+   "matchNames": [
+    "Hither and Further Gaul"
+   ],
+   "units": [
+    "conspiracy-of-catiline/76"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lares",
+   "label": "Lares",
+   "matchNames": [
+    "Lares"
+   ],
+   "units": [
+    "jugurthine-war/193"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "macedonia",
+   "label": "Macedonia",
+   "matchNames": [
+    "Macedonia"
+   ],
+   "units": [
+    "jugurthine-war/92"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q103251"
+   },
+   "point": {
+    "lon": 22.5086210752146,
+    "lat": 41.32925475068105,
+    "featureId": "wikidata:Q103251",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "malucha",
+   "label": "Malucha",
+   "matchNames": [
+    "Malucha"
+   ],
+   "units": [
+    "jugurthine-war/233"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marseilles",
+   "label": "Marseilles",
+   "matchNames": [
+    "Marseilles"
+   ],
+   "units": [
+    "conspiracy-of-catiline/62"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "milvian-bridge",
+   "label": "Milvian Bridge",
+   "matchNames": [
+    "Milvian Bridge"
+   ],
+   "units": [
+    "conspiracy-of-catiline/83"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1127325"
+   },
+   "point": {
+    "lon": 12.466944444444,
+    "lat": 41.935555555556,
+    "featureId": "wikidata:Q1127325",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "miscipsa",
+   "label": "Miscipsa",
+   "matchNames": [
+    "Miscipsa"
+   ],
+   "units": [
+    "jugurthine-war/233"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mount-aventine",
+   "label": "Mount Aventine",
+   "matchNames": [
+    "Mount Aventine"
+   ],
+   "units": [
+    "jugurthine-war/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "muthul",
+   "label": "Muthul",
+   "matchNames": [
+    "Muthul"
+   ],
+   "units": [
+    "jugurthine-war/113"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "picenian-and-bruttian-territories",
+   "label": "Picenian and Bruttian territories",
+   "matchNames": [
+    "Picenian and Bruttian territories"
+   ],
+   "units": [
+    "conspiracy-of-catiline/76"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pistoria",
+   "label": "Pistoria",
+   "matchNames": [
+    "Pistoria"
+   ],
+   "units": [
+    "conspiracy-of-catiline/121"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q134350654"
+   },
+   "point": {
+    "lon": 10.91824,
+    "lat": 43.9327,
+    "featureId": "wikidata:Q134350654",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rhegium",
+   "label": "Rhegium",
+   "matchNames": [
+    "Rhegium"
+   ],
+   "units": [
+    "jugurthine-war/74"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3429952"
+   },
+   "point": {
+    "lon": 15.64393,
+    "lat": 38.109279,
+    "featureId": "wikidata:Q3429952",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rhodes",
+   "label": "Rhodes",
+   "matchNames": [
+    "Rhodes"
+   ],
+   "units": [
+    "conspiracy-of-catiline/95"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q43048"
+   },
+   "point": {
+    "lon": 27.92,
+    "lat": 36.17,
+    "featureId": "wikidata:Q43048",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sicily",
+   "label": "Sicily",
+   "matchNames": [
+    "Sicily"
+   ],
+   "units": [
+    "jugurthine-war/74"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4951156"
+   },
+   "point": {
+    "lon": 14.266666666667,
+    "lat": 37.566666666667,
+    "featureId": "wikidata:Q4951156",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tana",
+   "label": "Tana",
+   "matchNames": [
+    "Tana"
+   ],
+   "units": [
+    "jugurthine-war/193"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "terracina",
+   "label": "Terracina",
+   "matchNames": [
+    "Terracina"
+   ],
+   "units": [
+    "conspiracy-of-catiline/84"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q128226"
+   },
+   "point": {
+    "lon": 13.25,
+    "lat": 41.283333333333,
+    "featureId": "wikidata:Q128226",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "the-two-spains",
+   "label": "the two Spains",
+   "matchNames": [
+    "the two Spains"
+   ],
+   "units": [
+    "conspiracy-of-catiline/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thirmida",
+   "label": "Thirmida",
+   "matchNames": [
+    "Thirmida"
+   ],
+   "units": [
+    "jugurthine-war/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tisidium",
+   "label": "Tisidium",
+   "matchNames": [
+    "Tisidium"
+   ],
+   "units": [
+    "jugurthine-war/138"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tullian-dungeon",
+   "label": "Tullian dungeon",
+   "matchNames": [
+    "Tullian dungeon"
+   ],
+   "units": [
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "jugurthine-war",
+   "label": "Jugurthine war",
+   "matchNames": [
+    "Jugurthine war"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/56"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "punic-war",
+   "label": "Punic war",
+   "matchNames": [
+    "Punic war"
+   ],
+   "units": [
+    "conspiracy-of-catiline/95",
+    "jugurthine-war/15"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "catiline-s-conspiracy",
+   "label": "Catiline's conspiracy",
+   "matchNames": [
+    "Catiline's conspiracy"
+   ],
+   "units": [
+    "conspiracy-of-catiline/44"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cimbrian-war",
+   "label": "Cimbrian war",
+   "matchNames": [
+    "Cimbrian war"
+   ],
+   "units": [
+    "conspiracy-of-catiline/128"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "conspiracy-of-catiline",
+   "label": "Conspiracy of Catiline",
+   "matchNames": [
+    "Conspiracy of Catiline"
+   ],
+   "units": [
+    "conspiracy-of-catiline/10"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "macedonian-war",
+   "label": "Macedonian war",
+   "matchNames": [
+    "Macedonian war"
+   ],
+   "units": [
+    "conspiracy-of-catiline/95"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mamilian-law",
+   "label": "Mamilian law",
+   "matchNames": [
+    "Mamilian law"
+   ],
+   "units": [
+    "jugurthine-war/144"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mithridatic-wars",
+   "label": "Mithridatic wars",
+   "matchNames": [
+    "Mithridatic wars"
+   ],
+   "units": [
+    "conspiracy-of-catiline/72"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "numantine-war",
+   "label": "Numantine war",
+   "matchNames": [
+    "Numantine war"
+   ],
+   "units": [
+    "jugurthine-war/18"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "punic-and-other-wars",
+   "label": "Punic and other wars",
+   "matchNames": [
+    "Punic and other wars"
+   ],
+   "units": [
+    "jugurthine-war/104"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "romans",
+   "label": "Romans",
+   "matchNames": [
+    "Romans"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/14",
+    "conspiracy-of-catiline/18",
+    "conspiracy-of-catiline/116",
+    "jugurthine-war/2",
+    "jugurthine-war/18",
+    "jugurthine-war/20",
+    "jugurthine-war/24",
+    "jugurthine-war/36",
+    "jugurthine-war/37",
+    "jugurthine-war/56",
+    "jugurthine-war/57",
+    "jugurthine-war/58",
+    "jugurthine-war/59",
+    "jugurthine-war/60",
+    "jugurthine-war/86",
+    "jugurthine-war/89",
+    "jugurthine-war/91",
+    "jugurthine-war/109",
+    "jugurthine-war/114",
+    "jugurthine-war/118",
+    "jugurthine-war/120",
+    "jugurthine-war/122",
+    "jugurthine-war/123",
+    "jugurthine-war/125",
+    "jugurthine-war/130",
+    "jugurthine-war/131",
+    "jugurthine-war/132",
+    "jugurthine-war/136",
+    "jugurthine-war/145",
+    "jugurthine-war/146",
+    "jugurthine-war/150",
+    "jugurthine-war/156",
+    "jugurthine-war/157",
+    "jugurthine-war/161",
+    "jugurthine-war/167",
+    "jugurthine-war/168",
+    "jugurthine-war/172",
+    "jugurthine-war/203",
+    "jugurthine-war/208",
+    "jugurthine-war/209",
+    "jugurthine-war/211",
+    "jugurthine-war/214",
+    "jugurthine-war/215",
+    "jugurthine-war/216",
+    "jugurthine-war/219",
+    "jugurthine-war/229",
+    "jugurthine-war/234",
+    "jugurthine-war/238"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "numidians",
+   "label": "Numidians",
+   "matchNames": [
+    "Numidians"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/14",
+    "jugurthine-war/15",
+    "jugurthine-war/17",
+    "jugurthine-war/18",
+    "jugurthine-war/28",
+    "jugurthine-war/31",
+    "jugurthine-war/32",
+    "jugurthine-war/44",
+    "jugurthine-war/53",
+    "jugurthine-war/55",
+    "jugurthine-war/57",
+    "jugurthine-war/63",
+    "jugurthine-war/65",
+    "jugurthine-war/68",
+    "jugurthine-war/70",
+    "jugurthine-war/72",
+    "jugurthine-war/98",
+    "jugurthine-war/109",
+    "jugurthine-war/110",
+    "jugurthine-war/111",
+    "jugurthine-war/115",
+    "jugurthine-war/116",
+    "jugurthine-war/118",
+    "jugurthine-war/119",
+    "jugurthine-war/120",
+    "jugurthine-war/122",
+    "jugurthine-war/123",
+    "jugurthine-war/125",
+    "jugurthine-war/126",
+    "jugurthine-war/130",
+    "jugurthine-war/131",
+    "jugurthine-war/132",
+    "jugurthine-war/133",
+    "jugurthine-war/146",
+    "jugurthine-war/147",
+    "jugurthine-war/157",
+    "jugurthine-war/158",
+    "jugurthine-war/159",
+    "jugurthine-war/164",
+    "jugurthine-war/167",
+    "jugurthine-war/193",
+    "jugurthine-war/195",
+    "jugurthine-war/196",
+    "jugurthine-war/197",
+    "jugurthine-war/200",
+    "jugurthine-war/202",
+    "jugurthine-war/203"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roman-people",
+   "label": "Roman people",
+   "matchNames": [
+    "Roman people"
+   ],
+   "units": [
+    "conspiracy-of-catiline/10",
+    "conspiracy-of-catiline/16",
+    "conspiracy-of-catiline/23",
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/95",
+    "conspiracy-of-catiline/107",
+    "conspiracy-of-catiline/116",
+    "conspiracy-of-catiline/133",
+    "jugurthine-war/14",
+    "jugurthine-war/15",
+    "jugurthine-war/33",
+    "jugurthine-war/35",
+    "jugurthine-war/37",
+    "jugurthine-war/43",
+    "jugurthine-war/64",
+    "jugurthine-war/91",
+    "jugurthine-war/141",
+    "jugurthine-war/143",
+    "jugurthine-war/191",
+    "jugurthine-war/217",
+    "jugurthine-war/218",
+    "jugurthine-war/233"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "conscript-fathers",
+   "label": "Conscript Fathers",
+   "matchNames": [
+    "Conscript Fathers"
+   ],
+   "units": [
+    "conspiracy-of-catiline/55",
+    "conspiracy-of-catiline/93",
+    "conspiracy-of-catiline/94",
+    "conspiracy-of-catiline/96",
+    "conspiracy-of-catiline/98",
+    "conspiracy-of-catiline/99",
+    "conspiracy-of-catiline/101",
+    "conspiracy-of-catiline/104",
+    "conspiracy-of-catiline/106",
+    "conspiracy-of-catiline/107",
+    "conspiracy-of-catiline/114",
+    "jugurthine-war/35",
+    "jugurthine-war/36",
+    "jugurthine-war/37",
+    "jugurthine-war/39",
+    "jugurthine-war/41",
+    "jugurthine-war/43",
+    "jugurthine-war/64"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moors",
+   "label": "Moors",
+   "matchNames": [
+    "Moors"
+   ],
+   "units": [
+    "jugurthine-war/52",
+    "jugurthine-war/55",
+    "jugurthine-war/56",
+    "jugurthine-war/167",
+    "jugurthine-war/170",
+    "jugurthine-war/212",
+    "jugurthine-war/214",
+    "jugurthine-war/216",
+    "jugurthine-war/222",
+    "jugurthine-war/228"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "getulians",
+   "label": "Getulians",
+   "matchNames": [
+    "Getulians"
+   ],
+   "units": [
+    "jugurthine-war/2",
+    "jugurthine-war/51",
+    "jugurthine-war/52",
+    "jugurthine-war/53",
+    "jugurthine-war/55",
+    "jugurthine-war/56",
+    "jugurthine-war/167",
+    "jugurthine-war/191",
+    "jugurthine-war/212"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "allobroges",
+   "label": "Allobroges",
+   "matchNames": [
+    "Allobroges"
+   ],
+   "units": [
+    "conspiracy-of-catiline/2",
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/75",
+    "conspiracy-of-catiline/80",
+    "conspiracy-of-catiline/81",
+    "conspiracy-of-catiline/83",
+    "conspiracy-of-catiline/90",
+    "conspiracy-of-catiline/114"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carthaginians",
+   "label": "Carthaginians",
+   "matchNames": [
+    "Carthaginians"
+   ],
+   "units": [
+    "conspiracy-of-catiline/95",
+    "jugurthine-war/15",
+    "jugurthine-war/37",
+    "jugurthine-war/38",
+    "jugurthine-war/55",
+    "jugurthine-war/165",
+    "jugurthine-war/166",
+    "jugurthine-war/168"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gauls",
+   "label": "Gauls",
+   "matchNames": [
+    "Gauls"
+   ],
+   "units": [
+    "conspiracy-of-catiline/74",
+    "conspiracy-of-catiline/83",
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/112",
+    "conspiracy-of-catiline/113",
+    "conspiracy-of-catiline/116",
+    "jugurthine-war/238"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "latins",
+   "label": "Latins",
+   "matchNames": [
+    "Latins"
+   ],
+   "units": [
+    "jugurthine-war/99",
+    "jugurthine-war/101",
+    "jugurthine-war/104",
+    "jugurthine-war/106",
+    "jugurthine-war/204"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "senate-and-people-of-rome",
+   "label": "senate and people of Rome",
+   "matchNames": [
+    "senate and people of Rome"
+   ],
+   "units": [
+    "jugurthine-war/21",
+    "jugurthine-war/59",
+    "jugurthine-war/223",
+    "jugurthine-war/234",
+    "jugurthine-war/235"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "athenians",
+   "label": "Athenians",
+   "matchNames": [
+    "Athenians"
+   ],
+   "units": [
+    "conspiracy-of-catiline/6",
+    "conspiracy-of-catiline/17",
+    "conspiracy-of-catiline/101"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armenians",
+   "label": "Armenians",
+   "matchNames": [
+    "Armenians"
+   ],
+   "units": [
+    "jugurthine-war/51",
+    "jugurthine-war/52"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cornelii",
+   "label": "Cornelii",
+   "matchNames": [
+    "Cornelii"
+   ],
+   "units": [
+    "conspiracy-of-catiline/85",
+    "conspiracy-of-catiline/118"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "conspiracy-of-catiline/116",
+    "jugurthine-war/177"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italians",
+   "label": "Italians",
+   "matchNames": [
+    "Italians"
+   ],
+   "units": [
+    "jugurthine-war/70",
+    "jugurthine-war/147"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lacedaemonians",
+   "label": "Lacedaemonians",
+   "matchNames": [
+    "Lacedaemonians"
+   ],
+   "units": [
+    "conspiracy-of-catiline/6",
+    "conspiracy-of-catiline/101"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "libyans",
+   "label": "Libyans",
+   "matchNames": [
+    "Libyans"
+   ],
+   "units": [
+    "jugurthine-war/51",
+    "jugurthine-war/52"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ligurians",
+   "label": "Ligurians",
+   "matchNames": [
+    "Ligurians"
+   ],
+   "units": [
+    "jugurthine-war/98",
+    "jugurthine-war/162"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "medes",
+   "label": "Medes",
+   "matchNames": [
+    "Medes"
+   ],
+   "units": [
+    "jugurthine-war/51",
+    "jugurthine-war/52"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persians",
+   "label": "Persians",
+   "matchNames": [
+    "Persians"
+   ],
+   "units": [
+    "jugurthine-war/51",
+    "jugurthine-war/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spaniards",
+   "label": "Spaniards",
+   "matchNames": [
+    "Spaniards"
+   ],
+   "units": [
+    "conspiracy-of-catiline/35",
+    "jugurthine-war/51"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aborigines",
+   "label": "Aborigines",
+   "matchNames": [
+    "Aborigines"
+   ],
+   "units": [
+    "conspiracy-of-catiline/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "balearic-slingers",
+   "label": "Balearic slingers",
+   "matchNames": [
+    "Balearic slingers"
+   ],
+   "units": [
+    "jugurthine-war/224"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrenians",
+   "label": "Cyrenians",
+   "matchNames": [
+    "Cyrenians"
+   ],
+   "units": [
+    "jugurthine-war/166"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ethiopians",
+   "label": "Ethiopians",
+   "matchNames": [
+    "Ethiopians"
+   ],
+   "units": [
+    "jugurthine-war/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "etrurians",
+   "label": "Etrurians",
+   "matchNames": [
+    "Etrurians"
+   ],
+   "units": [
+    "conspiracy-of-catiline/104"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gracchi",
+   "label": "Gracchi",
+   "matchNames": [
+    "Gracchi"
+   ],
+   "units": [
+    "jugurthine-war/104"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lybians",
+   "label": "Lybians",
+   "matchNames": [
+    "Lybians"
+   ],
+   "units": [
+    "jugurthine-war/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "numidians-2",
+   "label": "NUMIDIANS",
+   "matchNames": [
+    "NUMIDIANS"
+   ],
+   "units": [
+    "jugurthine-war/51"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "patricians",
+   "label": "Patricians",
+   "matchNames": [
+    "Patricians"
+   ],
+   "units": [
+    "jugurthine-war/80"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pelignian-cohort",
+   "label": "Pelignian cohort",
+   "matchNames": [
+    "Pelignian cohort"
+   ],
+   "units": [
+    "jugurthine-war/224"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phoenicians",
+   "label": "Phoenicians",
+   "matchNames": [
+    "Phoenicians"
+   ],
+   "units": [
+    "jugurthine-war/54"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "samnites",
+   "label": "Samnites",
+   "matchNames": [
+    "Samnites"
+   ],
+   "units": [
+    "conspiracy-of-catiline/104"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sidonians",
+   "label": "Sidonians",
+   "matchNames": [
+    "Sidonians"
+   ],
+   "units": [
+    "jugurthine-war/163"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theraeans",
+   "label": "Theraeans",
+   "matchNames": [
+    "Theraeans"
+   ],
+   "units": [
+    "jugurthine-war/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "trojans",
+   "label": "Trojans",
+   "matchNames": [
+    "Trojans"
+   ],
+   "units": [
+    "conspiracy-of-catiline/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vaccians",
+   "label": "Vaccians",
+   "matchNames": [
+    "Vaccians"
+   ],
+   "units": [
+    "jugurthine-war/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zamians",
+   "label": "Zamians",
+   "matchNames": [
+    "Zamians"
+   ],
+   "units": [
+    "jugurthine-war/131"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Ligurian",
+   "kind": "other"
+  },
+  {
+   "label": "Numidian",
+   "kind": "other"
+  },
+  {
+   "label": "Roman",
+   "kind": "other"
+  },
+  {
+   "label": "Faesulan",
+   "kind": "other"
+  },
+  {
+   "label": "Getulian",
+   "kind": "other"
+  },
+  {
+   "label": "Italian",
+   "kind": "other"
+  },
+  {
+   "label": "Thracian",
+   "kind": "other"
+  },
+  {
+   "label": "Vesta",
+   "kind": "a title on its own"
+  }
+ ],
+ "relations": [
+  {
+   "person": "cyrus",
+   "place": "asia",
+   "unit": "conspiracy-of-catiline/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "italy",
+   "unit": "conspiracy-of-catiline/31",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "capitol",
+   "unit": "conspiracy-of-catiline/34",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cneius-piso",
+   "place": "hither-spain",
+   "unit": "conspiracy-of-catiline/35",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cneius-piso",
+   "place": "spain",
+   "unit": "conspiracy-of-catiline/35",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "piso",
+   "place": "hither-spain",
+   "unit": "conspiracy-of-catiline/42",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-sittius-nucerinus",
+   "place": "mauritania",
+   "unit": "conspiracy-of-catiline/42",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "italy",
+   "unit": "conspiracy-of-catiline/44",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/44",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manlius",
+   "place": "faesulae",
+   "unit": "conspiracy-of-catiline/44",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-julius",
+   "place": "apulia",
+   "unit": "conspiracy-of-catiline/48",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-manlius",
+   "place": "etruria",
+   "unit": "conspiracy-of-catiline/48",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-manlius",
+   "place": "faesulae",
+   "unit": "conspiracy-of-catiline/48",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/48",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "septimius",
+   "place": "carinum",
+   "unit": "conspiracy-of-catiline/48",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manlius",
+   "place": "etruria",
+   "unit": "conspiracy-of-catiline/50",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-manlius",
+   "place": "faesulae",
+   "unit": "conspiracy-of-catiline/52",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-marcius-rex",
+   "place": "faesulae",
+   "unit": "conspiracy-of-catiline/52",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-metellus-celer",
+   "place": "picenum",
+   "unit": "conspiracy-of-catiline/52",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-metellus-creticus",
+   "place": "apulia",
+   "unit": "conspiracy-of-catiline/52",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-pompeius-rufus",
+   "place": "capua",
+   "unit": "conspiracy-of-catiline/52",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marcus-tullius-cicero",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/55",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-manlius",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/57",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-marcius-rex",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "marseilles",
+   "unit": "conspiracy-of-catiline/62",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-flaminius-flamma",
+   "place": "arretium",
+   "unit": "conspiracy-of-catiline/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "arretium",
+   "unit": "conspiracy-of-catiline/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marcus-tullius-cicero",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/66",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lentulus",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/73",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "decimus-brutus",
+   "place": "forum",
+   "unit": "conspiracy-of-catiline/74",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "gabinius",
+   "place": "forum",
+   "unit": "conspiracy-of-catiline/74",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-umbrenus",
+   "place": "gaul",
+   "unit": "conspiracy-of-catiline/74",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-umbrenus",
+   "place": "forum",
+   "unit": "conspiracy-of-catiline/74",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-muraena",
+   "place": "gaul",
+   "unit": "conspiracy-of-catiline/76",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lentulus",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/77",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "titus-volturcius",
+   "place": "crotona",
+   "unit": "conspiracy-of-catiline/81",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-pomtinus",
+   "place": "milvian-bridge",
+   "unit": "conspiracy-of-catiline/83",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-valerius-flaccus",
+   "place": "milvian-bridge",
+   "unit": "conspiracy-of-catiline/83",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "volturcius",
+   "place": "milvian-bridge",
+   "unit": "conspiracy-of-catiline/83",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cethegus",
+   "place": "temple-of-concord",
+   "unit": "conspiracy-of-catiline/84",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gabinius",
+   "place": "temple-of-concord",
+   "unit": "conspiracy-of-catiline/84",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lentulus",
+   "place": "temple-of-concord",
+   "unit": "conspiracy-of-catiline/84",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-coeparius",
+   "place": "terracina",
+   "unit": "conspiracy-of-catiline/84",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "statilius",
+   "place": "temple-of-concord",
+   "unit": "conspiracy-of-catiline/84",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lentulus",
+   "place": "tullian-dungeon",
+   "unit": "conspiracy-of-catiline/118",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lentulus",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/118",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "rome",
+   "unit": "conspiracy-of-catiline/119",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "pistoria",
+   "unit": "conspiracy-of-catiline/121",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "catiline",
+   "place": "gaul",
+   "unit": "conspiracy-of-catiline/121",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-metellus-celer",
+   "place": "picenum",
+   "unit": "conspiracy-of-catiline/122",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "rome",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "albinus",
+   "place": "rome",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aulus",
+   "place": "suthul",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "mauritania",
+   "unit": "jugurthine-war/2",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "calpurnius",
+   "place": "numidia",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "africa",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "italy",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numantia",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "sicca",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "suthul",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "thala",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "vacca",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "zama",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "africa",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "capsa",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "sicca",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "leptis",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "numidia",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "thala",
+   "unit": "jugurthine-war/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "vacca",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sylla",
+   "place": "cirta",
+   "unit": "jugurthine-war/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "spain",
+   "unit": "jugurthine-war/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-scipio",
+   "place": "numantia",
+   "unit": "jugurthine-war/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-scipio",
+   "place": "rome",
+   "unit": "jugurthine-war/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numantia",
+   "unit": "jugurthine-war/24",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hiempsal",
+   "place": "thirmida",
+   "unit": "jugurthine-war/31",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/35",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "masinissa",
+   "place": "numidia",
+   "unit": "jugurthine-war/35",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "micipsa",
+   "place": "numidia",
+   "unit": "jugurthine-war/35",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/53",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "africa",
+   "unit": "jugurthine-war/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "africa",
+   "unit": "jugurthine-war/57",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/57",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "cirta",
+   "unit": "jugurthine-war/58",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "cirta",
+   "unit": "jugurthine-war/58",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "africa",
+   "unit": "jugurthine-war/59",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "africa",
+   "unit": "jugurthine-war/60",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "africa",
+   "unit": "jugurthine-war/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "cirta",
+   "unit": "jugurthine-war/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "cirta",
+   "unit": "jugurthine-war/62",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "masinissa",
+   "place": "numidia",
+   "unit": "jugurthine-war/66",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marcus-scaurus",
+   "place": "africa",
+   "unit": "jugurthine-war/68",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marcus-scaurus",
+   "place": "utica",
+   "unit": "jugurthine-war/68",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "cirta",
+   "unit": "jugurthine-war/69",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "cirta",
+   "unit": "jugurthine-war/70",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "cirta",
+   "unit": "jugurthine-war/70",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-memmius",
+   "place": "rome",
+   "unit": "jugurthine-war/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "numidia",
+   "unit": "jugurthine-war/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "italy",
+   "unit": "jugurthine-war/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-scipio-nasica",
+   "place": "numidia",
+   "unit": "jugurthine-war/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "publius-scipio-nasica",
+   "place": "italy",
+   "unit": "jugurthine-war/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "rome",
+   "unit": "jugurthine-war/72",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "italy",
+   "unit": "jugurthine-war/74",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "rhegium",
+   "unit": "jugurthine-war/74",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "sicily",
+   "unit": "jugurthine-war/74",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "africa",
+   "unit": "jugurthine-war/74",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bestia-calpurnius",
+   "place": "numidia",
+   "unit": "jugurthine-war/74",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "calpurnius",
+   "place": "rome",
+   "unit": "jugurthine-war/75",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/75",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sextus",
+   "place": "vaga",
+   "unit": "jugurthine-war/75",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/87",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-cassius",
+   "place": "rome",
+   "unit": "jugurthine-war/87",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bestia",
+   "place": "numidia",
+   "unit": "jugurthine-war/88",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/88",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cassius",
+   "place": "rome",
+   "unit": "jugurthine-war/90",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/90",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "numidia",
+   "unit": "jugurthine-war/91",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/91",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "massiva",
+   "place": "africa",
+   "unit": "jugurthine-war/92",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "italy",
+   "unit": "jugurthine-war/93",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "albinus",
+   "place": "africa",
+   "unit": "jugurthine-war/94",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "albinus",
+   "place": "rome",
+   "unit": "jugurthine-war/96",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aulus",
+   "place": "suthul",
+   "unit": "jugurthine-war/97",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aulus",
+   "place": "suthul",
+   "unit": "jugurthine-war/98",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "albinus",
+   "place": "africa",
+   "unit": "jugurthine-war/100",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-mamilius-limetanus",
+   "place": "rome",
+   "unit": "jugurthine-war/101",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marcus-silanus",
+   "place": "numidia",
+   "unit": "jugurthine-war/106",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "numidia",
+   "unit": "jugurthine-war/106",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "quintus-metellus",
+   "place": "numidia",
+   "unit": "jugurthine-war/106",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/109",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-marius",
+   "place": "numidia",
+   "unit": "jugurthine-war/110",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "numidia",
+   "unit": "jugurthine-war/110",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "vaga",
+   "unit": "jugurthine-war/111",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "muthul",
+   "unit": "jugurthine-war/113",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adherbal",
+   "place": "numidia",
+   "unit": "jugurthine-war/113",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "numidia",
+   "unit": "jugurthine-war/125",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "zama",
+   "unit": "jugurthine-war/129",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "zama",
+   "unit": "jugurthine-war/129",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "sicca",
+   "unit": "jugurthine-war/130",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "zama",
+   "unit": "jugurthine-war/131",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "zama",
+   "unit": "jugurthine-war/131",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "zama",
+   "unit": "jugurthine-war/132",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "zama",
+   "unit": "jugurthine-war/132",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "zama",
+   "unit": "jugurthine-war/132",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "zama",
+   "unit": "jugurthine-war/134",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "zama",
+   "unit": "jugurthine-war/135",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bomilcar",
+   "place": "rome",
+   "unit": "jugurthine-war/136",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "mauretania",
+   "unit": "jugurthine-war/137",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "tisidium",
+   "unit": "jugurthine-war/138",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-marius",
+   "place": "arpinum",
+   "unit": "jugurthine-war/140",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-marius",
+   "place": "utica",
+   "unit": "jugurthine-war/140",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gauda",
+   "place": "numidia",
+   "unit": "jugurthine-war/143",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "masinissa",
+   "place": "numidia",
+   "unit": "jugurthine-war/143",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mastanabal",
+   "place": "numidia",
+   "unit": "jugurthine-war/143",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "micipsa",
+   "place": "numidia",
+   "unit": "jugurthine-war/143",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "vacca",
+   "unit": "jugurthine-war/146",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "titus-turpilius-silanus",
+   "place": "vacca",
+   "unit": "jugurthine-war/146",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "titus-turpilius-silanus",
+   "place": "latium",
+   "unit": "jugurthine-war/149",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "thala",
+   "unit": "jugurthine-war/158",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "thala",
+   "unit": "jugurthine-war/158",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "thala",
+   "unit": "jugurthine-war/159",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "thala",
+   "unit": "jugurthine-war/161",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "caius-annius",
+   "place": "leptis",
+   "unit": "jugurthine-war/162",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "thala",
+   "unit": "jugurthine-war/162",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "philaeni",
+   "place": "carthage",
+   "unit": "jugurthine-war/166",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "thala",
+   "unit": "jugurthine-war/167",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "cirta",
+   "unit": "jugurthine-war/169",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "cirta",
+   "unit": "jugurthine-war/170",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "numidia",
+   "unit": "jugurthine-war/174",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aulus-manlius",
+   "place": "africa",
+   "unit": "jugurthine-war/187",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "africa",
+   "unit": "jugurthine-war/187",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "utica",
+   "unit": "jugurthine-war/187",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "rome",
+   "unit": "jugurthine-war/190",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "cirta",
+   "unit": "jugurthine-war/191",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hercules",
+   "place": "capsa",
+   "unit": "jugurthine-war/192",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "metellus",
+   "place": "thala",
+   "unit": "jugurthine-war/192",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aulus-manlius",
+   "place": "lares",
+   "unit": "jugurthine-war/193",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "tana",
+   "unit": "jugurthine-war/193",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "capsa",
+   "unit": "jugurthine-war/195",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-sylla",
+   "place": "rome",
+   "unit": "jugurthine-war/204",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sylla",
+   "place": "africa",
+   "unit": "jugurthine-war/206",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "numidia",
+   "unit": "jugurthine-war/208",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "cirta",
+   "unit": "jugurthine-war/214",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "cirta",
+   "unit": "jugurthine-war/217",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bocchus",
+   "place": "numidia",
+   "unit": "jugurthine-war/219",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lucius-bellienus",
+   "place": "utica",
+   "unit": "jugurthine-war/221",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marius",
+   "place": "cirta",
+   "unit": "jugurthine-war/221",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "oneius-octavius-rufus",
+   "place": "africa",
+   "unit": "jugurthine-war/222",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jugurtha",
+   "place": "rome",
+   "unit": "jugurthine-war/238",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

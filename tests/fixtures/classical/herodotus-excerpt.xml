@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI  xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="grc">Ἱστορίαι</title>    
+            <author>Herodotus</author>
+            <editor>A.D. Godley</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Lisa Cerrato</name>
+               <name>William Merrill</name>
+               <name>Elli Mylonas</name>
+               <name>David Smith</name>
+            </respStmt>
+            <funder n="org:AnnCPB">The Annenberg CPB/Project</funder>
+         </titleStmt>
+         <extent>about 258Kb</extent>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" when="1992">Perseus 1.0</date>
+            <idno type="filename">tlg0016.tlg001.perseus-grc2.xml</idno>
+            <availability>
+            <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.</licence>
+            <p>Reuse must credit the Perseus Digital Library in a standard bibliographic format, including a link to <ref target="https://www.perseus.tufts.edu/">https://www.perseus.tufts.edu/</ref>. Each text reused should be individually identified and linked to its source GitHub repository whenever possible, either in its citation or in an accompanying source list. All corrections must be offered to the Perseus Digital Library.</p>
+            </availability>
+         </publicationStmt>
+         <notesStmt>
+            <note anchored="true" place="unspecified">Text scanned at U. Chicago in 1988-9.  Basic tagging
+	done by EM, Scott Ettinger, Roger Travis.</note>
+         </notesStmt>
+         <sourceDesc>
+            <biblStruct>
+               <monogr>
+                  <title>Herodotus</title>
+                  <editor>A.D. Godley</editor>
+                  <imprint>
+                     <pubPlace>Cambridge</pubPlace>
+                     <pubPlace>London</pubPlace>
+                     <publisher>Harvard University Press</publisher>
+                     <publisher>William Heinemann Ltd.</publisher>
+                     <date type="printing">1920-1925</date>
+                  </imprint>
+               </monogr>
+               <series>
+                  <title>Loeb Classical Library</title>
+               </series>               
+               <ref target="https://archive.org/details/historiesvolumei00hero_249/page/n5/mode/2up">The Internet Archive</ref><!-- Volume 1 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_114/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 2 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero_574/page/n10/mode/2up">The Internet Archive</ref><!-- Volume 3 -->
+               <ref target="https://archive.org/details/historiesvolumei00hero/page/n8/mode/2up">The Internet Archive</ref><!-- Volume 4 -->
+              </biblStruct>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
+                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts Book and Chapter and Section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts Book and Chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)"
+               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts Book</p>
+            </cRefPattern>
+        </refsDecl>
+            <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+            <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n" n="chunk">
+              <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+</encodingDesc>
+      <profileDesc>
+         <creation>
+            <date from="-0450" to="-0425">5 c. B.C.</date>
+         </creation>
+         <langUsage>
+            <language ident="grc" usage="100">Greek
+	</language>
+            <language ident="eng">English
+      </language>
+         </langUsage>
+         <textClass/>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+         <change when="19910801" who="EM">Revise DTDs and recheck texts.</change>
+         <change when="19920501" who="David Smith">Fixed capitalized words that had no accents and/or breathings. See the text log for an itemized list</change>
+         <change when="20151222" who="Bridget Almas">Converted to EpiDoc</change>
+         <change when="20151222" who="Bridget Almas">Bumped URN</change>
+         <change when="20180618" who="Gregory Crane">removed duplicated ἐκ in 7.26</change>
+         <change when="20220228" who="Alison Babeu">Updated bibliographic metadata</change>
+      </revisionDesc>
+   </teiHeader>
+<text><body>
+<div n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc2" type="edition" xml:lang="grc">
+<div type="textpart" subtype="book" n="2">
+
+<div type="textpart" subtype="chapter" n="121">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">Πρωτέος δὲ ἐκδέξασθαι τὴν βασιληίην Ῥαμψίνιτον ἔλεγον, ὃς μνημόσυνα ἐλίπετο τὰ προπύλαια τὰ πρὸς ἑσπέρην τετραμμένα τοῦ Ἡφαιστείου, ἀντίους δὲ τῶν προπυλαίων ἔστησε ἀνδριάντας δύο, ἐόντας τὸ μέγαθος πέντε καὶ εἴκοσι πηχέων, τῶν Αἰγύπτιοι τὸν μὲν πρὸς βορέω ἑστεῶτα καλέουσι θέρος, τὸν δὲ πρὸς νότον χειμῶνα· καὶ τὸν μὲν καλέουσι θέρος, τοῦτον μὲν προσκυνέουσί τε καὶ εὖ ποιέουσι, τὸν δὲ χειμῶνα καλεόμενον τὰ ἔμπαλιν τούτων ἔρδουσι
+
+</p>
+               </div>
+            </div>
+<div type="textpart" subtype="chapter" n="121A">
+               <div type="textpart" subtype="section" n="1">
+                  <p>
+ πλοῦτον δὲ τούτῳ τῷ βασιλέι γενέσθαι ἀργύρου μέγαν, τὸν οὐδένα τῶν ὕστερον ἐπιτραφέντων βασιλέων δύνασθαι ὑπερβαλέσθαι οὐδʼ ἐγγὺς ἐλθεῖν. βουλόμενον δὲ αὐτὸν ἐν ἀσφαλείῃ τὰ χρήματα θησαυρίζειν οἰκοδομέεσθαι οἴκημα λίθινον, τοῦ τῶν τοίχων ἕνα ἐς τὸ ἔξω μέρος τῆς οἰκίης ἔχειν. τὸν δὲ ἐργαζόμενον ἐπιβουλεύοντα τάδε μηχανᾶσθαι· τῶν λίθων παρασκευάσασθαι ἕνα ἐξαιρετὸν εἶναι ἐκ τοῦ τοίχου ῥηιδίως καὶ ὑπὸ δύο ἀνδρῶν καὶ ὑπὸ ἑνός.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+ὡς δὲ ἐπετελέσθη τὸ οἴκημα, τὸν μὲν βασιλέα θησαυρίσαι τὰ χρήματα ἐν αὐτῷ· χρόνου δὲ περιιόντος τὸν οἰκοδόμον περὶ τελευτὴν τοῦ βίου ἐόντα ἀνακαλέσασθαι τοὺς παῖδας (εἶναι γὰρ αὐτῷ δύο), τούτοισι δὲ ἀπηγήσασθαι ὡς ἐκείνων προορῶν, ὅκως βίον ἄφθονον ἔχωσι, τεχνάσαιτο οἰκοδομέων τὸν θησαυρὸν τοῦ βασιλέος· σαφέως δὲ αὐτοῖσι πάντα ἐξηγησάμενον τὰ περὶ τὴν ἐξαίρεσιν τοῦ λίθου δοῦναι τὰ μέτρα αὐτοῦ, λέγοντα ὡς ταῦτα διαφυλάσσοντες ταμίαι τῶν βασιλέος χρημάτων ἔσονται.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+καὶ τὸν μὲν τελευτῆσαι τὸν βίον, τοὺς δὲ παῖδας οὐκ ἐς μακρὴν ἔργου ἔχεσθαι, ἐπελθόντας δὲ ἐπὶ τὰ βασιλήια νυκτὸς καὶ τὸν λίθον ἐπὶ τῷ οἰκοδομήματι ἀνευρόντας ῥηιδίως μεταχειρίσασθαι καὶ τῶν χρημάτων πολλὰ ἐξενείκασθαι.
+
+</p>
+               </div>
+            </div>
+<div type="textpart" subtype="chapter" n="121B">
+               <div type="textpart" subtype="section" n="1">
+                  <p>
+ὡς δὲ τυχεῖν τὸν βασιλέα ἀνοίξαντα τὸ οἴκημα, θωμάσαι ἰδόντα τῶν χρημάτων καταδεᾶ τὰ ἀγγήια, οὐκ ἔχειν δὲ ὅντινα ἐπαιτιᾶται, τῶν τε σημάντρων ἐόντων σόων καὶ τοῦ οἰκήματος κεκληιμένου. ὡς δὲ αὐτῷ καὶ δὶς καὶ τρὶς ἀνοίξαντι αἰεὶ ἐλάσσω φαίνεσθαι τὰ χρήματα (τοὺς γὰρ κλέπτας οὐκ ἀνιέναι κεραΐζοντας), ποιῆσαί μιν τάδε· πάγας προστάξαι ἐργάσασθαι καὶ ταύτας περὶ τὰ ἀγγήια ἐν τοῖσι τὰ χρήματα ἐνῆν στῆσαι.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+τῶν δὲ φωρῶν ὥσπερ ἐν τῷ πρὸ τοῦ χρόνῳ ἐλθόντων καὶ ἐσδύντος τοῦ ἑτέρου αὐτῶν, ἐπεὶ πρὸς τὸ ἄγγος προσῆλθε, ἰθέως τῇ πάγῃ ἐνέχεσθαι. ὡς δὲ γνῶναι αὐτὸν ἐν οἵῳ κακῷ ἦν, ἰθέως καλέειν τὸν ἀδελφεὸν καὶ δηλοῦν αὐτῷ τὰ παρεόντα, καὶ κελεύειν τὴν ταχίστην ἐσδύντα ἀποταμεῖν αὐτοῦ τὴν κεφαλήν, ὅκως μὴ αὐτὸς ὀφθεὶς καὶ γνωρισθεὶς ὃς εἴη προσαπολέσῃ κἀκεῖνον. τῷ δὲ δόξαι εὖ λέγειν, καὶ ποιῆσαί μιν πεισθέντα ταῦτα, καὶ καταρμόσαντα τὸν λίθον ἀπιέναι ἐπʼ οἴκου, φέροντα τὴν κεφαλὴν τοῦ ἀδελφεοῦ.
+
+</p>
+               </div>
+            </div>
+<div type="textpart" subtype="chapter" n="122">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">μετὰ δὲ ταῦτα ἔλεγον τοῦτον τὸν βασιλέα ζωὸν καταβῆναι κάτω ἐς τὸν οἱ Ἕλληνες Ἅιδην νομίζουσι εἶναι, καὶ κεῖθι συγκυβεύειν τῇ Δήμητρι, καὶ τὰ μὲν νικᾶν αὐτὴν τὰ δὲ ἑσσοῦσθαι ὑπʼ αὐτῆς, καί μιν πάλιν ἀπικέσθαι δῶρον ἔχοντα παρʼ αὐτῆς χειρόμακτρον χρύσεον.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+ἀπὸ δὲ τῆς Ῥαμψινίτου καταβάσιος, ὡς πάλιν ἀπίκετο, ὁρτὴν δὴ ἀνάγειν Αἰγυπτίους ἔφασαν· τὴν καὶ ἐγὼ οἶδα ἔτι καὶ ἐς ἐμὲ ἐπιτελέοντας αὐτούς, οὐ μέντοι εἴ γε διὰ ταῦτα ὁρτάζουσι ἔχω λέγειν.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="3">
+                  <p>
+φᾶρος δὲ αὐτημερὸν ἐξυφήναντες οἱ ἱρέες κατʼ ὦν ἔδησαν ἑνὸς ἑωυτῶν μίτρῃ τοὺς ὀφθαλμούς, ἀγαγόντες δέ μιν ἔχοντα τὸ φᾶρος ἐς ὁδὸν φέρουσαν ἐς ἱρὸν Δήμητρος αὐτοὶ ἀπαλλάσσονται ὀπίσω· τὸν δὲ ἱρέα τοῦτον καταδεδεμένον τοὺς ὀφθαλμοὺς λέγουσι ὑπὸ δύο λύκων ἄγεσθαι ἐς τὸ ἱρὸν τῆς Δήμητρος ἀπέχον τῆς πόλιος εἴκοσι σταδίους, καὶ αὖτις ὀπίσω ἐκ τοῦ ἱροῦ ἀπάγειν μιν τοὺς λύκους ἐς τὠυτὸ χωρίον.
+
+</p>
+               </div>
+            </div>
+</div>
+<div type="textpart" subtype="book" n="6">
+
+<div type="textpart" subtype="chapter" n="121">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">θῶμα δέ μοι καὶ οὐκ ἐνδέκομαι τὸν λόγον Ἀλκμεωνίδας ἄν κοτε ἀναδέξαι Πέρσῃσι ἐκ συνθήματος ἀσπίδα, βουλομένους ὑπὸ βαρβάροισί τε εἶναι Ἀθηναίους καὶ ὑπὸ Ἱππίῃ· οἵτινες μᾶλλον ἢ ὁμοίως Καλλίῃ τῷ Φαινίππου, Ἱππονίκου δὲ πατρί, φαίνονται μισοτύραννοι ἐόντες.
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+Καλλίης τε γὰρ μοῦνος Ἀθηναίων ἁπάντων ἐτόλμα, ὅκως Πεισίστρατος ἐκπέσοι ἐκ τῶν Ἀθηνέων, τὰ χρήματα αὐτοῦ κηρυσσόμενα ὑπὸ τοῦ δημοσίου ὠνέεσθαι, καὶ τἆλλα τὰ ἔχθιστα ἐς αὐτὸν πάντα ἐμηχανᾶτο.
+
+</p>
+               </div>
+            </div>
+<div type="textpart" subtype="chapter" n="122">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">
+                     <del>Καλλίεω δὲ τούτου ἄξιον πολλαχοῦ μνήμην ἐστὶ πάντα τινὰ ἔχειν. τοῦτο μὲν γὰρ τὰ προλελεγμένα, ὡς ἀνὴρ ἄκρος ἐλευθερῶν τὴν πατρίδα· τοῦτο δὲ τὰ ἐν Ὀλυμπίῃ ἐποίησε· ἵππῳ νικήσας, τεθρίππῳ δὲ δεύτερος γενόμενος, Πύθια δὲ πρότερον ἀνελόμενος, ἐφανερώθη ἐς τοὺς Ἕλληνας πάντας δαπάνῃσι μεγίστῃσι.</del>
+                  </p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+                     <del>τοῦτο δὲ κατὰ τὰς ἑωυτοῦ θυγατέρας ἐούσας τρεῖς οἷός τις ἀνὴρ ἐγένετο· ἐπειδὴ γὰρ ἐγίνοντο γάμου ὡραῖαι, ἔδωκέ σφι δωρεὴν μεγαλοπρεπεστάτην ἐκείνῃσί τε ἐχαρίσατο· ἐκ γὰρ πάντων τῶν Ἀθηναίων τὸν ἑκάστη ἐθέλοι ἄνδρα ἑωυτῇ ἐκλέξασθαι, ἔδωκε τούτῳ τῷ ἀνδρί.</del>
+                  </p>
+               </div>
+            </div>
+<div type="textpart" subtype="chapter" n="123">
+               <div type="textpart" subtype="section" n="1">
+                  <p rend="indent">καὶ οἱ Ἀλκμεωνίδαι ὁμοίως ἢ οὐδὲν ἧσσον τούτου ἦσαν μισοτύραννοι. θῶμα ὦν μοι καὶ οὐ προσίεμαι τὴν διαβολὴν τούτους γε ἀναδέξαι ἀσπίδα, οἵτινες ἔφευγόν τε τὸν πάντα χρόνον τοὺς τυράννους, ἐκ μηχανῆς τε τῆς τούτων ἐξέλιπον Πεισιστρατίδαι τὴν τυραννίδα,
+</p>
+               </div>
+               <div type="textpart" subtype="section" n="2">
+                  <p>
+καὶ οὕτω τὰς Ἀθήνας οὗτοι ἦσαν οἱ ἐλευθερώσαντες πολλῷ μᾶλλον ἤ περ Ἁρμόδιός τε καὶ Ἀριστογείτων, ὡς ἐγὼ κρίνω. οἳ μὲν γὰρ ἐξηγρίωσαν τοὺς ὑπολοίπους Πεισιστρατιδέων Ἵππαρχον ἀποκτείναντες, οὐδέ τι μᾶλλον ἔπαυσαν τοὺς λοιποὺς τυραννεύοντας· Ἀλκμεωνίδαι δὲ ἐμφανέως ἠλευθέρωσαν, εἰ δὴ οὗτοί γε ἀληθέως ἦσαν οἱ τὴν Πυθίην ἀναπείσαντες προσημαίνειν Λακεδαιμονίοισι ἐλευθεροῦν τὰς Ἀθήνας, ὥς μοι πρότερον δεδήλωται.
+
+</p>
+               </div>
+            </div>
+</div>
+</div>
+</body></text>
+</TEI>

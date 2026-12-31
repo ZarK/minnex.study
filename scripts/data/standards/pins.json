@@ -1,0 +1,71 @@
+{
+  "format": "memex.standards-pins/1",
+  "note": "Schemas the names packs are exported against by scripts/data/export-work-names-standards.mjs. Each stored file is checked against its bytes and SHA-256 before use; a file that differs stops the export.",
+  "files": [
+    {
+      "file": "tei_all.rng",
+      "name": "TEI P5 tei_all RELAX NG schema",
+      "version": "4.12.0",
+      "release": "P5_Release_4.12.0",
+      "commit": "113e933e21f016e2655518321e9d10214b8d9fcb",
+      "url": "https://tei-c.org/Vault/P5/4.12.0/xml/tei/custom/schema/relaxng/tei_all.rng",
+      "bytes": 1098331,
+      "sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48",
+      "license": "CC-BY-3.0 OR BSD-2-Clause",
+      "licenseFile": "LICENSE-TEI.md"
+    },
+    {
+      "file": "lpf_v2.0.jsonld",
+      "name": "World Historical Gazetteer Linked Places Format validation schema",
+      "version": "lpf_v2.0",
+      "repository": "https://github.com/WorldHistoricalGazetteer/whg3",
+      "commit": "cd05cf16ee0052ead18dfa12c59dc1f53565de61",
+      "url": "https://raw.githubusercontent.com/WorldHistoricalGazetteer/whg3/cd05cf16ee0052ead18dfa12c59dc1f53565de61/validation/static/lpf_v2.0.jsonld",
+      "bytes": 45777,
+      "sha256": "30e27f0d8d55304042fbd51fed5481daa50718df048864f79a98aa73ce5b7f5a",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE-whg3.txt"
+    },
+    {
+      "file": "csl-citation.json",
+      "name": "CSL citation schema referenced by the World Historical Gazetteer LPF schema",
+      "version": "lpf_v2.0",
+      "repository": "https://github.com/WorldHistoricalGazetteer/whg3",
+      "commit": "cd05cf16ee0052ead18dfa12c59dc1f53565de61",
+      "url": "https://raw.githubusercontent.com/WorldHistoricalGazetteer/whg3/cd05cf16ee0052ead18dfa12c59dc1f53565de61/validation/static/csl-citation.json",
+      "bytes": 19250,
+      "sha256": "8a2d66066b2aefa8c3a95e21550b5e309b405bf3183488ff4d8aa041d885a38f",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE-whg3.txt"
+    },
+    {
+      "file": "LICENSE-TEI.md",
+      "name": "TEI licence terms",
+      "repository": "https://github.com/TEIC/TEI",
+      "commit": "113e933e21f016e2655518321e9d10214b8d9fcb",
+      "url": "https://raw.githubusercontent.com/TEIC/TEI/113e933e21f016e2655518321e9d10214b8d9fcb/LICENSE.md",
+      "bytes": 3270,
+      "sha256": "7a0a1a00c9b661dbab73668168f065eea496daabd5eca986131a9aad9f36ce0f"
+    },
+    {
+      "file": "LICENSE-whg3.txt",
+      "name": "World Historical Gazetteer licence",
+      "repository": "https://github.com/WorldHistoricalGazetteer/whg3",
+      "commit": "cd05cf16ee0052ead18dfa12c59dc1f53565de61",
+      "url": "https://raw.githubusercontent.com/WorldHistoricalGazetteer/whg3/cd05cf16ee0052ead18dfa12c59dc1f53565de61/LICENSE",
+      "bytes": 1772,
+      "sha256": "1f5822a7684617220856bb422e1483e1578ac035073520b755c3b239e5c442d3"
+    }
+  ],
+  "references": [
+    {
+      "name": "Linked Places Format JSON-LD context",
+      "version": "1.1",
+      "repository": "https://github.com/LinkedPasts/linked-places-format",
+      "commit": "3f0f00460fc783cb3da9cbb3aedf68918cf62dd4",
+      "url": "https://raw.githubusercontent.com/LinkedPasts/linked-places-format/3f0f00460fc783cb3da9cbb3aedf68918cf62dd4/linkedplaces-context-v1.1.jsonld",
+      "sha256": "acccea42b93cb93112f00ecef5659d2d4ad2b8669ba860bbfdb442784e822a7c",
+      "note": "Named by URL as the @context of every LPF file; not stored here, because its repository states no licence."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+import { createHash } from 'node:crypto'
+import { existsSync, lstatSync, readFileSync } from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { DESKTOP_TARGETS, SERVICES_PINS_FORMAT, readServicesPins, serviceTarget } from '@tjalve/minnex-desktop/build'
+import { EXCLUDED_REVIEWED_SOURCE_PATTERNS } from './src/packaged-layout.mjs'
+
+export { DESKTOP_TARGETS, SERVICES_PINS_FORMAT, readServicesPins, serviceTarget }
+
+const DESKTOP_DIR = path.dirname(fileURLToPath(import.meta.url))
+export const PLACEHOLDER_SHA256 = '0'.repeat(64)
+export const SHA256_PATTERN = /^[0-9a-f]{64}$/
+export const REQUIRED_CARRIED_SERVICES = Object.freeze(['node', 'user'])
+const SEMVER_PATTERN = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/
+
+export function isSemanticVersion(value) {
+  return typeof value === 'string' && SEMVER_PATTERN.test(value)
+}
+
+function parseRequireCarriedServicesFlag(env) {
+  const raw = env?.MINNEX_REQUIRE_CARRIED_SERVICES
+  if (raw === undefined || raw === null) return false
+  const normalized = String(raw).trim().toLowerCase()
+  if (normalized === '' || normalized === '0' || normalized === 'false') return false
+  if (normalized === '1' || normalized === 'true') return true
+  throw new Error(`Invalid MINNEX_REQUIRE_CARRIED_SERVICES value "${String(raw)}". Expected "1" or "0".`)
+}
+
+function readPinnedElectronVersion() {
+  try {
+    const pkg = JSON.parse(readFileSync(path.join(DESKTOP_DIR, 'package.json'), 'utf8'))
+    const version = pkg?.devDependencies?.electron
+    return typeof version === 'string' && /^\d+\.\d+\.\d+/.test(version) ? version : undefined
+  } catch {
+    return undefined
+  }
+}
+
+/**
+ * Resolves Stage 0 vs. Stage 1 auto-update configuration for @tjalve/minnex-desktop.
+ * Stage 0 evaluation builds set `updates: null` (zero background update requests).
+ * Stage 1 public releases enable GitHub / generic feed updates.
+ */
+export function resolveDesktopUpdatesConfig(env = process.env) {
+  const stage = String(env.MINNEX_RELEASE_STAGE ?? '0').trim()
+  const feedUrl = String(env.MINNEX_UPDATE_FEED_URL ?? '').trim()
+  if (stage !== '1' && !feedUrl) return null
+  if (feedUrl) return { url: feedUrl }
+  const owner = String(env.MINNEX_UPDATE_REPO_OWNER ?? 'ZarK').trim() || 'ZarK'
+  const repo = String(env.MINNEX_UPDATE_REPO_NAME ?? 'minnex.study').trim() || 'minnex.study'
+  return { owner, repo }
+}
+
+/**
+ * Resolves carried services pack configuration (`{ pins, from }`) when a non-placeholder
+ * `services.json` and matching service archives directory exist.
+ * Local dev builds degrade gracefully to `null` when binaries are not staged yet;
+ * release builds setting `MINNEX_REQUIRE_CARRIED_SERVICES=1` fail loudly if any pin or archive is missing.
+ */
+export function resolveDesktopServicesConfig(
+  env = process.env,
+  { projectDir = DESKTOP_DIR, target = null } = {},
+) {
+  const requireServices = parseRequireCarriedServicesFlag(env)
+  const failOrSkip = (reason) => {
+    if (requireServices) {
+      throw new Error(
+        `MINNEX_REQUIRE_CARRIED_SERVICES=1: ${reason} Run scripts/release/stage-carried-services.mjs and set MINNEX_SERVICES_PINS / MINNEX_SERVICES_ARCHIVES_DIR.`,
+      )
+    }
+    return null
+  }
+
+  // Prefer build-staged services when present unless explicitly overridden by env.
+  const defaultPins = existsSync(path.resolve(projectDir, 'build/services.json'))
+    ? 'build/services.json'
+    : 'services.json'
+  const defaultFrom = existsSync(path.resolve(projectDir, 'build/services-archives'))
+    ? 'build/services-archives'
+    : 'services-archives'
+
+  const pinsSetting = String(env?.MINNEX_SERVICES_PINS ?? defaultPins).trim() || defaultPins
+  const fromSetting = String(env?.MINNEX_SERVICES_ARCHIVES_DIR ?? defaultFrom).trim() || defaultFrom
+  const rawTarget = target ?? String(env?.MINNEX_SERVICES_TARGET ?? env?.TARGET_RID ?? '').trim()
+  const expectedTarget = rawTarget || null
+  if (expectedTarget && !DESKTOP_TARGETS.includes(expectedTarget)) {
+    return failOrSkip(
+      `unknown carried services target "${expectedTarget}" (expected one of ${DESKTOP_TARGETS.join(', ')}).`,
+    )
+  }
+
+  const pinsPath = path.resolve(projectDir, pinsSetting)
+  const fromPath = path.resolve(projectDir, fromSetting)
+  if (!existsSync(pinsPath)) return failOrSkip(`services pins file is missing (${pinsPath}).`)
+  if (!existsSync(fromPath)) return failOrSkip(`services archives directory is missing (${fromPath}).`)
+  try {
+    if (!lstatSync(fromPath).isDirectory()) {
+      return failOrSkip(`services archives path is not a directory (${fromPath}).`)
+    }
+  } catch (error) {
+    return failOrSkip(`cannot inspect services archives directory (${fromPath}): ${error?.message ?? String(error)}.`)
+  }
+
+  let doc
+  try {
+    doc = JSON.parse(readFileSync(pinsPath, 'utf8'))
+  } catch (error) {
+    return failOrSkip(`services pins file is not valid JSON (${pinsPath}): ${error?.message ?? String(error)}.`)
+  }
+  if (doc?.format !== SERVICES_PINS_FORMAT) {
+    return failOrSkip(`services pins file ${pinsPath} must use format "${SERVICES_PINS_FORMAT}".`)
+  }
+  const services = doc?.services
+  if (!services || typeof services !== 'object' || Array.isArray(services)) {
+    return failOrSkip(`services pins file ${pinsPath} has no services map.`)
+  }
+  const serviceEntries = Object.entries(services)
+  if (serviceEntries.length === 0) {
+    return failOrSkip(`services pins file ${pinsPath} declares zero services.`)
+  }
+  if (requireServices) {
+    for (const requiredService of REQUIRED_CARRIED_SERVICES) {
+      if (!Object.hasOwn(services, requiredService)) {
+        return failOrSkip(`services pins file ${pinsPath} is missing required carried service "${requiredService}".`)
+      }
+    }
+  }
+
+  const validatePin = (serviceName, targetName, pin) => {
+    if (
+      typeof pin?.sha256 !== 'string'
+      || !SHA256_PATTERN.test(pin.sha256)
+      || pin.sha256 === PLACEHOLDER_SHA256
+    ) {
+      return `service "${serviceName}" target "${targetName}" has a placeholder or invalid SHA-256`
+    }
+    if (
+      typeof pin?.archive !== 'string'
+      || pin.archive !== path.basename(pin.archive)
+      || !pin.archive.endsWith('.tar.gz')
+    ) {
+      return `service "${serviceName}" target "${targetName}" has an invalid archive filename`
+    }
+    const archivePath = path.join(fromPath, pin.archive)
+    let stat
+    try {
+      stat = lstatSync(archivePath)
+    } catch {
+      return `service "${serviceName}" target "${targetName}" is missing archive ${pin.archive} in ${fromPath}`
+    }
+    if (stat.isSymbolicLink() || !stat.isFile()) {
+      return `service "${serviceName}" target "${targetName}" archive ${pin.archive} is not a regular file`
+    }
+    if (requireServices) {
+      const actualSha256 = createHash('sha256').update(readFileSync(archivePath)).digest('hex')
+      if (actualSha256 !== pin.sha256) {
+        return `service "${serviceName}" target "${targetName}" archive ${pin.archive} SHA-256 mismatch (actual ${actualSha256}, pinned ${pin.sha256})`
+      }
+    }
+    return null
+  }
+
+  for (const [serviceName, service] of serviceEntries) {
+    if (!isSemanticVersion(service?.version)) {
+      return failOrSkip(`service "${serviceName}" in ${pinsPath} has an invalid version.`)
+    }
+    const targetsMap = service?.targets && typeof service.targets === 'object' ? service.targets : null
+    if (!targetsMap) {
+      return failOrSkip(`service "${serviceName}" in ${pinsPath} has no targets map.`)
+    }
+    if (expectedTarget) {
+      const pin = targetsMap[expectedTarget]
+      if (!pin) return failOrSkip(`service "${serviceName}" in ${pinsPath} is missing target "${expectedTarget}".`)
+      const problem = validatePin(serviceName, expectedTarget, pin)
+      if (problem) return failOrSkip(`${problem}.`)
+    } else {
+      const problems = Object.entries(targetsMap).map(([targetName, pin]) => validatePin(serviceName, targetName, pin))
+      if (!problems.some((problem) => problem === null)) {
+        return failOrSkip(
+          problems[0]
+            ? `${problems[0]}.`
+            : `service "${serviceName}" in ${pinsPath} has no real non-placeholder pinned archive present in ${fromPath}.`,
+        )
+      }
+    }
+  }
+
+  return {
+    pins: path.isAbsolute(pinsSetting)
+      ? pinsSetting
+      : path.relative(projectDir, pinsPath).replaceAll('\\', '/'),
+    from: path.isAbsolute(fromSetting)
+      ? fromSetting
+      : path.relative(projectDir, fromPath).replaceAll('\\', '/'),
+  }
+}
+
+export function studyExtraResources() {
+  return [
+    {
+      from: '../server',
+      to: 'server',
+      filter: ['**/*'],
+    },
+    {
+      from: '../bin',
+      to: 'bin',
+      filter: ['**/*'],
+    },
+    {
+      from: '../dist',
+      to: 'dist',
+      filter: ['**/*', '!library/**'],
+    },
+    {
+      from: '../reviewed-sources',
+      to: 'reviewed-sources',
+      filter: ['**/*', ...EXCLUDED_REVIEWED_SOURCE_PATTERNS],
+    },
+    {
+      from: 'build/server-runtime/node_modules',
+      to: 'node_modules',
+      filter: ['**/*'],
+    },
+    {
+      from: 'build/server-runtime',
+      to: '.',
+      filter: ['package.json', 'THIRD-PARTY-NOTICES.md'],
+    },
+  ]
+}
+
+export function createDesktopReleaseConfig(
+  env = process.env,
+  { projectDir = DESKTOP_DIR, target = null } = {},
+) {
+  const updates = resolveDesktopUpdatesConfig(env)
+  const services = resolveDesktopServicesConfig(env, { projectDir, target })
+  const electronVersion = readPinnedElectronVersion()
+  const noticesPath = path.resolve(projectDir, 'build', 'notices', 'notices.json')
+  return {
+    ...(services ? { services } : {}),
+    builder: {
+      app: 'study',
+      productName: 'Minnex Study',
+      license: 'AGPL-3.0-or-later',
+      linuxCategory: 'Education',
+      output: 'release',
+      copyright: 'Copyright (c) 2026 Tjalve Aarflot',
+      homepage: 'https://minnex.app/study',
+      maintainer: 'Tjalve Aarflot <tjalve.github@proton.me>',
+      files: [
+        'src/**/*.mjs',
+        'package.json',
+        'icons/icon.ico',
+        'icons/icon.png',
+        'icons/icon.icns',
+      ],
+      extraResources: studyExtraResources(),
+      ...(existsSync(noticesPath) ? { notices: 'build/notices' } : {}),
+      electronDist: 'node_modules/electron/dist',
+      ...(electronVersion ? { electronVersion } : {}),
+      ...(updates ? { updates } : {}),
+    },
+    asar: {
+      required: [
+        'src/main.mjs',
+        'src/application-home.mjs',
+        'src/ready-line.mjs',
+        'node_modules/@tjalve/minnex-desktop/assets/shell-preload.cjs',
+      ],
+      forbiddenPrefixes: ['build/', 'release/', 'packaged/', '.cache/'],
+    },
+    versionFiles: ['package.json', '../package.json'],
+  }
+}
+
+export default createDesktopReleaseConfig()

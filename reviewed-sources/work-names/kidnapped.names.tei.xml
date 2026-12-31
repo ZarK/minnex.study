@@ -1,0 +1,3981 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Kidnapped</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="108"/>
+        <measure unit="place" quantity="143"/>
+        <measure unit="event" quantity="4"/>
+        <measure unit="group" quantity="39"/>
+        <measure unit="identified" quantity="5"/>
+        <measure unit="located" quantity="78"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Minnex Study</publisher>
+        <idno type="workId">kidnapped</idno>
+        <idno type="editionId">standard-ebooks-kidnapped</idno>
+        <idno type="release">names-2026-12-31</idno>
+        <idno type="URI">https://github.com/minnexapp/study-packs/releases/download/names-2026-12-31/kidnapped.names.tei.xml</idno>
+        <date when="2026-12-30"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Prepared by Minnex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Kidnapped</title>
+          <author>Robert Louis Stevenson</author>
+          <edition>commit bf2f8246d22a (2026-12-14)</edition>
+          <publisher>Standard Ebooks</publisher>
+          <idno type="editionId">standard-ebooks-kidnapped</idno>
+          <ref target="https://github.com/standardebooks/robert-louis-stevenson_kidnapped">https://github.com/standardebooks/robert-louis-stevenson_kidnapped</ref>
+          <note type="attribution">Kidnapped by Robert Louis Stevenson; produced by Standard Ebooks.</note>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/content.opf">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/content.opf</ref><idno type="sha256">c60b8b1710aa277f4caa433dbcec7b817935da69bbb8186531a4f6bef5298f60</idno><measure unit="byte" quantity="15647"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/dedication.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/dedication.xhtml</ref><idno type="sha256">d111c5d78864c64249eb9566afeececc335d01b8710636f3ca28d2b3ba5714cb</idno><measure unit="byte" quantity="3416"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-1.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-1.xhtml</ref><idno type="sha256">4a1e7d3f810086bf4fa0d69bc81d9e61fe9c0189955b82925e37cdb25217e0a6</idno><measure unit="byte" quantity="10412"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-2.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-2.xhtml</ref><idno type="sha256">a534508b716300cfe7e327608a5573ee61c4dd929fb1fad0bc21092f1378de42</idno><measure unit="byte" quantity="11521"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-3.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-3.xhtml</ref><idno type="sha256">7654340c2a53d5030f4649b1a7720b0178b82e076d63d2c360e1458fb601afd8</idno><measure unit="byte" quantity="15650"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-4.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-4.xhtml</ref><idno type="sha256">f1099c9b700e5e508e943ed591475cc6dce7b79f06658351b6fe24a52e869d3b</idno><measure unit="byte" quantity="16870"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-5.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-5.xhtml</ref><idno type="sha256">f8037fd2d2cd010c38cb39ee07192478cfe2fa5505b6033f935589615d934f1a</idno><measure unit="byte" quantity="14634"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-6.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-6.xhtml</ref><idno type="sha256">a70c024df25706082e05795de12f005f97fc41633bfa509988daea97b70b1eb9</idno><measure unit="byte" quantity="11488"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-7.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-7.xhtml</ref><idno type="sha256">1a48158b6f7461270d779fd4e7307a227e118808dfc3e9bb1dbcce5361dcc613</idno><measure unit="byte" quantity="16212"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-8.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-8.xhtml</ref><idno type="sha256">e82c5dc578e33d59cb914c55757db95b065a399fb2cb33945b68bee74db98b2d</idno><measure unit="byte" quantity="11590"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-9.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-9.xhtml</ref><idno type="sha256">27865fdfda81de4f524c5a6c479930af54275281eadd5bddd46c8a907f3be1b7</idno><measure unit="byte" quantity="19600"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-10.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-10.xhtml</ref><idno type="sha256">2508d9bcd9a843c4bd308067ef968c685aa8df2fbcd49bbd5064ffe54ce085de</idno><measure unit="byte" quantity="14862"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-11.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-11.xhtml</ref><idno type="sha256">c7c8e0d88f46d13f70c94b893bc962cb2a7720434d4cb0d46f369783a6917391</idno><measure unit="byte" quantity="9819"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-12.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-12.xhtml</ref><idno type="sha256">8486eb5274573f5cc3edcd27be0ba27cf5086ff60c10571e677cbde3eaafdcec</idno><measure unit="byte" quantity="18639"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-13.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-13.xhtml</ref><idno type="sha256">d8334e8f7afcc6e229d39e13b0c344fb134e1b87a37308788cec89d9155c75e3</idno><measure unit="byte" quantity="12569"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-14.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-14.xhtml</ref><idno type="sha256">c35b67330a2bbf1c3805a4aa08389684b9a553e779c40709f98b67fc9b85c6ef</idno><measure unit="byte" quantity="18798"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-15.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-15.xhtml</ref><idno type="sha256">5a7e0a053417960e454b81361ef27b8974f99e7adc270a667ded5cbb73d0409c</idno><measure unit="byte" quantity="16947"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-16.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-16.xhtml</ref><idno type="sha256">82a5ed38910191c2654c7de156815532d5354ae9c1500efef2e4a922e495850d</idno><measure unit="byte" quantity="16438"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-17.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-17.xhtml</ref><idno type="sha256">b77f07f23cee02144a5f618cf6a6916dc43345f654b2942b9b6aa4badac2a8c0</idno><measure unit="byte" quantity="12313"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-18.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-18.xhtml</ref><idno type="sha256">319abd36fe22da8c0dca582f309c3f2299a25178a9beac9012be232152ee745a</idno><measure unit="byte" quantity="17500"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-19.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-19.xhtml</ref><idno type="sha256">a8e4209ba6acebfb54dc52c933e4dd5a39bc7d355fbb852fec0256f2a47e0378</idno><measure unit="byte" quantity="14227"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-20.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-20.xhtml</ref><idno type="sha256">671986868ca9a7c00172e157a350d04ba7b79cd9fa499a92e265d6f071ebe32e</idno><measure unit="byte" quantity="18623"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-21.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-21.xhtml</ref><idno type="sha256">f4d2b496dd187fc0bf6f3bb26c317888cab0c2e38da10f0783ec9675e900c017</idno><measure unit="byte" quantity="15824"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-22.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-22.xhtml</ref><idno type="sha256">6790037bd2503fb81a123ab0f22c14bf349da385c2c9940377c72673bcec0f74</idno><measure unit="byte" quantity="16327"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-23.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-23.xhtml</ref><idno type="sha256">1838bcc4df7f1ea51386e3935f700a77a399134baa7548679b478aaa7b9ec032</idno><measure unit="byte" quantity="18017"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-24.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-24.xhtml</ref><idno type="sha256">573caeebd4b9d7020e23cb7526fb6796b4ed8f615bc687b7eeec882af8d7a050</idno><measure unit="byte" quantity="21644"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-25.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-25.xhtml</ref><idno type="sha256">8241dc051a382270b96b80f2a96fe7427030876a9bcb23320c1cff4b4c4785c6</idno><measure unit="byte" quantity="15213"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-26.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-26.xhtml</ref><idno type="sha256">321a1b88799562238ed8275fef13623099b8cb9dee463103345a27acee573a49</idno><measure unit="byte" quantity="22891"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-27.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-27.xhtml</ref><idno type="sha256">c6c4a6dca9d8880b1e2d0c1648980798535b0138366124e67c4a80017e48ede8</idno><measure unit="byte" quantity="17999"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-28.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-28.xhtml</ref><idno type="sha256">3ba166e2d54fa169bc34aeea7ce394b8fc0eaff06e431f194112febffbbe7b07</idno><measure unit="byte" quantity="17088"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-29.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-29.xhtml</ref><idno type="sha256">7f0f3a917f7bd43a7f53b4bbf7322ecc695fe025dfc9dea341b1af62837a6289</idno><measure unit="byte" quantity="14848"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-30.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/chapter-30.xhtml</ref><idno type="sha256">c83001eb676f158cc9a00e56591de7b0a634f6b60be8c7065ac2d3f5886d995b</idno><measure unit="byte" quantity="8804"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/afterword.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/afterword.xhtml</ref><idno type="sha256">2aac6f4a9f4f2123a858707ee7c29bb9e3bebc2d591b750a2d60b112a31eb3b3</idno><measure unit="byte" quantity="1365"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/endnotes.xhtml">https://raw.githubusercontent.com/standardebooks/robert-louis-stevenson_kidnapped/bf2f8246d22a6220e04e05d4ca6828c9a823c45c/src/epub/text/endnotes.xhtml</ref><idno type="sha256">6f02b9b186ffa32ff4f11ba48da8317bdbe87eeb6f1bc569c060f1ff0e13179c</idno><measure unit="byte" quantity="5124"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-30</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="minnex-work-names" version="3">
+          <label>Minnex names builder, format minnex.work-names/3</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Direct OpenAI-compatible HTTP.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="c1"/> <ref cRef="c16"/> <ref cRef="c30"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="0.975"/><measure type="checkedEntries" quantity="80"/><measure type="referenceNames" quantity="54"/><measure type="referenceRecurring" quantity="37"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Minnex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="1751" to="1752">1751 to 1752</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="alan">
+        <persName type="main" xml:lang="en">Alan</persName>
+        <persName type="printed" xml:lang="en">Alan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/66"/>
+          <ptr cRef="c9/77"/>
+          <ptr cRef="c9/83"/>
+          <ptr cRef="c9/85"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/4"/>
+          <ptr cRef="c10/5"/>
+          <ptr cRef="c10/7"/>
+          <ptr cRef="c10/8"/>
+          <ptr cRef="c10/10"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c10/15"/>
+          <ptr cRef="c10/16"/>
+          <ptr cRef="c10/23"/>
+          <ptr cRef="c10/26"/>
+          <ptr cRef="c10/29"/>
+          <ptr cRef="c10/30"/>
+          <ptr cRef="c10/31"/>
+          <ptr cRef="c10/33"/>
+          <ptr cRef="c10/38"/>
+          <ptr cRef="c10/42"/>
+          <ptr cRef="c10/44"/>
+          <ptr cRef="c10/46"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c11/3"/>
+          <ptr cRef="c11/16"/>
+          <ptr cRef="c11/18"/>
+          <ptr cRef="c11/20"/>
+          <ptr cRef="c11/22"/>
+          <ptr cRef="c11/24"/>
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c11/28"/>
+          <ptr cRef="c11/30"/>
+          <ptr cRef="c11/32"/>
+          <ptr cRef="c11/34"/>
+          <ptr cRef="c11/36"/>
+          <ptr cRef="c11/39"/>
+          <ptr cRef="c11/40"/>
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c12/5"/>
+          <ptr cRef="c12/8"/>
+          <ptr cRef="c12/13"/>
+          <ptr cRef="c12/15"/>
+          <ptr cRef="c12/17"/>
+          <ptr cRef="c12/19"/>
+          <ptr cRef="c12/21"/>
+          <ptr cRef="c12/32"/>
+          <ptr cRef="c12/34"/>
+          <ptr cRef="c12/36"/>
+          <ptr cRef="c12/37"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/40"/>
+          <ptr cRef="c12/42"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c12/44"/>
+          <ptr cRef="c12/45"/>
+          <ptr cRef="c12/51"/>
+          <ptr cRef="c12/53"/>
+          <ptr cRef="c12/55"/>
+          <ptr cRef="c13/3"/>
+          <ptr cRef="c13/5"/>
+          <ptr cRef="c13/9"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c13/15"/>
+          <ptr cRef="c13/18"/>
+          <ptr cRef="c13/22"/>
+          <ptr cRef="c13/23"/>
+          <ptr cRef="c13/25"/>
+          <ptr cRef="c13/27"/>
+          <ptr cRef="c13/30"/>
+          <ptr cRef="c13/38"/>
+          <ptr cRef="c14/10"/>
+          <ptr cRef="c15/8"/>
+          <ptr cRef="c15/47"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c17/5"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c17/44"/>
+          <ptr cRef="c17/45"/>
+          <ptr cRef="c17/47"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c18/3"/>
+          <ptr cRef="c18/5"/>
+          <ptr cRef="c18/6"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c18/10"/>
+          <ptr cRef="c18/12"/>
+          <ptr cRef="c18/14"/>
+          <ptr cRef="c18/18"/>
+          <ptr cRef="c18/19"/>
+          <ptr cRef="c18/21"/>
+          <ptr cRef="c18/22"/>
+          <ptr cRef="c18/25"/>
+          <ptr cRef="c18/28"/>
+          <ptr cRef="c18/29"/>
+          <ptr cRef="c18/34"/>
+          <ptr cRef="c18/35"/>
+          <ptr cRef="c18/36"/>
+          <ptr cRef="c18/37"/>
+          <ptr cRef="c18/39"/>
+          <ptr cRef="c18/40"/>
+          <ptr cRef="c18/41"/>
+          <ptr cRef="c18/43"/>
+          <ptr cRef="c18/45"/>
+          <ptr cRef="c18/47"/>
+          <ptr cRef="c18/50"/>
+          <ptr cRef="c18/51"/>
+          <ptr cRef="c18/52"/>
+          <ptr cRef="c18/54"/>
+          <ptr cRef="c18/56"/>
+          <ptr cRef="c18/58"/>
+          <ptr cRef="c18/60"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c19/5"/>
+          <ptr cRef="c19/6"/>
+          <ptr cRef="c19/7"/>
+          <ptr cRef="c19/9"/>
+          <ptr cRef="c19/10"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c19/12"/>
+          <ptr cRef="c19/14"/>
+          <ptr cRef="c19/15"/>
+          <ptr cRef="c19/20"/>
+          <ptr cRef="c19/21"/>
+          <ptr cRef="c19/22"/>
+          <ptr cRef="c19/23"/>
+          <ptr cRef="c19/24"/>
+          <ptr cRef="c19/25"/>
+          <ptr cRef="c19/26"/>
+          <ptr cRef="c19/27"/>
+          <ptr cRef="c19/28"/>
+          <ptr cRef="c19/29"/>
+          <ptr cRef="c19/30"/>
+          <ptr cRef="c19/31"/>
+          <ptr cRef="c19/32"/>
+          <ptr cRef="c19/33"/>
+          <ptr cRef="c19/34"/>
+          <ptr cRef="c19/35"/>
+          <ptr cRef="c19/36"/>
+          <ptr cRef="c19/37"/>
+          <ptr cRef="c19/38"/>
+          <ptr cRef="c19/39"/>
+          <ptr cRef="c19/40"/>
+          <ptr cRef="c19/41"/>
+          <ptr cRef="c19/42"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c20/3"/>
+          <ptr cRef="c20/5"/>
+          <ptr cRef="c20/6"/>
+          <ptr cRef="c20/7"/>
+          <ptr cRef="c20/8"/>
+          <ptr cRef="c20/9"/>
+          <ptr cRef="c20/10"/>
+          <ptr cRef="c20/12"/>
+          <ptr cRef="c20/13"/>
+          <ptr cRef="c20/15"/>
+          <ptr cRef="c20/23"/>
+          <ptr cRef="c20/29"/>
+          <ptr cRef="c20/40"/>
+          <ptr cRef="c20/42"/>
+          <ptr cRef="c20/48"/>
+          <ptr cRef="c21/3"/>
+          <ptr cRef="c21/4"/>
+          <ptr cRef="c21/6"/>
+          <ptr cRef="c21/8"/>
+          <ptr cRef="c21/16"/>
+          <ptr cRef="c21/18"/>
+          <ptr cRef="c21/20"/>
+          <ptr cRef="c21/21"/>
+          <ptr cRef="c21/22"/>
+          <ptr cRef="c21/23"/>
+          <ptr cRef="c21/24"/>
+          <ptr cRef="c21/25"/>
+          <ptr cRef="c21/31"/>
+          <ptr cRef="c21/33"/>
+          <ptr cRef="c21/34"/>
+          <ptr cRef="c21/35"/>
+          <ptr cRef="c21/36"/>
+          <ptr cRef="c21/37"/>
+          <ptr cRef="c21/38"/>
+          <ptr cRef="c21/39"/>
+          <ptr cRef="c21/41"/>
+          <ptr cRef="c21/43"/>
+          <ptr cRef="c21/44"/>
+          <ptr cRef="c21/45"/>
+          <ptr cRef="c21/46"/>
+          <ptr cRef="c21/47"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/7"/>
+          <ptr cRef="c22/8"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/12"/>
+          <ptr cRef="c22/14"/>
+          <ptr cRef="c22/19"/>
+          <ptr cRef="c22/23"/>
+          <ptr cRef="c22/26"/>
+          <ptr cRef="c22/27"/>
+          <ptr cRef="c22/28"/>
+          <ptr cRef="c22/33"/>
+          <ptr cRef="c22/35"/>
+          <ptr cRef="c22/36"/>
+          <ptr cRef="c22/37"/>
+          <ptr cRef="c22/39"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c22/43"/>
+          <ptr cRef="c22/45"/>
+          <ptr cRef="c22/46"/>
+          <ptr cRef="c23/9"/>
+          <ptr cRef="c23/10"/>
+          <ptr cRef="c23/22"/>
+          <ptr cRef="c23/25"/>
+          <ptr cRef="c23/29"/>
+          <ptr cRef="c23/30"/>
+          <ptr cRef="c23/35"/>
+          <ptr cRef="c23/38"/>
+          <ptr cRef="c23/41"/>
+          <ptr cRef="c23/42"/>
+          <ptr cRef="c23/43"/>
+          <ptr cRef="c23/46"/>
+          <ptr cRef="c23/48"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/3"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/5"/>
+          <ptr cRef="c24/16"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c24/19"/>
+          <ptr cRef="c24/21"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c24/24"/>
+          <ptr cRef="c24/27"/>
+          <ptr cRef="c24/29"/>
+          <ptr cRef="c24/32"/>
+          <ptr cRef="c24/34"/>
+          <ptr cRef="c24/35"/>
+          <ptr cRef="c24/36"/>
+          <ptr cRef="c24/37"/>
+          <ptr cRef="c24/39"/>
+          <ptr cRef="c24/41"/>
+          <ptr cRef="c24/43"/>
+          <ptr cRef="c24/45"/>
+          <ptr cRef="c24/47"/>
+          <ptr cRef="c24/49"/>
+          <ptr cRef="c24/53"/>
+          <ptr cRef="c24/56"/>
+          <ptr cRef="c24/57"/>
+          <ptr cRef="c24/58"/>
+          <ptr cRef="c24/61"/>
+          <ptr cRef="c24/62"/>
+          <ptr cRef="c24/63"/>
+          <ptr cRef="c24/66"/>
+          <ptr cRef="c24/68"/>
+          <ptr cRef="c24/69"/>
+          <ptr cRef="c24/70"/>
+          <ptr cRef="c24/71"/>
+          <ptr cRef="c24/72"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/2"/>
+          <ptr cRef="c25/3"/>
+          <ptr cRef="c25/4"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/15"/>
+          <ptr cRef="c25/17"/>
+          <ptr cRef="c25/19"/>
+          <ptr cRef="c25/21"/>
+          <ptr cRef="c25/23"/>
+          <ptr cRef="c25/25"/>
+          <ptr cRef="c25/28"/>
+          <ptr cRef="c25/30"/>
+          <ptr cRef="c25/32"/>
+          <ptr cRef="c25/34"/>
+          <ptr cRef="c25/37"/>
+          <ptr cRef="c25/38"/>
+          <ptr cRef="c25/40"/>
+          <ptr cRef="c25/42"/>
+          <ptr cRef="c25/43"/>
+          <ptr cRef="c25/44"/>
+          <ptr cRef="c25/46"/>
+          <ptr cRef="c25/47"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/4"/>
+          <ptr cRef="c26/7"/>
+          <ptr cRef="c26/8"/>
+          <ptr cRef="c26/12"/>
+          <ptr cRef="c26/14"/>
+          <ptr cRef="c26/17"/>
+          <ptr cRef="c26/21"/>
+          <ptr cRef="c26/24"/>
+          <ptr cRef="c26/25"/>
+          <ptr cRef="c26/27"/>
+          <ptr cRef="c26/31"/>
+          <ptr cRef="c26/34"/>
+          <ptr cRef="c26/35"/>
+          <ptr cRef="c26/40"/>
+          <ptr cRef="c26/42"/>
+          <ptr cRef="c26/46"/>
+          <ptr cRef="c26/48"/>
+          <ptr cRef="c26/50"/>
+          <ptr cRef="c26/52"/>
+          <ptr cRef="c26/55"/>
+          <ptr cRef="c26/57"/>
+          <ptr cRef="c26/59"/>
+          <ptr cRef="c26/61"/>
+          <ptr cRef="c26/63"/>
+          <ptr cRef="c26/65"/>
+          <ptr cRef="c26/67"/>
+          <ptr cRef="c26/68"/>
+          <ptr cRef="c26/69"/>
+          <ptr cRef="c26/71"/>
+          <ptr cRef="c26/73"/>
+          <ptr cRef="c26/74"/>
+          <ptr cRef="c26/80"/>
+          <ptr cRef="c26/85"/>
+          <ptr cRef="c26/91"/>
+          <ptr cRef="c27/1"/>
+          <ptr cRef="c27/42"/>
+          <ptr cRef="c27/46"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c28/29"/>
+          <ptr cRef="c28/30"/>
+          <ptr cRef="c28/31"/>
+          <ptr cRef="c28/34"/>
+          <ptr cRef="c28/38"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c29/3"/>
+          <ptr cRef="c29/5"/>
+          <ptr cRef="c29/7"/>
+          <ptr cRef="c29/9"/>
+          <ptr cRef="c29/11"/>
+          <ptr cRef="c29/12"/>
+          <ptr cRef="c29/14"/>
+          <ptr cRef="c29/16"/>
+          <ptr cRef="c29/18"/>
+          <ptr cRef="c29/20"/>
+          <ptr cRef="c29/22"/>
+          <ptr cRef="c29/24"/>
+          <ptr cRef="c29/26"/>
+          <ptr cRef="c29/28"/>
+          <ptr cRef="c29/30"/>
+          <ptr cRef="c29/32"/>
+          <ptr cRef="c29/34"/>
+          <ptr cRef="c29/36"/>
+          <ptr cRef="c29/38"/>
+          <ptr cRef="c29/40"/>
+          <ptr cRef="c29/42"/>
+          <ptr cRef="c29/44"/>
+          <ptr cRef="c29/46"/>
+          <ptr cRef="c29/48"/>
+          <ptr cRef="c29/50"/>
+          <ptr cRef="c29/52"/>
+          <ptr cRef="c29/54"/>
+          <ptr cRef="c29/59"/>
+          <ptr cRef="c29/61"/>
+          <ptr cRef="c29/62"/>
+          <ptr cRef="c29/64"/>
+          <ptr cRef="c29/65"/>
+          <ptr cRef="c29/66"/>
+          <ptr cRef="c30/1"/>
+          <ptr cRef="c30/10"/>
+          <ptr cRef="c30/11"/>
+          <ptr cRef="c30/12"/>
+          <ptr cRef="c30/13"/>
+          <ptr cRef="c30/16"/>
+          <ptr cRef="afterword/1"/>
+        </listRef>
+      </person>
+      <person xml:id="david">
+        <persName type="main" xml:lang="en">David</persName>
+        <persName type="printed" xml:lang="en">David</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/47"/>
+          <ptr cRef="c3/52"/>
+          <ptr cRef="c4/8"/>
+          <ptr cRef="c8/18"/>
+          <ptr cRef="c9/49"/>
+          <ptr cRef="c9/50"/>
+          <ptr cRef="c9/52"/>
+          <ptr cRef="c9/54"/>
+          <ptr cRef="c9/67"/>
+          <ptr cRef="c9/69"/>
+          <ptr cRef="c9/81"/>
+          <ptr cRef="c10/5"/>
+          <ptr cRef="c10/18"/>
+          <ptr cRef="c10/34"/>
+          <ptr cRef="c10/45"/>
+          <ptr cRef="c11/13"/>
+          <ptr cRef="c12/11"/>
+          <ptr cRef="c12/25"/>
+          <ptr cRef="c12/27"/>
+          <ptr cRef="c12/29"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c12/45"/>
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c12/54"/>
+          <ptr cRef="c13/26"/>
+          <ptr cRef="c18/2"/>
+          <ptr cRef="c18/6"/>
+          <ptr cRef="c18/23"/>
+          <ptr cRef="c18/27"/>
+          <ptr cRef="c18/34"/>
+          <ptr cRef="c18/38"/>
+          <ptr cRef="c18/46"/>
+          <ptr cRef="c18/56"/>
+          <ptr cRef="c20/17"/>
+          <ptr cRef="c21/8"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c21/18"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c22/7"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/20"/>
+          <ptr cRef="c22/31"/>
+          <ptr cRef="c23/35"/>
+          <ptr cRef="c23/44"/>
+          <ptr cRef="c24/8"/>
+          <ptr cRef="c24/13"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c24/32"/>
+          <ptr cRef="c24/43"/>
+          <ptr cRef="c24/54"/>
+          <ptr cRef="c24/63"/>
+          <ptr cRef="c24/67"/>
+          <ptr cRef="c26/14"/>
+          <ptr cRef="c26/29"/>
+          <ptr cRef="c26/38"/>
+          <ptr cRef="c26/42"/>
+          <ptr cRef="c26/92"/>
+          <ptr cRef="c29/7"/>
+          <ptr cRef="c29/22"/>
+          <ptr cRef="c29/28"/>
+          <ptr cRef="c29/48"/>
+          <ptr cRef="afterword/1"/>
+        </listRef>
+      </person>
+      <person xml:id="riach">
+        <persName type="main" xml:lang="en">Riach</persName>
+        <persName type="printed" xml:lang="en">Mr. Riach</persName>
+        <persName type="printed" xml:lang="en">Riach</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+          <ptr cRef="c7/14"/>
+          <ptr cRef="c7/17"/>
+          <ptr cRef="c7/18"/>
+          <ptr cRef="c7/22"/>
+          <ptr cRef="c7/23"/>
+          <ptr cRef="c7/24"/>
+          <ptr cRef="c7/26"/>
+          <ptr cRef="c7/28"/>
+          <ptr cRef="c7/32"/>
+          <ptr cRef="c7/34"/>
+          <ptr cRef="c7/36"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/10"/>
+          <ptr cRef="c8/11"/>
+          <ptr cRef="c8/16"/>
+          <ptr cRef="c8/17"/>
+          <ptr cRef="c8/18"/>
+          <ptr cRef="c8/21"/>
+          <ptr cRef="c8/27"/>
+          <ptr cRef="c8/28"/>
+          <ptr cRef="c9/3"/>
+          <ptr cRef="c9/4"/>
+          <ptr cRef="c9/42"/>
+          <ptr cRef="c9/44"/>
+          <ptr cRef="c9/49"/>
+          <ptr cRef="c9/53"/>
+          <ptr cRef="c10/46"/>
+          <ptr cRef="c11/8"/>
+          <ptr cRef="c11/13"/>
+          <ptr cRef="c11/16"/>
+          <ptr cRef="c11/40"/>
+          <ptr cRef="c13/16"/>
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/20"/>
+          <ptr cRef="c13/24"/>
+          <ptr cRef="c13/25"/>
+          <ptr cRef="c13/29"/>
+          <ptr cRef="c13/32"/>
+          <ptr cRef="c13/33"/>
+          <ptr cRef="c13/35"/>
+          <ptr cRef="c18/53"/>
+          <ptr cRef="c18/54"/>
+          <ptr cRef="c18/60"/>
+        </listRef>
+      </person>
+      <person xml:id="hoseason">
+        <persName type="main" xml:lang="en">Hoseason</persName>
+        <persName type="printed" xml:lang="en">Hoseason</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c6/31"/>
+          <ptr cRef="c6/33"/>
+          <ptr cRef="c7/11"/>
+          <ptr cRef="c7/20"/>
+          <ptr cRef="c7/25"/>
+          <ptr cRef="c7/38"/>
+          <ptr cRef="c8/4"/>
+          <ptr cRef="c8/9"/>
+          <ptr cRef="c8/16"/>
+          <ptr cRef="c9/12"/>
+          <ptr cRef="c9/28"/>
+          <ptr cRef="c9/30"/>
+          <ptr cRef="c9/43"/>
+          <ptr cRef="c9/45"/>
+          <ptr cRef="c9/50"/>
+          <ptr cRef="c11/23"/>
+          <ptr cRef="c11/25"/>
+          <ptr cRef="c11/31"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/10"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/22"/>
+          <ptr cRef="c13/29"/>
+          <ptr cRef="c13/30"/>
+          <ptr cRef="c18/51"/>
+          <ptr cRef="c18/57"/>
+          <ptr cRef="c27/27"/>
+          <ptr cRef="c29/46"/>
+          <ptr cRef="c29/47"/>
+          <ptr cRef="c29/50"/>
+          <ptr cRef="c29/51"/>
+          <ptr cRef="c29/52"/>
+        </listRef>
+      </person>
+      <person xml:id="rankeillor">
+        <persName type="main" xml:lang="en">Rankeillor</persName>
+        <persName type="printed" xml:lang="en">Mr. Rankeillor</persName>
+        <persName type="printed" xml:lang="en">Rankeillor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/19"/>
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/29"/>
+          <ptr cRef="c7/37"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/15"/>
+          <ptr cRef="c26/33"/>
+          <ptr cRef="c26/83"/>
+          <ptr cRef="c26/86"/>
+          <ptr cRef="c27/4"/>
+          <ptr cRef="c27/5"/>
+          <ptr cRef="c27/21"/>
+          <ptr cRef="c27/27"/>
+          <ptr cRef="c27/29"/>
+          <ptr cRef="c27/37"/>
+          <ptr cRef="c27/38"/>
+          <ptr cRef="c27/45"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c28/10"/>
+          <ptr cRef="c28/15"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c28/27"/>
+          <ptr cRef="c28/29"/>
+          <ptr cRef="c28/30"/>
+          <ptr cRef="c28/32"/>
+          <ptr cRef="c28/36"/>
+          <ptr cRef="c29/63"/>
+          <ptr cRef="c29/65"/>
+          <ptr cRef="c29/66"/>
+          <ptr cRef="c30/1"/>
+          <ptr cRef="c30/12"/>
+        </listRef>
+      </person>
+      <person xml:id="cluny">
+        <persName type="main" xml:lang="en">Cluny</persName>
+        <persName type="printed" xml:lang="en">Cluny</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/39"/>
+          <ptr cRef="c22/41"/>
+          <ptr cRef="c22/44"/>
+          <ptr cRef="c22/45"/>
+          <ptr cRef="c23/6"/>
+          <ptr cRef="c23/9"/>
+          <ptr cRef="c23/11"/>
+          <ptr cRef="c23/13"/>
+          <ptr cRef="c23/16"/>
+          <ptr cRef="c23/18"/>
+          <ptr cRef="c23/19"/>
+          <ptr cRef="c23/21"/>
+          <ptr cRef="c23/23"/>
+          <ptr cRef="c23/26"/>
+          <ptr cRef="c23/29"/>
+          <ptr cRef="c23/30"/>
+          <ptr cRef="c23/37"/>
+          <ptr cRef="c23/40"/>
+          <ptr cRef="c23/41"/>
+          <ptr cRef="c23/47"/>
+          <ptr cRef="c23/50"/>
+          <ptr cRef="c23/52"/>
+          <ptr cRef="c23/54"/>
+          <ptr cRef="c23/56"/>
+          <ptr cRef="c23/58"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c24/34"/>
+          <ptr cRef="c27/46"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-balfour">
+        <persName type="main" xml:lang="en">Mr. Balfour</persName>
+        <persName type="printed" xml:lang="en">Mr. Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/28"/>
+          <ptr cRef="c2/34"/>
+          <ptr cRef="c3/8"/>
+          <ptr cRef="c6/2"/>
+          <ptr cRef="c6/4"/>
+          <ptr cRef="c6/27"/>
+          <ptr cRef="c6/29"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c16/38"/>
+          <ptr cRef="c18/10"/>
+          <ptr cRef="c23/22"/>
+          <ptr cRef="c23/56"/>
+          <ptr cRef="c23/59"/>
+          <ptr cRef="c27/17"/>
+          <ptr cRef="c27/33"/>
+          <ptr cRef="c27/35"/>
+          <ptr cRef="c27/38"/>
+          <ptr cRef="c27/43"/>
+          <ptr cRef="c27/48"/>
+          <ptr cRef="c28/35"/>
+          <ptr cRef="c29/3"/>
+          <ptr cRef="c29/16"/>
+          <ptr cRef="c29/28"/>
+          <ptr cRef="c29/56"/>
+          <ptr cRef="c29/58"/>
+        </listRef>
+      </person>
+      <person xml:id="james">
+        <persName type="main" xml:lang="en">James</persName>
+        <persName type="printed" xml:lang="en">James</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/26"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c19/10"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c19/14"/>
+          <ptr cRef="c19/16"/>
+          <ptr cRef="c19/17"/>
+          <ptr cRef="c19/21"/>
+          <ptr cRef="c19/23"/>
+          <ptr cRef="c19/25"/>
+          <ptr cRef="c19/27"/>
+          <ptr cRef="c19/31"/>
+          <ptr cRef="c19/32"/>
+          <ptr cRef="c19/34"/>
+          <ptr cRef="c19/36"/>
+          <ptr cRef="c19/38"/>
+          <ptr cRef="c19/39"/>
+          <ptr cRef="c21/6"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c21/24"/>
+          <ptr cRef="c21/32"/>
+          <ptr cRef="c21/33"/>
+          <ptr cRef="c29/61"/>
+          <ptr cRef="c30/2"/>
+        </listRef>
+      </person>
+      <person xml:id="davie">
+        <persName type="main" xml:lang="en">Davie</persName>
+        <persName type="printed" xml:lang="en">Davie</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/3"/>
+          <ptr cRef="c1/6"/>
+          <ptr cRef="c1/8"/>
+          <ptr cRef="c1/11"/>
+          <ptr cRef="c1/13"/>
+          <ptr cRef="c1/15"/>
+          <ptr cRef="c1/17"/>
+          <ptr cRef="c3/11"/>
+          <ptr cRef="c3/20"/>
+          <ptr cRef="c3/32"/>
+          <ptr cRef="c3/41"/>
+          <ptr cRef="c3/46"/>
+          <ptr cRef="c4/12"/>
+          <ptr cRef="c4/47"/>
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c11/15"/>
+          <ptr cRef="c20/29"/>
+          <ptr cRef="c24/63"/>
+          <ptr cRef="c24/65"/>
+          <ptr cRef="c26/17"/>
+          <ptr cRef="c26/70"/>
+        </listRef>
+      </person>
+      <person xml:id="robin">
+        <persName type="main" xml:lang="en">Robin</persName>
+        <persName type="printed" xml:lang="en">Robin</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/14"/>
+          <ptr cRef="c25/16"/>
+          <ptr cRef="c25/18"/>
+          <ptr cRef="c25/22"/>
+          <ptr cRef="c25/24"/>
+          <ptr cRef="c25/28"/>
+          <ptr cRef="c25/29"/>
+          <ptr cRef="c25/31"/>
+          <ptr cRef="c25/33"/>
+          <ptr cRef="c25/35"/>
+          <ptr cRef="c25/36"/>
+          <ptr cRef="c25/37"/>
+          <ptr cRef="c25/38"/>
+          <ptr cRef="c25/41"/>
+          <ptr cRef="c25/43"/>
+          <ptr cRef="c25/45"/>
+          <ptr cRef="c25/47"/>
+          <ptr cRef="c25/49"/>
+        </listRef>
+      </person>
+      <person xml:id="ransome">
+        <persName type="main" xml:lang="en">Ransome</persName>
+        <persName type="printed" xml:lang="en">Ransome</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/26"/>
+          <ptr cRef="c5/38"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c6/9"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c7/32"/>
+          <ptr cRef="c7/33"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c8/3"/>
+          <ptr cRef="c8/21"/>
+          <ptr cRef="c8/28"/>
+          <ptr cRef="c9/55"/>
+          <ptr cRef="c13/37"/>
+          <ptr cRef="c20/35"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c28/26"/>
+        </listRef>
+      </person>
+      <person xml:id="thomson">
+        <persName type="main" xml:lang="en">Thomson</persName>
+        <persName type="printed" xml:lang="en">Mr. Thomson</persName>
+        <persName type="printed" xml:lang="en">Thomson</persName>
+        <persName type="printed" xml:lang="en">Mr. T</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/45"/>
+          <ptr cRef="c27/46"/>
+          <ptr cRef="c27/47"/>
+          <ptr cRef="c28/12"/>
+          <ptr cRef="c28/15"/>
+          <ptr cRef="c28/17"/>
+          <ptr cRef="c28/19"/>
+          <ptr cRef="c28/21"/>
+          <ptr cRef="c28/32"/>
+          <ptr cRef="c28/33"/>
+          <ptr cRef="c28/36"/>
+          <ptr cRef="c29/56"/>
+          <ptr cRef="c29/61"/>
+          <ptr cRef="c29/63"/>
+          <ptr cRef="c30/3"/>
+          <ptr cRef="c30/9"/>
+          <ptr cRef="c30/11"/>
+        </listRef>
+      </person>
+      <person xml:id="alan-breck">
+        <persName type="main" xml:lang="en">Alan Breck</persName>
+        <persName type="printed" xml:lang="en">Alan Breck</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/64"/>
+          <ptr cRef="c10/38"/>
+          <ptr cRef="c11/4"/>
+          <ptr cRef="c12/56"/>
+          <ptr cRef="c16/12"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c16/26"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c17/43"/>
+          <ptr cRef="c21/32"/>
+          <ptr cRef="c24/15"/>
+          <ptr cRef="c24/20"/>
+          <ptr cRef="c26/70"/>
+          <ptr cRef="c27/42"/>
+          <ptr cRef="c28/31"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-campbell">
+        <persName type="main" xml:lang="en">Mr. Campbell</persName>
+        <persName type="printed" xml:lang="en">Mr. Campbell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c1/6"/>
+          <ptr cRef="c1/8"/>
+          <ptr cRef="c1/10"/>
+          <ptr cRef="c1/15"/>
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c7/37"/>
+          <ptr cRef="c9/38"/>
+          <ptr cRef="c12/5"/>
+          <ptr cRef="c16/29"/>
+          <ptr cRef="c16/39"/>
+          <ptr cRef="c16/42"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c27/22"/>
+          <ptr cRef="c27/38"/>
+        </listRef>
+      </person>
+      <person xml:id="ebenezer">
+        <persName type="main" xml:lang="en">Ebenezer</persName>
+        <persName type="printed" xml:lang="en">Ebenezer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/26"/>
+          <ptr cRef="c3/39"/>
+          <ptr cRef="c3/41"/>
+          <ptr cRef="c4/2"/>
+          <ptr cRef="c6/2"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c6/14"/>
+          <ptr cRef="c29/12"/>
+          <ptr cRef="c29/21"/>
+          <ptr cRef="c29/27"/>
+          <ptr cRef="c29/37"/>
+          <ptr cRef="c29/41"/>
+          <ptr cRef="c29/45"/>
+          <ptr cRef="c29/51"/>
+        </listRef>
+      </person>
+      <person xml:id="ardshiel">
+        <persName type="main" xml:lang="en">Ardshiel</persName>
+        <persName type="printed" xml:lang="en">Ardshiel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/23"/>
+          <ptr cRef="c12/25"/>
+          <ptr cRef="c12/29"/>
+          <ptr cRef="c12/34"/>
+          <ptr cRef="c12/36"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c12/54"/>
+          <ptr cRef="c15/47"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c17/19"/>
+          <ptr cRef="c25/21"/>
+        </listRef>
+      </person>
+      <person xml:id="king-george">
+        <persName type="main" xml:lang="en">King George</persName>
+        <persName type="printed" xml:lang="en">King George</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/29"/>
+          <ptr cRef="c9/50"/>
+          <ptr cRef="c12/11"/>
+          <ptr cRef="c12/25"/>
+          <ptr cRef="c12/36"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c17/18"/>
+          <ptr cRef="c19/39"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c23/12"/>
+          <ptr cRef="c26/84"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-shuan">
+        <persName type="main" xml:lang="en">Mr. Shuan</persName>
+        <persName type="printed" xml:lang="en">Mr. Shuan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/27"/>
+          <ptr cRef="c7/32"/>
+          <ptr cRef="c8/8"/>
+          <ptr cRef="c8/10"/>
+          <ptr cRef="c8/12"/>
+          <ptr cRef="c8/14"/>
+          <ptr cRef="c8/22"/>
+          <ptr cRef="c8/27"/>
+          <ptr cRef="c8/28"/>
+          <ptr cRef="c10/10"/>
+          <ptr cRef="c10/15"/>
+          <ptr cRef="c10/42"/>
+          <ptr cRef="c11/1"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-david">
+        <persName type="main" xml:lang="en">Mr. David</persName>
+        <persName type="printed" xml:lang="en">Mr. David</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/47"/>
+          <ptr cRef="c28/2"/>
+          <ptr cRef="c28/4"/>
+          <ptr cRef="c28/6"/>
+          <ptr cRef="c28/8"/>
+          <ptr cRef="c28/15"/>
+          <ptr cRef="c28/19"/>
+          <ptr cRef="c28/33"/>
+          <ptr cRef="c28/36"/>
+          <ptr cRef="c29/61"/>
+          <ptr cRef="c30/3"/>
+          <ptr cRef="c30/9"/>
+        </listRef>
+      </person>
+      <person xml:id="torrance">
+        <persName type="main" xml:lang="en">Torrance</persName>
+        <persName type="printed" xml:lang="en">Torrance</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/22"/>
+          <ptr cRef="c28/24"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c28/30"/>
+          <ptr cRef="c28/36"/>
+          <ptr cRef="c28/37"/>
+          <ptr cRef="c28/38"/>
+          <ptr cRef="c29/58"/>
+          <ptr cRef="c29/61"/>
+          <ptr cRef="c29/65"/>
+          <ptr cRef="c29/66"/>
+          <ptr cRef="c30/10"/>
+        </listRef>
+      </person>
+      <person xml:id="david-balfour">
+        <persName type="main" xml:lang="en">David Balfour</persName>
+        <persName type="printed" xml:lang="en">David Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+          <ptr cRef="c2/38"/>
+          <ptr cRef="c9/62"/>
+          <ptr cRef="c20/9"/>
+          <ptr cRef="c22/33"/>
+          <ptr cRef="c23/58"/>
+          <ptr cRef="c25/9"/>
+          <ptr cRef="c26/44"/>
+          <ptr cRef="c27/9"/>
+          <ptr cRef="c27/10"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-henderland">
+        <persName type="main" xml:lang="en">Mr. Henderland</persName>
+        <persName type="printed" xml:lang="en">Mr. Henderland</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/18"/>
+          <ptr cRef="c16/27"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c16/39"/>
+          <ptr cRef="c16/40"/>
+          <ptr cRef="c16/42"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c17/6"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c18/28"/>
+        </listRef>
+      </person>
+      <person xml:id="james-of-the-glens">
+        <persName type="main" xml:lang="en">James of the Glens</persName>
+        <persName type="printed" xml:lang="en">James of the Glens</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/29"/>
+          <ptr cRef="c12/36"/>
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c18/46"/>
+          <ptr cRef="c19/7"/>
+          <ptr cRef="c30/1"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-stewart">
+        <persName type="main" xml:lang="en">Mr. Stewart</persName>
+        <persName type="printed" xml:lang="en">Mr. Stewart</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/82"/>
+          <ptr cRef="c23/8"/>
+          <ptr cRef="c23/11"/>
+          <ptr cRef="c24/38"/>
+          <ptr cRef="c24/42"/>
+          <ptr cRef="c25/16"/>
+          <ptr cRef="c25/35"/>
+          <ptr cRef="c25/39"/>
+          <ptr cRef="c25/45"/>
+        </listRef>
+      </person>
+      <person xml:id="red-fox">
+        <persName type="main" xml:lang="en">Red Fox</persName>
+        <persName type="printed" xml:lang="en">Red Fox</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/32"/>
+          <ptr cRef="c12/33"/>
+          <ptr cRef="c12/35"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c12/54"/>
+          <ptr cRef="c16/21"/>
+          <ptr cRef="c17/14"/>
+        </listRef>
+      </person>
+      <person xml:id="uncle-ebenezer">
+        <persName type="main" xml:lang="en">Uncle Ebenezer</persName>
+        <persName type="printed" xml:lang="en">Uncle Ebenezer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/20"/>
+          <ptr cRef="c3/30"/>
+          <ptr cRef="c3/42"/>
+          <ptr cRef="c3/54"/>
+          <ptr cRef="c3/56"/>
+          <ptr cRef="c4/3"/>
+          <ptr cRef="c5/26"/>
+          <ptr cRef="c29/57"/>
+        </listRef>
+      </person>
+      <person xml:id="duncan">
+        <persName type="main" xml:lang="en">Duncan</persName>
+        <persName type="printed" xml:lang="en">Duncan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/16"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/7"/>
+          <ptr cRef="c25/14"/>
+          <ptr cRef="c25/26"/>
+          <ptr cRef="c25/42"/>
+          <ptr cRef="c26/3"/>
+        </listRef>
+      </person>
+      <person xml:id="james-stewart">
+        <persName type="main" xml:lang="en">James Stewart</persName>
+        <persName type="printed" xml:lang="en">James Stewart</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/29"/>
+          <ptr cRef="c12/30"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c17/22"/>
+          <ptr cRef="c19/6"/>
+          <ptr cRef="c27/46"/>
+        </listRef>
+      </person>
+      <person xml:id="captain-hoseason">
+        <persName type="main" xml:lang="en">Captain Hoseason</persName>
+        <persName type="printed" xml:lang="en">Captain Hoseason</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/27"/>
+          <ptr cRef="c6/3"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c27/38"/>
+        </listRef>
+      </person>
+      <person xml:id="colin-campbell">
+        <persName type="main" xml:lang="en">Colin Campbell</persName>
+        <persName type="printed" xml:lang="en">Colin Campbell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/32"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c16/36"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c27/46"/>
+        </listRef>
+      </person>
+      <person xml:id="john-breck">
+        <persName type="main" xml:lang="en">John Breck</persName>
+        <persName type="printed" xml:lang="en">John Breck</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/18"/>
+          <ptr cRef="c21/20"/>
+          <ptr cRef="c21/21"/>
+          <ptr cRef="c21/41"/>
+          <ptr cRef="c21/43"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-ebenezer">
+        <persName type="main" xml:lang="en">Mr. Ebenezer</persName>
+        <persName type="printed" xml:lang="en">Mr. Ebenezer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/11"/>
+          <ptr cRef="c27/38"/>
+          <ptr cRef="c28/6"/>
+          <ptr cRef="c28/8"/>
+          <ptr cRef="c29/61"/>
+        </listRef>
+      </person>
+      <person xml:id="neil">
+        <persName type="main" xml:lang="en">Neil</persName>
+        <persName type="printed" xml:lang="en">Neil</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/6"/>
+          <ptr cRef="c16/12"/>
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c16/15"/>
+        </listRef>
+      </person>
+      <person xml:id="shuan">
+        <persName type="main" xml:lang="en">Shuan</persName>
+        <persName type="printed" xml:lang="en">Shuan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c10/21"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c28/26"/>
+        </listRef>
+      </person>
+      <person xml:id="alexander">
+        <persName type="main" xml:lang="en">Alexander</persName>
+        <persName type="printed" xml:lang="en">Alexander</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/9"/>
+          <ptr cRef="c3/24"/>
+          <ptr cRef="c4/4"/>
+          <ptr cRef="c6/22"/>
+        </listRef>
+      </person>
+      <person xml:id="henderland">
+        <persName type="main" xml:lang="en">Henderland</persName>
+        <persName type="printed" xml:lang="en">Henderland</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/17"/>
+          <ptr cRef="c16/24"/>
+          <ptr cRef="c16/32"/>
+          <ptr cRef="c16/36"/>
+        </listRef>
+      </person>
+      <person xml:id="jennet-clouston">
+        <persName type="main" xml:lang="en">Jennet Clouston</persName>
+        <persName type="printed" xml:lang="en">Jennet Clouston</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/19"/>
+          <ptr cRef="c3/34"/>
+          <ptr cRef="c3/46"/>
+          <ptr cRef="c6/15"/>
+        </listRef>
+      </person>
+      <person xml:id="colin-roy">
+        <persName type="main" xml:lang="en">Colin Roy</persName>
+        <persName type="printed" xml:lang="en">Colin Roy</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c16/38"/>
+          <ptr cRef="c19/9"/>
+        </listRef>
+      </person>
+      <person xml:id="duncan-dhu">
+        <persName type="main" xml:lang="en">Duncan Dhu</persName>
+        <persName type="printed" xml:lang="en">Duncan Dhu</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/3"/>
+          <ptr cRef="c25/4"/>
+          <ptr cRef="c25/33"/>
+        </listRef>
+      </person>
+      <person xml:id="duncan-stewart">
+        <persName type="main" xml:lang="en">Duncan Stewart</persName>
+        <persName type="printed" xml:lang="en">Duncan Stewart</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q5314621</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/4"/>
+          <ptr cRef="c12/11"/>
+          <ptr cRef="c21/16"/>
+        </listRef>
+      </person>
+      <person xml:id="hector-maclean">
+        <persName type="main" xml:lang="en">Hector Maclean</persName>
+        <persName type="printed" xml:lang="en">Hector Maclean</persName>
+        <persName type="printed" xml:lang="en">Maclean</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/21"/>
+          <ptr cRef="c15/23"/>
+          <ptr cRef="c15/46"/>
+        </listRef>
+      </person>
+      <person xml:id="maclaren">
+        <persName type="main" xml:lang="en">Maclaren</persName>
+        <persName type="printed" xml:lang="en">Maclaren</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/33"/>
+          <ptr cRef="c25/43"/>
+          <ptr cRef="c26/3"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-macgregor">
+        <persName type="main" xml:lang="en">Mr. Macgregor</persName>
+        <persName type="printed" xml:lang="en">Mr. Macgregor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/17"/>
+          <ptr cRef="c25/21"/>
+          <ptr cRef="c25/42"/>
+        </listRef>
+      </person>
+      <person xml:id="mrs-maclaren">
+        <persName type="main" xml:lang="en">Mrs. Maclaren</persName>
+        <persName type="printed" xml:lang="en">Mrs. Maclaren</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/3"/>
+          <ptr cRef="c25/7"/>
+          <ptr cRef="c25/36"/>
+        </listRef>
+      </person>
+      <person xml:id="mungo">
+        <persName type="main" xml:lang="en">Mungo</persName>
+        <persName type="printed" xml:lang="en">Mungo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/11"/>
+          <ptr cRef="c17/22"/>
+          <ptr cRef="c19/36"/>
+        </listRef>
+      </person>
+      <person xml:id="alan-breck-stewart">
+        <persName type="main" xml:lang="en">Alan Breck Stewart</persName>
+        <persName type="printed" xml:lang="en">Alan Breck Stewart</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q3612337</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/9"/>
+          <ptr cRef="c20/19"/>
+        </listRef>
+      </person>
+      <person xml:id="appin-stewart">
+        <persName type="main" xml:lang="en">Appin Stewart</persName>
+        <persName type="printed" xml:lang="en">Appin Stewart</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/9"/>
+          <ptr cRef="c30/11"/>
+        </listRef>
+      </person>
+      <person xml:id="cluny-macpherson">
+        <persName type="main" xml:lang="en">Cluny Macpherson</persName>
+        <persName type="printed" xml:lang="en">Cluny Macpherson</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q5418985</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/40"/>
+          <ptr cRef="c23/21"/>
+        </listRef>
+      </person>
+      <person xml:id="heasyoasy">
+        <persName type="main" xml:lang="en">Heasyoasy</persName>
+        <persName type="printed" xml:lang="en">Heasyoasy</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c5/27"/>
+        </listRef>
+      </person>
+      <person xml:id="john-of-the-claymore">
+        <persName type="main" xml:lang="en">John of the Claymore</persName>
+        <persName type="printed" xml:lang="en">John of the Claymore</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/39"/>
+        </listRef>
+      </person>
+      <person xml:id="macrobs">
+        <persName type="main" xml:lang="en">Macrobs</persName>
+        <persName type="printed" xml:lang="en">Macrobs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-alexander">
+        <persName type="main" xml:lang="en">Mr. Alexander</persName>
+        <persName type="printed" xml:lang="en">Mr. Alexander</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/13"/>
+          <ptr cRef="c6/15"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-balfour-of-shaws">
+        <persName type="main" xml:lang="en">Mr. Balfour of Shaws</persName>
+        <persName type="printed" xml:lang="en">Mr. Balfour of Shaws</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/12"/>
+          <ptr cRef="c21/20"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-david-balfour">
+        <persName type="main" xml:lang="en">Mr. David Balfour</persName>
+        <persName type="printed" xml:lang="en">Mr. David Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/9"/>
+          <ptr cRef="c27/10"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-ebenezer-balfour">
+        <persName type="main" xml:lang="en">Mr. Ebenezer Balfour</persName>
+        <persName type="printed" xml:lang="en">Mr. Ebenezer Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/30"/>
+          <ptr cRef="c27/23"/>
+        </listRef>
+      </person>
+      <person xml:id="mrs-stewart">
+        <persName type="main" xml:lang="en">Mrs. Stewart</persName>
+        <persName type="printed" xml:lang="en">Mrs. Stewart</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/40"/>
+          <ptr cRef="c21/33"/>
+        </listRef>
+      </person>
+      <person xml:id="neil-roy-macrob">
+        <persName type="main" xml:lang="en">Neil Roy Macrob</persName>
+        <persName type="printed" xml:lang="en">Neil Roy Macrob</persName>
+        <persName type="printed" xml:lang="en">Neil Roy</persName>
+        <persName type="printed" xml:lang="en">Macrob</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/7"/>
+        </listRef>
+      </person>
+      <person xml:id="red-colin">
+        <persName type="main" xml:lang="en">Red Colin</persName>
+        <persName type="printed" xml:lang="en">Red Colin</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c12/54"/>
+        </listRef>
+      </person>
+      <person xml:id="rob-roy">
+        <persName type="main" xml:lang="en">Rob Roy</persName>
+        <persName type="printed" xml:lang="en">Rob Roy</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q378053</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/5"/>
+        </listRef>
+      </person>
+      <person xml:id="robin-oig">
+        <persName type="main" xml:lang="en">Robin Oig</persName>
+        <persName type="printed" xml:lang="en">Robin Oig</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/5"/>
+          <ptr cRef="c25/48"/>
+        </listRef>
+      </person>
+      <person xml:id="alexander-balfour">
+        <persName type="main" xml:lang="en">Alexander Balfour</persName>
+        <persName type="printed" xml:lang="en">Alexander Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/20"/>
+        </listRef>
+      </person>
+      <person xml:id="balfour-of-baith">
+        <persName type="main" xml:lang="en">Balfour of Baith</persName>
+        <persName type="printed" xml:lang="en">Balfour of Baith</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/12"/>
+        </listRef>
+      </person>
+      <person xml:id="balfour-of-the-shaws">
+        <persName type="main" xml:lang="en">Balfour of the Shaws</persName>
+        <persName type="printed" xml:lang="en">Mr. Balfour of the Shaws</persName>
+        <persName type="printed" xml:lang="en">Balfour of the Shaws</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/15"/>
+        </listRef>
+      </person>
+      <person xml:id="butcher-cumberland">
+        <persName type="main" xml:lang="en">Butcher Cumberland</persName>
+        <persName type="printed" xml:lang="en">Butcher Cumberland</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/11"/>
+        </listRef>
+      </person>
+      <person xml:id="campbell-of-dunswire">
+        <persName type="main" xml:lang="en">Campbell of Dunswire</persName>
+        <persName type="printed" xml:lang="en">Campbell of Dunswire</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/8"/>
+        </listRef>
+      </person>
+      <person xml:id="campbell-of-kilrennet">
+        <persName type="main" xml:lang="en">Campbell of Kilrennet</persName>
+        <persName type="printed" xml:lang="en">Campbell of Kilrennet</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/8"/>
+        </listRef>
+      </person>
+      <person xml:id="campbell-of-minch">
+        <persName type="main" xml:lang="en">Campbell of Minch</persName>
+        <persName type="printed" xml:lang="en">Campbell of Minch</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/8"/>
+        </listRef>
+      </person>
+      <person xml:id="charlemagne">
+        <persName type="main" xml:lang="en">Charlemagne</persName>
+        <persName type="printed" xml:lang="en">Charlemagne</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/5"/>
+        </listRef>
+      </person>
+      <person xml:id="charles">
+        <persName type="main" xml:lang="en">Charles</persName>
+        <persName type="printed" xml:lang="en">Charles</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/61"/>
+        </listRef>
+      </person>
+      <person xml:id="charles-the-second">
+        <persName type="main" xml:lang="en">Charles the Second</persName>
+        <persName type="printed" xml:lang="en">Charles the Second</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/18"/>
+        </listRef>
+      </person>
+      <person xml:id="colin">
+        <persName type="main" xml:lang="en">Colin</persName>
+        <persName type="printed" xml:lang="en">Colin</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/50"/>
+        </listRef>
+      </person>
+      <person xml:id="colin-of-glenure">
+        <persName type="main" xml:lang="en">Colin of Glenure</persName>
+        <persName type="printed" xml:lang="en">Colin of Glenure</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/34"/>
+        </listRef>
+      </person>
+      <person xml:id="colin-roy-campbell-of-glenure">
+        <persName type="main" xml:lang="en">Colin Roy Campbell of Glenure</persName>
+        <persName type="printed" xml:lang="en">Colin Roy Campbell of Glenure</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/14"/>
+        </listRef>
+      </person>
+      <person xml:id="duncan-mackiegh">
+        <persName type="main" xml:lang="en">Duncan Mackiegh</persName>
+        <persName type="printed" xml:lang="en">Duncan Mackiegh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/48"/>
+        </listRef>
+      </person>
+      <person xml:id="dundas">
+        <persName type="main" xml:lang="en">Dundas</persName>
+        <persName type="printed" xml:lang="en">Dundas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/30"/>
+        </listRef>
+      </person>
+      <person xml:id="ebenezer-balfour">
+        <persName type="main" xml:lang="en">Ebenezer Balfour</persName>
+        <persName type="printed" xml:lang="en">Ebenezer Balfour</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+        </listRef>
+      </person>
+      <person xml:id="elias-hoseason">
+        <persName type="main" xml:lang="en">Elias Hoseason</persName>
+        <persName type="printed" xml:lang="en">Elias Hoseason</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/20"/>
+        </listRef>
+      </person>
+      <person xml:id="fox">
+        <persName type="main" xml:lang="en">Fox</persName>
+        <persName type="printed" xml:lang="en">Fox</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/44"/>
+        </listRef>
+      </person>
+      <person xml:id="george">
+        <persName type="main" xml:lang="en">George</persName>
+        <persName type="printed" xml:lang="en">George</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/61"/>
+        </listRef>
+      </person>
+      <person xml:id="grace-pitarrow">
+        <persName type="main" xml:lang="en">Grace Pitarrow</persName>
+        <persName type="printed" xml:lang="en">Grace Pitarrow</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/20"/>
+        </listRef>
+      </person>
+      <person xml:id="horace">
+        <persName type="main" xml:lang="en">Horace</persName>
+        <persName type="printed" xml:lang="en">Horace</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q6197</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/14"/>
+        </listRef>
+      </person>
+      <person xml:id="james-maclaren">
+        <persName type="main" xml:lang="en">James Maclaren</persName>
+        <persName type="printed" xml:lang="en">James Maclaren</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/5"/>
+        </listRef>
+      </person>
+      <person xml:id="james-more">
+        <persName type="main" xml:lang="en">James More</persName>
+        <persName type="printed" xml:lang="en">James More</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </person>
+      <person xml:id="james-more-drummond-or-macgregor">
+        <persName type="main" xml:lang="en">James More Drummond or Macgregor</persName>
+        <persName type="printed" xml:lang="en">James More Drummond or Macgregor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/10"/>
+        </listRef>
+      </person>
+      <person xml:id="john-breck-maccoll">
+        <persName type="main" xml:lang="en">John Breck Maccoll</persName>
+        <persName type="printed" xml:lang="en">John Breck Maccoll</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/14"/>
+        </listRef>
+      </person>
+      <person xml:id="johnnie-cope">
+        <persName type="main" xml:lang="en">Johnnie Cope</persName>
+        <persName type="printed" xml:lang="en">Johnnie Cope</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/40"/>
+        </listRef>
+      </person>
+      <person xml:id="johnnie-raw">
+        <persName type="main" xml:lang="en">Johnnie Raw</persName>
+        <persName type="printed" xml:lang="en">Johnnie Raw</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/5"/>
+        </listRef>
+      </person>
+      <person xml:id="king-louis">
+        <persName type="main" xml:lang="en">King Louis</persName>
+        <persName type="printed" xml:lang="en">King Louis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/35"/>
+        </listRef>
+      </person>
+      <person xml:id="lord-advocate-grant">
+        <persName type="main" xml:lang="en">Lord Advocate Grant</persName>
+        <persName type="printed" xml:lang="en">Lord Advocate Grant</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/9"/>
+        </listRef>
+      </person>
+      <person xml:id="macgregor-of-macgregor">
+        <persName type="main" xml:lang="en">Macgregor of Macgregor</persName>
+        <persName type="printed" xml:lang="en">Macgregor of Macgregor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </person>
+      <person xml:id="macgregor-campbell">
+        <persName type="main" xml:lang="en">Macgregor-Campbell</persName>
+        <persName type="printed" xml:lang="en">Macgregor-Campbell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/11"/>
+        </listRef>
+      </person>
+      <person xml:id="maclean-of-duart">
+        <persName type="main" xml:lang="en">Maclean of Duart</persName>
+        <persName type="printed" xml:lang="en">Maclean of Duart</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/50"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-balfour-of-pilrig">
+        <persName type="main" xml:lang="en">Mr. Balfour of Pilrig</persName>
+        <persName type="printed" xml:lang="en">Mr. Balfour of Pilrig</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/9"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-belflower">
+        <persName type="main" xml:lang="en">Mr. Belflower</persName>
+        <persName type="printed" xml:lang="en">Mr. Belflower</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-glen">
+        <persName type="main" xml:lang="en">Mr. Glen</persName>
+        <persName type="printed" xml:lang="en">Mr. Glen</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/46"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-jameson">
+        <persName type="main" xml:lang="en">Mr. Jameson</persName>
+        <persName type="printed" xml:lang="en">Mr. Jameson</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/46"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-rankeillor-of-the-ferry">
+        <persName type="main" xml:lang="en">Mr. Rankeillor of the Ferry</persName>
+        <persName type="printed" xml:lang="en">Mr. Rankeillor of the Ferry</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/82"/>
+        </listRef>
+      </person>
+      <person xml:id="mrs-campbell">
+        <persName type="main" xml:lang="en">Mrs. Campbell</persName>
+        <persName type="printed" xml:lang="en">Mrs. Campbell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/15"/>
+        </listRef>
+      </person>
+      <person xml:id="mrs-hoseason">
+        <persName type="main" xml:lang="en">Mrs. Hoseason</persName>
+        <persName type="printed" xml:lang="en">Mrs. Hoseason</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/3"/>
+        </listRef>
+      </person>
+      <person xml:id="mrs-rankeillor">
+        <persName type="main" xml:lang="en">Mrs. Rankeillor</persName>
+        <persName type="printed" xml:lang="en">Mrs. Rankeillor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/21"/>
+        </listRef>
+      </person>
+      <person xml:id="mungo-campbell">
+        <persName type="main" xml:lang="en">Mungo Campbell</persName>
+        <persName type="printed" xml:lang="en">Mungo Campbell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/32"/>
+        </listRef>
+      </person>
+      <person xml:id="patrick-walker">
+        <persName type="main" xml:lang="en">Patrick Walker</persName>
+        <persName type="printed" xml:lang="en">Patrick Walker</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/2"/>
+        </listRef>
+      </person>
+      <person xml:id="prince-charlie">
+        <persName type="main" xml:lang="en">Prince Charlie</persName>
+        <persName type="printed" xml:lang="en">Prince Charlie</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/18"/>
+        </listRef>
+      </person>
+      <person xml:id="queen-carline">
+        <persName type="main" xml:lang="en">Queen Carline</persName>
+        <persName type="printed" xml:lang="en">Queen Carline</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/11"/>
+        </listRef>
+      </person>
+      <person xml:id="sheamus">
+        <persName type="main" xml:lang="en">Sheamus</persName>
+        <persName type="printed" xml:lang="en">Sheamus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/36"/>
+        </listRef>
+      </person>
+      <person xml:id="solomon">
+        <persName type="main" xml:lang="en">Solomon</persName>
+        <persName type="printed" xml:lang="en">Solomon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/18"/>
+        </listRef>
+      </person>
+      <person xml:id="the-duke-of-argyle">
+        <persName type="main" xml:lang="en">the Duke of Argyle</persName>
+        <persName type="printed" xml:lang="en">the Duke of Argyle</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/35"/>
+        </listRef>
+      </person>
+      <person xml:id="whiggie">
+        <persName type="main" xml:lang="en">Whiggie</persName>
+        <persName type="printed" xml:lang="en">Whiggie</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/35"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="appin">
+        <placeName type="main" xml:lang="en">Appin</placeName>
+        <placeName type="printed" xml:lang="en">Appin</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1404409" cert="medium"><geo>56.5622 -5.35889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1404409</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/45"/>
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c12/24"/>
+          <ptr cRef="c12/25"/>
+          <ptr cRef="c12/36"/>
+          <ptr cRef="c12/54"/>
+          <ptr cRef="c16/7"/>
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/38"/>
+          <ptr cRef="c16/39"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c17/5"/>
+          <ptr cRef="c18/30"/>
+          <ptr cRef="c18/48"/>
+          <ptr cRef="c19/10"/>
+          <ptr cRef="c19/14"/>
+          <ptr cRef="c19/24"/>
+          <ptr cRef="c19/42"/>
+          <ptr cRef="c20/17"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c21/14"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/8"/>
+          <ptr cRef="c22/20"/>
+          <ptr cRef="c22/26"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/21"/>
+        </listRef>
+      </place>
+      <place xml:id="scotland">
+        <placeName type="main" xml:lang="en">Scotland</placeName>
+        <placeName type="printed" xml:lang="en">Scotland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q22" cert="medium">
+          <geo>57 -5</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q22</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/6"/>
+          <ptr cRef="c9/29"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c16/15"/>
+          <ptr cRef="c18/33"/>
+          <ptr cRef="c19/30"/>
+          <ptr cRef="c23/15"/>
+          <ptr cRef="c24/2"/>
+          <ptr cRef="c24/24"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/34"/>
+          <ptr cRef="c26/84"/>
+          <ptr cRef="c27/42"/>
+          <ptr cRef="c27/47"/>
+        </listRef>
+      </place>
+      <place xml:id="france">
+        <placeName type="main" xml:lang="en">France</placeName>
+        <placeName type="printed" xml:lang="en">France</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q142" cert="medium">
+          <geo>47 2</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q142</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/16"/>
+          <ptr cRef="c9/23"/>
+          <ptr cRef="c9/24"/>
+          <ptr cRef="c9/35"/>
+          <ptr cRef="c12/17"/>
+          <ptr cRef="c12/23"/>
+          <ptr cRef="c16/10"/>
+          <ptr cRef="c21/37"/>
+          <ptr cRef="c21/39"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/40"/>
+          <ptr cRef="c23/6"/>
+        </listRef>
+      </place>
+      <place xml:id="shaws">
+        <placeName type="main" xml:lang="en">Shaws</placeName>
+        <placeName type="printed" xml:lang="en">Shaws</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+          <ptr cRef="c2/3"/>
+          <ptr cRef="c2/14"/>
+          <ptr cRef="c2/30"/>
+          <ptr cRef="c3/26"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c9/62"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c27/14"/>
+          <ptr cRef="c28/8"/>
+          <ptr cRef="c28/12"/>
+          <ptr cRef="c29/65"/>
+        </listRef>
+      </place>
+      <place xml:id="house-of-shaws">
+        <placeName type="main" xml:lang="en">house of Shaws</placeName>
+        <placeName type="printed" xml:lang="en">house of Shaws</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/6"/>
+          <ptr cRef="c1/7"/>
+          <ptr cRef="c1/9"/>
+          <ptr cRef="c2/3"/>
+          <ptr cRef="c2/4"/>
+          <ptr cRef="c2/19"/>
+          <ptr cRef="c2/21"/>
+          <ptr cRef="c4/31"/>
+          <ptr cRef="c4/33"/>
+          <ptr cRef="c28/38"/>
+          <ptr cRef="c30/1"/>
+        </listRef>
+      </place>
+      <place xml:id="torosay">
+        <placeName type="main" xml:lang="en">Torosay</placeName>
+        <placeName type="printed" xml:lang="en">Torosay</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q68816669" cert="medium"><geo>56.42509566 -5.854949683</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q68816669</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/11"/>
+          <ptr cRef="c15/18"/>
+          <ptr cRef="c15/19"/>
+          <ptr cRef="c15/23"/>
+          <ptr cRef="c15/37"/>
+          <ptr cRef="c15/39"/>
+          <ptr cRef="c15/43"/>
+          <ptr cRef="c15/45"/>
+          <ptr cRef="c15/46"/>
+          <ptr cRef="c15/51"/>
+          <ptr cRef="c16/1"/>
+        </listRef>
+      </place>
+      <place xml:id="earraid">
+        <placeName type="main" xml:lang="en">Earraid</placeName>
+        <placeName type="printed" xml:lang="en">Earraid</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/34"/>
+          <ptr cRef="c13/44"/>
+          <ptr cRef="c14/4"/>
+          <ptr cRef="c14/19"/>
+          <ptr cRef="c14/24"/>
+          <ptr cRef="c14/31"/>
+          <ptr cRef="c14/42"/>
+          <ptr cRef="c15/51"/>
+          <ptr cRef="c27/30"/>
+        </listRef>
+      </place>
+      <place xml:id="the-cage">
+        <placeName type="main" xml:lang="en">the Cage</placeName>
+        <placeName type="printed" xml:lang="en">the Cage</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/13"/>
+          <ptr cRef="c23/14"/>
+          <ptr cRef="c23/18"/>
+          <ptr cRef="c23/26"/>
+          <ptr cRef="c23/27"/>
+          <ptr cRef="c23/30"/>
+          <ptr cRef="c23/37"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/25"/>
+        </listRef>
+      </place>
+      <place xml:id="edinburgh">
+        <placeName type="main" xml:lang="en">Edinburgh</placeName>
+        <placeName type="printed" xml:lang="en">Edinburgh</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23436" cert="medium"><geo>55.95333333333333 -3.1891666666666665</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23436</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/11"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c19/21"/>
+          <ptr cRef="c28/24"/>
+          <ptr cRef="c30/10"/>
+          <ptr cRef="c30/12"/>
+        </listRef>
+      </place>
+      <place xml:id="aucharn">
+        <placeName type="main" xml:lang="en">Aucharn</placeName>
+        <placeName type="printed" xml:lang="en">Aucharn</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c17/10"/>
+          <ptr cRef="c17/11"/>
+          <ptr cRef="c17/14"/>
+          <ptr cRef="c18/46"/>
+          <ptr cRef="c18/47"/>
+        </listRef>
+      </place>
+      <place xml:id="essendean">
+        <placeName type="main" xml:lang="en">Essendean</placeName>
+        <placeName type="printed" xml:lang="en">Essendean</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c1/4"/>
+          <ptr cRef="c1/5"/>
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c5/3"/>
+          <ptr cRef="c16/17"/>
+          <ptr cRef="c27/18"/>
+        </listRef>
+      </place>
+      <place xml:id="highlands">
+        <placeName type="main" xml:lang="en">Highlands</placeName>
+        <placeName type="printed" xml:lang="en">Highlands</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q106652" cert="medium">
+          <geo>57.12 -4.71</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q106652</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/52"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c15/45"/>
+          <ptr cRef="c15/46"/>
+          <ptr cRef="c16/17"/>
+          <ptr cRef="c24/46"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="mull">
+        <placeName type="main" xml:lang="en">Mull</placeName>
+        <placeName type="printed" xml:lang="en">Mull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q111444" cert="medium">
+          <geo>56.45 -6</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q111444</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/29"/>
+          <ptr cRef="c13/34"/>
+          <ptr cRef="c14/4"/>
+          <ptr cRef="c15/20"/>
+          <ptr cRef="c16/17"/>
+          <ptr cRef="c18/60"/>
+        </listRef>
+      </place>
+      <place xml:id="the-ross">
+        <placeName type="main" xml:lang="en">the Ross</placeName>
+        <placeName type="printed" xml:lang="en">the Ross</placeName>
+        <placeName type="printed" xml:lang="en">Ross</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/4"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/25"/>
+          <ptr cRef="c14/38"/>
+        </listRef>
+      </place>
+      <place xml:id="balachulish">
+        <placeName type="main" xml:lang="en">Balachulish</placeName>
+        <placeName type="printed" xml:lang="en">Balachulish</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c17/5"/>
+          <ptr cRef="c17/43"/>
+          <ptr cRef="c18/44"/>
+        </listRef>
+      </place>
+      <place xml:id="balquhidder">
+        <placeName type="main" xml:lang="en">Balquhidder</placeName>
+        <placeName type="printed" xml:lang="en">Balquhidder</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q68814951" cert="medium"><geo>56.35786111111111 -4.371496111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q68814951</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/35"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/4"/>
+          <ptr cRef="c25/5"/>
+          <ptr cRef="c25/43"/>
+        </listRef>
+      </place>
+      <place xml:id="duror">
+        <placeName type="main" xml:lang="en">Duror</placeName>
+        <placeName type="printed" xml:lang="en">Duror</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q30627220" cert="medium"><geo>56.64754 -5.27279</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q30627220</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c17/11"/>
+        </listRef>
+      </place>
+      <place xml:id="forth">
+        <placeName type="main" xml:lang="en">Forth</placeName>
+        <placeName type="printed" xml:lang="en">Forth</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/46"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c26/2"/>
+          <ptr cRef="c26/3"/>
+          <ptr cRef="c26/15"/>
+        </listRef>
+      </place>
+      <place xml:id="glenure">
+        <placeName type="main" xml:lang="en">Glenure</placeName>
+        <placeName type="printed" xml:lang="en">Glenure</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c17/12"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c17/23"/>
+          <ptr cRef="c18/34"/>
+        </listRef>
+      </place>
+      <place xml:id="iona">
+        <placeName type="main" xml:lang="en">Iona</placeName>
+        <placeName type="printed" xml:lang="en">Iona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q610" cert="medium">
+          <geo>56.33 -6.41</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q610</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/29"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c14/16"/>
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/26"/>
+        </listRef>
+      </place>
+      <place xml:id="linnhe-loch">
+        <placeName type="main" xml:lang="en">Linnhe Loch</placeName>
+        <placeName type="printed" xml:lang="en">Linnhe Loch</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/27"/>
+          <ptr cRef="c11/30"/>
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c16/39"/>
+          <ptr cRef="c17/1"/>
+        </listRef>
+      </place>
+      <place xml:id="queensferry">
+        <placeName type="main" xml:lang="en">Queensferry</placeName>
+        <placeName type="printed" xml:lang="en">Queensferry</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/38"/>
+          <ptr cRef="c14/20"/>
+          <ptr cRef="c21/39"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c27/2"/>
+        </listRef>
+      </place>
+      <place xml:id="the-ferry">
+        <placeName type="main" xml:lang="en">the Ferry</placeName>
+        <placeName type="printed" xml:lang="en">the Ferry</placeName>
+        <placeName type="printed" xml:lang="en">Ferry</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/23"/>
+          <ptr cRef="c5/37"/>
+          <ptr cRef="c7/29"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c30/10"/>
+        </listRef>
+      </place>
+      <place xml:id="the-forth">
+        <placeName type="main" xml:lang="en">the Forth</placeName>
+        <placeName type="printed" xml:lang="en">the Forth</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/17"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/5"/>
+          <ptr cRef="c26/17"/>
+        </listRef>
+      </place>
+      <place xml:id="ben-alder">
+        <placeName type="main" xml:lang="en">Ben Alder</placeName>
+        <placeName type="printed" xml:lang="en">Ben Alder</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2895316" cert="medium"><geo>56.813796 -4.465089</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2895316</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/18"/>
+          <ptr cRef="c22/26"/>
+          <ptr cRef="c22/46"/>
+          <ptr cRef="c23/6"/>
+        </listRef>
+      </place>
+      <place xml:id="cramond">
+        <placeName type="main" xml:lang="en">Cramond</placeName>
+        <placeName type="printed" xml:lang="en">Cramond</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1249896" cert="medium"><geo>55.9667 -3.3</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1249896</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/6"/>
+          <ptr cRef="c1/11"/>
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c2/3"/>
+        </listRef>
+      </place>
+      <place xml:id="isle-of-mull">
+        <placeName type="main" xml:lang="en">Isle of Mull</placeName>
+        <placeName type="printed" xml:lang="en">Isle of Mull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q111444" cert="medium">
+          <geo>56.45 -6</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q111444</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c15/39"/>
+          <ptr cRef="c27/30"/>
+          <ptr cRef="c29/16"/>
+        </listRef>
+      </place>
+      <place xml:id="kinlochaline">
+        <placeName type="main" xml:lang="en">Kinlochaline</placeName>
+        <placeName type="printed" xml:lang="en">Kinlochaline</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/7"/>
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/15"/>
+        </listRef>
+      </place>
+      <place xml:id="limekilns">
+        <placeName type="main" xml:lang="en">Limekilns</placeName>
+        <placeName type="printed" xml:lang="en">Limekilns</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1011954" cert="medium"><geo>56.0333 -3.46667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1011954</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+          <ptr cRef="c26/35"/>
+          <ptr cRef="c26/87"/>
+          <ptr cRef="c26/90"/>
+        </listRef>
+      </place>
+      <place xml:id="lowlands">
+        <placeName type="main" xml:lang="en">Lowlands</placeName>
+        <placeName type="printed" xml:lang="en">Lowlands</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/39"/>
+          <ptr cRef="c19/6"/>
+          <ptr cRef="c19/26"/>
+          <ptr cRef="c19/30"/>
+        </listRef>
+      </place>
+      <place xml:id="sound">
+        <placeName type="main" xml:lang="en">Sound</placeName>
+        <placeName type="printed" xml:lang="en">Sound</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/24"/>
+          <ptr cRef="c14/30"/>
+          <ptr cRef="c16/1"/>
+        </listRef>
+      </place>
+      <place xml:id="the-hawes">
+        <placeName type="main" xml:lang="en">the Hawes</placeName>
+        <placeName type="printed" xml:lang="en">the Hawes</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c5/37"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c28/30"/>
+        </listRef>
+      </place>
+      <place xml:id="ardgour">
+        <placeName type="main" xml:lang="en">Ardgour</placeName>
+        <placeName type="printed" xml:lang="en">Ardgour</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q68814876" cert="medium"><geo>56.73755438 -5.380509178</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q68814876</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c16/13"/>
+          <ptr cRef="c16/39"/>
+        </listRef>
+      </place>
+      <place xml:id="corrynakiegh">
+        <placeName type="main" xml:lang="en">Corrynakiegh</placeName>
+        <placeName type="printed" xml:lang="en">Corrynakiegh</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/6"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c21/18"/>
+        </listRef>
+      </place>
+      <place xml:id="dysart">
+        <placeName type="main" xml:lang="en">Dysart</placeName>
+        <placeName type="printed" xml:lang="en">Dysart</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2631587" cert="medium"><geo>56.12557 -3.12538</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2631587</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c7/3"/>
+          <ptr cRef="c8/18"/>
+        </listRef>
+      </place>
+      <place xml:id="hielands">
+        <placeName type="main" xml:lang="en">Hielands</placeName>
+        <placeName type="printed" xml:lang="en">Hielands</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q106652" cert="medium">
+          <geo>57.12 -4.71</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q106652</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/11"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c18/38"/>
+        </listRef>
+      </place>
+      <place xml:id="loch-rannoch">
+        <placeName type="main" xml:lang="en">Loch Rannoch</placeName>
+        <placeName type="printed" xml:lang="en">Loch Rannoch</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q943839" cert="medium">
+          <geo>56.688299 -4.30386</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q943839</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c24/30"/>
+        </listRef>
+      </place>
+      <place xml:id="mamore">
+        <placeName type="main" xml:lang="en">Mamore</placeName>
+        <placeName type="printed" xml:lang="en">Mamore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/38"/>
+          <ptr cRef="c19/38"/>
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </place>
+      <place xml:id="morven">
+        <placeName type="main" xml:lang="en">Morven</placeName>
+        <placeName type="printed" xml:lang="en">Morven</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1818816" cert="medium">
+          <geo>56.59 -5.7</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1818816</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c15/46"/>
+          <ptr cRef="c16/13"/>
+        </listRef>
+      </place>
+      <place xml:id="preston-pans">
+        <placeName type="main" xml:lang="en">Preston Pans</placeName>
+        <placeName type="printed" xml:lang="en">Preston Pans</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/15"/>
+          <ptr cRef="c24/39"/>
+          <ptr cRef="c25/12"/>
+        </listRef>
+      </place>
+      <place xml:id="allan-water">
+        <placeName type="main" xml:lang="en">Allan Water</placeName>
+        <placeName type="printed" xml:lang="en">Allan Water</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4731024" cert="medium">
+          <geo>56.141667 -3.954444</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4731024</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/3"/>
+          <ptr cRef="c26/5"/>
+        </listRef>
+      </place>
+      <place xml:id="balfron">
+        <placeName type="main" xml:lang="en">Balfron</placeName>
+        <placeName type="printed" xml:lang="en">Balfron</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q68814939" cert="medium"><geo>56.07180555555556 -4.337305555555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q68814939</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/5"/>
+          <ptr cRef="c26/2"/>
+        </listRef>
+      </place>
+      <place xml:id="ben-more">
+        <placeName type="main" xml:lang="en">Ben More</placeName>
+        <placeName type="printed" xml:lang="en">Ben More</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3355693" cert="medium"><geo>56.424829 -6.014015</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3355693</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c15/1"/>
+        </listRef>
+      </place>
+      <place xml:id="cape-wrath">
+        <placeName type="main" xml:lang="en">Cape Wrath</placeName>
+        <placeName type="printed" xml:lang="en">Cape Wrath</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1034522" cert="medium"><geo>58.6248 -5.0015</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1034522</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c12/54"/>
+        </listRef>
+      </place>
+      <place xml:id="fort-william">
+        <placeName type="main" xml:lang="en">Fort William</placeName>
+        <placeName type="printed" xml:lang="en">Fort William</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q848909" cert="medium"><geo>56.816944444444 -5.1097222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q848909</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c21/32"/>
+        </listRef>
+      </place>
+      <place xml:id="glasgow">
+        <placeName type="main" xml:lang="en">Glasgow</placeName>
+        <placeName type="printed" xml:lang="en">Glasgow</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4093" cert="medium"><geo>55.861111111111114 -4.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4093</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/21"/>
+          <ptr cRef="c11/28"/>
+        </listRef>
+      </place>
+      <place xml:id="glencoe">
+        <placeName type="main" xml:lang="en">Glencoe</placeName>
+        <placeName type="printed" xml:lang="en">Glencoe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q92671" cert="medium"><geo>56.66777777777778 -4.986666666666666</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q92671</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/2"/>
+          <ptr cRef="c29/32"/>
+        </listRef>
+      </place>
+      <place xml:id="island-of-mull">
+        <placeName type="main" xml:lang="en">Island of Mull</placeName>
+        <placeName type="printed" xml:lang="en">Island of Mull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q111444" cert="medium">
+          <geo>56.45 -6</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q111444</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c15/51"/>
+        </listRef>
+      </place>
+      <place xml:id="kingairloch">
+        <placeName type="main" xml:lang="en">Kingairloch</placeName>
+        <placeName type="printed" xml:lang="en">Kingairloch</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q60477918" cert="medium"><geo>56.61658 -5.50297</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q60477918</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/18"/>
+          <ptr cRef="c16/39"/>
+        </listRef>
+      </place>
+      <place xml:id="kippen">
+        <placeName type="main" xml:lang="en">Kippen</placeName>
+        <placeName type="printed" xml:lang="en">Kippen</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1020227" cert="medium"><geo>56.127 -4.173</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1020227</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c26/2"/>
+        </listRef>
+      </place>
+      <place xml:id="lettermore">
+        <placeName type="main" xml:lang="en">Lettermore</placeName>
+        <placeName type="printed" xml:lang="en">Lettermore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/5"/>
+          <ptr cRef="c17/47"/>
+        </listRef>
+      </place>
+      <place xml:id="loch-errocht">
+        <placeName type="main" xml:lang="en">Loch Errocht</placeName>
+        <placeName type="printed" xml:lang="en">Loch Errocht</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/7"/>
+        </listRef>
+      </place>
+      <place xml:id="rest-and-be-thankful">
+        <placeName type="main" xml:lang="en">Rest-and-be-Thankful</placeName>
+        <placeName type="printed" xml:lang="en">Rest-and-be-Thankful</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/12"/>
+          <ptr cRef="c30/16"/>
+        </listRef>
+      </place>
+      <place xml:id="sound-of-mull">
+        <placeName type="main" xml:lang="en">Sound of Mull</placeName>
+        <placeName type="printed" xml:lang="en">Sound of Mull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q6389923" cert="medium">
+          <geo>56.5333 -5.9</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q6389923</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c15/46"/>
+        </listRef>
+      </place>
+      <place xml:id="the-carolinas">
+        <placeName type="main" xml:lang="en">the Carolinas</placeName>
+        <placeName type="printed" xml:lang="en">the Carolinas</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/29"/>
+          <ptr cRef="c7/31"/>
+        </listRef>
+      </place>
+      <place xml:id="the-hope">
+        <placeName type="main" xml:lang="en">the Hope</placeName>
+        <placeName type="printed" xml:lang="en">the Hope</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/37"/>
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="the-queensferry">
+        <placeName type="main" xml:lang="en">the Queensferry</placeName>
+        <placeName type="printed" xml:lang="en">the Queensferry</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+          <ptr cRef="c27/5"/>
+        </listRef>
+      </place>
+      <place xml:id="tiree">
+        <placeName type="main" xml:lang="en">Tiree</placeName>
+        <placeName type="printed" xml:lang="en">Tiree</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q511617" cert="medium">
+          <geo>56.505585 -6.878122</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q511617</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c12/3"/>
+        </listRef>
+      </place>
+      <place xml:id="alloa">
+        <placeName type="main" xml:lang="en">Alloa</placeName>
+        <placeName type="printed" xml:lang="en">Alloa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1009331" cert="medium"><geo>56.1155 -3.7912</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1009331</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="angus">
+        <placeName type="main" xml:lang="en">Angus</placeName>
+        <placeName type="printed" xml:lang="en">Angus</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q202177" cert="medium"><geo>56.666666666667 -2.9166666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q202177</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/20"/>
+        </listRef>
+      </place>
+      <place xml:id="ardnamurchan">
+        <placeName type="main" xml:lang="en">Ardnamurchan</placeName>
+        <placeName type="printed" xml:lang="en">Ardnamurchan</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q639680" cert="medium">
+          <geo>56.733333333333 -5.9833333333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q639680</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/31"/>
+        </listRef>
+      </place>
+      <place xml:id="arisaig">
+        <placeName type="main" xml:lang="en">Arisaig</placeName>
+        <placeName type="printed" xml:lang="en">Arisaig</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2206041" cert="medium"><geo>56.911 -5.84252</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2206041</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/26"/>
+        </listRef>
+      </place>
+      <place xml:id="atlantic">
+        <placeName type="main" xml:lang="en">Atlantic</placeName>
+        <placeName type="printed" xml:lang="en">Atlantic</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q97" cert="medium">
+          <geo>0 -30</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q97</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/6"/>
+        </listRef>
+      </place>
+      <place xml:id="balwhidder">
+        <placeName type="main" xml:lang="en">Balwhidder</placeName>
+        <placeName type="printed" xml:lang="en">Balwhidder</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/63"/>
+        </listRef>
+      </place>
+      <place xml:id="braes-of-balquhidder">
+        <placeName type="main" xml:lang="en">Braes of Balquhidder</placeName>
+        <placeName type="printed" xml:lang="en">Braes of Balquhidder</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="breadalbane">
+        <placeName type="main" xml:lang="en">Breadalbane</placeName>
+        <placeName type="printed" xml:lang="en">Breadalbane</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1963606" cert="medium">
+          <geo>56.34 -4.274</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1963606</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/45"/>
+        </listRef>
+      </place>
+      <place xml:id="bridge-of-stirling">
+        <placeName type="main" xml:lang="en">Bridge of Stirling</placeName>
+        <placeName type="printed" xml:lang="en">Bridge of Stirling</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/6"/>
+        </listRef>
+      </place>
+      <place xml:id="brig-of-stirling">
+        <placeName type="main" xml:lang="en">Brig of Stirling</placeName>
+        <placeName type="printed" xml:lang="en">Brig of Stirling</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/2"/>
+        </listRef>
+      </place>
+      <place xml:id="cantyre">
+        <placeName type="main" xml:lang="en">Cantyre</placeName>
+        <placeName type="printed" xml:lang="en">Cantyre</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/54"/>
+        </listRef>
+      </place>
+      <place xml:id="carolina">
+        <placeName type="main" xml:lang="en">Carolina</placeName>
+        <placeName type="printed" xml:lang="en">Carolina</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/52"/>
+        </listRef>
+      </place>
+      <place xml:id="caroliny">
+        <placeName type="main" xml:lang="en">Caroliny</placeName>
+        <placeName type="printed" xml:lang="en">Caroliny</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c29/55"/>
+        </listRef>
+      </place>
+      <place xml:id="carriden">
+        <placeName type="main" xml:lang="en">Carriden</placeName>
+        <placeName type="printed" xml:lang="en">Carriden</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q64947575" cert="medium"><geo>56.015 -3.5755555555555554</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q64947575</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/90"/>
+        </listRef>
+      </place>
+      <place xml:id="carse">
+        <placeName type="main" xml:lang="en">Carse</placeName>
+        <placeName type="printed" xml:lang="en">Carse</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="carse-of-stirling">
+        <placeName type="main" xml:lang="en">Carse of Stirling</placeName>
+        <placeName type="printed" xml:lang="en">Carse of Stirling</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/3"/>
+        </listRef>
+      </place>
+      <place xml:id="clackmannan">
+        <placeName type="main" xml:lang="en">Clackmannan</placeName>
+        <placeName type="printed" xml:lang="en">Clackmannan</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1010098" cert="medium"><geo>56.1091 -3.74652</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1010098</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="cluny-s-cage">
+        <placeName type="main" xml:lang="en">Cluny’s Cage</placeName>
+        <placeName type="printed" xml:lang="en">Cluny’s Cage</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/4"/>
+        </listRef>
+      </place>
+      <place xml:id="clyde">
+        <placeName type="main" xml:lang="en">Clyde</placeName>
+        <placeName type="printed" xml:lang="en">Clyde</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q19721" cert="medium">
+          <geo>55.406388888889 -3.6522222222222</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q19721</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/41"/>
+        </listRef>
+      </place>
+      <place xml:id="colinton">
+        <placeName type="main" xml:lang="en">Colinton</placeName>
+        <placeName type="printed" xml:lang="en">Colinton</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5145731" cert="medium"><geo>55.9083 -3.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5145731</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+        </listRef>
+      </place>
+      <place xml:id="corran">
+        <placeName type="main" xml:lang="en">Corran</placeName>
+        <placeName type="printed" xml:lang="en">Corran</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3108569" cert="medium"><geo>57.1264 -5.55051</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3108569</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/13"/>
+        </listRef>
+      </place>
+      <place xml:id="corstorphine">
+        <placeName type="main" xml:lang="en">Corstorphine</placeName>
+        <placeName type="printed" xml:lang="en">Corstorphine</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5173194" cert="medium"><geo>55.9429 -3.28544</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5173194</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/12"/>
+        </listRef>
+      </place>
+      <place xml:id="covenant-of-dysart">
+        <placeName type="main" xml:lang="en">Covenant of Dysart</placeName>
+        <placeName type="printed" xml:lang="en">Covenant of Dysart</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/50"/>
+        </listRef>
+      </place>
+      <place xml:id="culross">
+        <placeName type="main" xml:lang="en">Culross</placeName>
+        <placeName type="printed" xml:lang="en">Culross</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2424554" cert="medium"><geo>56.0554 -3.6293</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2424554</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="edinburgh-castle">
+        <placeName type="main" xml:lang="en">Edinburgh Castle</placeName>
+        <placeName type="printed" xml:lang="en">Edinburgh Castle</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q212065" cert="medium"><geo>55.9487 -3.20073</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q212065</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="england">
+        <placeName type="main" xml:lang="en">England</placeName>
+        <placeName type="printed" xml:lang="en">England</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q21" cert="medium">
+          <geo>53 -1</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q21</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/18"/>
+        </listRef>
+      </place>
+      <place xml:id="essen-water">
+        <placeName type="main" xml:lang="en">Essen Water</placeName>
+        <placeName type="printed" xml:lang="en">Essen Water</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/46"/>
+        </listRef>
+      </place>
+      <place xml:id="essen-waterside">
+        <placeName type="main" xml:lang="en">Essen-Waterside</placeName>
+        <placeName type="printed" xml:lang="en">Essen-Waterside</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/25"/>
+        </listRef>
+      </place>
+      <place xml:id="ettrick-forest">
+        <placeName type="main" xml:lang="en">Ettrick Forest</placeName>
+        <placeName type="printed" xml:lang="en">Ettrick Forest</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5405055" cert="medium"><geo>55.5186 -3.0574</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5405055</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/25"/>
+        </listRef>
+      </place>
+      <place xml:id="europe">
+        <placeName type="main" xml:lang="en">Europe</placeName>
+        <placeName type="printed" xml:lang="en">Europe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46" cert="medium">
+          <geo>48.690959 9.14062</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/38"/>
+        </listRef>
+      </place>
+      <place xml:id="firth-of-forth">
+        <placeName type="main" xml:lang="en">Firth of Forth</placeName>
+        <placeName type="printed" xml:lang="en">Firth of Forth</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q202083" cert="medium">
+          <geo>56.166666666667 -2.75</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q202083</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/37"/>
+        </listRef>
+      </place>
+      <place xml:id="forest-of-ettrick">
+        <placeName type="main" xml:lang="en">Forest of Ettrick</placeName>
+        <placeName type="printed" xml:lang="en">Forest of Ettrick</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+        </listRef>
+      </place>
+      <place xml:id="glasgow-road">
+        <placeName type="main" xml:lang="en">Glasgow road</placeName>
+        <placeName type="printed" xml:lang="en">Glasgow road</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+        </listRef>
+      </place>
+      <place xml:id="glen-dochart">
+        <placeName type="main" xml:lang="en">Glen Dochart</placeName>
+        <placeName type="printed" xml:lang="en">Glen Dochart</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5567691" cert="medium">
+          <geo>56.417 -4.433</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5567691</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </place>
+      <place xml:id="glen-lochay">
+        <placeName type="main" xml:lang="en">Glen Lochay</placeName>
+        <placeName type="printed" xml:lang="en">Glen Lochay</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5567863" cert="medium">
+          <geo>56.48333 -4.43333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5567863</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </place>
+      <place xml:id="glen-lyon">
+        <placeName type="main" xml:lang="en">Glen Lyon</placeName>
+        <placeName type="printed" xml:lang="en">Glen Lyon</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2451934" cert="medium">
+          <geo>56.59864 -4.25283</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2451934</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </place>
+      <place xml:id="grassmarket">
+        <placeName type="main" xml:lang="en">Grassmarket</placeName>
+        <placeName type="printed" xml:lang="en">Grassmarket</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1543570" cert="medium"><geo>55.9475 -3.196111111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1543570</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/16"/>
+        </listRef>
+      </place>
+      <place xml:id="hebrides">
+        <placeName type="main" xml:lang="en">Hebrides</placeName>
+        <placeName type="printed" xml:lang="en">Hebrides</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q123377" cert="medium">
+          <geo>58 -7</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q123377</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/46"/>
+        </listRef>
+      </place>
+      <place xml:id="heugh-of-corrynakiegh">
+        <placeName type="main" xml:lang="en">Heugh of Corrynakiegh</placeName>
+        <placeName type="printed" xml:lang="en">Heugh of Corrynakiegh</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/2"/>
+        </listRef>
+      </place>
+      <place xml:id="highland-country">
+        <placeName type="main" xml:lang="en">Highland country</placeName>
+        <placeName type="printed" xml:lang="en">Highland country</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/4"/>
+        </listRef>
+      </place>
+      <place xml:id="inverara">
+        <placeName type="main" xml:lang="en">Inverara</placeName>
+        <placeName type="printed" xml:lang="en">Inverara</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/34"/>
+        </listRef>
+      </place>
+      <place xml:id="inverkeithing">
+        <placeName type="main" xml:lang="en">Inverkeithing</placeName>
+        <placeName type="printed" xml:lang="en">Inverkeithing</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1010422" cert="medium"><geo>56.033333333333 -3.3833333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1010422</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/88"/>
+        </listRef>
+      </place>
+      <place xml:id="ireland">
+        <placeName type="main" xml:lang="en">Ireland</placeName>
+        <placeName type="printed" xml:lang="en">Ireland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q22890" cert="medium">
+          <geo>53.351 -7.921</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q22890</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/10"/>
+        </listRef>
+      </place>
+      <place xml:id="isle-eriska">
+        <placeName type="main" xml:lang="en">Isle Eriska</placeName>
+        <placeName type="printed" xml:lang="en">Isle Eriska</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+        </listRef>
+      </place>
+      <place xml:id="isle-of-canna">
+        <placeName type="main" xml:lang="en">Isle of Canna</placeName>
+        <placeName type="printed" xml:lang="en">Isle of Canna</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q194446" cert="medium">
+          <geo>57.0579 -6.54564</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q194446</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+        </listRef>
+      </place>
+      <place xml:id="isle-of-may">
+        <placeName type="main" xml:lang="en">Isle of May</placeName>
+        <placeName type="printed" xml:lang="en">Isle of May</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1575611" cert="medium">
+          <geo>56.187607 -2.556667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1575611</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/2"/>
+        </listRef>
+      </place>
+      <place xml:id="kirk-essendean">
+        <placeName type="main" xml:lang="en">Kirk Essendean</placeName>
+        <placeName type="printed" xml:lang="en">Kirk Essendean</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/22"/>
+        </listRef>
+      </place>
+      <place xml:id="koalisnacoan">
+        <placeName type="main" xml:lang="en">Koalisnacoan</placeName>
+        <placeName type="printed" xml:lang="en">Koalisnacoan</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/12"/>
+        </listRef>
+      </place>
+      <place xml:id="leith">
+        <placeName type="main" xml:lang="en">Leith</placeName>
+        <placeName type="printed" xml:lang="en">Leith</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1018540" cert="medium"><geo>55.9801 -3.17005</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1018540</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/26"/>
+        </listRef>
+      </place>
+      <place xml:id="lettervore">
+        <placeName type="main" xml:lang="en">Lettervore</placeName>
+        <placeName type="printed" xml:lang="en">Lettervore</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/5"/>
+        </listRef>
+      </place>
+      <place xml:id="leyden">
+        <placeName type="main" xml:lang="en">Leyden</placeName>
+        <placeName type="printed" xml:lang="en">Leyden</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q43631" cert="medium"><geo>52.16 4.49</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q43631</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/38"/>
+        </listRef>
+      </place>
+      <place xml:id="little-minch">
+        <placeName type="main" xml:lang="en">Little Minch</placeName>
+        <placeName type="printed" xml:lang="en">Little Minch</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3521604" cert="medium">
+          <geo>57.5094 -6.9522</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3521604</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+        </listRef>
+      </place>
+      <place xml:id="loch-aline">
+        <placeName type="main" xml:lang="en">Loch Aline</placeName>
+        <placeName type="printed" xml:lang="en">Loch Aline</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3257692" cert="medium">
+          <geo>56.547256 -5.761689</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3257692</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/3"/>
+        </listRef>
+      </place>
+      <place xml:id="loch-leven">
+        <placeName type="main" xml:lang="en">Loch Leven</placeName>
+        <placeName type="printed" xml:lang="en">Loch Leven</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1394301" cert="medium">
+          <geo>56.690555555556 -5.1183333333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1394301</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/5"/>
+        </listRef>
+      </place>
+      <place xml:id="london">
+        <placeName type="main" xml:lang="en">London</placeName>
+        <placeName type="printed" xml:lang="en">London</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q84" cert="medium"><geo>51.507222222222 -0.1275</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q84</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/11"/>
+        </listRef>
+      </place>
+      <place xml:id="long-island">
+        <placeName type="main" xml:lang="en">Long Island</placeName>
+        <placeName type="printed" xml:lang="en">Long Island</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q80967" cert="medium">
+          <geo>57.76 -7.02</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q80967</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/2"/>
+        </listRef>
+      </place>
+      <place xml:id="lothian">
+        <placeName type="main" xml:lang="en">Lothian</placeName>
+        <placeName type="printed" xml:lang="en">Lothian</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/80"/>
+        </listRef>
+      </place>
+      <place xml:id="morar">
+        <placeName type="main" xml:lang="en">Morar</placeName>
+        <placeName type="printed" xml:lang="en">Morar</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1947185" cert="medium"><geo>56.9695 -5.82157</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1947185</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/26"/>
+        </listRef>
+      </place>
+      <place xml:id="newhalls">
+        <placeName type="main" xml:lang="en">Newhalls</placeName>
+        <placeName type="printed" xml:lang="en">Newhalls</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q65515723" cert="medium"><geo>55.990307 -3.3849</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q65515723</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/1"/>
+        </listRef>
+      </place>
+      <place xml:id="north-america">
+        <placeName type="main" xml:lang="en">North America</placeName>
+        <placeName type="printed" xml:lang="en">North America</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q49" cert="medium">
+          <geo>47 -105</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q49</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/36"/>
+        </listRef>
+      </place>
+      <place xml:id="north-sea">
+        <placeName type="main" xml:lang="en">North Sea</placeName>
+        <placeName type="printed" xml:lang="en">North Sea</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1693" cert="medium">
+          <geo>56.459 3.6825</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1693</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/47"/>
+        </listRef>
+      </place>
+      <place xml:id="ochil-mountains">
+        <placeName type="main" xml:lang="en">Ochil mountains</placeName>
+        <placeName type="printed" xml:lang="en">Ochil mountains</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/32"/>
+        </listRef>
+      </place>
+      <place xml:id="orkney-and-shetland-islands">
+        <placeName type="main" xml:lang="en">Orkney and Shetland Islands</placeName>
+        <placeName type="printed" xml:lang="en">Orkney and Shetland Islands</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/6"/>
+        </listRef>
+      </place>
+      <place xml:id="outer-hebrides">
+        <placeName type="main" xml:lang="en">outer Hebrides</placeName>
+        <placeName type="printed" xml:lang="en">outer Hebrides</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/3"/>
+        </listRef>
+      </place>
+      <place xml:id="peebles">
+        <placeName type="main" xml:lang="en">Peebles</placeName>
+        <placeName type="printed" xml:lang="en">Peebles</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1011507" cert="medium"><geo>55.651944444444446 -3.188888888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1011507</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/2"/>
+        </listRef>
+      </place>
+      <place xml:id="pentland-firth">
+        <placeName type="main" xml:lang="en">Pentland Firth</placeName>
+        <placeName type="printed" xml:lang="en">Pentland Firth</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1860233" cert="medium">
+          <geo>58.716 -3.115</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1860233</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/6"/>
+        </listRef>
+      </place>
+      <place xml:id="pittencrieff">
+        <placeName type="main" xml:lang="en">Pittencrieff</placeName>
+        <placeName type="printed" xml:lang="en">Pittencrieff</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/72"/>
+        </listRef>
+      </place>
+      <place xml:id="ross-of-mull">
+        <placeName type="main" xml:lang="en">Ross of Mull</placeName>
+        <placeName type="printed" xml:lang="en">Ross of Mull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3123135" cert="medium">
+          <geo>56.3069 -6.28556</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3123135</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/1"/>
+        </listRef>
+      </place>
+      <place xml:id="rum">
+        <placeName type="main" xml:lang="en">Rum</placeName>
+        <placeName type="printed" xml:lang="en">Rum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/46"/>
+        </listRef>
+      </place>
+      <place xml:id="skerryvore">
+        <placeName type="main" xml:lang="en">Skerryvore</placeName>
+        <placeName type="printed" xml:lang="en">Skerryvore</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q867300" cert="medium">
+          <geo>56.3233 -7.115</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q867300</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/10"/>
+        </listRef>
+      </place>
+      <place xml:id="skye">
+        <placeName type="main" xml:lang="en">Skye</placeName>
+        <placeName type="printed" xml:lang="en">Skye</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q107393" cert="medium">
+          <geo>57.35 -6.3</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q107393</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/46"/>
+        </listRef>
+      </place>
+      <place xml:id="sound-of-iona">
+        <placeName type="main" xml:lang="en">Sound of Iona</placeName>
+        <placeName type="printed" xml:lang="en">Sound of Iona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q7564770" cert="medium"><geo>56.3217 -6.385</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7564770</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/14"/>
+        </listRef>
+      </place>
+      <place xml:id="stirling-bridge">
+        <placeName type="main" xml:lang="en">Stirling Bridge</placeName>
+        <placeName type="printed" xml:lang="en">Stirling Bridge</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/1"/>
+        </listRef>
+      </place>
+      <place xml:id="stirling-castle">
+        <placeName type="main" xml:lang="en">Stirling Castle</placeName>
+        <placeName type="printed" xml:lang="en">Stirling Castle</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q756268" cert="medium"><geo>56.12388888888889 -3.9477777777777776</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q756268</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/5"/>
+        </listRef>
+      </place>
+      <place xml:id="strathire">
+        <placeName type="main" xml:lang="en">Strathire</placeName>
+        <placeName type="printed" xml:lang="en">Strathire</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/3"/>
+        </listRef>
+      </place>
+      <place xml:id="teith">
+        <placeName type="main" xml:lang="en">Teith</placeName>
+        <placeName type="printed" xml:lang="en">Teith</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="the-hawes-inn">
+        <placeName type="main" xml:lang="en">The Hawes Inn</placeName>
+        <placeName type="printed" xml:lang="en">The Hawes Inn</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/18"/>
+        </listRef>
+      </place>
+      <place xml:id="the-hielands">
+        <placeName type="main" xml:lang="en">The Hielands</placeName>
+        <placeName type="printed" xml:lang="en">The Hielands</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/54"/>
+        </listRef>
+      </place>
+      <place xml:id="the-queen-s-ferry">
+        <placeName type="main" xml:lang="en">the Queen’s Ferry</placeName>
+        <placeName type="printed" xml:lang="en">the Queen’s Ferry</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/18"/>
+        </listRef>
+      </place>
+      <place xml:id="the-shaws">
+        <placeName type="main" xml:lang="en">The Shaws</placeName>
+        <placeName type="printed" xml:lang="en">The Shaws</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/20"/>
+        </listRef>
+      </place>
+      <place xml:id="the-united-states">
+        <placeName type="main" xml:lang="en">the United States</placeName>
+        <placeName type="printed" xml:lang="en">the United States</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q30" cert="medium">
+          <geo>39.828175 -98.5795</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q30</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/31"/>
+        </listRef>
+      </place>
+      <place xml:id="torran-rocks">
+        <placeName type="main" xml:lang="en">Torran Rocks</placeName>
+        <placeName type="printed" xml:lang="en">Torran Rocks</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q7826920" cert="medium">
+          <geo>56.2372 -6.41306</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7826920</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/13"/>
+        </listRef>
+      </place>
+      <place xml:id="uam-var">
+        <placeName type="main" xml:lang="en">Uam Var</placeName>
+        <placeName type="printed" xml:lang="en">Uam Var</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/3"/>
+        </listRef>
+      </place>
+      <place xml:id="west-kirk">
+        <placeName type="main" xml:lang="en">West Kirk</placeName>
+        <placeName type="printed" xml:lang="en">West Kirk</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/16"/>
+        </listRef>
+      </place>
+      <place xml:id="worcester">
+        <placeName type="main" xml:lang="en">Worcester</placeName>
+        <placeName type="printed" xml:lang="en">Worcester</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/18"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listEvent>
+      <event xml:id="appin-murder">
+        <eventName type="main" xml:lang="en">Appin murder</eventName>
+        <eventName type="printed" xml:lang="en">Appin murder</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/42"/>
+        </listRef>
+      </event>
+      <event xml:id="culloden">
+        <eventName type="main" xml:lang="en">Culloden</eventName>
+        <eventName type="printed" xml:lang="en">Culloden</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/34"/>
+        </listRef>
+      </event>
+      <event xml:id="the-restoration">
+        <eventName type="main" xml:lang="en">The Restoration</eventName>
+        <eventName type="printed" xml:lang="en">The Restoration</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/11"/>
+        </listRef>
+      </event>
+      <event xml:id="trojanum">
+        <eventName type="main" xml:lang="en">Trojanum</eventName>
+        <eventName type="printed" xml:lang="en">Trojanum</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/13"/>
+        </listRef>
+      </event>
+    </listEvent>
+    <listOrg>
+      <org xml:id="campbells">
+        <orgName type="main" xml:lang="en">Campbells</orgName>
+        <orgName type="printed" xml:lang="en">the Campbells</orgName>
+        <orgName type="printed" xml:lang="en">Campbells</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c12/8"/>
+          <ptr cRef="c12/9"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c13/38"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c18/34"/>
+          <ptr cRef="c18/35"/>
+          <ptr cRef="c18/60"/>
+          <ptr cRef="c19/32"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c24/24"/>
+          <ptr cRef="c24/44"/>
+          <ptr cRef="c24/48"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </org>
+      <org xml:id="campbell">
+        <orgName type="main" xml:lang="en">Campbell</orgName>
+        <orgName type="printed" xml:lang="en">Campbell</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/40"/>
+          <ptr cRef="c12/7"/>
+          <ptr cRef="c12/32"/>
+          <ptr cRef="c12/34"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c12/47"/>
+          <ptr cRef="c12/50"/>
+          <ptr cRef="c17/8"/>
+          <ptr cRef="c18/17"/>
+          <ptr cRef="c18/34"/>
+          <ptr cRef="c18/36"/>
+          <ptr cRef="c18/60"/>
+          <ptr cRef="c25/23"/>
+        </listRef>
+      </org>
+      <org xml:id="jacobite">
+        <orgName type="main" xml:lang="en">Jacobite</orgName>
+        <orgName type="printed" xml:lang="en">Jacobite</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/21"/>
+          <ptr cRef="c9/23"/>
+          <ptr cRef="c9/36"/>
+          <ptr cRef="c9/56"/>
+          <ptr cRef="c15/21"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c24/39"/>
+          <ptr cRef="c26/68"/>
+        </listRef>
+      </org>
+      <org xml:id="highlanders">
+        <orgName type="main" xml:lang="en">Highlanders</orgName>
+        <orgName type="printed" xml:lang="en">Highlanders</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/30"/>
+          <ptr cRef="c15/15"/>
+          <ptr cRef="c16/15"/>
+          <ptr cRef="c16/29"/>
+          <ptr cRef="c16/40"/>
+          <ptr cRef="c18/28"/>
+          <ptr cRef="c27/43"/>
+        </listRef>
+      </org>
+      <org xml:id="stewart">
+        <orgName type="main" xml:lang="en">Stewart</orgName>
+        <orgName type="printed" xml:lang="en">Stewart</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/64"/>
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c16/34"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c24/45"/>
+          <ptr cRef="c25/43"/>
+        </listRef>
+      </org>
+      <org xml:id="christianity">
+        <orgName type="main" xml:lang="en">Christianity</orgName>
+        <orgName type="printed" xml:lang="en">Christianity</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/45"/>
+          <ptr cRef="c12/46"/>
+          <ptr cRef="c16/41"/>
+          <ptr cRef="c18/27"/>
+          <ptr cRef="c18/29"/>
+        </listRef>
+      </org>
+      <org xml:id="stewarts">
+        <orgName type="main" xml:lang="en">Stewarts</orgName>
+        <orgName type="printed" xml:lang="en">Stewarts</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c18/32"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </org>
+      <org xml:id="government">
+        <orgName type="main" xml:lang="en">Government</orgName>
+        <orgName type="printed" xml:lang="en">Government</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/29"/>
+          <ptr cRef="c12/50"/>
+          <ptr cRef="c17/8"/>
+        </listRef>
+      </org>
+      <org xml:id="maccolls">
+        <orgName type="main" xml:lang="en">Maccolls</orgName>
+        <orgName type="printed" xml:lang="en">Maccolls</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/38"/>
+          <ptr cRef="c12/41"/>
+          <ptr cRef="c21/46"/>
+        </listRef>
+      </org>
+      <org xml:id="maclarens">
+        <orgName type="main" xml:lang="en">Maclarens</orgName>
+        <orgName type="printed" xml:lang="en">Maclarens</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/2"/>
+          <ptr cRef="c25/19"/>
+        </listRef>
+      </org>
+      <org xml:id="whigs">
+        <orgName type="main" xml:lang="en">Whigs</orgName>
+        <orgName type="printed" xml:lang="en">Whigs</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/16"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c24/48"/>
+        </listRef>
+      </org>
+      <org xml:id="appin-stewarts">
+        <orgName type="main" xml:lang="en">Appin Stewarts</orgName>
+        <orgName type="printed" xml:lang="en">Appin Stewarts</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/36"/>
+          <ptr cRef="c25/47"/>
+        </listRef>
+      </org>
+      <org xml:id="british-linen-company">
+        <orgName type="main" xml:lang="en">British Linen Company</orgName>
+        <orgName type="printed" xml:lang="en">British Linen Company</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/9"/>
+          <ptr cRef="c30/17"/>
+        </listRef>
+      </org>
+      <org xml:id="camerons">
+        <orgName type="main" xml:lang="en">Camerons</orgName>
+        <orgName type="printed" xml:lang="en">Camerons</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/38"/>
+          <ptr cRef="c19/38"/>
+        </listRef>
+      </org>
+      <org xml:id="court-of-session">
+        <orgName type="main" xml:lang="en">Court of Session</orgName>
+        <orgName type="printed" xml:lang="en">Court of Session</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/15"/>
+          <ptr cRef="c26/88"/>
+        </listRef>
+      </org>
+      <org xml:id="macgregor">
+        <orgName type="main" xml:lang="en">Macgregor</orgName>
+        <orgName type="printed" xml:lang="en">Macgregor</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/21"/>
+        </listRef>
+      </org>
+      <org xml:id="parliament">
+        <orgName type="main" xml:lang="en">Parliament</orgName>
+        <orgName type="printed" xml:lang="en">Parliament</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/20"/>
+          <ptr cRef="c23/15"/>
+        </listRef>
+      </org>
+      <org xml:id="american-colonies">
+        <orgName type="main" xml:lang="en">American colonies</orgName>
+        <orgName type="printed" xml:lang="en">American colonies</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/4"/>
+        </listRef>
+      </org>
+      <org xml:id="appin-tenants">
+        <orgName type="main" xml:lang="en">Appin tenants</orgName>
+        <orgName type="printed" xml:lang="en">Appin tenants</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/21"/>
+        </listRef>
+      </org>
+      <org xml:id="athole-stewarts">
+        <orgName type="main" xml:lang="en">Athole Stewarts</orgName>
+        <orgName type="printed" xml:lang="en">Athole Stewarts</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </org>
+      <org xml:id="balfours">
+        <orgName type="main" xml:lang="en">Balfours</orgName>
+        <orgName type="printed" xml:lang="en">Balfours</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/41"/>
+        </listRef>
+      </org>
+      <org xml:id="balfours-of-shaws">
+        <orgName type="main" xml:lang="en">Balfours of Shaws</orgName>
+        <orgName type="printed" xml:lang="en">Balfours of Shaws</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/8"/>
+        </listRef>
+      </org>
+      <org xml:id="barons-of-exchequer">
+        <orgName type="main" xml:lang="en">Barons of Exchequer</orgName>
+        <orgName type="printed" xml:lang="en">Barons of Exchequer</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/34"/>
+        </listRef>
+      </org>
+      <org xml:id="black-watch">
+        <orgName type="main" xml:lang="en">Black Watch</orgName>
+        <orgName type="printed" xml:lang="en">Black Watch</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/11"/>
+        </listRef>
+      </org>
+      <org xml:id="catholics">
+        <orgName type="main" xml:lang="en">Catholics</orgName>
+        <orgName type="printed" xml:lang="en">Catholics</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/27"/>
+        </listRef>
+      </org>
+      <org xml:id="edinburgh-society-for-propagating-christian-knowledge">
+        <orgName type="main" xml:lang="en">Edinburgh Society for Propagating Christian Knowledge</orgName>
+        <orgName type="printed" xml:lang="en">Edinburgh Society for Propagating Christian Knowledge</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/17"/>
+        </listRef>
+      </org>
+      <org xml:id="glenorchy-campbells">
+        <orgName type="main" xml:lang="en">Glenorchy Campbells</orgName>
+        <orgName type="printed" xml:lang="en">Glenorchy Campbells</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </org>
+      <org xml:id="grahames">
+        <orgName type="main" xml:lang="en">Grahames</orgName>
+        <orgName type="printed" xml:lang="en">Grahames</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </org>
+      <org xml:id="gregara">
+        <orgName type="main" xml:lang="en">Gregara</orgName>
+        <orgName type="printed" xml:lang="en">Gregara</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/12"/>
+        </listRef>
+      </org>
+      <org xml:id="grenadiers">
+        <orgName type="main" xml:lang="en">Grenadiers</orgName>
+        <orgName type="printed" xml:lang="en">Grenadiers</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+        </listRef>
+      </org>
+      <org xml:id="hieland-campbells">
+        <orgName type="main" xml:lang="en">Hieland Campbells</orgName>
+        <orgName type="printed" xml:lang="en">Hieland Campbells</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/41"/>
+        </listRef>
+      </org>
+      <org xml:id="highland-jacobites">
+        <orgName type="main" xml:lang="en">Highland Jacobites</orgName>
+        <orgName type="printed" xml:lang="en">Highland Jacobites</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/26"/>
+        </listRef>
+      </org>
+      <org xml:id="jacobites">
+        <orgName type="main" xml:lang="en">Jacobites</orgName>
+        <orgName type="printed" xml:lang="en">Jacobites</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/20"/>
+        </listRef>
+      </org>
+      <org xml:id="kingdom-of-fife">
+        <orgName type="main" xml:lang="en">Kingdom of Fife</orgName>
+        <orgName type="printed" xml:lang="en">Kingdom of Fife</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/80"/>
+        </listRef>
+      </org>
+      <org xml:id="kingdom-of-hungary">
+        <orgName type="main" xml:lang="en">Kingdom of Hungary</orgName>
+        <orgName type="printed" xml:lang="en">Kingdom of Hungary</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/5"/>
+        </listRef>
+      </org>
+      <org xml:id="macgregors">
+        <orgName type="main" xml:lang="en">Macgregors</orgName>
+        <orgName type="printed" xml:lang="en">Macgregors</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </org>
+      <org xml:id="macleans">
+        <orgName type="main" xml:lang="en">Macleans</orgName>
+        <orgName type="printed" xml:lang="en">Macleans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/1"/>
+        </listRef>
+      </org>
+      <org xml:id="vourich">
+        <orgName type="main" xml:lang="en">Vourich</orgName>
+        <orgName type="printed" xml:lang="en">Vourich</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/40"/>
+        </listRef>
+      </org>
+      <org xml:id="whigamores">
+        <orgName type="main" xml:lang="en">Whigamores</orgName>
+        <orgName type="printed" xml:lang="en">Whigamores</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/4"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

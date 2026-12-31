@@ -1,0 +1,27 @@
+{
+  "name": "minnex-study-desktop",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "description": "Minnex Study desktop shell",
+  "license": "AGPL-3.0-or-later",
+  "author": "Tjalve Aarflot",
+  "main": "src/main.mjs",
+  "scripts": {
+    "dev": "node scripts/launch.mjs --dev",
+    "launch": "node scripts/launch.mjs",
+    "icons": "node ../scripts/export-brand-icons.mjs",
+    "stage:server": "node ../scripts/desktop/stage-server-runtime.mjs",
+    "build": "node ../scripts/desktop/stage-server-runtime.mjs && minnex-desktop pack --dir",
+    "pack": "node ../scripts/desktop/stage-server-runtime.mjs && minnex-desktop pack",
+    "typecheck": "node --check src/main.mjs && node --check src/smoke.mjs && node --check src/application-home.mjs && node --check src/packaged-layout.mjs && node --check src/ready-line.mjs && node --check scripts/launch.mjs && node --check minnex-desktop.config.mjs && node --check ../scripts/release/release-version.mjs && node --check ../scripts/release/runner-profiles.mjs && node --check ../scripts/release/merge-checksums.mjs && node --check ../scripts/release/generate-pkgbuilds.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.1"
+  },
+  "dependencies": {
+    "@tjalve/minnex-desktop": "file:../vendor/tjalve-minnex-desktop-0.1.0.tgz",
+    "@tjalve/minnex-storage": "file:../vendor/tjalve-minnex-storage-1.0.0.tgz"
+  }
+}

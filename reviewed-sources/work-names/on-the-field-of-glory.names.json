@@ -1,0 +1,9219 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "on-the-field-of-glory",
+ "editionId": "curtin-on-the-field-of-glory",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": 1682,
+  "endYear": 1683
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 163,
+  "places": 98,
+  "events": 10,
+  "groups": 54,
+  "identified": 7,
+  "located": 33,
+  "relations": 228
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c15",
+   "c28"
+  ],
+  "reference": {
+   "names": 128,
+   "recurring": 57
+  },
+  "coverage": 0.9473,
+  "correctness": 0.9886,
+  "checkedEntries": 176
+ },
+ "people": [
+  {
+   "key": "yatsek",
+   "label": "Yatsek",
+   "matchNames": [
+    "Pan Yatsek",
+    "Yatsek",
+    "Yatsus"
+   ],
+   "units": [
+    "c1/333",
+    "c1/339",
+    "c1/362",
+    "c1/364",
+    "c1/366",
+    "c1/370",
+    "c1/411",
+    "c1/413",
+    "c1/414",
+    "c1/415",
+    "c1/425",
+    "c1/427",
+    "c1/462",
+    "c2/1",
+    "c2/2",
+    "c2/5",
+    "c2/11",
+    "c2/17",
+    "c2/19",
+    "c2/20",
+    "c2/22",
+    "c2/23",
+    "c2/27",
+    "c2/31",
+    "c2/34",
+    "c2/36",
+    "c2/42",
+    "c2/46",
+    "c2/50",
+    "c2/60",
+    "c2/63",
+    "c2/66",
+    "c3/7",
+    "c3/8",
+    "c3/9",
+    "c3/19",
+    "c3/25",
+    "c3/28",
+    "c3/29",
+    "c3/31",
+    "c3/32",
+    "c3/35",
+    "c3/37",
+    "c3/39",
+    "c3/43",
+    "c3/48",
+    "c3/50",
+    "c3/56",
+    "c3/57",
+    "c3/58",
+    "c3/59",
+    "c3/62",
+    "c3/63",
+    "c3/64",
+    "c3/65",
+    "c3/70",
+    "c3/74",
+    "c3/76",
+    "c3/78",
+    "c3/79",
+    "c3/83",
+    "c3/84",
+    "c3/85",
+    "c3/88",
+    "c3/93",
+    "c3/97",
+    "c3/112",
+    "c3/114",
+    "c3/128",
+    "c3/132",
+    "c3/134",
+    "c3/137",
+    "c3/140",
+    "c3/145",
+    "c3/149",
+    "c3/152",
+    "c3/153",
+    "c3/157",
+    "c3/160",
+    "c3/165",
+    "c3/167",
+    "c3/176",
+    "c3/177",
+    "c3/178",
+    "c3/182",
+    "c3/187",
+    "c3/189",
+    "c3/191",
+    "c3/193",
+    "c3/196",
+    "c3/203",
+    "c3/206",
+    "c3/210",
+    "c3/212",
+    "c3/214",
+    "c3/222",
+    "c3/224",
+    "c3/228",
+    "c3/231",
+    "c3/235",
+    "c3/238",
+    "c3/239",
+    "c3/240",
+    "c3/241",
+    "c3/242",
+    "c3/243",
+    "c3/251",
+    "c3/252",
+    "c3/254",
+    "c3/255",
+    "c3/256",
+    "c4/1",
+    "c4/2",
+    "c4/3",
+    "c4/7",
+    "c4/14",
+    "c4/15",
+    "c4/22",
+    "c4/24",
+    "c4/32",
+    "c4/34",
+    "c4/36",
+    "c4/41",
+    "c4/45",
+    "c4/46",
+    "c4/47",
+    "c4/49",
+    "c4/60",
+    "c4/61",
+    "c4/65",
+    "c4/66",
+    "c4/71",
+    "c4/72",
+    "c4/74",
+    "c4/75",
+    "c4/83",
+    "c4/86",
+    "c4/100",
+    "c4/102",
+    "c4/104",
+    "c5/3",
+    "c5/5",
+    "c5/6",
+    "c5/10",
+    "c5/18",
+    "c5/23",
+    "c5/26",
+    "c5/31",
+    "c5/56",
+    "c5/60",
+    "c5/69",
+    "c5/71",
+    "c5/79",
+    "c5/82",
+    "c5/83",
+    "c6/1",
+    "c6/2",
+    "c6/4",
+    "c6/8",
+    "c6/19",
+    "c6/27",
+    "c6/31",
+    "c6/33",
+    "c6/41",
+    "c6/43",
+    "c6/50",
+    "c6/55",
+    "c6/62",
+    "c6/63",
+    "c6/64",
+    "c6/65",
+    "c6/68",
+    "c6/70",
+    "c6/71",
+    "c6/72",
+    "c6/73",
+    "c6/75",
+    "c7/1",
+    "c7/19",
+    "c7/20",
+    "c7/25",
+    "c7/27",
+    "c7/30",
+    "c7/31",
+    "c7/36",
+    "c7/37",
+    "c7/40",
+    "c7/42",
+    "c7/44",
+    "c7/47",
+    "c7/49",
+    "c7/50",
+    "c7/60",
+    "c7/66",
+    "c7/69",
+    "c7/77",
+    "c7/80",
+    "c7/82",
+    "c7/95",
+    "c7/98",
+    "c7/99",
+    "c7/106",
+    "c7/111",
+    "c7/114",
+    "c7/117",
+    "c8/1",
+    "c8/3",
+    "c8/6",
+    "c8/10",
+    "c8/13",
+    "c9/2",
+    "c9/3",
+    "c9/6",
+    "c9/10",
+    "c9/11",
+    "c9/12",
+    "c9/13",
+    "c9/15",
+    "c9/16",
+    "c9/65",
+    "c9/72",
+    "c10/2",
+    "c10/53",
+    "c11/33",
+    "c12/10",
+    "c12/11",
+    "c12/13",
+    "c12/23",
+    "c15/1",
+    "c15/6",
+    "c15/7",
+    "c15/8",
+    "c15/14",
+    "c15/16",
+    "c15/18",
+    "c15/19",
+    "c15/20",
+    "c15/39",
+    "c15/41",
+    "c15/42",
+    "c15/62",
+    "c16/6",
+    "c16/88",
+    "c17/28",
+    "c17/32",
+    "c17/35",
+    "c17/36",
+    "c17/39",
+    "c17/40",
+    "c17/47",
+    "c17/59",
+    "c18/6",
+    "c18/7",
+    "c18/20",
+    "c18/24",
+    "c20/35",
+    "c20/36",
+    "c20/38",
+    "c20/39",
+    "c21/15",
+    "c21/16",
+    "c21/17",
+    "c22/3",
+    "c22/6",
+    "c22/14",
+    "c22/32",
+    "c23/12",
+    "c23/17",
+    "c23/18",
+    "c23/108",
+    "c23/111",
+    "c23/115",
+    "c23/118",
+    "c23/121",
+    "c24/1",
+    "c25/2",
+    "c25/4",
+    "c25/6",
+    "c25/7",
+    "c25/10",
+    "c25/14",
+    "c25/20",
+    "c25/22",
+    "c25/28",
+    "c25/29",
+    "c25/33",
+    "c25/34",
+    "c25/41",
+    "c25/44",
+    "c25/47",
+    "c25/52",
+    "c25/54",
+    "c25/55",
+    "c25/61",
+    "c26/1",
+    "c26/3",
+    "c26/4",
+    "c26/5",
+    "c26/6",
+    "c26/7",
+    "c26/11",
+    "c26/27",
+    "c26/29",
+    "c26/31",
+    "c26/32",
+    "c26/40",
+    "c26/55",
+    "c26/59",
+    "c26/64",
+    "c27/6",
+    "c27/7",
+    "c27/14",
+    "c27/28",
+    "c27/33",
+    "c28/1",
+    "c28/10",
+    "c28/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-gideon",
+   "label": "Pan Gideon",
+   "matchNames": [
+    "Pan Gideon",
+    "Gideon"
+   ],
+   "units": [
+    "c1/7",
+    "c1/9",
+    "c1/13",
+    "c1/16",
+    "c1/17",
+    "c1/18",
+    "c1/22",
+    "c1/26",
+    "c1/39",
+    "c1/47",
+    "c1/51",
+    "c1/54",
+    "c1/72",
+    "c1/78",
+    "c1/83",
+    "c1/84",
+    "c1/92",
+    "c1/96",
+    "c1/98",
+    "c1/100",
+    "c1/105",
+    "c1/112",
+    "c1/116",
+    "c1/122",
+    "c1/123",
+    "c1/132",
+    "c1/144",
+    "c1/150",
+    "c1/175",
+    "c1/184",
+    "c1/187",
+    "c1/191",
+    "c1/257",
+    "c1/258",
+    "c1/259",
+    "c1/273",
+    "c1/288",
+    "c1/290",
+    "c1/293",
+    "c1/299",
+    "c1/311",
+    "c1/313",
+    "c1/315",
+    "c1/322",
+    "c1/324",
+    "c1/335",
+    "c1/356",
+    "c1/384",
+    "c1/385",
+    "c1/387",
+    "c1/389",
+    "c1/393",
+    "c1/395",
+    "c1/399",
+    "c1/405",
+    "c1/406",
+    "c1/413",
+    "c1/415",
+    "c1/433",
+    "c1/435",
+    "c1/439",
+    "c1/445",
+    "c1/447",
+    "c1/453",
+    "c1/455",
+    "c1/456",
+    "c1/458",
+    "c1/462",
+    "c2/1",
+    "c2/42",
+    "c2/65",
+    "c3/28",
+    "c3/40",
+    "c3/65",
+    "c3/81",
+    "c3/160",
+    "c3/204",
+    "c3/209",
+    "c3/210",
+    "c3/214",
+    "c3/222",
+    "c3/226",
+    "c3/229",
+    "c3/237",
+    "c3/238",
+    "c3/239",
+    "c3/240",
+    "c3/247",
+    "c3/251",
+    "c3/253",
+    "c4/1",
+    "c4/13",
+    "c4/14",
+    "c4/22",
+    "c5/17",
+    "c5/32",
+    "c5/33",
+    "c5/40",
+    "c5/47",
+    "c5/51",
+    "c5/58",
+    "c5/62",
+    "c5/64",
+    "c5/83",
+    "c6/8",
+    "c6/19",
+    "c6/20",
+    "c6/21",
+    "c6/55",
+    "c6/57",
+    "c6/59",
+    "c6/72",
+    "c6/73",
+    "c7/17",
+    "c7/18",
+    "c7/19",
+    "c7/24",
+    "c7/27",
+    "c7/28",
+    "c7/30",
+    "c7/36",
+    "c7/41",
+    "c7/45",
+    "c7/57",
+    "c7/65",
+    "c7/70",
+    "c7/82",
+    "c7/95",
+    "c7/105",
+    "c7/116",
+    "c8/1",
+    "c8/3",
+    "c8/4",
+    "c8/12",
+    "c8/14",
+    "c8/18",
+    "c8/21",
+    "c8/22",
+    "c8/26",
+    "c9/16",
+    "c9/19",
+    "c9/21",
+    "c9/25",
+    "c9/29",
+    "c9/36",
+    "c9/42",
+    "c9/44",
+    "c9/50",
+    "c9/66",
+    "c9/73",
+    "c9/76",
+    "c9/78",
+    "c9/80",
+    "c9/87",
+    "c9/103",
+    "c9/106",
+    "c10/2",
+    "c10/7",
+    "c10/8",
+    "c10/11",
+    "c10/16",
+    "c10/27",
+    "c10/31",
+    "c10/38",
+    "c10/40",
+    "c10/42",
+    "c10/50",
+    "c10/57",
+    "c10/66",
+    "c11/1",
+    "c11/6",
+    "c11/7",
+    "c11/10",
+    "c11/19",
+    "c11/23",
+    "c11/25",
+    "c11/30",
+    "c11/33",
+    "c11/36",
+    "c11/42",
+    "c11/44",
+    "c11/48",
+    "c11/50",
+    "c12/2",
+    "c12/4",
+    "c12/13",
+    "c12/18",
+    "c12/20",
+    "c12/23",
+    "c12/26",
+    "c12/28",
+    "c12/29",
+    "c12/30",
+    "c12/31",
+    "c12/32",
+    "c12/33",
+    "c12/34",
+    "c12/37",
+    "c12/45",
+    "c12/48",
+    "c12/51",
+    "c12/61",
+    "c12/71",
+    "c12/76",
+    "c12/78",
+    "c12/81",
+    "c13/1",
+    "c13/21",
+    "c14/1",
+    "c14/2",
+    "c14/6",
+    "c14/11",
+    "c14/14",
+    "c14/17",
+    "c14/35",
+    "c14/38",
+    "c14/50",
+    "c15/1",
+    "c15/3",
+    "c15/14",
+    "c15/16",
+    "c15/18",
+    "c15/19",
+    "c15/25",
+    "c15/27",
+    "c15/53",
+    "c15/143",
+    "c15/159",
+    "c15/162",
+    "c15/173",
+    "c15/174",
+    "c15/177",
+    "c15/179",
+    "c16/1",
+    "c16/6",
+    "c16/50",
+    "c16/61",
+    "c17/36",
+    "c19/31",
+    "c25/16",
+    "c25/17",
+    "c25/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-serafin",
+   "label": "Pan Serafin",
+   "matchNames": [
+    "Pan Serafin",
+    "Serafin"
+   ],
+   "units": [
+    "c1/83",
+    "c1/88",
+    "c1/89",
+    "c1/94",
+    "c1/96",
+    "c1/99",
+    "c1/122",
+    "c1/125",
+    "c1/131",
+    "c1/144",
+    "c1/146",
+    "c1/151",
+    "c1/175",
+    "c1/191",
+    "c1/193",
+    "c1/288",
+    "c1/290",
+    "c3/251",
+    "c5/2",
+    "c5/32",
+    "c5/40",
+    "c5/60",
+    "c5/63",
+    "c5/66",
+    "c5/68",
+    "c5/74",
+    "c5/77",
+    "c5/82",
+    "c5/83",
+    "c6/13",
+    "c6/16",
+    "c6/20",
+    "c6/24",
+    "c6/36",
+    "c6/38",
+    "c6/40",
+    "c6/56",
+    "c6/59",
+    "c6/61",
+    "c6/68",
+    "c6/71",
+    "c6/74",
+    "c7/1",
+    "c7/12",
+    "c7/32",
+    "c7/44",
+    "c7/64",
+    "c7/71",
+    "c7/81",
+    "c7/99",
+    "c7/103",
+    "c7/105",
+    "c7/107",
+    "c7/115",
+    "c8/13",
+    "c9/99",
+    "c12/19",
+    "c12/24",
+    "c15/2",
+    "c15/5",
+    "c15/10",
+    "c15/20",
+    "c15/37",
+    "c15/39",
+    "c15/41",
+    "c15/42",
+    "c15/43",
+    "c15/44",
+    "c15/49",
+    "c15/50",
+    "c15/55",
+    "c15/75",
+    "c15/79",
+    "c15/81",
+    "c15/84",
+    "c15/87",
+    "c15/90",
+    "c15/95",
+    "c15/98",
+    "c15/102",
+    "c15/106",
+    "c15/108",
+    "c15/116",
+    "c15/119",
+    "c15/126",
+    "c15/132",
+    "c15/136",
+    "c15/139",
+    "c15/148",
+    "c15/154",
+    "c15/157",
+    "c15/160",
+    "c15/161",
+    "c15/178",
+    "c15/180",
+    "c15/184",
+    "c15/185",
+    "c16/91",
+    "c17/1",
+    "c17/13",
+    "c17/19",
+    "c17/23",
+    "c17/31",
+    "c17/32",
+    "c17/33",
+    "c17/54",
+    "c17/55",
+    "c17/70",
+    "c18/10",
+    "c18/17",
+    "c18/18",
+    "c18/37",
+    "c18/39",
+    "c19/1",
+    "c19/3",
+    "c19/5",
+    "c19/9",
+    "c19/18",
+    "c19/22",
+    "c19/32",
+    "c19/42",
+    "c19/46",
+    "c19/50",
+    "c19/52",
+    "c19/55",
+    "c19/57",
+    "c19/63",
+    "c19/65",
+    "c19/68",
+    "c19/70",
+    "c19/74",
+    "c20/1",
+    "c20/2",
+    "c20/6",
+    "c20/9",
+    "c20/15",
+    "c20/17",
+    "c20/19",
+    "c20/34",
+    "c20/37",
+    "c21/1",
+    "c21/2",
+    "c21/3",
+    "c21/5",
+    "c21/6",
+    "c21/15",
+    "c21/16",
+    "c21/17",
+    "c22/1",
+    "c22/5",
+    "c22/18",
+    "c23/1",
+    "c23/3",
+    "c23/7",
+    "c23/16",
+    "c23/23",
+    "c23/26",
+    "c23/31",
+    "c23/32",
+    "c23/34",
+    "c23/49",
+    "c23/51",
+    "c23/52",
+    "c23/56",
+    "c23/60",
+    "c23/61",
+    "c23/62",
+    "c23/63",
+    "c23/65",
+    "c23/73",
+    "c23/84",
+    "c23/94",
+    "c23/106",
+    "c23/107",
+    "c23/109",
+    "c23/118",
+    "c24/5",
+    "c24/6",
+    "c24/10",
+    "c24/12",
+    "c24/22",
+    "c24/27",
+    "c24/35",
+    "c25/2",
+    "c25/6",
+    "c26/5",
+    "c26/6",
+    "c26/8",
+    "c26/11",
+    "c26/24",
+    "c26/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stanislav",
+   "label": "Stanislav",
+   "matchNames": [
+    "Pan Stanislav",
+    "Stanislav"
+   ],
+   "units": [
+    "c1/67",
+    "c1/69",
+    "c1/81",
+    "c1/84",
+    "c1/91",
+    "c1/100",
+    "c1/102",
+    "c1/107",
+    "c1/154",
+    "c1/159",
+    "c1/161",
+    "c1/167",
+    "c1/174",
+    "c1/175",
+    "c1/182",
+    "c1/195",
+    "c1/197",
+    "c1/218",
+    "c1/220",
+    "c1/240",
+    "c1/241",
+    "c1/246",
+    "c1/247",
+    "c1/256",
+    "c1/271",
+    "c1/279",
+    "c1/282",
+    "c1/287",
+    "c1/289",
+    "c1/303",
+    "c1/311",
+    "c1/326",
+    "c1/410",
+    "c1/414",
+    "c1/415",
+    "c1/462",
+    "c2/1",
+    "c2/3",
+    "c2/4",
+    "c2/7",
+    "c2/9",
+    "c2/18",
+    "c2/21",
+    "c2/40",
+    "c2/46",
+    "c2/47",
+    "c2/51",
+    "c2/52",
+    "c2/54",
+    "c2/57",
+    "c2/68",
+    "c3/82",
+    "c3/83",
+    "c3/89",
+    "c3/92",
+    "c3/93",
+    "c3/96",
+    "c3/98",
+    "c3/99",
+    "c3/105",
+    "c3/108",
+    "c3/114",
+    "c3/116",
+    "c3/118",
+    "c3/119",
+    "c3/132",
+    "c3/135",
+    "c3/137",
+    "c3/139",
+    "c3/140",
+    "c3/141",
+    "c3/143",
+    "c3/149",
+    "c3/153",
+    "c3/154",
+    "c3/159",
+    "c3/162",
+    "c3/168",
+    "c3/218",
+    "c3/229",
+    "c3/231",
+    "c3/240",
+    "c3/247",
+    "c3/252",
+    "c3/256",
+    "c4/1",
+    "c4/2",
+    "c4/3",
+    "c4/31",
+    "c5/17",
+    "c5/37",
+    "c5/48",
+    "c6/17",
+    "c6/59",
+    "c6/71",
+    "c7/1",
+    "c7/6",
+    "c7/47",
+    "c7/49",
+    "c7/99",
+    "c8/13",
+    "c9/15",
+    "c9/17",
+    "c9/64",
+    "c15/8",
+    "c15/41",
+    "c15/42",
+    "c15/82",
+    "c15/84",
+    "c15/91",
+    "c18/18",
+    "c20/34",
+    "c22/6",
+    "c22/19",
+    "c22/21",
+    "c22/32",
+    "c23/107",
+    "c23/115",
+    "c24/5",
+    "c25/52",
+    "c26/3",
+    "c26/5",
+    "c26/6",
+    "c26/66",
+    "c26/68",
+    "c27/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "father-voynovski",
+   "label": "Father Voynovski",
+   "matchNames": [
+    "Father Voynovski",
+    "Voynovski"
+   ],
+   "units": [
+    "c3/1",
+    "c3/28",
+    "c3/46",
+    "c3/61",
+    "c3/117",
+    "c3/160",
+    "c3/165",
+    "c3/175",
+    "c3/202",
+    "c3/206",
+    "c3/219",
+    "c3/225",
+    "c3/235",
+    "c3/241",
+    "c3/254",
+    "c4/12",
+    "c4/60",
+    "c4/66",
+    "c4/75",
+    "c5/8",
+    "c5/50",
+    "c5/62",
+    "c5/63",
+    "c5/82",
+    "c6/1",
+    "c6/3",
+    "c6/38",
+    "c6/42",
+    "c6/51",
+    "c6/58",
+    "c6/62",
+    "c6/65",
+    "c6/68",
+    "c6/79",
+    "c7/1",
+    "c7/2",
+    "c7/10",
+    "c7/29",
+    "c7/32",
+    "c7/59",
+    "c8/6",
+    "c9/86",
+    "c10/2",
+    "c10/3",
+    "c10/53",
+    "c10/65",
+    "c11/7",
+    "c13/1",
+    "c15/5",
+    "c15/31",
+    "c15/37",
+    "c15/39",
+    "c15/50",
+    "c15/120",
+    "c15/130",
+    "c15/134",
+    "c15/138",
+    "c15/159",
+    "c17/1",
+    "c17/10",
+    "c17/15",
+    "c17/26",
+    "c17/28",
+    "c17/32",
+    "c17/33",
+    "c17/35",
+    "c17/52",
+    "c17/58",
+    "c17/60",
+    "c17/65",
+    "c18/14",
+    "c18/17",
+    "c20/2",
+    "c20/18",
+    "c20/29",
+    "c20/39",
+    "c20/41",
+    "c21/1",
+    "c21/6",
+    "c21/16",
+    "c22/3",
+    "c22/6",
+    "c22/18",
+    "c22/22",
+    "c22/31",
+    "c23/3",
+    "c23/4",
+    "c23/9",
+    "c23/11",
+    "c23/16",
+    "c23/29",
+    "c23/59",
+    "c23/61",
+    "c23/65",
+    "c23/74",
+    "c23/120",
+    "c24/1",
+    "c24/15",
+    "c24/36",
+    "c25/2",
+    "c25/6",
+    "c25/17",
+    "c25/19",
+    "c25/20",
+    "c25/32",
+    "c25/49",
+    "c25/54",
+    "c26/1",
+    "c26/4",
+    "c26/6",
+    "c26/38",
+    "c27/6",
+    "c27/22",
+    "c27/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panna-anulka",
+   "label": "Panna Anulka",
+   "matchNames": [
+    "Panna Anulka"
+   ],
+   "units": [
+    "c1/10",
+    "c1/55",
+    "c1/77",
+    "c1/104",
+    "c1/154",
+    "c1/159",
+    "c1/174",
+    "c1/175",
+    "c1/196",
+    "c1/206",
+    "c1/212",
+    "c1/219",
+    "c1/230",
+    "c1/282",
+    "c1/291",
+    "c1/307",
+    "c1/326",
+    "c1/329",
+    "c1/411",
+    "c1/413",
+    "c1/423",
+    "c1/433",
+    "c1/462",
+    "c3/58",
+    "c3/210",
+    "c3/238",
+    "c3/240",
+    "c4/2",
+    "c4/14",
+    "c4/23",
+    "c4/27",
+    "c4/34",
+    "c4/39",
+    "c5/1",
+    "c5/15",
+    "c5/23",
+    "c5/38",
+    "c5/41",
+    "c5/54",
+    "c5/66",
+    "c6/57",
+    "c6/72",
+    "c9/1",
+    "c9/46",
+    "c10/8",
+    "c10/53",
+    "c11/31",
+    "c12/23",
+    "c12/26",
+    "c12/28",
+    "c12/46",
+    "c13/2",
+    "c14/1",
+    "c14/11",
+    "c14/38",
+    "c14/44",
+    "c14/61",
+    "c15/6",
+    "c15/48",
+    "c15/171",
+    "c15/179",
+    "c16/32",
+    "c16/33",
+    "c16/36",
+    "c16/60",
+    "c16/82",
+    "c17/20",
+    "c17/28",
+    "c18/2",
+    "c18/18",
+    "c19/23",
+    "c19/30",
+    "c19/32",
+    "c19/37",
+    "c20/5",
+    "c20/27",
+    "c20/38",
+    "c20/39",
+    "c21/1",
+    "c21/3",
+    "c21/13",
+    "c21/15",
+    "c22/10",
+    "c23/15",
+    "c23/19",
+    "c23/49",
+    "c23/61",
+    "c23/65",
+    "c23/88",
+    "c23/94",
+    "c23/114",
+    "c23/118",
+    "c24/1",
+    "c25/1",
+    "c25/54",
+    "c25/70",
+    "c26/55",
+    "c27/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martsian",
+   "label": "Martsian",
+   "matchNames": [
+    "Martsian"
+   ],
+   "units": [
+    "c12/22",
+    "c12/49",
+    "c13/8",
+    "c13/9",
+    "c13/11",
+    "c13/17",
+    "c13/18",
+    "c13/22",
+    "c13/31",
+    "c13/37",
+    "c13/47",
+    "c13/54",
+    "c14/1",
+    "c14/3",
+    "c14/15",
+    "c14/16",
+    "c14/26",
+    "c14/31",
+    "c14/40",
+    "c14/49",
+    "c14/54",
+    "c15/2",
+    "c15/43",
+    "c15/47",
+    "c16/1",
+    "c16/3",
+    "c16/4",
+    "c16/6",
+    "c16/7",
+    "c16/9",
+    "c16/11",
+    "c16/12",
+    "c16/13",
+    "c16/30",
+    "c16/33",
+    "c16/35",
+    "c16/41",
+    "c16/48",
+    "c16/62",
+    "c16/69",
+    "c16/72",
+    "c16/77",
+    "c16/79",
+    "c17/29",
+    "c17/32",
+    "c17/71",
+    "c18/2",
+    "c18/15",
+    "c18/16",
+    "c18/41",
+    "c18/43",
+    "c19/23",
+    "c19/25",
+    "c19/31",
+    "c19/34",
+    "c19/35",
+    "c19/41",
+    "c19/55",
+    "c19/61",
+    "c19/72",
+    "c19/75",
+    "c20/1",
+    "c20/3",
+    "c20/10",
+    "c20/11",
+    "c20/18",
+    "c20/19",
+    "c20/30",
+    "c20/34",
+    "c21/3",
+    "c21/5",
+    "c21/8",
+    "c21/9",
+    "c21/15",
+    "c22/2",
+    "c22/32",
+    "c22/34",
+    "c23/2",
+    "c23/31",
+    "c23/39",
+    "c23/60",
+    "c23/61",
+    "c23/62",
+    "c24/5",
+    "c24/28",
+    "c25/1",
+    "c25/2",
+    "c25/3",
+    "c25/54",
+    "c26/48",
+    "c26/55",
+    "c26/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mateush",
+   "label": "Mateush",
+   "matchNames": [
+    "Mateush"
+   ],
+   "units": [
+    "c1/110",
+    "c1/154",
+    "c1/161",
+    "c1/165",
+    "c1/166",
+    "c1/189",
+    "c1/197",
+    "c1/204",
+    "c1/211",
+    "c1/220",
+    "c1/222",
+    "c1/226",
+    "c1/246",
+    "c1/253",
+    "c1/270",
+    "c1/340",
+    "c1/359",
+    "c1/368",
+    "c1/374",
+    "c2/15",
+    "c2/38",
+    "c2/43",
+    "c2/60",
+    "c2/71",
+    "c3/97",
+    "c3/98",
+    "c3/106",
+    "c3/107",
+    "c3/109",
+    "c3/118",
+    "c3/122",
+    "c3/123",
+    "c3/154",
+    "c3/186",
+    "c3/188",
+    "c3/197",
+    "c3/213",
+    "c3/216",
+    "c3/248",
+    "c7/1",
+    "c7/11",
+    "c7/13",
+    "c7/25",
+    "c9/49",
+    "c9/98",
+    "c9/101",
+    "c15/68",
+    "c15/92",
+    "c15/97",
+    "c18/19",
+    "c18/23",
+    "c18/26",
+    "c18/34",
+    "c19/56",
+    "c19/75",
+    "c20/15",
+    "c20/16",
+    "c20/35",
+    "c22/29",
+    "c26/10",
+    "c26/18",
+    "c26/21",
+    "c26/23",
+    "c26/26",
+    "c26/29",
+    "c26/41",
+    "c26/55",
+    "c26/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lukash",
+   "label": "Lukash",
+   "matchNames": [
+    "Lukash"
+   ],
+   "units": [
+    "c1/115",
+    "c1/156",
+    "c1/165",
+    "c1/190",
+    "c1/202",
+    "c1/225",
+    "c1/263",
+    "c1/265",
+    "c1/267",
+    "c1/271",
+    "c1/276",
+    "c1/377",
+    "c2/18",
+    "c2/30",
+    "c3/109",
+    "c3/113",
+    "c3/120",
+    "c3/124",
+    "c3/198",
+    "c3/220",
+    "c7/1",
+    "c7/7",
+    "c7/15",
+    "c7/50",
+    "c7/68",
+    "c7/83",
+    "c7/110",
+    "c9/41",
+    "c9/47",
+    "c9/79",
+    "c9/85",
+    "c9/92",
+    "c9/100",
+    "c12/23",
+    "c15/72",
+    "c15/74",
+    "c15/80",
+    "c15/92",
+    "c15/97",
+    "c15/105",
+    "c15/108",
+    "c17/17",
+    "c17/65",
+    "c17/66",
+    "c18/22",
+    "c18/27",
+    "c18/33",
+    "c19/71",
+    "c20/27",
+    "c21/8",
+    "c21/10",
+    "c21/11",
+    "c22/8",
+    "c22/14",
+    "c26/9",
+    "c26/22",
+    "c26/48",
+    "c26/53",
+    "c26/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tachevski",
+   "label": "Tachevski",
+   "matchNames": [
+    "Tachevski"
+   ],
+   "units": [
+    "c1/313",
+    "c1/316",
+    "c1/321",
+    "c1/323",
+    "c1/327",
+    "c1/329",
+    "c1/331",
+    "c1/336",
+    "c1/437",
+    "c2/5",
+    "c2/64",
+    "c3/18",
+    "c3/83",
+    "c3/100",
+    "c3/101",
+    "c3/102",
+    "c3/104",
+    "c3/107",
+    "c3/108",
+    "c3/110",
+    "c3/112",
+    "c3/117",
+    "c3/127",
+    "c3/136",
+    "c3/140",
+    "c3/141",
+    "c3/240",
+    "c5/61",
+    "c6/43",
+    "c6/59",
+    "c7/21",
+    "c7/35",
+    "c8/1",
+    "c8/10",
+    "c8/13",
+    "c8/30",
+    "c9/78",
+    "c9/86",
+    "c10/54",
+    "c10/57",
+    "c10/65",
+    "c11/15",
+    "c11/44",
+    "c14/11",
+    "c22/3",
+    "c24/2",
+    "c25/70",
+    "c26/60",
+    "c26/67",
+    "c27/1",
+    "c27/10",
+    "c27/13",
+    "c27/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marek",
+   "label": "Marek",
+   "matchNames": [
+    "Marek"
+   ],
+   "units": [
+    "c1/156",
+    "c1/201",
+    "c1/206",
+    "c1/224",
+    "c1/237",
+    "c1/241",
+    "c1/252",
+    "c1/263",
+    "c1/268",
+    "c1/342",
+    "c1/381",
+    "c2/39",
+    "c3/110",
+    "c3/112",
+    "c3/121",
+    "c3/163",
+    "c3/172",
+    "c3/182",
+    "c3/183",
+    "c3/184",
+    "c3/189",
+    "c3/250",
+    "c7/1",
+    "c9/39",
+    "c9/75",
+    "c9/86",
+    "c9/93",
+    "c9/100",
+    "c15/58",
+    "c15/81",
+    "c15/90",
+    "c15/94",
+    "c15/95",
+    "c15/116",
+    "c17/28",
+    "c17/57",
+    "c17/65",
+    "c18/5",
+    "c18/21",
+    "c18/29",
+    "c18/34",
+    "c18/49",
+    "c20/28",
+    "c21/13",
+    "c26/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anulka",
+   "label": "Anulka",
+   "matchNames": [
+    "Anulka"
+   ],
+   "units": [
+    "c7/31",
+    "c8/1",
+    "c8/6",
+    "c8/10",
+    "c8/11",
+    "c8/14",
+    "c9/32",
+    "c9/73",
+    "c9/104",
+    "c10/30",
+    "c10/58",
+    "c11/24",
+    "c11/37",
+    "c11/42",
+    "c12/5",
+    "c12/10",
+    "c12/14",
+    "c12/18",
+    "c12/26",
+    "c12/63",
+    "c14/54",
+    "c15/39",
+    "c15/40",
+    "c15/42",
+    "c15/43",
+    "c15/45",
+    "c15/49",
+    "c16/4",
+    "c16/5",
+    "c16/7",
+    "c16/11",
+    "c16/29",
+    "c16/35",
+    "c16/38",
+    "c16/43",
+    "c16/51",
+    "c16/53",
+    "c21/6",
+    "c22/18",
+    "c22/20",
+    "c23/32",
+    "c26/64",
+    "c26/69",
+    "c27/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pani-vinnitski",
+   "label": "Pani Vinnitski",
+   "matchNames": [
+    "Pani Vinnitski"
+   ],
+   "units": [
+    "c1/11",
+    "c1/53",
+    "c1/94",
+    "c1/154",
+    "c1/163",
+    "c1/175",
+    "c1/194",
+    "c1/288",
+    "c1/314",
+    "c1/442",
+    "c1/462",
+    "c4/1",
+    "c4/3",
+    "c5/7",
+    "c5/16",
+    "c5/31",
+    "c5/57",
+    "c6/72",
+    "c8/30",
+    "c9/21",
+    "c9/23",
+    "c9/31",
+    "c9/46",
+    "c9/103",
+    "c10/33",
+    "c10/65",
+    "c11/30",
+    "c11/31",
+    "c11/36",
+    "c11/38",
+    "c11/46",
+    "c12/1",
+    "c12/18",
+    "c12/59",
+    "c13/1",
+    "c13/2",
+    "c13/8",
+    "c13/9",
+    "c13/17",
+    "c14/46",
+    "c15/45",
+    "c15/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "krepetski",
+   "label": "Krepetski",
+   "matchNames": [
+    "old Krepetski",
+    "Krepetski"
+   ],
+   "units": [
+    "c12/23",
+    "c12/31",
+    "c12/50",
+    "c14/24",
+    "c14/36",
+    "c15/5",
+    "c15/29",
+    "c15/43",
+    "c15/143",
+    "c15/183",
+    "c16/2",
+    "c16/5",
+    "c16/11",
+    "c16/31",
+    "c16/61",
+    "c16/64",
+    "c16/74",
+    "c16/89",
+    "c16/91",
+    "c17/25",
+    "c17/29",
+    "c17/56",
+    "c18/1",
+    "c18/4",
+    "c18/15",
+    "c19/42",
+    "c19/47",
+    "c19/55",
+    "c19/65",
+    "c20/1",
+    "c20/19",
+    "c23/31",
+    "c25/2",
+    "c25/54",
+    "c26/40",
+    "c26/49",
+    "c26/53",
+    "c26/64",
+    "c26/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-grothus",
+   "label": "Pan Grothus",
+   "matchNames": [
+    "Pan Grothus",
+    "Grothus"
+   ],
+   "units": [
+    "c1/388",
+    "c1/392",
+    "c1/393",
+    "c1/399",
+    "c1/406",
+    "c1/414",
+    "c1/415",
+    "c1/433",
+    "c1/439",
+    "c1/446",
+    "c1/450",
+    "c1/455",
+    "c1/458",
+    "c1/460",
+    "c1/462",
+    "c3/34",
+    "c3/214",
+    "c3/230",
+    "c3/234",
+    "c3/237",
+    "c3/238",
+    "c5/2",
+    "c5/5",
+    "c5/32",
+    "c5/65",
+    "c7/17",
+    "c7/19",
+    "c8/25",
+    "c8/30",
+    "c10/26",
+    "c12/8",
+    "c12/19",
+    "c12/38",
+    "c12/39",
+    "c20/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yan",
+   "label": "Yan",
+   "matchNames": [
+    "Yan"
+   ],
+   "units": [
+    "c1/133",
+    "c1/156",
+    "c1/203",
+    "c1/211",
+    "c1/222",
+    "c1/258",
+    "c1/263",
+    "c2/16",
+    "c2/35",
+    "c2/45",
+    "c3/109",
+    "c3/113",
+    "c3/118",
+    "c3/122",
+    "c3/126",
+    "c7/1",
+    "c7/17",
+    "c7/96",
+    "c9/100",
+    "c15/89",
+    "c15/92",
+    "c15/97",
+    "c17/65",
+    "c18/3",
+    "c18/25",
+    "c18/32",
+    "c18/34",
+    "c18/48",
+    "c20/19",
+    "c21/14",
+    "c23/45",
+    "c26/17",
+    "c26/20",
+    "c26/52",
+    "c26/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stashko",
+   "label": "Stashko",
+   "matchNames": [
+    "Stashko"
+   ],
+   "units": [
+    "c1/242",
+    "c1/382",
+    "c1/383",
+    "c2/55",
+    "c2/60",
+    "c2/71",
+    "c3/155",
+    "c6/18",
+    "c6/41",
+    "c6/57",
+    "c6/74",
+    "c6/76",
+    "c15/57",
+    "c15/61",
+    "c15/62",
+    "c15/88",
+    "c15/96",
+    "c23/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vilchopolski",
+   "label": "Vilchopolski",
+   "matchNames": [
+    "Vilchopolski"
+   ],
+   "units": [
+    "c15/143",
+    "c15/145",
+    "c15/147",
+    "c15/148",
+    "c15/150",
+    "c15/160",
+    "c15/164",
+    "c15/179",
+    "c16/7",
+    "c16/89",
+    "c16/91",
+    "c17/65",
+    "c18/8",
+    "c18/13",
+    "c19/25",
+    "c21/2",
+    "c22/33",
+    "c23/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-tachevski",
+   "label": "Pan Tachevski",
+   "matchNames": [
+    "Pan Tachevski"
+   ],
+   "units": [
+    "c1/305",
+    "c1/306",
+    "c1/307",
+    "c1/325",
+    "c3/209",
+    "c5/42",
+    "c5/46",
+    "c5/50",
+    "c5/61",
+    "c5/63",
+    "c5/71",
+    "c6/18",
+    "c7/65",
+    "c7/106",
+    "c9/84",
+    "c18/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panna-sieninski",
+   "label": "Panna Sieninski",
+   "matchNames": [
+    "Panna Sieninski"
+   ],
+   "units": [
+    "c1/314",
+    "c9/22",
+    "c9/80",
+    "c11/49",
+    "c12/29",
+    "c12/62",
+    "c12/79",
+    "c13/56",
+    "c15/24",
+    "c18/15",
+    "c19/56",
+    "c25/11",
+    "c26/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tekla",
+   "label": "Tekla",
+   "matchNames": [
+    "Tekla"
+   ],
+   "units": [
+    "c12/22",
+    "c14/46",
+    "c14/53",
+    "c14/54",
+    "c14/61",
+    "c15/43",
+    "c15/44",
+    "c15/46",
+    "c15/48",
+    "c16/32",
+    "c19/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "agneshka",
+   "label": "Agneshka",
+   "matchNames": [
+    "Agneshka"
+   ],
+   "units": [
+    "c12/22",
+    "c14/46",
+    "c14/52",
+    "c14/54",
+    "c14/55",
+    "c14/57",
+    "c16/11",
+    "c16/13",
+    "c16/15",
+    "c16/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-krepetski",
+   "label": "Pan Krepetski",
+   "matchNames": [
+    "Pan Krepetski"
+   ],
+   "units": [
+    "c12/66",
+    "c14/23",
+    "c16/86",
+    "c16/89",
+    "c18/9",
+    "c19/16",
+    "c19/40",
+    "c20/1",
+    "c24/34",
+    "c24/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pani-dzvonkovski",
+   "label": "Pani Dzvonkovski",
+   "matchNames": [
+    "Pani Dzvonkovski",
+    "Dzvonkovski"
+   ],
+   "units": [
+    "c17/31",
+    "c17/56",
+    "c17/62",
+    "c19/59",
+    "c19/72",
+    "c20/1",
+    "c20/17",
+    "c21/16",
+    "c23/94",
+    "c25/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christ",
+   "label": "Christ",
+   "matchNames": [
+    "Christ"
+   ],
+   "units": [
+    "c1/120",
+    "c1/407",
+    "c3/83",
+    "c6/9",
+    "c10/2",
+    "c10/5",
+    "c23/3",
+    "c23/5",
+    "c28/18"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q302"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "lord-jesus",
+   "label": "Lord Jesus",
+   "matchNames": [
+    "Lord Jesus"
+   ],
+   "units": [
+    "c1/128",
+    "c3/185",
+    "c6/8",
+    "c7/11",
+    "c10/4",
+    "c20/34",
+    "c23/11",
+    "c26/42",
+    "c26/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tvorkovski",
+   "label": "Tvorkovski",
+   "matchNames": [
+    "Tvorkovski"
+   ],
+   "units": [
+    "c10/8",
+    "c12/24",
+    "c12/29",
+    "c15/24",
+    "c19/12",
+    "c19/25",
+    "c20/38",
+    "c23/15",
+    "c23/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "johanna",
+   "label": "Johanna",
+   "matchNames": [
+    "Johanna"
+   ],
+   "units": [
+    "c12/22",
+    "c14/46",
+    "c14/52",
+    "c14/54",
+    "c14/58",
+    "c15/45",
+    "c16/27",
+    "c16/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-zbierhovski",
+   "label": "Pan Zbierhovski",
+   "matchNames": [
+    "Pan Zbierhovski"
+   ],
+   "units": [
+    "c9/68",
+    "c9/86",
+    "c15/16",
+    "c22/21",
+    "c24/3",
+    "c24/46",
+    "c25/2",
+    "c25/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lyubomirski",
+   "label": "Lyubomirski",
+   "matchNames": [
+    "Lyubomirski"
+   ],
+   "units": [
+    "c1/187",
+    "c1/188",
+    "c1/253",
+    "c6/84",
+    "c6/86",
+    "c27/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-krepetski",
+   "label": "Old Krepetski",
+   "matchNames": [
+    "Old Krepetski"
+   ],
+   "units": [
+    "c12/49",
+    "c14/15",
+    "c18/39",
+    "c19/1",
+    "c19/9",
+    "c19/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pani-tachevski",
+   "label": "Pani Tachevski",
+   "matchNames": [
+    "Pani Tachevski"
+   ],
+   "units": [
+    "c26/3",
+    "c27/7",
+    "c27/8",
+    "c27/32",
+    "c28/1",
+    "c28/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bukoyemski",
+   "label": "Bukoyemski",
+   "matchNames": [
+    "Bukoyemski"
+   ],
+   "units": [
+    "c1/362",
+    "c9/48",
+    "c17/3",
+    "c23/1",
+    "c23/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-peter",
+   "label": "Saint Peter",
+   "matchNames": [
+    "Saint Peter"
+   ],
+   "units": [
+    "c1/116",
+    "c1/259",
+    "c1/438",
+    "c1/440",
+    "c3/240"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q33923"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "yatsek-tachevski",
+   "label": "Yatsek Tachevski",
+   "matchNames": [
+    "Yatsek Tachevski"
+   ],
+   "units": [
+    "c1/338",
+    "c1/413",
+    "c6/17",
+    "c10/37",
+    "c11/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zbierhovski",
+   "label": "Zbierhovski",
+   "matchNames": [
+    "Zbierhovski"
+   ],
+   "units": [
+    "c6/76",
+    "c23/13",
+    "c24/5",
+    "c24/6",
+    "c24/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prince-alexander",
+   "label": "Prince Alexander",
+   "matchNames": [
+    "Prince Alexander"
+   ],
+   "units": [
+    "c9/70",
+    "c15/41",
+    "c26/6",
+    "c28/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pylades",
+   "label": "Pylades",
+   "matchNames": [
+    "Pylades"
+   ],
+   "units": [
+    "c6/41",
+    "c26/19",
+    "c26/20",
+    "c26/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsyprianovitch",
+   "label": "Tsyprianovitch",
+   "matchNames": [
+    "Tsyprianovitch"
+   ],
+   "units": [
+    "c1/288",
+    "c1/443",
+    "c3/16",
+    "c10/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cain",
+   "label": "Cain",
+   "matchNames": [
+    "Cain"
+   ],
+   "units": [
+    "c1/211",
+    "c1/221",
+    "c1/222"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charnyetski",
+   "label": "Charnyetski",
+   "matchNames": [
+    "Charnyetski"
+   ],
+   "units": [
+    "c3/28",
+    "c6/57",
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joseph",
+   "label": "Joseph",
+   "matchNames": [
+    "Joseph"
+   ],
+   "units": [
+    "c1/210",
+    "c1/212",
+    "c1/440"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kos",
+   "label": "Kos",
+   "matchNames": [
+    "Kos"
+   ],
+   "units": [
+    "c24/19",
+    "c24/21",
+    "c24/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martsian-krepetski",
+   "label": "Martsian Krepetski",
+   "matchNames": [
+    "Martsian Krepetski"
+   ],
+   "units": [
+    "c12/46",
+    "c13/22",
+    "c26/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mateush-bukoyemski",
+   "label": "Mateush Bukoyemski",
+   "matchNames": [
+    "Mateush Bukoyemski"
+   ],
+   "units": [
+    "c1/400",
+    "c17/2",
+    "c17/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-lyubomirski",
+   "label": "Pan Lyubomirski",
+   "matchNames": [
+    "Pan Lyubomirski"
+   ],
+   "units": [
+    "c1/185",
+    "c6/80",
+    "c27/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-matchynski",
+   "label": "Pan Matchynski",
+   "matchNames": [
+    "Pan Matchynski"
+   ],
+   "units": [
+    "c20/38",
+    "c23/61",
+    "c26/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-michael",
+   "label": "Pan Michael",
+   "matchNames": [
+    "Pan Michael"
+   ],
+   "units": [
+    "c3/28",
+    "c3/30",
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-prylubski",
+   "label": "Pan Prylubski",
+   "matchNames": [
+    "Pan Prylubski"
+   ],
+   "units": [
+    "c9/55",
+    "c9/56",
+    "c9/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-tsyprianovitch",
+   "label": "Pan Tsyprianovitch",
+   "matchNames": [
+    "Pan Tsyprianovitch"
+   ],
+   "units": [
+    "c1/325",
+    "c3/209",
+    "c3/230"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panna-zbierhovski",
+   "label": "Panna Zbierhovski",
+   "matchNames": [
+    "Panna Zbierhovski"
+   ],
+   "units": [
+    "c9/97",
+    "c25/43",
+    "c25/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sobieski",
+   "label": "Sobieski",
+   "matchNames": [
+    "Sobieski"
+   ],
+   "units": [
+    "c6/87",
+    "c27/23",
+    "c27/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vysh",
+   "label": "Vysh",
+   "matchNames": [
+    "Vysh"
+   ],
+   "units": [
+    "c16/3",
+    "c24/21",
+    "c24/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yan-bukoyemski",
+   "label": "Yan Bukoyemski",
+   "matchNames": [
+    "Yan Bukoyemski"
+   ],
+   "units": [
+    "c3/205",
+    "c7/58",
+    "c7/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cupid",
+   "label": "Cupid",
+   "matchNames": [
+    "Cupid"
+   ],
+   "units": [
+    "c1/444",
+    "c6/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "filus",
+   "label": "Filus",
+   "matchNames": [
+    "Filus"
+   ],
+   "units": [
+    "c3/6",
+    "c6/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jacob",
+   "label": "Jacob",
+   "matchNames": [
+    "Jacob"
+   ],
+   "units": [
+    "c1/210",
+    "c28/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jesus",
+   "label": "Jesus",
+   "matchNames": [
+    "Jesus"
+   ],
+   "units": [
+    "c1/198",
+    "c19/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lukash-bukoyemski",
+   "label": "Lukash Bukoyemski",
+   "matchNames": [
+    "Lukash Bukoyemski"
+   ],
+   "units": [
+    "c1/188",
+    "c23/123"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "luther",
+   "label": "Luther",
+   "matchNames": [
+    "Luther"
+   ],
+   "units": [
+    "c3/6",
+    "c6/82"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "michael",
+   "label": "Michael",
+   "matchNames": [
+    "Michael"
+   ],
+   "units": [
+    "c10/1",
+    "c10/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-bukoyemski",
+   "label": "Pan Bukoyemski",
+   "matchNames": [
+    "Pan Bukoyemski"
+   ],
+   "units": [
+    "c1/176",
+    "c1/325"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-martsian",
+   "label": "Pan Martsian",
+   "matchNames": [
+    "Pan Martsian"
+   ],
+   "units": [
+    "c12/31",
+    "c23/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-podlodovski",
+   "label": "Pan Podlodovski",
+   "matchNames": [
+    "Pan Podlodovski"
+   ],
+   "units": [
+    "c12/24",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-yablonovski",
+   "label": "Pan Yablonovski",
+   "matchNames": [
+    "Pan Yablonovski"
+   ],
+   "units": [
+    "c23/13",
+    "c28/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pangovski",
+   "label": "Pangovski",
+   "matchNames": [
+    "Pangovski"
+   ],
+   "units": [
+    "c1/62",
+    "c3/240"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parma-anulka",
+   "label": "Parma Anulka",
+   "matchNames": [
+    "Parma Anulka"
+   ],
+   "units": [
+    "c4/22",
+    "c14/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pilate",
+   "label": "Pilate",
+   "matchNames": [
+    "Pilate"
+   ],
+   "units": [
+    "c26/18",
+    "c26/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pompeius",
+   "label": "Pompeius",
+   "matchNames": [
+    "Pompeius"
+   ],
+   "units": [
+    "c2/30",
+    "c2/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roman-cæsar",
+   "label": "Roman Cæsar",
+   "matchNames": [
+    "Roman Cæsar"
+   ],
+   "units": [
+    "c1/399",
+    "c1/405"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sieninski",
+   "label": "Sieninski",
+   "matchNames": [
+    "Sieninski"
+   ],
+   "units": [
+    "c6/55",
+    "c16/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stanislav-tsyprianovitch",
+   "label": "Stanislav Tsyprianovitch",
+   "matchNames": [
+    "Stanislav Tsyprianovitch"
+   ],
+   "units": [
+    "c1/63",
+    "c1/338"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tököli",
+   "label": "Tököli",
+   "matchNames": [
+    "Tököli"
+   ],
+   "units": [
+    "c1/399",
+    "c10/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsyprianovitch-of-yedlinka",
+   "label": "Tsyprianovitch of Yedlinka",
+   "matchNames": [
+    "Tsyprianovitch of Yedlinka"
+   ],
+   "units": [
+    "c6/11",
+    "c23/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virgil",
+   "label": "Virgil",
+   "matchNames": [
+    "Virgil"
+   ],
+   "units": [
+    "c1/454",
+    "c11/3"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1398"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "voitushko",
+   "label": "Voitushko",
+   "matchNames": [
+    "Voitushko"
+   ],
+   "units": [
+    "c5/42",
+    "c5/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zabierzovski",
+   "label": "Zabierzovski",
+   "matchNames": [
+    "young Zabierzovski",
+    "Zabierzovski"
+   ],
+   "units": [
+    "c13/22",
+    "c13/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abraham",
+   "label": "Abraham",
+   "matchNames": [
+    "Abraham"
+   ],
+   "units": [
+    "c28/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexander",
+   "label": "Alexander",
+   "matchNames": [
+    "Alexander"
+   ],
+   "units": [
+    "c6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anulka-sieninski",
+   "label": "Anulka Sieninski",
+   "matchNames": [
+    "Anulka Sieninski"
+   ],
+   "units": [
+    "c10/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bœtius",
+   "label": "Bœtius",
+   "matchNames": [
+    "Bœtius"
+   ],
+   "units": [
+    "c10/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carolus",
+   "label": "Carolus",
+   "matchNames": [
+    "Carolus"
+   ],
+   "units": [
+    "c6/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "delilah",
+   "label": "Delilah",
+   "matchNames": [
+    "Delilah"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "deviantkievich",
+   "label": "Deviantkievich",
+   "matchNames": [
+    "Deviantkievich"
+   ],
+   "units": [
+    "c1/403"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dolgoruki",
+   "label": "Dolgoruki",
+   "matchNames": [
+    "Dolgoruki"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dranjkov",
+   "label": "Dranjkov",
+   "matchNames": [
+    "Dranjkov"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dudu",
+   "label": "Dudu",
+   "matchNames": [
+    "Dudu"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "esau",
+   "label": "Esau",
+   "matchNames": [
+    "Esau"
+   ],
+   "units": [
+    "c1/210"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "father-glominski",
+   "label": "Father Glominski",
+   "matchNames": [
+    "Father Glominski"
+   ],
+   "units": [
+    "c7/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "father-hatski",
+   "label": "Father Hatski",
+   "matchNames": [
+    "Father Hatski"
+   ],
+   "units": [
+    "c23/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "father-tvorkovski",
+   "label": "Father Tvorkovski",
+   "matchNames": [
+    "Father Tvorkovski"
+   ],
+   "units": [
+    "c18/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gninski",
+   "label": "Gninski",
+   "matchNames": [
+    "Gninski"
+   ],
+   "units": [
+    "c23/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hercules",
+   "label": "Hercules",
+   "matchNames": [
+    "Hercules"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hmelnitski",
+   "label": "Hmelnitski",
+   "matchNames": [
+    "Hmelnitski"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hmieletski",
+   "label": "Hmieletski",
+   "matchNames": [
+    "Hmieletski"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hodkievitch",
+   "label": "Hodkievitch",
+   "matchNames": [
+    "Hodkievitch"
+   ],
+   "units": [
+    "c1/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hovanski",
+   "label": "Hovanski",
+   "matchNames": [
+    "Hovanski"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isaac",
+   "label": "Isaac",
+   "matchNames": [
+    "Isaac"
+   ],
+   "units": [
+    "c28/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jesus-of-nazareth",
+   "label": "Jesus of Nazareth",
+   "matchNames": [
+    "Jesus of Nazareth"
+   ],
+   "units": [
+    "c17/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "job",
+   "label": "Job",
+   "matchNames": [
+    "Job"
+   ],
+   "units": [
+    "c10/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jolkevskis",
+   "label": "Jolkevskis",
+   "matchNames": [
+    "Jolkevskis"
+   ],
+   "units": [
+    "c1/447"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "katchan",
+   "label": "Katchan",
+   "matchNames": [
+    "Katchan"
+   ],
+   "units": [
+    "c1/270"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-bátory",
+   "label": "King Bátory",
+   "matchNames": [
+    "King Bátory"
+   ],
+   "units": [
+    "c1/313"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-lokietek",
+   "label": "King Lokietek",
+   "matchNames": [
+    "King Lokietek"
+   ],
+   "units": [
+    "c25/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "knight-of-malta",
+   "label": "Knight of Malta",
+   "matchNames": [
+    "Knight of Malta"
+   ],
+   "units": [
+    "c1/185"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kohanovski",
+   "label": "Kohanovski",
+   "matchNames": [
+    "Kohanovski"
+   ],
+   "units": [
+    "c12/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kondrat",
+   "label": "Kondrat",
+   "matchNames": [
+    "Kondrat"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "konietspolski",
+   "label": "Konietspolski",
+   "matchNames": [
+    "Konietspolski"
+   ],
+   "units": [
+    "c1/457"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "koretski",
+   "label": "Koretski",
+   "matchNames": [
+    "Koretski"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marek-bukoyemski",
+   "label": "Marek Bukoyemski",
+   "matchNames": [
+    "Marek Bukoyemski"
+   ],
+   "units": [
+    "c19/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marysienka",
+   "label": "Marysienka",
+   "matchNames": [
+    "Marysienka"
+   ],
+   "units": [
+    "c28/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matchynski",
+   "label": "Matchynski",
+   "matchNames": [
+    "Matchynski"
+   ],
+   "units": [
+    "c27/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "michael-chartoryski",
+   "label": "Michael Chartoryski",
+   "matchNames": [
+    "Michael Chartoryski"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q127263946"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "obuh",
+   "label": "Obuh",
+   "matchNames": [
+    "Obuh"
+   ],
+   "units": [
+    "c24/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-voloshyn",
+   "label": "old Voloshyn",
+   "matchNames": [
+    "old Voloshyn"
+   ],
+   "units": [
+    "c1/328"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omphale",
+   "label": "Omphale",
+   "matchNames": [
+    "Omphale"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orestes",
+   "label": "Orestes",
+   "matchNames": [
+    "Orestes"
+   ],
+   "units": [
+    "c6/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-de-maligny",
+   "label": "Pan de Maligny",
+   "matchNames": [
+    "Pan de Maligny"
+   ],
+   "units": [
+    "c28/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-gideon-pangovski",
+   "label": "Pan Gideon Pangovski",
+   "matchNames": [
+    "Pan Gideon Pangovski"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-gninski",
+   "label": "Pan Gninski",
+   "matchNames": [
+    "Pan Gninski"
+   ],
+   "units": [
+    "c20/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-gromyka",
+   "label": "Pan Gromyka",
+   "matchNames": [
+    "Pan Gromyka"
+   ],
+   "units": [
+    "c26/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-kantski",
+   "label": "Pan Kantski",
+   "matchNames": [
+    "Pan Kantski"
+   ],
+   "units": [
+    "c28/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-kohanovski",
+   "label": "Pan Kohanovski",
+   "matchNames": [
+    "Pan Kohanovski"
+   ],
+   "units": [
+    "c10/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-kohovski",
+   "label": "Pan Kohovski",
+   "matchNames": [
+    "Pan Kohovski"
+   ],
+   "units": [
+    "c28/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-korybski",
+   "label": "Pan Korybski",
+   "matchNames": [
+    "Pan Korybski"
+   ],
+   "units": [
+    "c3/62"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-makovski",
+   "label": "Pan Makovski",
+   "matchNames": [
+    "Pan Makovski"
+   ],
+   "units": [
+    "c1/457"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-malchinski",
+   "label": "Pan Malchinski",
+   "matchNames": [
+    "Pan Malchinski"
+   ],
+   "units": [
+    "c1/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-marek-matchynski",
+   "label": "Pan Marek Matchynski",
+   "matchNames": [
+    "Pan Marek Matchynski"
+   ],
+   "units": [
+    "c27/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-modlishevski",
+   "label": "Pan Modlishevski",
+   "matchNames": [
+    "Pan Modlishevski"
+   ],
+   "units": [
+    "c15/138"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-rudnitski",
+   "label": "Pan Rudnitski",
+   "matchNames": [
+    "Pan Rudnitski"
+   ],
+   "units": [
+    "c1/457"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-serafin-tsyprianovitch",
+   "label": "Pan Serafin Tsyprianovitch",
+   "matchNames": [
+    "Pan Serafin Tsyprianovitch"
+   ],
+   "units": [
+    "c1/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-shumlanski",
+   "label": "Pan Shumlanski",
+   "matchNames": [
+    "Pan Shumlanski"
+   ],
+   "units": [
+    "c26/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-silnitski",
+   "label": "Pan Silnitski",
+   "matchNames": [
+    "Pan Silnitski"
+   ],
+   "units": [
+    "c21/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-stanislav-lyubomirski",
+   "label": "Pan Stanislav Lyubomirski",
+   "matchNames": [
+    "Pan Stanislav Lyubomirski"
+   ],
+   "units": [
+    "c1/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-yatsek-tachevski",
+   "label": "Pan Yatsek Tachevski",
+   "matchNames": [
+    "Pan Yatsek Tachevski"
+   ],
+   "units": [
+    "c7/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pan-zabierzovski",
+   "label": "Pan Zabierzovski",
+   "matchNames": [
+    "Pan Zabierzovski"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pani-krepetski",
+   "label": "Pani Krepetski",
+   "matchNames": [
+    "Pani Krepetski"
+   ],
+   "units": [
+    "c21/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panna-anulka-sieninski",
+   "label": "Panna Anulka Sieninski",
+   "matchNames": [
+    "Panna Anulka Sieninski"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parma-zbierhovski",
+   "label": "Parma Zbierhovski",
+   "matchNames": [
+    "Parma Zbierhovski"
+   ],
+   "units": [
+    "c17/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pelka",
+   "label": "Pelka",
+   "matchNames": [
+    "Pelka"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pniak",
+   "label": "Pniak",
+   "matchNames": [
+    "Pniak"
+   ],
+   "units": [
+    "c12/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poradski",
+   "label": "Poradski",
+   "matchNames": [
+    "Poradski"
+   ],
+   "units": [
+    "c15/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rafal-silnitski",
+   "label": "Rafal Silnitski",
+   "matchNames": [
+    "Rafal Silnitski"
+   ],
+   "units": [
+    "c21/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raphael",
+   "label": "Raphael",
+   "matchNames": [
+    "Raphael"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rushits",
+   "label": "Rushits",
+   "matchNames": [
+    "Rushits"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-stephen",
+   "label": "Saint Stephen",
+   "matchNames": [
+    "Saint Stephen"
+   ],
+   "units": [
+    "c6/8"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q161775"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "silnitski",
+   "label": "Silnitski",
+   "matchNames": [
+    "Silnitski"
+   ],
+   "units": [
+    "c14/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "slonka",
+   "label": "Slonka",
+   "matchNames": [
+    "Slonka"
+   ],
+   "units": [
+    "c6/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-peter",
+   "label": "St. Peter",
+   "matchNames": [
+    "St. Peter"
+   ],
+   "units": [
+    "c1/115"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q33923"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "stump",
+   "label": "Stump",
+   "matchNames": [
+    "Stump"
+   ],
+   "units": [
+    "c23/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tachevski-of-vyrambki",
+   "label": "Tachevski of Vyrambki",
+   "matchNames": [
+    "Tachevski of Vyrambki"
+   ],
+   "units": [
+    "c7/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tekla-krepetski",
+   "label": "Tekla Krepetski",
+   "matchNames": [
+    "Tekla Krepetski"
+   ],
+   "units": [
+    "c12/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tertullian",
+   "label": "Tertullian",
+   "matchNames": [
+    "Tertullian"
+   ],
+   "units": [
+    "c12/29"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q174929"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thalassius",
+   "label": "Thalassius",
+   "matchNames": [
+    "Thalassius"
+   ],
+   "units": [
+    "c12/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "viktor",
+   "label": "Viktor",
+   "matchNames": [
+    "Viktor"
+   ],
+   "units": [
+    "c6/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "volodyovski",
+   "label": "Volodyovski",
+   "matchNames": [
+    "Volodyovski"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vyshkov",
+   "label": "Vyshkov",
+   "matchNames": [
+    "Vyshkov"
+   ],
+   "units": [
+    "c16/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yakob",
+   "label": "Yakob",
+   "matchNames": [
+    "Yakob"
+   ],
+   "units": [
+    "c1/83"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yakobus",
+   "label": "Yakobus",
+   "matchNames": [
+    "Yakobus"
+   ],
+   "units": [
+    "c6/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yan-iii",
+   "label": "Yan III",
+   "matchNames": [
+    "Yan III"
+   ],
+   "units": [
+    "c26/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yan-kazimir",
+   "label": "Yan Kazimir",
+   "matchNames": [
+    "Yan Kazimir"
+   ],
+   "units": [
+    "c1/313"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yan-sobieski",
+   "label": "Yan Sobieski",
+   "matchNames": [
+    "Yan Sobieski"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zavisha",
+   "label": "Zavisha",
+   "matchNames": [
+    "Zavisha"
+   ],
+   "units": [
+    "c26/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "belchantska",
+   "label": "Belchantska",
+   "matchNames": [
+    "Belchantska"
+   ],
+   "units": [
+    "c1/5",
+    "c1/12",
+    "c1/62",
+    "c1/82",
+    "c1/130",
+    "c1/290",
+    "c1/384",
+    "c1/385",
+    "c3/240",
+    "c3/251",
+    "c4/83",
+    "c4/91",
+    "c4/94",
+    "c4/104",
+    "c5/2",
+    "c7/95",
+    "c9/12",
+    "c9/13",
+    "c9/19",
+    "c11/1",
+    "c12/25",
+    "c14/1",
+    "c14/3",
+    "c14/9",
+    "c14/11",
+    "c14/35",
+    "c15/42",
+    "c15/144",
+    "c15/148",
+    "c15/149",
+    "c15/159",
+    "c15/186",
+    "c16/1",
+    "c16/2",
+    "c16/6",
+    "c16/7",
+    "c17/24",
+    "c17/32",
+    "c18/2",
+    "c18/16",
+    "c18/43",
+    "c19/25",
+    "c19/31",
+    "c19/32",
+    "c19/35",
+    "c20/1",
+    "c20/19",
+    "c21/3",
+    "c21/9",
+    "c23/26",
+    "c23/32",
+    "c23/42",
+    "c23/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "radom",
+   "label": "Radom",
+   "matchNames": [
+    "Radom"
+   ],
+   "units": [
+    "c1/5",
+    "c1/7",
+    "c1/12",
+    "c1/457",
+    "c6/1",
+    "c6/19",
+    "c6/50",
+    "c7/1",
+    "c9/19",
+    "c9/20",
+    "c9/86",
+    "c10/8",
+    "c11/7",
+    "c12/20",
+    "c12/21",
+    "c12/23",
+    "c12/24",
+    "c12/68",
+    "c14/60",
+    "c15/10",
+    "c15/54",
+    "c16/3",
+    "c16/20",
+    "c16/91",
+    "c19/25",
+    "c20/38",
+    "c20/39",
+    "c21/1",
+    "c21/2",
+    "c21/4",
+    "c21/5",
+    "c22/27",
+    "c22/28",
+    "c22/34",
+    "c23/1",
+    "c23/14",
+    "c23/59",
+    "c23/60",
+    "c23/61",
+    "c23/111",
+    "c24/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q104740"
+   },
+   "point": {
+    "lon": 21.15,
+    "lat": 51.416666666666664,
+    "featureId": "wikidata:Q104740",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "yedlinka",
+   "label": "Yedlinka",
+   "matchNames": [
+    "Yedlinka"
+   ],
+   "units": [
+    "c1/63",
+    "c1/82",
+    "c1/83",
+    "c1/87",
+    "c1/288",
+    "c1/289",
+    "c3/16",
+    "c3/230",
+    "c3/234",
+    "c5/5",
+    "c5/25",
+    "c5/48",
+    "c6/18",
+    "c6/50",
+    "c6/57",
+    "c6/73",
+    "c7/1",
+    "c8/10",
+    "c12/24",
+    "c15/37",
+    "c15/41",
+    "c15/55",
+    "c15/140",
+    "c15/148",
+    "c15/155",
+    "c15/156",
+    "c15/186",
+    "c16/91",
+    "c17/1",
+    "c18/18",
+    "c18/43",
+    "c19/1",
+    "c21/2",
+    "c21/6",
+    "c21/8",
+    "c21/15",
+    "c21/16",
+    "c22/23",
+    "c23/1",
+    "c23/111",
+    "c23/113"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cracow",
+   "label": "Cracow",
+   "matchNames": [
+    "Cracow"
+   ],
+   "units": [
+    "c1/258",
+    "c6/71",
+    "c8/30",
+    "c9/57",
+    "c10/1",
+    "c15/125",
+    "c20/38",
+    "c20/39",
+    "c20/40",
+    "c21/1",
+    "c21/17",
+    "c22/2",
+    "c22/19",
+    "c22/21",
+    "c22/23",
+    "c22/25",
+    "c22/34",
+    "c23/13",
+    "c23/14",
+    "c23/15",
+    "c23/17",
+    "c23/41",
+    "c23/57",
+    "c23/111",
+    "c25/1",
+    "c26/4",
+    "c26/5",
+    "c26/6",
+    "c26/50",
+    "c27/1",
+    "c28/14",
+    "c28/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31487"
+   },
+   "point": {
+    "lon": 19.937222222222,
+    "lat": 50.061388888889,
+    "featureId": "wikidata:Q31487",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vyrambki",
+   "label": "Vyrambki",
+   "matchNames": [
+    "Vyrambki"
+   ],
+   "units": [
+    "c2/61",
+    "c2/65",
+    "c3/28",
+    "c3/42",
+    "c3/65",
+    "c3/158",
+    "c3/164",
+    "c3/240",
+    "c4/12",
+    "c4/13",
+    "c4/38",
+    "c4/74",
+    "c4/76",
+    "c5/17",
+    "c5/42",
+    "c5/50",
+    "c5/52",
+    "c6/8",
+    "c6/18",
+    "c6/33",
+    "c6/37",
+    "c6/47",
+    "c6/55",
+    "c6/57",
+    "c6/59",
+    "c6/64",
+    "c7/25",
+    "c9/12",
+    "c9/74",
+    "c16/42",
+    "c16/88",
+    "c23/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prityk",
+   "label": "Prityk",
+   "matchNames": [
+    "Prityk"
+   ],
+   "units": [
+    "c1/294",
+    "c1/378",
+    "c6/12",
+    "c7/9",
+    "c9/17",
+    "c9/19",
+    "c9/32",
+    "c9/37",
+    "c10/1",
+    "c10/58",
+    "c12/24",
+    "c15/16",
+    "c16/3",
+    "c23/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "warsaw",
+   "label": "Warsaw",
+   "matchNames": [
+    "Warsaw"
+   ],
+   "units": [
+    "c1/392",
+    "c1/395",
+    "c1/451",
+    "c6/71",
+    "c6/88",
+    "c7/17",
+    "c8/19",
+    "c10/1",
+    "c10/3",
+    "c15/68",
+    "c25/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q270"
+   },
+   "point": {
+    "lon": 21.011111111111113,
+    "lat": 52.23,
+    "featureId": "wikidata:Q270",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "yedlina",
+   "label": "Yedlina",
+   "matchNames": [
+    "Yedlina"
+   ],
+   "units": [
+    "c1/6",
+    "c1/7",
+    "c1/12",
+    "c3/57",
+    "c3/195",
+    "c4/78",
+    "c9/19",
+    "c9/30",
+    "c12/23",
+    "c16/3",
+    "c23/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hotsim",
+   "label": "Hotsim",
+   "matchNames": [
+    "Hotsim"
+   ],
+   "units": [
+    "c1/83",
+    "c1/142",
+    "c1/403",
+    "c10/2",
+    "c23/10",
+    "c28/6",
+    "c28/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kozenitse",
+   "label": "Kozenitse",
+   "matchNames": [
+    "Kozenitse"
+   ],
+   "units": [
+    "c1/5",
+    "c1/6",
+    "c1/292",
+    "c3/62",
+    "c23/1",
+    "c23/41",
+    "c23/61"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-ukraine",
+   "label": "the Ukraine",
+   "matchNames": [
+    "the Ukraine",
+    "Ukraine"
+   ],
+   "units": [
+    "c1/112",
+    "c1/120",
+    "c1/121",
+    "c1/133",
+    "c1/135",
+    "c7/63",
+    "c7/65"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vienna",
+   "label": "Vienna",
+   "matchNames": [
+    "Vienna"
+   ],
+   "units": [
+    "c1/407",
+    "c10/1",
+    "c27/14",
+    "c27/21",
+    "c27/22",
+    "c28/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1741"
+   },
+   "point": {
+    "lon": 16.3725,
+    "lat": 48.208333333333336,
+    "featureId": "wikidata:Q1741",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kieltse",
+   "label": "Kieltse",
+   "matchNames": [
+    "Kieltse"
+   ],
+   "units": [
+    "c22/27",
+    "c22/34",
+    "c23/61",
+    "c23/63",
+    "c23/111"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "matchNames": [
+    "Russia"
+   ],
+   "units": [
+    "c1/136",
+    "c10/26",
+    "c12/45",
+    "c22/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "c1/399",
+    "c1/401",
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48"
+   },
+   "point": {
+    "lon": 87.33111111111111,
+    "lat": 43.681111111111115,
+    "featureId": "wikidata:Q48",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "matchNames": [
+    "France"
+   ],
+   "units": [
+    "c10/1",
+    "c23/57",
+    "c27/29"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q142"
+   },
+   "point": {
+    "lon": 2,
+    "lat": 47,
+    "featureId": "wikidata:Q142",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hungary",
+   "label": "Hungary",
+   "matchNames": [
+    "Hungary"
+   ],
+   "units": [
+    "c1/399",
+    "c10/1",
+    "c23/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q171150"
+   },
+   "point": {
+    "lon": 19,
+    "lat": 47,
+    "featureId": "wikidata:Q171150",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lvoff",
+   "label": "Lvoff",
+   "matchNames": [
+    "Lvoff"
+   ],
+   "units": [
+    "c1/142",
+    "c7/65",
+    "c26/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "podolia",
+   "label": "Podolia",
+   "matchNames": [
+    "Podolia"
+   ],
+   "units": [
+    "c1/135",
+    "c1/447",
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q191607"
+   },
+   "point": {
+    "lon": 26.583333333333,
+    "lat": 48.683333333333,
+    "featureId": "wikidata:Q191607",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sandomir",
+   "label": "Sandomir",
+   "matchNames": [
+    "Sandomir"
+   ],
+   "units": [
+    "c10/1",
+    "c24/5",
+    "c26/53"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q193177"
+   },
+   "point": {
+    "lon": 21.75,
+    "lat": 50.683333333333,
+    "featureId": "wikidata:Q193177",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "shydlovets",
+   "label": "Shydlovets",
+   "matchNames": [
+    "Shydlovets"
+   ],
+   "units": [
+    "c23/63",
+    "c25/5",
+    "c25/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "c1/399",
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15"
+   },
+   "point": {
+    "lon": 7.1881,
+    "lat": 21.09375,
+    "featureId": "wikidata:Q15",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "austria",
+   "label": "Austria",
+   "matchNames": [
+    "Austria"
+   ],
+   "units": [
+    "c1/399",
+    "c6/88"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crimea",
+   "label": "Crimea",
+   "matchNames": [
+    "Crimea"
+   ],
+   "units": [
+    "c1/137",
+    "c1/141"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q160440"
+   },
+   "point": {
+    "lon": 33.8525,
+    "lat": 44.755,
+    "featureId": "wikidata:Q160440",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "c1/135",
+    "c26/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kieff",
+   "label": "Kieff",
+   "matchNames": [
+    "Kieff"
+   ],
+   "units": [
+    "c26/29",
+    "c26/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1899"
+   },
+   "point": {
+    "lon": 30.523611111111,
+    "lat": 50.45,
+    "featureId": "wikidata:Q1899",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mazovia",
+   "label": "Mazovia",
+   "matchNames": [
+    "Mazovia"
+   ],
+   "units": [
+    "c1/137",
+    "c16/62"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miehov",
+   "label": "Miehov",
+   "matchNames": [
+    "Miehov"
+   ],
+   "units": [
+    "c22/27",
+    "c22/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olkuts",
+   "label": "Olkuts",
+   "matchNames": [
+    "Olkuts"
+   ],
+   "units": [
+    "c9/57",
+    "c18/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poland",
+   "label": "Poland",
+   "matchNames": [
+    "Poland"
+   ],
+   "units": [
+    "c1/313",
+    "c1/399"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q172107"
+   },
+   "point": {
+    "lon": 19.93333333,
+    "lat": 50.05,
+    "featureId": "wikidata:Q172107",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "raygrod",
+   "label": "Raygrod",
+   "matchNames": [
+    "Raygrod"
+   ],
+   "units": [
+    "c1/388",
+    "c1/393"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tarnovski-heights",
+   "label": "Tarnovski Heights",
+   "matchNames": [
+    "Tarnovski Heights"
+   ],
+   "units": [
+    "c27/22",
+    "c28/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adrianople",
+   "label": "Adrianople",
+   "matchNames": [
+    "Adrianople"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "belgorod",
+   "label": "Belgorod",
+   "matchNames": [
+    "Belgorod"
+   ],
+   "units": [
+    "c1/139"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "berlin",
+   "label": "Berlin",
+   "matchNames": [
+    "Berlin"
+   ],
+   "units": [
+    "c6/80"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q64"
+   },
+   "point": {
+    "lon": 13.383333333333,
+    "lat": 52.516666666667,
+    "featureId": "wikidata:Q64",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bialobregi",
+   "label": "Bialobregi",
+   "matchNames": [
+    "Bialobregi"
+   ],
+   "units": [
+    "c15/91"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brandenburg",
+   "label": "Brandenburg",
+   "matchNames": [
+    "Brandenburg"
+   ],
+   "units": [
+    "c6/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brejani",
+   "label": "Brejani",
+   "matchNames": [
+    "Brejani"
+   ],
+   "units": [
+    "c1/249"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bzin",
+   "label": "Bzin",
+   "matchNames": [
+    "Bzin"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q110386547"
+   },
+   "point": {
+    "lon": 20.832222,
+    "lat": 51.105278,
+    "featureId": "wikidata:Q110386547",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "charny",
+   "label": "Charny",
+   "matchNames": [
+    "Charny"
+   ],
+   "units": [
+    "c1/312"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "denmark",
+   "label": "Denmark",
+   "matchNames": [
+    "Denmark"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q35"
+   },
+   "point": {
+    "lon": 10,
+    "lat": 56,
+    "featureId": "wikidata:Q35",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "dobrudja",
+   "label": "Dobrudja",
+   "matchNames": [
+    "Dobrudja"
+   ],
+   "units": [
+    "c1/139"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "euphrates",
+   "label": "Euphrates",
+   "matchNames": [
+    "Euphrates"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34589"
+   },
+   "point": {
+    "lon": 40.2569,
+    "lat": 39.7283,
+    "featureId": "wikidata:Q34589",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "german-empire",
+   "label": "German Empire",
+   "matchNames": [
+    "German Empire"
+   ],
+   "units": [
+    "c1/185"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "matchNames": [
+    "Germany"
+   ],
+   "units": [
+    "c28/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gland",
+   "label": "Gland",
+   "matchNames": [
+    "Gland"
+   ],
+   "units": [
+    "c1/270"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "glivitsi",
+   "label": "Glivitsi",
+   "matchNames": [
+    "Glivitsi"
+   ],
+   "units": [
+    "c28/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gomorrah",
+   "label": "Gomorrah",
+   "matchNames": [
+    "Gomorrah"
+   ],
+   "units": [
+    "c16/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "groyets",
+   "label": "Groyets",
+   "matchNames": [
+    "Groyets"
+   ],
+   "units": [
+    "c15/91"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italy",
+   "label": "Italy",
+   "matchNames": [
+    "Italy"
+   ],
+   "units": [
+    "c1/97"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jerusalem",
+   "label": "Jerusalem",
+   "matchNames": [
+    "Jerusalem"
+   ],
+   "units": [
+    "c15/91"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kalush",
+   "label": "Kalush",
+   "matchNames": [
+    "Kalush"
+   ],
+   "units": [
+    "c1/142"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q146453"
+   },
+   "point": {
+    "lon": 24.359722222222,
+    "lat": 49.044166666667,
+    "featureId": "wikidata:Q146453",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kamenyets",
+   "label": "Kamenyets",
+   "matchNames": [
+    "Kamenyets"
+   ],
+   "units": [
+    "c1/83"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "koshytsi",
+   "label": "Koshytsi",
+   "matchNames": [
+    "Koshytsi"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "krogulha",
+   "label": "Krogulha",
+   "matchNames": [
+    "Krogulha"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lesnichovka",
+   "label": "Lesnichovka",
+   "matchNames": [
+    "Lesnichovka"
+   ],
+   "units": [
+    "c15/118"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-street",
+   "label": "Long Street",
+   "matchNames": [
+    "Long Street"
+   ],
+   "units": [
+    "c15/70"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lublin",
+   "label": "Lublin",
+   "matchNames": [
+    "Lublin"
+   ],
+   "units": [
+    "c21/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q37333"
+   },
+   "point": {
+    "lon": 22.566666666667,
+    "lat": 51.25,
+    "featureId": "wikidata:Q37333",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "madrid",
+   "label": "Madrid",
+   "matchNames": [
+    "Madrid"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2807"
+   },
+   "point": {
+    "lon": -3.703333333333333,
+    "lat": 40.41694444444445,
+    "featureId": "wikidata:Q2807",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "malikov-field",
+   "label": "Malikov field",
+   "matchNames": [
+    "Malikov field"
+   ],
+   "units": [
+    "c1/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrochkov",
+   "label": "Mrochkov",
+   "matchNames": [
+    "Mrochkov"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oronka",
+   "label": "Oronka",
+   "matchNames": [
+    "Oronka"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11799318"
+   },
+   "point": {
+    "lon": 20.937778,
+    "lat": 51.293611,
+    "featureId": "wikidata:Q11799318",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oronsk",
+   "label": "Oronsk",
+   "matchNames": [
+    "Oronsk"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paris",
+   "label": "Paris",
+   "matchNames": [
+    "Paris"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "podhaitsi",
+   "label": "Podhaitsi",
+   "matchNames": [
+    "Podhaitsi"
+   ],
+   "units": [
+    "c1/142"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "polichna",
+   "label": "Polichna",
+   "matchNames": [
+    "Polichna"
+   ],
+   "units": [
+    "c24/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "raigrod",
+   "label": "Raigrod",
+   "matchNames": [
+    "Raigrod"
+   ],
+   "units": [
+    "c10/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rakuz",
+   "label": "Rakuz",
+   "matchNames": [
+    "Rakuz"
+   ],
+   "units": [
+    "c1/253"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-russia",
+   "label": "Red Russia",
+   "matchNames": [
+    "Red Russia"
+   ],
+   "units": [
+    "c1/135"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rumelia",
+   "label": "Rumelia",
+   "matchNames": [
+    "Rumelia"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q184002"
+   },
+   "point": {
+    "lon": 21.333333333333,
+    "lat": 41,
+    "featureId": "wikidata:Q184002",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rus",
+   "label": "Rus",
+   "matchNames": [
+    "Rus"
+   ],
+   "units": [
+    "c1/122"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rytchivol",
+   "label": "Rytchivol",
+   "matchNames": [
+    "Rytchivol"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "senkotsin",
+   "label": "Senkotsin",
+   "matchNames": [
+    "Senkotsin"
+   ],
+   "units": [
+    "c15/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "silesia",
+   "label": "Silesia",
+   "matchNames": [
+    "Silesia"
+   ],
+   "units": [
+    "c22/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q81720"
+   },
+   "point": {
+    "lon": 17.0396,
+    "lat": 51.1035,
+    "featureId": "wikidata:Q81720",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sodom",
+   "label": "Sodom",
+   "matchNames": [
+    "Sodom"
+   ],
+   "units": [
+    "c16/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3297078"
+   },
+   "point": {
+    "lon": 35.5,
+    "lat": 31.2,
+    "featureId": "wikidata:Q3297078",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "c28/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29"
+   },
+   "point": {
+    "lon": -3.5,
+    "lat": 40.2,
+    "featureId": "wikidata:Q29",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "stambul",
+   "label": "Stambul",
+   "matchNames": [
+    "Stambul"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stenjytsa",
+   "label": "Stenjytsa",
+   "matchNames": [
+    "Stenjytsa"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sucha",
+   "label": "Sucha",
+   "matchNames": [
+    "Sucha"
+   ],
+   "units": [
+    "c23/63"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sweden",
+   "label": "Sweden",
+   "matchNames": [
+    "Sweden"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tachevo",
+   "label": "Tachevo",
+   "matchNames": [
+    "Tachevo"
+   ],
+   "units": [
+    "c3/240"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tagus",
+   "label": "Tagus",
+   "matchNames": [
+    "Tagus"
+   ],
+   "units": [
+    "c26/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14294"
+   },
+   "point": {
+    "lon": -1.6975,
+    "lat": 40.3197,
+    "featureId": "wikidata:Q14294",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tannenberg",
+   "label": "Tannenberg",
+   "matchNames": [
+    "Tannenberg"
+   ],
+   "units": [
+    "c3/240"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-bernardine-cloister",
+   "label": "the Bernardine cloister",
+   "matchNames": [
+    "the Bernardine cloister"
+   ],
+   "units": [
+    "c21/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-old-city",
+   "label": "the Old City",
+   "matchNames": [
+    "the Old City"
+   ],
+   "units": [
+    "c15/70"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tigris",
+   "label": "Tigris",
+   "matchNames": [
+    "Tigris"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q35591"
+   },
+   "point": {
+    "lon": 39.5058,
+    "lat": 38.5032,
+    "featureId": "wikidata:Q35591",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "trembovla",
+   "label": "Trembovla",
+   "matchNames": [
+    "Trembovla"
+   ],
+   "units": [
+    "c23/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1020091"
+   },
+   "point": {
+    "lon": 25.7,
+    "lat": 49.3,
+    "featureId": "wikidata:Q1020091",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "tremeshno",
+   "label": "Tremeshno",
+   "matchNames": [
+    "Tremeshno"
+   ],
+   "units": [
+    "c4/98"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsargrad",
+   "label": "Tsargrad",
+   "matchNames": [
+    "Tsargrad"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turkey",
+   "label": "Turkey",
+   "matchNames": [
+    "Turkey"
+   ],
+   "units": [
+    "c23/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vistula",
+   "label": "Vistula",
+   "matchNames": [
+    "Vistula"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q548"
+   },
+   "point": {
+    "lon": 19.003611111111113,
+    "lat": 49.60583333333334,
+    "featureId": "wikidata:Q548",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "volynia",
+   "label": "Volynia",
+   "matchNames": [
+    "Volynia"
+   ],
+   "units": [
+    "c23/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7530"
+   },
+   "point": {
+    "lon": 25.323333333333334,
+    "lat": 50.73888888888889,
+    "featureId": "wikidata:Q7530",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wallachia",
+   "label": "Wallachia",
+   "matchNames": [
+    "Wallachia"
+   ],
+   "units": [
+    "c1/137"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q171393"
+   },
+   "point": {
+    "lon": 26.1,
+    "lat": 44.43,
+    "featureId": "wikidata:Q171393",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "yendreyov",
+   "label": "Yendreyov",
+   "matchNames": [
+    "Yendreyov"
+   ],
+   "units": [
+    "c22/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zamost",
+   "label": "Zamost",
+   "matchNames": [
+    "Zamost"
+   ],
+   "units": [
+    "c12/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zbierhova",
+   "label": "Zbierhova",
+   "matchNames": [
+    "Zbierhova"
+   ],
+   "units": [
+    "c9/86"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zvolenie",
+   "label": "Zvolenie",
+   "matchNames": [
+    "Zvolenie"
+   ],
+   "units": [
+    "c24/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "diet",
+   "label": "Diet",
+   "matchNames": [
+    "Diet"
+   ],
+   "units": [
+    "c1/185",
+    "c1/392",
+    "c5/64",
+    "c6/88",
+    "c8/30",
+    "c9/53",
+    "c9/58",
+    "c10/1",
+    "c12/39"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-swedish-war",
+   "label": "the Swedish war",
+   "matchNames": [
+    "the Swedish war"
+   ],
+   "units": [
+    "c6/80",
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "berestechko",
+   "label": "Berestechko",
+   "matchNames": [
+    "Berestechko"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "council-of-trent",
+   "label": "Council of Trent",
+   "matchNames": [
+    "Council of Trent"
+   ],
+   "units": [
+    "c12/29"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joltevody",
+   "label": "Joltevody",
+   "matchNames": [
+    "Joltevody"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "korsun",
+   "label": "Korsun",
+   "matchNames": [
+    "Korsun"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pilavtse",
+   "label": "Pilavtse",
+   "matchNames": [
+    "Pilavtse"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rakotsi",
+   "label": "Rakotsi",
+   "matchNames": [
+    "Rakotsi"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swedish-conflict",
+   "label": "Swedish conflict",
+   "matchNames": [
+    "Swedish conflict"
+   ],
+   "units": [
+    "c3/28"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zbaraj",
+   "label": "Zbaraj",
+   "matchNames": [
+    "Zbaraj"
+   ],
+   "units": [
+    "c23/3"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "the-bukoyemskis",
+   "label": "the Bukoyemskis",
+   "matchNames": [
+    "the Bukoyemskis"
+   ],
+   "units": [
+    "c1/70",
+    "c1/86",
+    "c1/110",
+    "c1/112",
+    "c1/154",
+    "c1/161",
+    "c1/174",
+    "c1/194",
+    "c1/195",
+    "c1/220",
+    "c1/258",
+    "c1/289",
+    "c1/321",
+    "c1/323",
+    "c1/328",
+    "c1/339",
+    "c1/393",
+    "c1/439",
+    "c1/462",
+    "c2/20",
+    "c2/45",
+    "c2/49",
+    "c2/54",
+    "c2/68",
+    "c3/82",
+    "c3/83",
+    "c3/84",
+    "c3/91",
+    "c3/118",
+    "c3/128",
+    "c3/137",
+    "c3/153",
+    "c3/168",
+    "c3/196",
+    "c3/209",
+    "c3/240",
+    "c3/248",
+    "c5/8",
+    "c5/33",
+    "c5/37",
+    "c5/82",
+    "c6/50",
+    "c6/60",
+    "c6/72",
+    "c7/1",
+    "c7/6",
+    "c7/32",
+    "c7/49",
+    "c8/13",
+    "c9/15",
+    "c9/17",
+    "c9/35",
+    "c10/1",
+    "c10/58",
+    "c12/23",
+    "c15/18",
+    "c15/41",
+    "c15/54",
+    "c15/106",
+    "c15/120",
+    "c15/121",
+    "c15/146",
+    "c16/91",
+    "c17/32",
+    "c17/33",
+    "c18/11",
+    "c19/70",
+    "c19/74",
+    "c20/1",
+    "c20/3",
+    "c20/6",
+    "c20/8",
+    "c20/10",
+    "c20/14",
+    "c20/19",
+    "c20/38",
+    "c20/40",
+    "c21/2",
+    "c21/3",
+    "c21/5",
+    "c21/6",
+    "c21/8",
+    "c21/15",
+    "c21/16",
+    "c22/33",
+    "c23/1",
+    "c23/7",
+    "c23/65",
+    "c23/94",
+    "c23/97",
+    "c23/98",
+    "c23/111",
+    "c23/118",
+    "c24/2",
+    "c25/1",
+    "c25/2",
+    "c25/4",
+    "c25/54",
+    "c26/66",
+    "c27/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-krepetskis",
+   "label": "the Krepetskis",
+   "matchNames": [
+    "the Krepetskis"
+   ],
+   "units": [
+    "c10/26",
+    "c11/38",
+    "c12/19",
+    "c12/22",
+    "c12/24",
+    "c13/42",
+    "c15/4",
+    "c15/25",
+    "c15/32",
+    "c15/36",
+    "c15/37",
+    "c15/38",
+    "c15/50",
+    "c15/145",
+    "c16/6",
+    "c16/7",
+    "c19/32",
+    "c20/24",
+    "c21/1",
+    "c21/2",
+    "c21/3",
+    "c21/6",
+    "c21/15",
+    "c21/16",
+    "c22/28",
+    "c23/24",
+    "c23/34",
+    "c23/114",
+    "c25/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-bukoyemskis-2",
+   "label": "The Bukoyemskis",
+   "matchNames": [
+    "The Bukoyemskis"
+   ],
+   "units": [
+    "c1/64",
+    "c1/408",
+    "c1/438",
+    "c2/25",
+    "c3/16",
+    "c5/61",
+    "c7/14",
+    "c9/78",
+    "c10/6",
+    "c15/16",
+    "c17/54",
+    "c19/49",
+    "c20/2",
+    "c20/8",
+    "c22/18",
+    "c23/33",
+    "c23/68",
+    "c23/84",
+    "c24/4",
+    "c25/52",
+    "c26/24",
+    "c26/68"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-commonwealth",
+   "label": "the Commonwealth",
+   "matchNames": [
+    "the Commonwealth",
+    "Commonwealth"
+   ],
+   "units": [
+    "c1/83",
+    "c1/135",
+    "c1/140",
+    "c1/142",
+    "c1/405",
+    "c3/35",
+    "c3/36",
+    "c3/240",
+    "c4/54",
+    "c6/2",
+    "c6/88",
+    "c7/65",
+    "c7/104",
+    "c9/55",
+    "c10/1",
+    "c10/2",
+    "c10/7",
+    "c15/80",
+    "c15/99",
+    "c15/107",
+    "c15/135",
+    "c16/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-sieninskis",
+   "label": "the Sieninskis",
+   "matchNames": [
+    "the Sieninskis"
+   ],
+   "units": [
+    "c1/133",
+    "c1/447",
+    "c1/454",
+    "c3/240",
+    "c6/57",
+    "c10/26",
+    "c14/35",
+    "c20/39",
+    "c21/1",
+    "c26/3",
+    "c27/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-turks",
+   "label": "the Turks",
+   "matchNames": [
+    "the Turks"
+   ],
+   "units": [
+    "c1/186",
+    "c3/31",
+    "c5/61",
+    "c6/85",
+    "c10/1",
+    "c10/2",
+    "c17/6",
+    "c20/34",
+    "c23/12",
+    "c23/13",
+    "c27/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turks",
+   "label": "Turks",
+   "matchNames": [
+    "Turks"
+   ],
+   "units": [
+    "c1/134",
+    "c1/141",
+    "c1/405",
+    "c17/4",
+    "c23/3",
+    "c23/6",
+    "c23/10",
+    "c26/40",
+    "c26/42",
+    "c26/44",
+    "c28/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sobieskis",
+   "label": "Sobieskis",
+   "matchNames": [
+    "Sobieskis"
+   ],
+   "units": [
+    "c1/133",
+    "c1/447",
+    "c3/240",
+    "c7/14",
+    "c10/26",
+    "c14/35",
+    "c20/39",
+    "c26/3",
+    "c27/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tartars",
+   "label": "Tartars",
+   "matchNames": [
+    "Tartars"
+   ],
+   "units": [
+    "c1/134",
+    "c1/136",
+    "c1/141",
+    "c1/454",
+    "c12/45",
+    "c13/28",
+    "c14/17",
+    "c23/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sulgostovskis",
+   "label": "Sulgostovskis",
+   "matchNames": [
+    "Sulgostovskis"
+   ],
+   "notNames": [
+    "the Sulgostovskis"
+   ],
+   "units": [
+    "c12/24",
+    "c12/55",
+    "c13/22",
+    "c13/33",
+    "c13/50",
+    "c14/3",
+    "c21/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bukoyemskis",
+   "label": "Bukoyemskis",
+   "matchNames": [
+    "Bukoyemskis"
+   ],
+   "notNames": [
+    "the four Bukoyemskis"
+   ],
+   "units": [
+    "c1/113",
+    "c1/156",
+    "c3/62",
+    "c6/17",
+    "c15/39",
+    "c17/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christianity",
+   "label": "Christianity",
+   "matchNames": [
+    "Christianity"
+   ],
+   "units": [
+    "c1/405",
+    "c12/29",
+    "c15/101",
+    "c26/4",
+    "c27/21",
+    "c28/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "germans",
+   "label": "Germans",
+   "matchNames": [
+    "Germans"
+   ],
+   "units": [
+    "c1/186",
+    "c1/253",
+    "c3/240",
+    "c23/10",
+    "c23/11",
+    "c27/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kohanovskis",
+   "label": "Kohanovskis",
+   "matchNames": [
+    "the Kohanovskis",
+    "Kohanovskis"
+   ],
+   "units": [
+    "c10/1",
+    "c10/8",
+    "c12/19",
+    "c12/24",
+    "c12/36",
+    "c21/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "poles",
+   "label": "Poles",
+   "matchNames": [
+    "Poles"
+   ],
+   "units": [
+    "c1/136",
+    "c1/138",
+    "c10/4",
+    "c23/1",
+    "c27/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tartar",
+   "label": "Tartar",
+   "matchNames": [
+    "Tartar"
+   ],
+   "units": [
+    "c1/131",
+    "c1/139",
+    "c1/140",
+    "c5/16",
+    "c10/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-tachevskis",
+   "label": "the Tachevskis",
+   "matchNames": [
+    "the Tachevskis",
+    "Tachevskis"
+   ],
+   "units": [
+    "c1/312",
+    "c6/8",
+    "c8/5",
+    "c21/1",
+    "c28/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "janissaries",
+   "label": "Janissaries",
+   "matchNames": [
+    "Janissaries"
+   ],
+   "units": [
+    "c1/403",
+    "c10/4",
+    "c23/11",
+    "c28/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christians",
+   "label": "Christians",
+   "matchNames": [
+    "Christians"
+   ],
+   "units": [
+    "c15/104",
+    "c23/4",
+    "c23/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "jolkievskis",
+   "label": "Jolkievskis",
+   "matchNames": [
+    "Jolkievskis"
+   ],
+   "units": [
+    "c1/133",
+    "c3/240",
+    "c10/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pangovskis",
+   "label": "Pangovskis",
+   "matchNames": [
+    "Pangovskis"
+   ],
+   "units": [
+    "c1/449",
+    "c3/240",
+    "c10/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-jews",
+   "label": "the Jews",
+   "matchNames": [
+    "the Jews"
+   ],
+   "units": [
+    "c1/189",
+    "c17/27",
+    "c25/69"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-silnitskis",
+   "label": "the Silnitskis",
+   "matchNames": [
+    "the Silnitskis",
+    "Silnitskis"
+   ],
+   "units": [
+    "c10/1",
+    "c14/24",
+    "c21/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zabierzovskis",
+   "label": "Zabierzovskis",
+   "matchNames": [
+    "Zabierzovskis"
+   ],
+   "units": [
+    "c10/26",
+    "c12/24",
+    "c14/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armenians",
+   "label": "Armenians",
+   "matchNames": [
+    "Armenians"
+   ],
+   "units": [
+    "c3/240",
+    "c5/40"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "daniloviches",
+   "label": "Daniloviches",
+   "matchNames": [
+    "Daniloviches"
+   ],
+   "units": [
+    "c1/447",
+    "c3/240"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "danilovitches",
+   "label": "Danilovitches",
+   "matchNames": [
+    "Danilovitches"
+   ],
+   "units": [
+    "c1/133",
+    "c10/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "krepetskis",
+   "label": "Krepetskis",
+   "matchNames": [
+    "Krepetskis"
+   ],
+   "notNames": [
+    "the two Krepetskis"
+   ],
+   "units": [
+    "c15/42",
+    "c23/36"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "porte",
+   "label": "Porte",
+   "matchNames": [
+    "Porte"
+   ],
+   "units": [
+    "c1/399",
+    "c10/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pregonovskis",
+   "label": "Pregonovskis",
+   "matchNames": [
+    "Pregonovskis"
+   ],
+   "units": [
+    "c1/117",
+    "c1/118"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "radom-jews",
+   "label": "Radom Jews",
+   "matchNames": [
+    "Radom Jews"
+   ],
+   "units": [
+    "c12/31",
+    "c23/113"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-empire",
+   "label": "the Empire",
+   "matchNames": [
+    "the Empire"
+   ],
+   "units": [
+    "c6/88",
+    "c10/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "usviats",
+   "label": "Usviats",
+   "matchNames": [
+    "Usviats"
+   ],
+   "units": [
+    "c1/119",
+    "c1/120"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cossacks",
+   "label": "Cossacks",
+   "matchNames": [
+    "Cossacks"
+   ],
+   "units": [
+    "c23/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herburts",
+   "label": "Herburts",
+   "matchNames": [
+    "Herburts"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kalinovskis",
+   "label": "Kalinovskis",
+   "matchNames": [
+    "Kalinovskis"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kashubians",
+   "label": "Kashubians",
+   "matchNames": [
+    "Kashubians"
+   ],
+   "units": [
+    "c28/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "knights-of-tachevo",
+   "label": "Knights of Tachevo",
+   "matchNames": [
+    "Knights of Tachevo"
+   ],
+   "units": [
+    "c3/72"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "knights-of-the-cross",
+   "label": "Knights of the Cross",
+   "matchNames": [
+    "Knights of the Cross"
+   ],
+   "units": [
+    "c25/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lehistan",
+   "label": "Lehistan",
+   "matchNames": [
+    "Lehistan"
+   ],
+   "units": [
+    "c10/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "luther-s-adherents",
+   "label": "Luther's adherents",
+   "matchNames": [
+    "Luther's adherents"
+   ],
+   "units": [
+    "c28/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osmanli",
+   "label": "Osmanli",
+   "matchNames": [
+    "Osmanli"
+   ],
+   "units": [
+    "c28/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "podgaiyetskis",
+   "label": "Podgaiyetskis",
+   "matchNames": [
+    "Podgaiyetskis"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "podlodovskis",
+   "label": "Podlodovskis",
+   "matchNames": [
+    "Podlodovskis"
+   ],
+   "units": [
+    "c12/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "potvorovskis",
+   "label": "Potvorovskis",
+   "matchNames": [
+    "Potvorovskis"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pretvits",
+   "label": "Pretvits",
+   "matchNames": [
+    "Pretvits"
+   ],
+   "units": [
+    "c1/141"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "radom-outcasts",
+   "label": "Radom outcasts",
+   "matchNames": [
+    "Radom outcasts"
+   ],
+   "units": [
+    "c24/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swedes",
+   "label": "Swedes",
+   "matchNames": [
+    "Swedes"
+   ],
+   "units": [
+    "c23/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-cossacks-of-the-household",
+   "label": "the Cossacks of the household",
+   "matchNames": [
+    "the Cossacks of the household"
+   ],
+   "units": [
+    "c6/80"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tsyprianovitches",
+   "label": "Tsyprianovitches",
+   "matchNames": [
+    "Tsyprianovitches"
+   ],
+   "units": [
+    "c26/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vishnievetskis",
+   "label": "Vishnievetskis",
+   "matchNames": [
+    "Vishnievetskis"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yaglovetskis",
+   "label": "Yaglovetskis",
+   "matchNames": [
+    "Yaglovetskis"
+   ],
+   "units": [
+    "c1/133"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yelo-bukoyemskis",
+   "label": "Yelo-Bukoyemskis",
+   "matchNames": [
+    "Yelo-Bukoyemskis"
+   ],
+   "units": [
+    "c1/114"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zbierhovski-s-regiment",
+   "label": "Zbierhovski's regiment",
+   "matchNames": [
+    "Zbierhovski's regiment"
+   ],
+   "units": [
+    "c20/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Pomorani",
+   "kind": "other"
+  },
+  {
+   "label": "Polish",
+   "kind": "other"
+  },
+  {
+   "label": "Amor",
+   "kind": "other"
+  },
+  {
+   "label": "Armenian",
+   "kind": "other"
+  },
+  {
+   "label": "Crimean",
+   "kind": "other"
+  },
+  {
+   "label": "Dantsic",
+   "kind": "other"
+  },
+  {
+   "label": "Duke of Lorraine",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Ecclesiastes",
+   "kind": "other"
+  },
+  {
+   "label": "French",
+   "kind": "other"
+  },
+  {
+   "label": "German lands",
+   "kind": "other"
+  },
+  {
+   "label": "Gradiva",
+   "kind": "other"
+  },
+  {
+   "label": "Hungerdeath",
+   "kind": "other"
+  },
+  {
+   "label": "King David",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Lazarus",
+   "kind": "other"
+  },
+  {
+   "label": "Mazovian",
+   "kind": "other"
+  },
+  {
+   "label": "Mordovnia",
+   "kind": "other"
+  },
+  {
+   "label": "Pole",
+   "kind": "other"
+  },
+  {
+   "label": "Russ",
+   "kind": "other"
+  },
+  {
+   "label": "the Elector",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "the four Bukoyemskis",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "the Sulgostovskis",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "the two Krepetskis",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Turkish Sultan",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Sieninskis",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Jews",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Swedish war",
+   "kind": "printed only inside a longer name"
+  }
+ ],
+ "relations": [
+  {
+   "person": "pan-gideon-pangovski",
+   "place": "radom",
+   "unit": "c1/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon-pangovski",
+   "place": "yedlina",
+   "unit": "c1/7",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pangovski",
+   "place": "belchantska",
+   "unit": "c1/62",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav-tsyprianovitch",
+   "place": "yedlinka",
+   "unit": "c1/63",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-bukoyemski",
+   "place": "the-ukraine",
+   "unit": "c1/112",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-bukoyemski",
+   "place": "the-ukraine",
+   "unit": "c1/120",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "the-ukraine",
+   "unit": "c1/121",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "the-ukraine",
+   "unit": "c1/121",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c1/130",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "brejani",
+   "unit": "c1/249",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "yedlinka",
+   "unit": "c1/288",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c1/288",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tsyprianovitch",
+   "place": "yedlinka",
+   "unit": "c1/288",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash-bukoyemski",
+   "place": "yedlinka",
+   "unit": "c1/289",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-bukoyemski",
+   "place": "yedlinka",
+   "unit": "c1/289",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "yedlinka",
+   "unit": "c1/289",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c1/290",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-tachevski",
+   "place": "charny",
+   "unit": "c1/312",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c1/385",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "raygrod",
+   "unit": "c1/388",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "warsaw",
+   "unit": "c1/392",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "raygrod",
+   "unit": "c1/393",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "raygrod",
+   "unit": "c1/393",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "deviantkievich",
+   "place": "hotsim",
+   "unit": "c1/403",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "vyrambki",
+   "unit": "c2/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tsyprianovitch",
+   "place": "yedlinka",
+   "unit": "c3/16",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "vyrambki",
+   "unit": "c3/28",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "vyrambki",
+   "unit": "c3/28",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "yedlina",
+   "unit": "c3/57",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "yedlina",
+   "unit": "c3/57",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "vyrambki",
+   "unit": "c3/65",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "vyrambki",
+   "unit": "c3/164",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marek",
+   "place": "vyrambki",
+   "unit": "c3/164",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "vyrambki",
+   "unit": "c3/164",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "vyrambki",
+   "unit": "c3/164",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "yedlina",
+   "unit": "c3/195",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "yedlinka",
+   "unit": "c3/234",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "yedlinka",
+   "unit": "c3/234",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tachevski",
+   "place": "belchantska",
+   "unit": "c3/240",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tachevski",
+   "place": "tachevo",
+   "unit": "c3/240",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "vyrambki",
+   "unit": "c4/13",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "vyrambki",
+   "unit": "c4/38",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "belchantska",
+   "unit": "c4/104",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "belchantska",
+   "unit": "c4/104",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "yedlinka",
+   "unit": "c5/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "vyrambki",
+   "unit": "c5/17",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "voitushko",
+   "place": "vyrambki",
+   "unit": "c5/42",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "yedlinka",
+   "unit": "c5/48",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c5/48",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c6/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tsyprianovitch-of-yedlinka",
+   "place": "yedlinka",
+   "unit": "c6/11",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "prityk",
+   "unit": "c6/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-tachevski",
+   "place": "vyrambki",
+   "unit": "c6/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stashko",
+   "place": "vyrambki",
+   "unit": "c6/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c6/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c6/50",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "yedlinka",
+   "unit": "c6/57",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "vyrambki",
+   "unit": "c6/64",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "cracow",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "warsaw",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "cracow",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "warsaw",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "cracow",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "warsaw",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "cracow",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "warsaw",
+   "unit": "c6/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-lyubomirski",
+   "place": "berlin",
+   "unit": "c6/80",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "viktor",
+   "place": "berlin",
+   "unit": "c6/80",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "radom",
+   "unit": "c7/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "yedlinka",
+   "unit": "c7/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "yedlinka",
+   "unit": "c7/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yan",
+   "place": "yedlinka",
+   "unit": "c7/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-glominski",
+   "place": "prityk",
+   "unit": "c7/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "warsaw",
+   "unit": "c7/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tachevski-of-vyrambki",
+   "place": "vyrambki",
+   "unit": "c7/38",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yan-bukoyemski",
+   "place": "the-ukraine",
+   "unit": "c7/63",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-tachevski",
+   "place": "the-ukraine",
+   "unit": "c7/65",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c9/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c9/19",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "yedlina",
+   "unit": "c9/19",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c9/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "yedlina",
+   "unit": "c9/30",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-prylubski",
+   "place": "olkuts",
+   "unit": "c9/57",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "michael-chartoryski",
+   "place": "sandomir",
+   "unit": "c10/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "michael-chartoryski",
+   "place": "prityk",
+   "unit": "c10/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "michael-chartoryski",
+   "place": "warsaw",
+   "unit": "c10/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "tököli",
+   "place": "hungary",
+   "unit": "c10/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tököli",
+   "place": "koshytsi",
+   "unit": "c10/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c10/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tvorkovski",
+   "place": "radom",
+   "unit": "c10/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-grothus",
+   "place": "raigrod",
+   "unit": "c10/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c11/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "radom",
+   "unit": "c11/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c11/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "radom",
+   "unit": "c12/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c12/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "radom",
+   "unit": "c12/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "radom",
+   "unit": "c12/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "radom",
+   "unit": "c12/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "radom",
+   "unit": "c12/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c12/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tvorkovski",
+   "place": "radom",
+   "unit": "c12/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "agneshka",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "johanna",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tekla",
+   "place": "belchantska",
+   "unit": "c12/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "russia",
+   "unit": "c12/45",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "belchantska",
+   "unit": "c14/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c15/10",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "prityk",
+   "unit": "c15/16",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-sieninski",
+   "place": "prityk",
+   "unit": "c15/16",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c15/37",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c15/41",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c15/42",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "warsaw",
+   "unit": "c15/68",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "senkotsin",
+   "unit": "c15/82",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "groyets",
+   "unit": "c15/91",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "bialobregi",
+   "unit": "c15/91",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "groyets",
+   "unit": "c15/91",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "bialobregi",
+   "unit": "c15/91",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "yan",
+   "place": "groyets",
+   "unit": "c15/91",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yan",
+   "place": "bialobregi",
+   "unit": "c15/91",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c15/148",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c15/148",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "vilchopolski",
+   "place": "belchantska",
+   "unit": "c15/148",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "belchantska",
+   "unit": "c16/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "belchantska",
+   "unit": "c16/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "krepetski",
+   "place": "belchantska",
+   "unit": "c16/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "krepetski",
+   "place": "radom",
+   "unit": "c16/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "krepetski",
+   "place": "prityk",
+   "unit": "c16/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "krepetski",
+   "place": "yedlina",
+   "unit": "c16/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "belchantska",
+   "unit": "c16/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vilchopolski",
+   "place": "belchantska",
+   "unit": "c16/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "radom",
+   "unit": "c16/91",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vilchopolski",
+   "place": "radom",
+   "unit": "c16/91",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bukoyemski",
+   "place": "yedlinka",
+   "unit": "c17/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "yedlinka",
+   "unit": "c17/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush-bukoyemski",
+   "place": "yedlinka",
+   "unit": "c17/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c17/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "belchantska",
+   "unit": "c17/32",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c18/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "yedlinka",
+   "unit": "c18/18",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "old-krepetski",
+   "place": "yedlinka",
+   "unit": "c19/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "belchantska",
+   "unit": "c19/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tvorkovski",
+   "place": "radom",
+   "unit": "c19/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vilchopolski",
+   "place": "radom",
+   "unit": "c19/25",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "belchantska",
+   "unit": "c19/31",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c19/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "radom",
+   "unit": "c20/39",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "radom",
+   "unit": "c21/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "radom",
+   "unit": "c21/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "the-bernardine-cloister",
+   "unit": "c21/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "vilchopolski",
+   "place": "yedlinka",
+   "unit": "c21/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "old-krepetski",
+   "place": "radom",
+   "unit": "c21/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "old-krepetski",
+   "place": "lublin",
+   "unit": "c21/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "yedlinka",
+   "unit": "c21/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "yedlinka",
+   "unit": "c21/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "yedlinka",
+   "unit": "c21/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "yedlinka",
+   "unit": "c21/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlinka",
+   "unit": "c21/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pani-dzvonkovski",
+   "place": "yedlinka",
+   "unit": "c21/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-anulka",
+   "place": "yedlinka",
+   "unit": "c21/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "hotsim",
+   "unit": "c23/10",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "hotsim",
+   "unit": "c23/10",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-yablonovski",
+   "place": "trembovla",
+   "unit": "c23/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "belchantska",
+   "unit": "c23/32",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "vyrambki",
+   "unit": "c23/32",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c23/32",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "belchantska",
+   "unit": "c23/59",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "yedlina",
+   "unit": "c23/59",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "radom",
+   "unit": "c23/59",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "belchantska",
+   "unit": "c23/59",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "yedlina",
+   "unit": "c23/59",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "radom",
+   "unit": "c23/59",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "radom",
+   "unit": "c23/60",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "oronka",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "oronsk",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "sucha",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "krogulha",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "shydlovets",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "mrochkov",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 6,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "bzin",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 7,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "kieltse",
+   "unit": "c23/63",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 8,
+   "confidence": "medium"
+  },
+  {
+   "person": "tsyprianovitch-of-yedlinka",
+   "place": "yedlinka",
+   "unit": "c23/104",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "cracow",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "yedlinka",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "radom",
+   "unit": "c23/111",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "bukoyemski",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash-bukoyemski",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-matchynski",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "cracow",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "yedlinka",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c23/111",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "kieltse",
+   "unit": "c23/111",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "radom",
+   "unit": "c23/113",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "anulka",
+   "place": "yedlinka",
+   "unit": "c23/113",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "radom",
+   "unit": "c23/113",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "yedlinka",
+   "unit": "c23/113",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "warsaw",
+   "unit": "c25/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "krepetski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marek",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "martsian",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mateush",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-gideon",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-tachevski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-zbierhovski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-sieninski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-zbierhovski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tachevski",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "shydlovets",
+   "unit": "c25/69",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panna-sieninski",
+   "place": "cracow",
+   "unit": "c26/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yan-iii",
+   "place": "europe",
+   "unit": "c26/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "cracow",
+   "unit": "c26/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-serafin",
+   "place": "lvoff",
+   "unit": "c26/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "stanislav",
+   "place": "cracow",
+   "unit": "c26/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "yatsek",
+   "place": "cracow",
+   "unit": "c26/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lukash",
+   "place": "cracow",
+   "unit": "c26/50",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tachevski",
+   "place": "cracow",
+   "unit": "c27/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pan-marek-matchynski",
+   "place": "vienna",
+   "unit": "c27/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "father-voynovski",
+   "place": "tarnovski-heights",
+   "unit": "c27/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

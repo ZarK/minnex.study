@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# One line per Work, written by scripts/data/write-work-index.mjs: branches that each added Works keep
+# every line when they merge. Run the script again after the merge.
+server/corpus/works/index.mjs merge=union
+
+*.docx binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary

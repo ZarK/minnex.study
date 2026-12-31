@@ -1,0 +1,9026 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "bird-ladys-life-rocky-mountains",
+ "editionId": "gutenberg-bird-ladys-life-rocky-mountains",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-31",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-31",
+ "setting": {
+  "startYear": 1873,
+  "endYear": 1873
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 76,
+  "places": 226,
+  "events": 2,
+  "groups": 16,
+  "identified": 5,
+  "located": 78,
+  "relations": 340
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c9",
+   "c17"
+  ],
+  "reference": {
+   "names": 73,
+   "recurring": 42
+  },
+  "coverage": 0.9761,
+  "correctness": 1,
+  "checkedEntries": 89
+ },
+ "people": [
+  {
+   "key": "evans",
+   "label": "Evans",
+   "matchNames": [
+    "Mrs. Evans",
+    "Evans"
+   ],
+   "notNames": [
+    "Evans's house"
+   ],
+   "units": [
+    "c6/27",
+    "c7/5",
+    "c7/13",
+    "c8/7",
+    "c8/8",
+    "c8/10",
+    "c8/11",
+    "c8/12",
+    "c8/13",
+    "c8/16",
+    "c8/17",
+    "c8/21",
+    "c8/23",
+    "c8/25",
+    "c8/26",
+    "c8/27",
+    "c8/28",
+    "c8/30",
+    "c9/5",
+    "c9/10",
+    "c9/11",
+    "c9/13",
+    "c9/16",
+    "c9/22",
+    "c9/25",
+    "c12/11",
+    "c13/12",
+    "c13/17",
+    "c14/17",
+    "c15/3",
+    "c15/11",
+    "c16/1",
+    "c16/13",
+    "c16/16",
+    "c16/17",
+    "c17/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jim",
+   "label": "Jim",
+   "matchNames": [
+    "Jim"
+   ],
+   "units": [
+    "c6/25",
+    "c7/5",
+    "c7/6",
+    "c7/9",
+    "c7/10",
+    "c7/11",
+    "c7/12",
+    "c7/13",
+    "c7/15",
+    "c7/23",
+    "c7/24",
+    "c7/26",
+    "c7/27",
+    "c9/4",
+    "c13/18",
+    "c14/15",
+    "c14/20",
+    "c15/3",
+    "c15/26",
+    "c15/27",
+    "c16/1",
+    "c16/17",
+    "c17/1",
+    "c17/5",
+    "c17/7",
+    "c17/8",
+    "c17/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mountain-jim",
+   "label": "Mountain Jim",
+   "matchNames": [
+    "Mountain Jim"
+   ],
+   "units": [
+    "c6/1",
+    "c6/25",
+    "c6/27",
+    "c7/1",
+    "c7/5",
+    "c8/8",
+    "c8/12",
+    "c8/13",
+    "c8/23",
+    "c9/3",
+    "c9/4",
+    "c9/14",
+    "c9/23",
+    "c13/1",
+    "c13/16",
+    "c15/27",
+    "c16/7",
+    "c17/10",
+    "c17/12",
+    "c17/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chalmers",
+   "label": "Chalmers",
+   "matchNames": [
+    "Mrs. Chalmers",
+    "Chalmers"
+   ],
+   "units": [
+    "c4/7",
+    "c5/3",
+    "c5/5",
+    "c5/6",
+    "c5/7",
+    "c5/8",
+    "c5/11",
+    "c5/12",
+    "c5/16",
+    "c5/17",
+    "c5/20",
+    "c5/21",
+    "c5/24",
+    "c5/25",
+    "c6/3",
+    "c6/16",
+    "c9/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-kavan",
+   "label": "Mr. Kavan",
+   "matchNames": [
+    "Mr. Kavan",
+    "Kavan"
+   ],
+   "units": [
+    "c13/17",
+    "c13/18",
+    "c14/10",
+    "c14/12",
+    "c14/17",
+    "c15/8",
+    "c15/11",
+    "c15/12",
+    "c15/14",
+    "c15/15",
+    "c15/19",
+    "c15/22",
+    "c15/26",
+    "c16/17",
+    "c17/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-nugent",
+   "label": "Mr. Nugent",
+   "matchNames": [
+    "Mr. Nugent"
+   ],
+   "units": [
+    "c7/27",
+    "c8/12",
+    "c9/4",
+    "c14/3",
+    "c14/13",
+    "c14/17",
+    "c15/3",
+    "c15/13",
+    "c15/15",
+    "c17/4",
+    "c17/7",
+    "c17/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edwards",
+   "label": "Edwards",
+   "matchNames": [
+    "Mrs. Edwards",
+    "Edwards"
+   ],
+   "units": [
+    "c7/5",
+    "c8/10",
+    "c8/17",
+    "c8/21",
+    "c9/16",
+    "c13/14",
+    "c14/17",
+    "c14/19",
+    "c15/22",
+    "c16/9",
+    "c16/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-buchan",
+   "label": "Mr. Buchan",
+   "matchNames": [
+    "Mr. Buchan",
+    "Buchan"
+   ],
+   "units": [
+    "c8/23",
+    "c13/17",
+    "c14/11",
+    "c14/20",
+    "c15/8",
+    "c15/15",
+    "c15/23",
+    "c16/17",
+    "c17/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lyman",
+   "label": "Lyman",
+   "matchNames": [
+    "Lyman"
+   ],
+   "units": [
+    "c15/19",
+    "c15/22",
+    "c15/26",
+    "c15/27",
+    "c16/7",
+    "c16/17",
+    "c17/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-c",
+   "label": "Mrs. C",
+   "matchNames": [
+    "Mrs. C"
+   ],
+   "units": [
+    "c5/3",
+    "c5/7",
+    "c5/11",
+    "c5/17",
+    "c5/20",
+    "c5/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-h",
+   "label": "Dr. H",
+   "matchNames": [
+    "Dr. H"
+   ],
+   "units": [
+    "c5/12",
+    "c6/5",
+    "c6/7",
+    "c6/8",
+    "c6/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "governor-hunt",
+   "label": "Governor Hunt",
+   "matchNames": [
+    "Governor Hunt",
+    "Hunt"
+   ],
+   "units": [
+    "c3/9",
+    "c9/22",
+    "c9/23",
+    "c9/24",
+    "c10/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "manitou",
+   "label": "Manitou",
+   "matchNames": [
+    "Manitou"
+   ],
+   "units": [
+    "c10/1",
+    "c10/11",
+    "c10/18",
+    "c10/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-k",
+   "label": "Mr. K",
+   "matchNames": [
+    "Mr. K"
+   ],
+   "units": [
+    "c15/8",
+    "c15/12",
+    "c15/15",
+    "c15/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colonel-kittridge",
+   "label": "Colonel Kittridge",
+   "matchNames": [
+    "Colonel Kittridge",
+    "Kittridge"
+   ],
+   "units": [
+    "c10/20",
+    "c10/25",
+    "c10/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "comanche-bill",
+   "label": "Comanche Bill",
+   "matchNames": [
+    "Comanche Bill"
+   ],
+   "units": [
+    "c9/23",
+    "c11/1",
+    "c11/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "griffith-evans",
+   "label": "Griffith Evans",
+   "matchNames": [
+    "Griffith Evans"
+   ],
+   "units": [
+    "c6/27",
+    "c8/1",
+    "c8/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-kingsley",
+   "label": "Miss Kingsley",
+   "matchNames": [
+    "Miss Kingsley",
+    "Kingsley"
+   ],
+   "units": [
+    "c3/9",
+    "c10/13",
+    "c10/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-perry",
+   "label": "Mr. Perry",
+   "matchNames": [
+    "Mr. Perry"
+   ],
+   "units": [
+    "c10/4",
+    "c10/5",
+    "c10/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-dewy",
+   "label": "Mrs. Dewy",
+   "matchNames": [
+    "Mrs. Dewy"
+   ],
+   "notNames": [
+    "Mr. and Mrs. Dewy"
+   ],
+   "units": [
+    "c8/20",
+    "c9/4",
+    "c9/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-and-mrs-h",
+   "label": "Dr. and Mrs. H",
+   "matchNames": [
+    "Dr. and Mrs. H"
+   ],
+   "units": [
+    "c6/9",
+    "c6/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-holland",
+   "label": "Dr. Holland",
+   "matchNames": [
+    "Dr. Holland"
+   ],
+   "units": [
+    "c5/8",
+    "c15/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-hughes",
+   "label": "Dr. Hughes",
+   "matchNames": [
+    "Dr. Hughes"
+   ],
+   "units": [
+    "c5/11",
+    "c16/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miller",
+   "label": "Miller",
+   "matchNames": [
+    "Miller"
+   ],
+   "units": [
+    "c17/1",
+    "c17/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-b",
+   "label": "Miss B",
+   "matchNames": [
+    "Miss B"
+   ],
+   "units": [
+    "c8/28",
+    "c15/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-link",
+   "label": "Mr. Link",
+   "matchNames": [
+    "Mr. Link"
+   ],
+   "units": [
+    "c10/27",
+    "c11/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-thornton",
+   "label": "Mr. Thornton",
+   "matchNames": [
+    "Mr. Thornton"
+   ],
+   "units": [
+    "c10/20",
+    "c10/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs",
+   "label": "Mrs",
+   "matchNames": [
+    "Mrs"
+   ],
+   "notNames": [
+    "Dr. and Mrs. Hughes",
+    "Mr. and Mrs. Dewy",
+    "Mrs. Grundy"
+   ],
+   "units": [
+    "c5/12",
+    "c10/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "mrs-h",
+   "label": "Mrs. H",
+   "matchNames": [
+    "Mrs. H"
+   ],
+   "units": [
+    "c6/5",
+    "c6/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-hughes",
+   "label": "Mrs. Hughes",
+   "matchNames": [
+    "Mrs. Hughes"
+   ],
+   "notNames": [
+    "Dr. and Mrs. Hughes"
+   ],
+   "units": [
+    "c5/11",
+    "c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-link",
+   "label": "Mrs. Link",
+   "matchNames": [
+    "Mrs. Link"
+   ],
+   "units": [
+    "c10/26",
+    "c11/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rocky-mountain-jim",
+   "label": "Rocky Mountain Jim",
+   "matchNames": [
+    "Rocky Mountain Jim"
+   ],
+   "units": [
+    "c6/25",
+    "c17/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q63438251"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "wild-bill",
+   "label": "Wild Bill",
+   "matchNames": [
+    "Wild Bill"
+   ],
+   "units": [
+    "c9/23",
+    "c14/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bishop-wilberforce",
+   "label": "Bishop Wilberforce",
+   "matchNames": [
+    "Bishop Wilberforce"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bob-craik",
+   "label": "Bob Craik",
+   "matchNames": [
+    "Bob Craik"
+   ],
+   "units": [
+    "c11/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bowles",
+   "label": "Bowles",
+   "matchNames": [
+    "Bowles"
+   ],
+   "units": [
+    "c3/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buffalo-bill",
+   "label": "Buffalo Bill",
+   "matchNames": [
+    "Buffalo Bill"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q202285"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "daniel-gray",
+   "label": "Daniel Gray",
+   "matchNames": [
+    "Daniel Gray"
+   ],
+   "units": [
+    "c5/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "donner",
+   "label": "Donner",
+   "matchNames": [
+    "Donner"
+   ],
+   "units": [
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dore",
+   "label": "Dore",
+   "matchNames": [
+    "Dore"
+   ],
+   "units": [
+    "c16/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-bell",
+   "label": "Dr. Bell",
+   "matchNames": [
+    "Dr. Bell"
+   ],
+   "units": [
+    "c10/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-candlish",
+   "label": "Dr. Candlish",
+   "matchNames": [
+    "Dr. Candlish"
+   ],
+   "units": [
+    "c11/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-hughes-2",
+   "label": "DR. HUGHES",
+   "matchNames": [
+    "DR. HUGHES"
+   ],
+   "units": [
+    "c16/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-johnson",
+   "label": "Dr. Johnson",
+   "matchNames": [
+    "Dr. Johnson"
+   ],
+   "units": [
+    "c5/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "general-palmer",
+   "label": "General Palmer",
+   "matchNames": [
+    "General Palmer"
+   ],
+   "units": [
+    "c10/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "griff",
+   "label": "Griff",
+   "matchNames": [
+    "Griff"
+   ],
+   "units": [
+    "c8/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hepworth-dixon",
+   "label": "Hepworth Dixon",
+   "matchNames": [
+    "Hepworth Dixon"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mammon",
+   "label": "Mammon",
+   "matchNames": [
+    "Mammon"
+   ],
+   "units": [
+    "c6/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-bird",
+   "label": "Miss Bird",
+   "matchNames": [
+    "Miss Bird"
+   ],
+   "units": [
+    "c9/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-p",
+   "label": "Miss P",
+   "matchNames": [
+    "Miss P"
+   ],
+   "units": [
+    "c10/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-perry",
+   "label": "Miss Perry",
+   "matchNames": [
+    "Miss Perry"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-and-mrs-edwards",
+   "label": "Mr. and Mrs. Edwards",
+   "matchNames": [
+    "Mr. and Mrs. Edwards"
+   ],
+   "units": [
+    "c12/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-b",
+   "label": "Mr. B",
+   "matchNames": [
+    "Mr. B"
+   ],
+   "units": [
+    "c15/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-chalmers",
+   "label": "Mr. Chalmers'",
+   "matchNames": [
+    "Mr. Chalmers'"
+   ],
+   "units": [
+    "c4/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-d",
+   "label": "Mr. D",
+   "matchNames": [
+    "Mr. D"
+   ],
+   "units": [
+    "c9/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-dewy",
+   "label": "Mr. Dewy",
+   "matchNames": [
+    "Mr. Dewy"
+   ],
+   "units": [
+    "c8/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-donner",
+   "label": "Mr. Donner",
+   "matchNames": [
+    "Mr. Donner"
+   ],
+   "units": [
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-fodder",
+   "label": "Mr. Fodder",
+   "matchNames": [
+    "Mr. Fodder"
+   ],
+   "units": [
+    "c17/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-g",
+   "label": "Mr. G",
+   "matchNames": [
+    "Mr. G"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-iliff",
+   "label": "Mr. Iliff",
+   "matchNames": [
+    "Mr. Iliff"
+   ],
+   "units": [
+    "c10/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-lyman",
+   "label": "Mr. Lyman",
+   "matchNames": [
+    "Mr. Lyman"
+   ],
+   "units": [
+    "c15/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-stuart",
+   "label": "Mr. Stuart",
+   "matchNames": [
+    "Mr. Stuart"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-t",
+   "label": "Mr. T",
+   "matchNames": [
+    "Mr. T"
+   ],
+   "units": [
+    "c10/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-w",
+   "label": "Mr. W",
+   "matchNames": [
+    "Mr. W"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-waller",
+   "label": "Mr. Waller",
+   "matchNames": [
+    "Mr. Waller"
+   ],
+   "units": [
+    "c12/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-donner",
+   "label": "Mrs. Donner",
+   "matchNames": [
+    "Mrs. Donner"
+   ],
+   "units": [
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-l",
+   "label": "Mrs. L",
+   "matchNames": [
+    "Mrs. L"
+   ],
+   "units": [
+    "c11/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orion",
+   "label": "Orion",
+   "matchNames": [
+    "Orion"
+   ],
+   "units": [
+    "c7/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "president-hayes",
+   "label": "President Hayes",
+   "matchNames": [
+    "President Hayes"
+   ],
+   "units": [
+    "c12/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q35686"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "rigollot",
+   "label": "Rigollot",
+   "matchNames": [
+    "Rigollot"
+   ],
+   "units": [
+    "c3/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sam-edwards",
+   "label": "Sam Edwards",
+   "matchNames": [
+    "Sam Edwards"
+   ],
+   "units": [
+    "c9/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sam-slick",
+   "label": "Sam Slick",
+   "matchNames": [
+    "Sam Slick"
+   ],
+   "units": [
+    "c11/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "texas-jack",
+   "label": "Texas Jack",
+   "matchNames": [
+    "Texas Jack"
+   ],
+   "units": [
+    "c14/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-a-kempis",
+   "label": "Thomas a Kempis",
+   "matchNames": [
+    "Thomas a Kempis"
+   ],
+   "units": [
+    "c5/8"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q220976"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "thomas-chalmers",
+   "label": "Thomas Chalmers",
+   "matchNames": [
+    "Thomas Chalmers"
+   ],
+   "units": [
+    "c5/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "victoria",
+   "label": "Victoria",
+   "matchNames": [
+    "Victoria"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q9439"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  }
+ ],
+ "places": [
+  {
+   "key": "colorado",
+   "label": "Colorado",
+   "matchNames": [
+    "Colorado"
+   ],
+   "units": [
+    "c1/6",
+    "c3/1",
+    "c3/7",
+    "c3/9",
+    "c3/14",
+    "c3/15",
+    "c4/1",
+    "c4/8",
+    "c5/5",
+    "c6/5",
+    "c6/7",
+    "c6/8",
+    "c6/16",
+    "c6/25",
+    "c7/10",
+    "c7/14",
+    "c7/17",
+    "c8/1",
+    "c8/8",
+    "c8/30",
+    "c9/4",
+    "c9/20",
+    "c9/27",
+    "c10/5",
+    "c10/6",
+    "c10/7",
+    "c10/8",
+    "c10/13",
+    "c10/16",
+    "c10/20",
+    "c11/11",
+    "c11/12",
+    "c11/15",
+    "c12/8",
+    "c12/14",
+    "c13/7",
+    "c14/6",
+    "c14/9",
+    "c14/11",
+    "c15/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1261"
+   },
+   "point": {
+    "lon": -105.5,
+    "lat": 39,
+    "featureId": "wikidata:Q1261",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "estes-park",
+   "label": "Estes Park",
+   "matchNames": [
+    "Estes Park"
+   ],
+   "units": [
+    "c1/6",
+    "c4/5",
+    "c4/7",
+    "c5/3",
+    "c5/17",
+    "c5/20",
+    "c5/21",
+    "c5/24",
+    "c5/25",
+    "c6/1",
+    "c6/13",
+    "c6/16",
+    "c6/26",
+    "c7/4",
+    "c7/6",
+    "c7/14",
+    "c7/28",
+    "c8/1",
+    "c8/4",
+    "c8/5",
+    "c8/6",
+    "c8/8",
+    "c8/9",
+    "c8/10",
+    "c8/30",
+    "c10/20",
+    "c11/15",
+    "c12/11",
+    "c13/12",
+    "c14/9",
+    "c16/9",
+    "c16/14",
+    "c16/15",
+    "c16/16",
+    "c17/9",
+    "c17/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1010533"
+   },
+   "point": {
+    "lon": -105.51916666667,
+    "lat": 40.372777777778,
+    "featureId": "wikidata:Q1010533",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "denver",
+   "label": "Denver",
+   "matchNames": [
+    "Denver"
+   ],
+   "notNames": [
+    "Denver and Rio Grande Railroad"
+   ],
+   "units": [
+    "c4/5",
+    "c6/13",
+    "c6/16",
+    "c7/5",
+    "c7/8",
+    "c8/10",
+    "c8/21",
+    "c8/23",
+    "c8/26",
+    "c8/27",
+    "c9/1",
+    "c9/14",
+    "c9/20",
+    "c9/22",
+    "c9/23",
+    "c9/24",
+    "c9/29",
+    "c10/8",
+    "c10/13",
+    "c11/14",
+    "c11/15",
+    "c12/5",
+    "c12/6",
+    "c12/9",
+    "c12/11",
+    "c12/12",
+    "c12/14",
+    "c12/19",
+    "c13/9",
+    "c13/12",
+    "c14/6",
+    "c14/11",
+    "c14/12",
+    "c14/19",
+    "c15/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q16554"
+   },
+   "point": {
+    "lon": -104.98472222222,
+    "lat": 39.739166666667,
+    "featureId": "wikidata:Q16554",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "long-s-peak",
+   "label": "Long's Peak",
+   "matchNames": [
+    "Long's Peak"
+   ],
+   "units": [
+    "c5/12",
+    "c5/15",
+    "c5/19",
+    "c5/20",
+    "c5/25",
+    "c6/26",
+    "c6/27",
+    "c7/1",
+    "c7/3",
+    "c7/4",
+    "c7/5",
+    "c7/6",
+    "c7/8",
+    "c7/14",
+    "c7/17",
+    "c8/3",
+    "c8/6",
+    "c8/10",
+    "c8/12",
+    "c8/19",
+    "c8/25",
+    "c9/8",
+    "c10/20",
+    "c12/11",
+    "c13/12",
+    "c14/9",
+    "c15/6",
+    "c15/10",
+    "c15/22",
+    "c15/23",
+    "c15/26",
+    "c15/27",
+    "c16/14",
+    "c17/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "plains",
+   "label": "Plains",
+   "matchNames": [
+    "the Plains",
+    "Plains"
+   ],
+   "units": [
+    "c3/9",
+    "c3/11",
+    "c3/16",
+    "c3/17",
+    "c6/19",
+    "c6/25",
+    "c7/7",
+    "c7/8",
+    "c7/12",
+    "c7/17",
+    "c8/6",
+    "c8/8",
+    "c8/13",
+    "c8/21",
+    "c9/8",
+    "c9/20",
+    "c9/22",
+    "c9/24",
+    "c9/25",
+    "c10/11",
+    "c11/7",
+    "c13/10",
+    "c13/14",
+    "c14/5",
+    "c14/9",
+    "c15/27",
+    "c16/7",
+    "c16/16",
+    "c17/5",
+    "c17/7",
+    "c17/13",
+    "c17/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longmount",
+   "label": "Longmount",
+   "matchNames": [
+    "Longmount"
+   ],
+   "units": [
+    "c5/12",
+    "c6/5",
+    "c6/16",
+    "c6/18",
+    "c6/19",
+    "c7/5",
+    "c8/8",
+    "c8/13",
+    "c8/23",
+    "c8/26",
+    "c9/18",
+    "c9/20",
+    "c13/14",
+    "c13/17",
+    "c13/19",
+    "c15/22",
+    "c16/1",
+    "c16/9",
+    "c16/10",
+    "c16/11",
+    "c16/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rocky-mountains",
+   "label": "Rocky Mountains",
+   "matchNames": [
+    "Rocky Mountains"
+   ],
+   "units": [
+    "c3/5",
+    "c3/16",
+    "c4/5",
+    "c5/16",
+    "c6/1",
+    "c6/4",
+    "c6/8",
+    "c6/19",
+    "c6/21",
+    "c9/27",
+    "c10/23",
+    "c10/27",
+    "c11/12",
+    "c12/11",
+    "c13/15",
+    "c15/28",
+    "c17/7",
+    "c17/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5463"
+   },
+   "point": {
+    "lon": -113.8,
+    "lat": 44.15,
+    "featureId": "wikidata:Q5463",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "peak",
+   "label": "Peak",
+   "matchNames": [
+    "Peak"
+   ],
+   "units": [
+    "c7/1",
+    "c7/8",
+    "c7/12",
+    "c7/14",
+    "c7/15",
+    "c7/16",
+    "c7/18",
+    "c7/19",
+    "c7/20",
+    "c7/21",
+    "c7/27",
+    "c7/28",
+    "c17/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "foot-hills",
+   "label": "Foot Hills",
+   "matchNames": [
+    "Foot Hills"
+   ],
+   "units": [
+    "c3/15",
+    "c4/1",
+    "c4/4",
+    "c5/11",
+    "c8/5",
+    "c9/18",
+    "c10/9",
+    "c12/9",
+    "c12/17",
+    "c16/14",
+    "c17/5",
+    "c17/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-vrain",
+   "label": "St. Vrain",
+   "matchNames": [
+    "St. Vrain"
+   ],
+   "units": [
+    "c6/1",
+    "c6/21",
+    "c7/4",
+    "c7/17",
+    "c9/18",
+    "c13/14",
+    "c13/15",
+    "c15/8",
+    "c16/8",
+    "c17/1",
+    "c17/5",
+    "c17/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q117286302"
+   },
+   "point": {
+    "lon": -104.8527,
+    "lat": 40.277,
+    "featureId": "wikidata:Q117286302",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "truckee",
+   "label": "Truckee",
+   "matchNames": [
+    "Truckee"
+   ],
+   "units": [
+    "c1/1",
+    "c1/12",
+    "c1/14",
+    "c1/15",
+    "c1/18",
+    "c1/19",
+    "c1/20",
+    "c2/4",
+    "c2/5",
+    "c2/6",
+    "c2/7",
+    "c3/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q506402"
+   },
+   "point": {
+    "lon": -120.20361111111,
+    "lat": 39.342222222222,
+    "featureId": "wikidata:Q506402",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "snowy-range",
+   "label": "Snowy Range",
+   "matchNames": [
+    "Snowy Range"
+   ],
+   "units": [
+    "c5/19",
+    "c6/26",
+    "c8/25",
+    "c9/7",
+    "c9/8",
+    "c10/20",
+    "c11/11",
+    "c14/8",
+    "c14/13",
+    "c14/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49178028"
+   },
+   "point": {
+    "lon": -106.32613,
+    "lat": 41.34775,
+    "featureId": "wikidata:Q49178028",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-park",
+   "label": "South Park",
+   "matchNames": [
+    "South Park"
+   ],
+   "units": [
+    "c8/5",
+    "c10/27",
+    "c11/1",
+    "c11/10",
+    "c11/11",
+    "c11/12",
+    "c11/13",
+    "c12/3",
+    "c12/6",
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q951038"
+   },
+   "point": {
+    "lon": -106.04517,
+    "lat": 38.96794,
+    "featureId": "wikidata:Q951038",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "golden-city",
+   "label": "Golden City",
+   "matchNames": [
+    "Golden City",
+    "GOLDEN CITY"
+   ],
+   "units": [
+    "c12/1",
+    "c12/13",
+    "c12/14",
+    "c12/16",
+    "c12/17",
+    "c12/18",
+    "c13/1",
+    "c13/8",
+    "c13/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeley",
+   "label": "Greeley",
+   "matchNames": [
+    "Greeley"
+   ],
+   "notNames": [
+    "Greeley Tribune"
+   ],
+   "units": [
+    "c3/9",
+    "c3/14",
+    "c3/15",
+    "c3/16",
+    "c3/18",
+    "c12/8",
+    "c12/11",
+    "c17/13",
+    "c17/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q94274"
+   },
+   "point": {
+    "lon": -104.7,
+    "lat": 40.416666666667,
+    "featureId": "wikidata:Q94274",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "platte",
+   "label": "Platte",
+   "matchNames": [
+    "Platte"
+   ],
+   "units": [
+    "c3/16",
+    "c7/17",
+    "c8/25",
+    "c9/8",
+    "c9/22",
+    "c10/26",
+    "c11/3",
+    "c11/12",
+    "c13/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q655754"
+   },
+   "point": {
+    "lon": -100.6758,
+    "lat": 41.1139,
+    "featureId": "wikidata:Q655754",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "america",
+   "label": "America",
+   "matchNames": [
+    "America"
+   ],
+   "units": [
+    "c2/3",
+    "c2/5",
+    "c4/3",
+    "c8/12",
+    "c12/10",
+    "c12/19",
+    "c15/15",
+    "c15/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "estes-park-2",
+   "label": "ESTES PARK",
+   "matchNames": [
+    "ESTES PARK"
+   ],
+   "units": [
+    "c6/17",
+    "c7/2",
+    "c8/2",
+    "c9/2",
+    "c13/13",
+    "c14/2",
+    "c15/2",
+    "c15/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pike-s-peak",
+   "label": "Pike's Peak",
+   "matchNames": [
+    "Pike's Peak"
+   ],
+   "units": [
+    "c7/17",
+    "c10/11",
+    "c10/15",
+    "c10/16",
+    "c10/20",
+    "c10/25",
+    "c10/26",
+    "c17/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q665321"
+   },
+   "point": {
+    "lon": -105.04416666667,
+    "lat": 38.840555555556,
+    "featureId": "wikidata:Q665321",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "units": [
+    "c1/6",
+    "c5/5",
+    "c5/24",
+    "c5/25",
+    "c6/5",
+    "c6/12",
+    "c16/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179876"
+   },
+   "point": {
+    "lon": -1.3166666666667,
+    "lat": 52.066666666667,
+    "featureId": "wikidata:Q179876",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pacific",
+   "label": "Pacific",
+   "matchNames": [
+    "Pacific"
+   ],
+   "notNames": [
+    "Kansas Pacific Railroad",
+    "Pacific Railroad"
+   ],
+   "units": [
+    "c1/1",
+    "c1/4",
+    "c3/3",
+    "c3/9",
+    "c7/14",
+    "c10/18",
+    "c11/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sierras",
+   "label": "Sierras",
+   "matchNames": [
+    "Sierras"
+   ],
+   "units": [
+    "c1/5",
+    "c1/11",
+    "c1/12",
+    "c2/1",
+    "c2/5",
+    "c2/6",
+    "c2/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "california",
+   "label": "California",
+   "matchNames": [
+    "California"
+   ],
+   "units": [
+    "c1/4",
+    "c1/14",
+    "c1/19",
+    "c2/5",
+    "c3/3",
+    "c8/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q99"
+   },
+   "point": {
+    "lon": -120,
+    "lat": 37,
+    "featureId": "wikidata:Q99",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colorado-2",
+   "label": "COLORADO",
+   "matchNames": [
+    "COLORADO"
+   ],
+   "units": [
+    "c7/2",
+    "c9/2",
+    "c9/17",
+    "c11/2",
+    "c15/7",
+    "c16/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "georgetown",
+   "label": "Georgetown",
+   "matchNames": [
+    "Georgetown"
+   ],
+   "units": [
+    "c12/16",
+    "c12/18",
+    "c12/19",
+    "c13/3",
+    "c13/7",
+    "c13/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hawaii",
+   "label": "Hawaii",
+   "matchNames": [
+    "Hawaii"
+   ],
+   "units": [
+    "c5/8",
+    "c6/19",
+    "c6/20",
+    "c6/21",
+    "c7/4",
+    "c8/19"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q156418"
+   },
+   "point": {
+    "lon": -157.863,
+    "lat": 20.987,
+    "featureId": "wikidata:Q156418",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colorado-springs",
+   "label": "Colorado Springs",
+   "matchNames": [
+    "Colorado Springs"
+   ],
+   "units": [
+    "c6/18",
+    "c8/23",
+    "c10/11",
+    "c10/16",
+    "c10/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49258"
+   },
+   "point": {
+    "lon": -104.79194444444,
+    "lat": 38.863333333333,
+    "featureId": "wikidata:Q49258",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fort-collins",
+   "label": "Fort Collins",
+   "matchNames": [
+    "Fort Collins"
+   ],
+   "units": [
+    "c3/1",
+    "c3/16",
+    "c3/18",
+    "c4/5",
+    "c6/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q490732"
+   },
+   "point": {
+    "lon": -105.08333333333,
+    "lat": 40.566666666667,
+    "featureId": "wikidata:Q490732",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "green-lake",
+   "label": "Green Lake",
+   "matchNames": [
+    "Green Lake"
+   ],
+   "units": [
+    "c12/16",
+    "c12/19",
+    "c13/1",
+    "c13/3",
+    "c13/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tahoe",
+   "label": "Tahoe",
+   "matchNames": [
+    "Tahoe"
+   ],
+   "units": [
+    "c1/1",
+    "c1/21",
+    "c1/22",
+    "c2/3",
+    "c2/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q169962"
+   },
+   "point": {
+    "lon": -120.03333333333,
+    "lat": 39.083333333333,
+    "featureId": "wikidata:Q169962",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "atlantic",
+   "label": "Atlantic",
+   "matchNames": [
+    "Atlantic"
+   ],
+   "units": [
+    "c3/5",
+    "c7/14",
+    "c10/18",
+    "c11/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q97"
+   },
+   "point": {
+    "lon": -30,
+    "lat": 0,
+    "featureId": "wikidata:Q97",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "black-canyon",
+   "label": "Black Canyon",
+   "matchNames": [
+    "Black Canyon"
+   ],
+   "units": [
+    "c8/12",
+    "c8/31",
+    "c14/3",
+    "c14/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boulder",
+   "label": "Boulder",
+   "matchNames": [
+    "Boulder",
+    "BOULDER"
+   ],
+   "units": [
+    "c12/15",
+    "c13/2",
+    "c13/9",
+    "c13/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q192517"
+   },
+   "point": {
+    "lon": -105.29277777778,
+    "lat": 40.019444444444,
+    "featureId": "wikidata:Q192517",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "continental-divide",
+   "label": "Continental Divide",
+   "matchNames": [
+    "Continental Divide",
+    "Divide"
+   ],
+   "units": [
+    "c7/14",
+    "c10/4",
+    "c10/10",
+    "c11/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-park",
+   "label": "North Park",
+   "matchNames": [
+    "North Park"
+   ],
+   "units": [
+    "c5/19",
+    "c7/14",
+    "c8/5",
+    "c8/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7056279"
+   },
+   "point": {
+    "lon": -106.3,
+    "lat": 40.81,
+    "featureId": "wikidata:Q7056279",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "notch",
+   "label": "Notch",
+   "matchNames": [
+    "Notch"
+   ],
+   "units": [
+    "c7/14",
+    "c7/15",
+    "c7/17",
+    "c7/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rocky-range",
+   "label": "Rocky Range",
+   "matchNames": [
+    "Rocky Range"
+   ],
+   "units": [
+    "c6/16",
+    "c7/11",
+    "c7/21",
+    "c9/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "storm-peak",
+   "label": "Storm Peak",
+   "matchNames": [
+    "Storm Peak"
+   ],
+   "units": [
+    "c5/15",
+    "c5/24",
+    "c16/13",
+    "c17/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "territories",
+   "label": "Territories",
+   "matchNames": [
+    "Territories"
+   ],
+   "units": [
+    "c6/1",
+    "c6/25",
+    "c8/3",
+    "c9/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "territory",
+   "label": "Territory",
+   "matchNames": [
+    "Territory"
+   ],
+   "units": [
+    "c3/17",
+    "c10/6",
+    "c12/8",
+    "c15/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "texas",
+   "label": "Texas",
+   "matchNames": [
+    "Texas"
+   ],
+   "units": [
+    "c3/7",
+    "c3/17",
+    "c10/6",
+    "c10/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1439"
+   },
+   "point": {
+    "lon": -100,
+    "lat": 31,
+    "featureId": "wikidata:Q1439",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thompson",
+   "label": "Thompson",
+   "matchNames": [
+    "Thompson"
+   ],
+   "units": [
+    "c6/26",
+    "c7/14",
+    "c14/15",
+    "c14/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alma",
+   "label": "Alma",
+   "matchNames": [
+    "Alma"
+   ],
+   "units": [
+    "c11/11",
+    "c12/3",
+    "c12/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bergens-park",
+   "label": "Bergens Park",
+   "matchNames": [
+    "Bergens Park"
+   ],
+   "units": [
+    "c10/1",
+    "c10/19",
+    "c10/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "boulder-canyon",
+   "label": "Boulder Canyon",
+   "matchNames": [
+    "Boulder Canyon"
+   ],
+   "units": [
+    "c13/1",
+    "c13/10",
+    "c13/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "canyon",
+   "label": "Canyon",
+   "matchNames": [
+    "Canyon"
+   ],
+   "units": [
+    "c5/19",
+    "c6/19",
+    "c15/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cheyenne",
+   "label": "Cheyenne",
+   "matchNames": [
+    "Cheyenne"
+   ],
+   "units": [
+    "c3/6",
+    "c3/9",
+    "c9/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q39042"
+   },
+   "point": {
+    "lon": -104.80194444444,
+    "lat": 41.145555555556,
+    "featureId": "wikidata:Q39042",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cheyenne-2",
+   "label": "CHEYENNE",
+   "matchNames": [
+    "CHEYENNE"
+   ],
+   "units": [
+    "c2/2",
+    "c3/2",
+    "c17/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "clear-creek-canyon",
+   "label": "Clear Creek Canyon",
+   "matchNames": [
+    "Clear Creek Canyon"
+   ],
+   "units": [
+    "c12/1",
+    "c12/16",
+    "c12/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49788250"
+   },
+   "point": {
+    "lon": -105.23583333333,
+    "lat": 39.753611111111,
+    "featureId": "wikidata:Q49788250",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "deer-valley",
+   "label": "Deer Valley",
+   "matchNames": [
+    "Deer Valley"
+   ],
+   "units": [
+    "c12/1",
+    "c12/8",
+    "c12/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "glen-eyrie",
+   "label": "Glen Eyrie",
+   "matchNames": [
+    "Glen Eyrie"
+   ],
+   "units": [
+    "c10/11",
+    "c10/15",
+    "c10/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5567742"
+   },
+   "point": {
+    "lon": -104.884444,
+    "lat": 38.891667,
+    "featureId": "wikidata:Q5567742",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hall-s-gulch",
+   "label": "Hall's Gulch",
+   "matchNames": [
+    "Hall's Gulch"
+   ],
+   "units": [
+    "c11/1",
+    "c12/4",
+    "c12/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hilo",
+   "label": "Hilo",
+   "matchNames": [
+    "Hilo"
+   ],
+   "units": [
+    "c3/6",
+    "c5/8",
+    "c10/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q216258"
+   },
+   "point": {
+    "lon": -155.08583333333,
+    "lat": 19.705555555556,
+    "featureId": "wikidata:Q216258",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "longmount-2",
+   "label": "LONGMOUNT",
+   "matchNames": [
+    "LONGMOUNT"
+   ],
+   "units": [
+    "c6/14",
+    "c9/17",
+    "c13/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longmount-trail",
+   "label": "Longmount trail",
+   "matchNames": [
+    "Longmount trail"
+   ],
+   "units": [
+    "c8/21",
+    "c8/23",
+    "c14/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lower-canyon",
+   "label": "LOWER CANYON",
+   "matchNames": [
+    "LOWER CANYON"
+   ],
+   "units": [
+    "c5/23",
+    "c6/2",
+    "c16/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "m-ginn-s-gulch",
+   "label": "M'Ginn's Gulch",
+   "matchNames": [
+    "M'Ginn's Gulch"
+   ],
+   "units": [
+    "c13/15",
+    "c13/16",
+    "c16/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "middle-park",
+   "label": "Middle Park",
+   "matchNames": [
+    "Middle Park"
+   ],
+   "units": [
+    "c7/14",
+    "c7/17",
+    "c8/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3312648"
+   },
+   "point": {
+    "lon": -105.936,
+    "lat": 40.1117,
+    "featureId": "wikidata:Q3312648",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "missouri",
+   "label": "Missouri",
+   "matchNames": [
+    "Missouri"
+   ],
+   "units": [
+    "c3/16",
+    "c12/8",
+    "c14/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1581"
+   },
+   "point": {
+    "lon": -92.5,
+    "lat": 38.5,
+    "featureId": "wikidata:Q1581",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mont-blanc",
+   "label": "Mont Blanc",
+   "matchNames": [
+    "Mont Blanc"
+   ],
+   "units": [
+    "c3/16",
+    "c5/15",
+    "c7/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "monument-park",
+   "label": "Monument Park",
+   "matchNames": [
+    "Monument Park"
+   ],
+   "units": [
+    "c10/1",
+    "c10/11",
+    "c10/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-nugent-s-cabin",
+   "label": "Mr. Nugent's cabin",
+   "matchNames": [
+    "Mr. Nugent's cabin"
+   ],
+   "units": [
+    "c15/19",
+    "c15/26",
+    "c16/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-zealand",
+   "label": "New Zealand",
+   "matchNames": [
+    "New Zealand",
+    "Zealand"
+   ],
+   "units": [
+    "c3/16",
+    "c5/8",
+    "c12/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perry-s-park",
+   "label": "Perry's Park",
+   "matchNames": [
+    "Perry's Park"
+   ],
+   "units": [
+    "c10/1",
+    "c10/6",
+    "c11/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "san-francisco",
+   "label": "San Francisco",
+   "matchNames": [
+    "San Francisco"
+   ],
+   "units": [
+    "c1/1",
+    "c1/4",
+    "c2/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q62"
+   },
+   "point": {
+    "lon": -122.41944444444445,
+    "lat": 37.775,
+    "featureId": "wikidata:Q62",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sandwich-islands",
+   "label": "Sandwich Islands",
+   "matchNames": [
+    "Sandwich Islands"
+   ],
+   "units": [
+    "c1/3",
+    "c1/6",
+    "c16/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q192626"
+   },
+   "point": {
+    "lon": -156.15,
+    "lat": 20.75,
+    "featureId": "wikidata:Q192626",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-vrain-canyon",
+   "label": "St. Vrain Canyon",
+   "matchNames": [
+    "St. Vrain Canyon"
+   ],
+   "units": [
+    "c5/17",
+    "c16/9",
+    "c16/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tarryall-creek",
+   "label": "Tarryall Creek",
+   "matchNames": [
+    "Tarryall Creek"
+   ],
+   "units": [
+    "c11/1",
+    "c11/3",
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7686716"
+   },
+   "point": {
+    "lon": -105.34,
+    "lat": 39.0969,
+    "featureId": "wikidata:Q7686716",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "united-states",
+   "label": "United States",
+   "matchNames": [
+    "United States"
+   ],
+   "units": [
+    "c3/6",
+    "c5/7",
+    "c12/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30"
+   },
+   "point": {
+    "lon": -98.5795,
+    "lat": 39.828175,
+    "featureId": "wikidata:Q30",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wyoming",
+   "label": "WYOMING",
+   "matchNames": [
+    "WYOMING"
+   ],
+   "units": [
+    "c2/2",
+    "c3/2",
+    "c17/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arkansas-divide",
+   "label": "Arkansas Divide",
+   "matchNames": [
+    "Arkansas Divide"
+   ],
+   "units": [
+    "c10/9",
+    "c10/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bear-canyon",
+   "label": "Bear Canyon",
+   "matchNames": [
+    "Bear Canyon"
+   ],
+   "units": [
+    "c10/5",
+    "c13/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "canyon-2",
+   "label": "CANYON",
+   "matchNames": [
+    "CANYON"
+   ],
+   "units": [
+    "c4/2",
+    "c5/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-horn",
+   "label": "Cape Horn",
+   "matchNames": [
+    "Cape Horn"
+   ],
+   "units": [
+    "c1/1",
+    "c1/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5034867"
+   },
+   "point": {
+    "lon": -120.925,
+    "lat": 39.1292,
+    "featureId": "wikidata:Q5034867",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "chicago",
+   "label": "Chicago",
+   "matchNames": [
+    "Chicago"
+   ],
+   "units": [
+    "c9/6",
+    "c10/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1297"
+   },
+   "point": {
+    "lon": -87.62777777777778,
+    "lat": 41.88194444444444,
+    "featureId": "wikidata:Q1297",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "denver-stage-road",
+   "label": "Denver stage road",
+   "matchNames": [
+    "Denver stage road"
+   ],
+   "units": [
+    "c11/11",
+    "c11/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "devil-s-gate",
+   "label": "Devil's Gate",
+   "matchNames": [
+    "Devil's Gate"
+   ],
+   "units": [
+    "c8/8",
+    "c16/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dog-s-lift",
+   "label": "Dog's Lift",
+   "matchNames": [
+    "Dog's Lift"
+   ],
+   "units": [
+    "c7/1",
+    "c7/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "donner-lake",
+   "label": "Donner Lake",
+   "matchNames": [
+    "Donner Lake"
+   ],
+   "units": [
+    "c1/12",
+    "c2/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3888447"
+   },
+   "point": {
+    "lon": -120.26444444444,
+    "lat": 39.322777777778,
+    "featureId": "wikidata:Q3888447",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "excelsior",
+   "label": "Excelsior",
+   "matchNames": [
+    "Excelsior"
+   ],
+   "units": [
+    "c11/1",
+    "c11/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fairplay",
+   "label": "Fairplay",
+   "matchNames": [
+    "Fairplay"
+   ],
+   "units": [
+    "c11/11",
+    "c12/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1019272"
+   },
+   "point": {
+    "lon": -105.998,
+    "lat": 39.2244,
+    "featureId": "wikidata:Q1019272",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fort-laramie",
+   "label": "Fort Laramie",
+   "matchNames": [
+    "Fort Laramie"
+   ],
+   "units": [
+    "c3/5",
+    "c9/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3077927"
+   },
+   "point": {
+    "lon": -104.536,
+    "lat": 42.2092,
+    "featureId": "wikidata:Q3077927",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fountain-river",
+   "label": "Fountain River",
+   "matchNames": [
+    "Fountain River"
+   ],
+   "units": [
+    "c10/16",
+    "c10/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "garden-of-the-gods",
+   "label": "Garden of the Gods",
+   "matchNames": [
+    "Garden of the Gods"
+   ],
+   "units": [
+    "c10/15",
+    "c10/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q937606"
+   },
+   "point": {
+    "lon": -104.870768,
+    "lat": 38.877804,
+    "featureId": "wikidata:Q937606",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gray-s-peak",
+   "label": "Gray's Peak",
+   "matchNames": [
+    "Gray's Peak"
+   ],
+   "units": [
+    "c7/17",
+    "c9/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hall-s-gulch-2",
+   "label": "HALL'S GULCH",
+   "matchNames": [
+    "HALL'S GULCH"
+   ],
+   "units": [
+    "c10/24",
+    "c11/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hayden-s-divide",
+   "label": "Hayden's Divide",
+   "matchNames": [
+    "Hayden's Divide"
+   ],
+   "units": [
+    "c10/1",
+    "c10/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "idaho",
+   "label": "Idaho",
+   "matchNames": [
+    "Idaho"
+   ],
+   "units": [
+    "c12/16",
+    "c13/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1221"
+   },
+   "point": {
+    "lon": -114,
+    "lat": 45,
+    "featureId": "wikidata:Q1221",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "illinois",
+   "label": "Illinois",
+   "matchNames": [
+    "Illinois"
+   ],
+   "units": [
+    "c5/5",
+    "c9/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1204"
+   },
+   "point": {
+    "lon": -89.25027777777778,
+    "lat": 40.000277777777775,
+    "featureId": "wikidata:Q1204",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lake-tahoe",
+   "label": "Lake Tahoe",
+   "matchNames": [
+    "Lake Tahoe"
+   ],
+   "units": [
+    "c1/1",
+    "c1/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q169962"
+   },
+   "point": {
+    "lon": -120.03333333333,
+    "lat": 39.083333333333,
+    "featureId": "wikidata:Q169962",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lava-beds",
+   "label": "Lava Beds",
+   "matchNames": [
+    "Lava Beds"
+   ],
+   "units": [
+    "c7/13",
+    "c7/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ledge",
+   "label": "Ledge",
+   "matchNames": [
+    "Ledge"
+   ],
+   "units": [
+    "c7/16",
+    "c7/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lift",
+   "label": "Lift",
+   "matchNames": [
+    "Lift"
+   ],
+   "units": [
+    "c7/16",
+    "c7/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "llanberis",
+   "label": "Llanberis",
+   "matchNames": [
+    "Llanberis"
+   ],
+   "units": [
+    "c6/18",
+    "c6/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1638504"
+   },
+   "point": {
+    "lon": -4.1286111111111,
+    "lat": 53.120833333333,
+    "featureId": "wikidata:Q1638504",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "london",
+   "label": "London",
+   "matchNames": [
+    "London"
+   ],
+   "units": [
+    "c6/5",
+    "c10/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long",
+   "label": "Long",
+   "matchNames": [
+    "Long"
+   ],
+   "units": [
+    "c9/18",
+    "c17/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-york",
+   "label": "New York",
+   "matchNames": [
+    "New York"
+   ],
+   "units": [
+    "c4/5",
+    "c6/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-americay",
+   "label": "North Americay",
+   "matchNames": [
+    "North Americay"
+   ],
+   "units": [
+    "c9/8",
+    "c9/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pleasant-park",
+   "label": "Pleasant Park",
+   "matchNames": [
+    "Pleasant Park"
+   ],
+   "units": [
+    "c10/1",
+    "c10/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sacramento",
+   "label": "Sacramento",
+   "matchNames": [
+    "Sacramento"
+   ],
+   "units": [
+    "c1/4",
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q18013"
+   },
+   "point": {
+    "lon": -121.49388888888889,
+    "lat": 38.58111111111111,
+    "featureId": "wikidata:Q18013",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sherman",
+   "label": "Sherman",
+   "matchNames": [
+    "Sherman"
+   ],
+   "units": [
+    "c3/5",
+    "c8/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sierra-nevada",
+   "label": "Sierra Nevada",
+   "matchNames": [
+    "Sierra Nevada"
+   ],
+   "units": [
+    "c5/19",
+    "c8/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q26777"
+   },
+   "point": {
+    "lon": -119.57,
+    "lat": 37.73,
+    "featureId": "wikidata:Q26777",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-louis",
+   "label": "St. Louis",
+   "matchNames": [
+    "St. Louis"
+   ],
+   "units": [
+    "c17/8",
+    "c17/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-great-divide",
+   "label": "The Great Divide",
+   "matchNames": [
+    "The Great Divide"
+   ],
+   "units": [
+    "c11/1",
+    "c11/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-great-lone-land",
+   "label": "The Great Lone Land",
+   "matchNames": [
+    "The Great Lone Land"
+   ],
+   "units": [
+    "c5/1",
+    "c5/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "truckee-river",
+   "label": "Truckee River",
+   "matchNames": [
+    "Truckee River"
+   ],
+   "units": [
+    "c1/18",
+    "c2/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2142338"
+   },
+   "point": {
+    "lon": -119.4479565,
+    "lat": 39.8574087,
+    "featureId": "wikidata:Q2142338",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "twin-rock",
+   "label": "Twin Rock",
+   "matchNames": [
+    "Twin Rock"
+   ],
+   "units": [
+    "c10/25",
+    "c10/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "utah",
+   "label": "Utah",
+   "matchNames": [
+    "Utah"
+   ],
+   "units": [
+    "c3/1",
+    "c3/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q829"
+   },
+   "point": {
+    "lon": -111.5,
+    "lat": 39.5,
+    "featureId": "wikidata:Q829",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ute-pass",
+   "label": "Ute Pass",
+   "matchNames": [
+    "Ute Pass"
+   ],
+   "units": [
+    "c10/15",
+    "c10/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2503087"
+   },
+   "point": {
+    "lon": -105.157,
+    "lat": 38.9417,
+    "featureId": "wikidata:Q2503087",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "vermont",
+   "label": "Vermont",
+   "matchNames": [
+    "Vermont"
+   ],
+   "units": [
+    "c3/15",
+    "c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-states",
+   "label": "Western States",
+   "matchNames": [
+    "Western States"
+   ],
+   "units": [
+    "c6/20",
+    "c9/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alps",
+   "label": "Alps",
+   "matchNames": [
+    "Alps"
+   ],
+   "units": [
+    "c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arcadia",
+   "label": "Arcadia",
+   "matchNames": [
+    "Arcadia"
+   ],
+   "units": [
+    "c6/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arctic-circle",
+   "label": "Arctic Circle",
+   "matchNames": [
+    "Arctic Circle"
+   ],
+   "units": [
+    "c5/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arkansas-valley",
+   "label": "Arkansas valley",
+   "matchNames": [
+    "Arkansas valley"
+   ],
+   "units": [
+    "c10/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asia-minor",
+   "label": "Asia Minor",
+   "matchNames": [
+    "Asia Minor"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bear-creek",
+   "label": "Bear Creek",
+   "matchNames": [
+    "Bear Creek"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "benighted",
+   "label": "Benighted",
+   "matchNames": [
+    "Benighted"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bergens-park-2",
+   "label": "BERGENS PARK",
+   "matchNames": [
+    "BERGENS PARK"
+   ],
+   "units": [
+    "c10/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-and-little-thompson",
+   "label": "Big and Little Thompson",
+   "matchNames": [
+    "Big and Little Thompson"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-thompson",
+   "label": "Big Thompson",
+   "matchNames": [
+    "Big Thompson"
+   ],
+   "units": [
+    "c8/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-thompson-river",
+   "label": "Big Thompson River",
+   "matchNames": [
+    "Big Thompson River"
+   ],
+   "units": [
+    "c5/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q859355"
+   },
+   "point": {
+    "lon": -104.76,
+    "lat": 40.3544,
+    "featureId": "wikidata:Q859355",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "black-hawk",
+   "label": "Black Hawk",
+   "matchNames": [
+    "Black Hawk"
+   ],
+   "units": [
+    "c12/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q880294"
+   },
+   "point": {
+    "lon": -105.492,
+    "lat": 39.8031,
+    "featureId": "wikidata:Q880294",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bonar-s-meeting-place",
+   "label": "Bonar's Meeting-place",
+   "matchNames": [
+    "Bonar's Meeting-place"
+   ],
+   "units": [
+    "c15/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "breckenridge-pass",
+   "label": "Breckenridge Pass",
+   "matchNames": [
+    "Breckenridge Pass"
+   ],
+   "units": [
+    "c11/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broadway",
+   "label": "Broadway",
+   "matchNames": [
+    "Broadway"
+   ],
+   "units": [
+    "c9/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cambridge",
+   "label": "Cambridge",
+   "matchNames": [
+    "Cambridge"
+   ],
+   "units": [
+    "c10/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q35794"
+   },
+   "point": {
+    "lon": 0.11315726963968827,
+    "lat": 52.205355979757925,
+    "featureId": "wikidata:Q35794",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "central-city",
+   "label": "Central City",
+   "matchNames": [
+    "Central City"
+   ],
+   "units": [
+    "c12/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2302210"
+   },
+   "point": {
+    "lon": -105.516782,
+    "lat": 39.802631,
+    "featureId": "wikidata:Q2302210",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "chicago-colony",
+   "label": "Chicago colony",
+   "matchNames": [
+    "Chicago colony"
+   ],
+   "units": [
+    "c6/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chicago-colony-2",
+   "label": "Chicago Colony",
+   "matchNames": [
+    "Chicago Colony"
+   ],
+   "units": [
+    "c6/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "clear-creek",
+   "label": "Clear Creek",
+   "matchNames": [
+    "Clear Creek"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5130667"
+   },
+   "point": {
+    "lon": -104.94916666667,
+    "lat": 39.8275,
+    "featureId": "wikidata:Q5130667",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colfax",
+   "label": "Colfax",
+   "matchNames": [
+    "Colfax"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colorado-city",
+   "label": "Colorado City",
+   "matchNames": [
+    "Colorado City"
+   ],
+   "units": [
+    "c10/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2084106"
+   },
+   "point": {
+    "lon": -104.841,
+    "lat": 37.9453,
+    "featureId": "wikidata:Q2084106",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colorado-springs-2",
+   "label": "COLORADO SPRINGS",
+   "matchNames": [
+    "COLORADO SPRINGS"
+   ],
+   "units": [
+    "c10/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colorado-territory",
+   "label": "COLORADO TERRITORY",
+   "matchNames": [
+    "COLORADO TERRITORY"
+   ],
+   "units": [
+    "c8/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cornelian-bay",
+   "label": "Cornelian Bay",
+   "matchNames": [
+    "Cornelian Bay"
+   ],
+   "units": [
+    "c2/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "denver-wagon-road",
+   "label": "Denver wagon road",
+   "matchNames": [
+    "Denver wagon road"
+   ],
+   "units": [
+    "c11/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eden",
+   "label": "Eden",
+   "matchNames": [
+    "Eden"
+   ],
+   "units": [
+    "c10/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "edinburgh",
+   "label": "Edinburgh",
+   "matchNames": [
+    "Edinburgh"
+   ],
+   "units": [
+    "c6/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "matchNames": [
+    "Egypt"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eisenau",
+   "label": "Eisenau",
+   "matchNames": [
+    "Eisenau"
+   ],
+   "units": [
+    "c10/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fall-river",
+   "label": "Fall River",
+   "matchNames": [
+    "Fall River"
+   ],
+   "units": [
+    "c14/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q14684485"
+   },
+   "point": {
+    "lon": -105.5216651,
+    "lat": 40.375817,
+    "featureId": "wikidata:Q14684485",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "foot-hill",
+   "label": "Foot Hill",
+   "matchNames": [
+    "Foot Hill"
+   ],
+   "units": [
+    "c10/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fort-collins-2",
+   "label": "FORT COLLINS",
+   "matchNames": [
+    "FORT COLLINS"
+   ],
+   "units": [
+    "c3/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "georgia",
+   "label": "Georgia",
+   "matchNames": [
+    "Georgia"
+   ],
+   "units": [
+    "c8/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1428"
+   },
+   "point": {
+    "lon": -83.5,
+    "lat": 33,
+    "featureId": "wikidata:Q1428",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "glenshee",
+   "label": "Glenshee",
+   "matchNames": [
+    "Glenshee"
+   ],
+   "units": [
+    "c10/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grand-river",
+   "label": "Grand River",
+   "matchNames": [
+    "Grand River"
+   ],
+   "units": [
+    "c7/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1265"
+   },
+   "point": {
+    "lon": -105.8261,
+    "lat": 40.4722,
+    "featureId": "wikidata:Q1265",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "great-gorge-of-the-manitou",
+   "label": "GREAT GORGE OF THE MANITOU",
+   "matchNames": [
+    "GREAT GORGE OF THE MANITOU"
+   ],
+   "units": [
+    "c10/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-platte-canyon",
+   "label": "GREAT PLATTE CANYON",
+   "matchNames": [
+    "GREAT PLATTE CANYON"
+   ],
+   "units": [
+    "c9/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-salt-lake",
+   "label": "Great Salt Lake",
+   "matchNames": [
+    "Great Salt Lake"
+   ],
+   "units": [
+    "c3/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q178741"
+   },
+   "point": {
+    "lon": -112.58333333333,
+    "lat": 41.166666666667,
+    "featureId": "wikidata:Q178741",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greeley-temperance-colony",
+   "label": "Greeley Temperance Colony",
+   "matchNames": [
+    "Greeley Temperance Colony"
+   ],
+   "units": [
+    "c3/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gulf-of-mexico",
+   "label": "Gulf of Mexico",
+   "matchNames": [
+    "Gulf of Mexico"
+   ],
+   "units": [
+    "c7/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q12630"
+   },
+   "point": {
+    "lon": -90,
+    "lat": 25,
+    "featureId": "wikidata:Q12630",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hanalei",
+   "label": "Hanalei",
+   "matchNames": [
+    "Hanalei"
+   ],
+   "units": [
+    "c6/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2638406"
+   },
+   "point": {
+    "lon": -159.50083333333,
+    "lat": 22.206666666667,
+    "featureId": "wikidata:Q2638406",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hawaiian-islands",
+   "label": "Hawaiian Islands",
+   "matchNames": [
+    "Hawaiian Islands"
+   ],
+   "units": [
+    "c3/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q192626"
+   },
+   "point": {
+    "lon": -156.15,
+    "lat": 20.75,
+    "featureId": "wikidata:Q192626",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "high-alps",
+   "label": "High Alps",
+   "matchNames": [
+    "High Alps"
+   ],
+   "units": [
+    "c11/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "highlands",
+   "label": "Highlands",
+   "matchNames": [
+    "Highlands"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hualalai",
+   "label": "Hualalai",
+   "matchNames": [
+    "Hualalai"
+   ],
+   "units": [
+    "c14/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "humboldt-ranges",
+   "label": "Humboldt ranges",
+   "matchNames": [
+    "Humboldt ranges"
+   ],
+   "units": [
+    "c3/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "huntingdon",
+   "label": "Huntingdon",
+   "matchNames": [
+    "Huntingdon"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "idaho-springs",
+   "label": "Idaho Springs",
+   "matchNames": [
+    "Idaho Springs"
+   ],
+   "units": [
+    "c12/19"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1010506"
+   },
+   "point": {
+    "lon": -105.514391,
+    "lat": 39.742456,
+    "featureId": "wikidata:Q1010506",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "iowa",
+   "label": "Iowa",
+   "matchNames": [
+    "Iowa"
+   ],
+   "units": [
+    "c3/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kansas",
+   "label": "Kansas",
+   "matchNames": [
+    "Kansas"
+   ],
+   "notNames": [
+    "Kansas Pacific Railroad"
+   ],
+   "units": [
+    "c14/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1558"
+   },
+   "point": {
+    "lon": -98,
+    "lat": 38.5,
+    "featureId": "wikidata:Q1558",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kona",
+   "label": "Kona",
+   "matchNames": [
+    "Kona"
+   ],
+   "units": [
+    "c5/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "laramie",
+   "label": "Laramie",
+   "matchNames": [
+    "Laramie"
+   ],
+   "units": [
+    "c9/27"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q327515"
+   },
+   "point": {
+    "lon": -105.59361111111,
+    "lat": 41.311111111111,
+    "featureId": "wikidata:Q327515",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "little-thompson",
+   "label": "Little Thompson",
+   "matchNames": [
+    "Little Thompson"
+   ],
+   "units": [
+    "c16/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liverpool",
+   "label": "Liverpool",
+   "matchNames": [
+    "Liverpool"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lombard-plains",
+   "label": "Lombard Plains",
+   "matchNames": [
+    "Lombard Plains"
+   ],
+   "units": [
+    "c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-s-wonderful-peaks",
+   "label": "Long's wonderful peaks",
+   "matchNames": [
+    "Long's wonderful peaks"
+   ],
+   "units": [
+    "c6/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lower-canyon-2",
+   "label": "Lower Canyon",
+   "matchNames": [
+    "Lower Canyon"
+   ],
+   "units": [
+    "c17/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mauna-kea",
+   "label": "Mauna Kea",
+   "matchNames": [
+    "Mauna Kea"
+   ],
+   "units": [
+    "c6/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q131230"
+   },
+   "point": {
+    "lon": -155.46805555555557,
+    "lat": 19.820555555555554,
+    "featureId": "wikidata:Q131230",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mauna-loa",
+   "label": "Mauna Loa",
+   "matchNames": [
+    "Mauna Loa"
+   ],
+   "units": [
+    "c5/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q159762"
+   },
+   "point": {
+    "lon": -155.6,
+    "lat": 19.483333333333,
+    "featureId": "wikidata:Q159762",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mexico",
+   "label": "Mexico",
+   "matchNames": [
+    "Mexico"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "midland-counties",
+   "label": "Midland Counties",
+   "matchNames": [
+    "Midland Counties"
+   ],
+   "units": [
+    "c8/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mirror-lake",
+   "label": "Mirror Lake",
+   "matchNames": [
+    "Mirror Lake"
+   ],
+   "units": [
+    "c8/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moab",
+   "label": "Moab",
+   "matchNames": [
+    "Moab"
+   ],
+   "units": [
+    "c11/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "montreal",
+   "label": "Montreal",
+   "matchNames": [
+    "Montreal"
+   ],
+   "units": [
+    "c14/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mount-lincoln",
+   "label": "Mount Lincoln",
+   "matchNames": [
+    "Mount Lincoln"
+   ],
+   "units": [
+    "c10/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q502645"
+   },
+   "point": {
+    "lon": -106.11083333,
+    "lat": 39.35138889,
+    "featureId": "wikidata:Q502645",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "namaqua",
+   "label": "Namaqua",
+   "matchNames": [
+    "Namaqua"
+   ],
+   "units": [
+    "c17/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-america",
+   "label": "North America",
+   "matchNames": [
+    "North America"
+   ],
+   "units": [
+    "c4/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49"
+   },
+   "point": {
+    "lon": -105,
+    "lat": 47,
+    "featureId": "wikidata:Q49",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "northern-colorado",
+   "label": "Northern Colorado",
+   "matchNames": [
+    "Northern Colorado"
+   ],
+   "units": [
+    "c5/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7058246"
+   },
+   "point": {
+    "lon": -105.5,
+    "lat": 40,
+    "featureId": "wikidata:Q7058246",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oakland",
+   "label": "Oakland",
+   "matchNames": [
+    "Oakland"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q17042"
+   },
+   "point": {
+    "lon": -122.25,
+    "lat": 37.8,
+    "featureId": "wikidata:Q17042",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ogden",
+   "label": "Ogden",
+   "matchNames": [
+    "Ogden"
+   ],
+   "units": [
+    "c3/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q52471"
+   },
+   "point": {
+    "lon": -111.96111111111,
+    "lat": 41.227777777778,
+    "featureId": "wikidata:Q52471",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oil-creek",
+   "label": "Oil Creek",
+   "matchNames": [
+    "Oil Creek"
+   ],
+   "units": [
+    "c10/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ouse",
+   "label": "Ouse",
+   "matchNames": [
+    "Ouse"
+   ],
+   "units": [
+    "c11/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pacific-oceans",
+   "label": "Pacific Oceans",
+   "matchNames": [
+    "Pacific Oceans"
+   ],
+   "units": [
+    "c7/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "palestine",
+   "label": "Palestine",
+   "matchNames": [
+    "Palestine"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23792"
+   },
+   "point": {
+    "lon": 35.145264,
+    "lat": 31.625321,
+    "featureId": "wikidata:Q23792",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "philadelphia",
+   "label": "Philadelphia",
+   "matchNames": [
+    "Philadelphia"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1345"
+   },
+   "point": {
+    "lon": -75.163611111111,
+    "lat": 39.952777777778,
+    "featureId": "wikidata:Q1345",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "platte-canyon",
+   "label": "Platte canyon",
+   "matchNames": [
+    "Platte canyon"
+   ],
+   "units": [
+    "c11/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "plum-creek",
+   "label": "Plum Creek",
+   "matchNames": [
+    "Plum Creek"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "plum-creek-2",
+   "label": "PLUM CREEK",
+   "matchNames": [
+    "PLUM CREEK"
+   ],
+   "units": [
+    "c9/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "river-cache-a-la-poudre",
+   "label": "River Cache-a-la-Poudre",
+   "matchNames": [
+    "River Cache-a-la-Poudre"
+   ],
+   "units": [
+    "c3/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rocky-mountains-2",
+   "label": "ROCKY MOUNTAINS",
+   "matchNames": [
+    "ROCKY MOUNTAINS"
+   ],
+   "units": [
+    "c5/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "royal-institution",
+   "label": "Royal Institution",
+   "matchNames": [
+    "Royal Institution"
+   ],
+   "units": [
+    "c6/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "matchNames": [
+    "Russia"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q34266"
+   },
+   "point": {
+    "lon": 70.1167,
+    "lat": 58.65,
+    "featureId": "wikidata:Q34266",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sacramento-valley",
+   "label": "Sacramento Valley",
+   "matchNames": [
+    "Sacramento Valley"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1686914"
+   },
+   "point": {
+    "lon": -121.5,
+    "lat": 39,
+    "featureId": "wikidata:Q1686914",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "scotland",
+   "label": "Scotland",
+   "matchNames": [
+    "Scotland"
+   ],
+   "units": [
+    "c6/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22"
+   },
+   "point": {
+    "lon": -5,
+    "lat": 57,
+    "featureId": "wikidata:Q22",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "snowy-mountains",
+   "label": "Snowy Mountains",
+   "matchNames": [
+    "Snowy Mountains"
+   ],
+   "units": [
+    "c10/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q26777"
+   },
+   "point": {
+    "lon": -119.57,
+    "lat": 37.73,
+    "featureId": "wikidata:Q26777",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-fork-of-the-platte",
+   "label": "South Fork of the Platte",
+   "matchNames": [
+    "South Fork of the Platte"
+   ],
+   "units": [
+    "c10/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-fork-of-the-platte-2",
+   "label": "SOUTH FORK OF THE PLATTE",
+   "matchNames": [
+    "SOUTH FORK OF THE PLATTE"
+   ],
+   "units": [
+    "c10/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-platte",
+   "label": "South Platte",
+   "matchNames": [
+    "South Platte"
+   ],
+   "units": [
+    "c10/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spanish-peaks",
+   "label": "Spanish Peaks",
+   "matchNames": [
+    "Spanish Peaks"
+   ],
+   "units": [
+    "c10/23"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7573265"
+   },
+   "point": {
+    "lon": -105,
+    "lat": 37.38,
+    "featureId": "wikidata:Q7573265",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "spirit-lake",
+   "label": "Spirit Lake",
+   "matchNames": [
+    "Spirit Lake"
+   ],
+   "units": [
+    "c11/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-vrain-hotel",
+   "label": "St. Vrain Hotel",
+   "matchNames": [
+    "St. Vrain Hotel"
+   ],
+   "units": [
+    "c6/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-vrain-river",
+   "label": "St. Vrain River",
+   "matchNames": [
+    "St. Vrain River"
+   ],
+   "units": [
+    "c6/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-magellan",
+   "label": "Straits of Magellan",
+   "matchNames": [
+    "Straits of Magellan"
+   ],
+   "units": [
+    "c5/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-arkansas-divide",
+   "label": "The Arkansas Divide",
+   "matchNames": [
+    "The Arkansas Divide"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-big-thompson",
+   "label": "The Big Thompson",
+   "matchNames": [
+    "The Big Thompson"
+   ],
+   "units": [
+    "c8/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-island-valley-of-avillon",
+   "label": "The Island Valley of Avillon",
+   "matchNames": [
+    "The Island Valley of Avillon"
+   ],
+   "units": [
+    "c9/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-lake-of-the-lilies",
+   "label": "The Lake of the Lilies",
+   "matchNames": [
+    "The Lake of the Lilies"
+   ],
+   "units": [
+    "c7/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-little-thompson",
+   "label": "The Little Thompson",
+   "matchNames": [
+    "The Little Thompson"
+   ],
+   "units": [
+    "c16/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-plains",
+   "label": "The Plains",
+   "matchNames": [
+    "The Plains"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-red-range",
+   "label": "The Red Range",
+   "matchNames": [
+    "The Red Range"
+   ],
+   "units": [
+    "c11/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-ute-pass",
+   "label": "The Ute Pass",
+   "matchNames": [
+    "The Ute Pass"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "toughcuss",
+   "label": "Toughcuss",
+   "matchNames": [
+    "Toughcuss"
+   ],
+   "units": [
+    "c12/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "truckee-house",
+   "label": "Truckee House",
+   "matchNames": [
+    "Truckee House"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turkey",
+   "label": "Turkey",
+   "matchNames": [
+    "Turkey"
+   ],
+   "units": [
+    "c10/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turkey-creek-canyon",
+   "label": "Turkey creek Canyon",
+   "matchNames": [
+    "Turkey creek Canyon"
+   ],
+   "units": [
+    "c12/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turkey-creek-canyon-2",
+   "label": "Turkey Creek Canyon",
+   "matchNames": [
+    "Turkey Creek Canyon"
+   ],
+   "units": [
+    "c12/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "twin-rock-2",
+   "label": "TWIN ROCK",
+   "matchNames": [
+    "TWIN ROCK"
+   ],
+   "units": [
+    "c10/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vertigo",
+   "label": "Vertigo",
+   "matchNames": [
+    "Vertigo"
+   ],
+   "units": [
+    "c13/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wahsatch-ranges",
+   "label": "Wahsatch ranges",
+   "matchNames": [
+    "Wahsatch ranges"
+   ],
+   "units": [
+    "c3/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-sierras",
+   "label": "western Sierras",
+   "matchNames": [
+    "western Sierras"
+   ],
+   "units": [
+    "c1/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-states-and-territories",
+   "label": "Western States and Territories",
+   "matchNames": [
+    "Western States and Territories"
+   ],
+   "units": [
+    "c6/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wet-mountain-valley",
+   "label": "Wet Mountain Valley",
+   "matchNames": [
+    "Wet Mountain Valley"
+   ],
+   "units": [
+    "c9/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7989973"
+   },
+   "point": {
+    "lon": -105.442,
+    "lat": 38.0667,
+    "featureId": "wikidata:Q7989973",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "wisconsin",
+   "label": "Wisconsin",
+   "matchNames": [
+    "Wisconsin"
+   ],
+   "units": [
+    "c3/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1537"
+   },
+   "point": {
+    "lon": -89.5,
+    "lat": 44.5,
+    "featureId": "wikidata:Q1537",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "yosemite",
+   "label": "Yosemite",
+   "matchNames": [
+    "Yosemite"
+   ],
+   "units": [
+    "c1/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "hayden-exploring-expedition",
+   "label": "Hayden exploring expedition",
+   "matchNames": [
+    "Hayden exploring expedition"
+   ],
+   "units": [
+    "c7/13"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marais-du-cygne",
+   "label": "Marais du Cygne",
+   "matchNames": [
+    "Marais du Cygne"
+   ],
+   "units": [
+    "c14/6"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "c1/22",
+    "c3/7",
+    "c3/17",
+    "c5/14",
+    "c5/19",
+    "c8/5",
+    "c8/13",
+    "c8/23",
+    "c9/24",
+    "c10/15",
+    "c11/12",
+    "c17/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chinamen",
+   "label": "Chinamen",
+   "matchNames": [
+    "Chinamen"
+   ],
+   "units": [
+    "c1/9",
+    "c1/11",
+    "c2/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "americans",
+   "label": "Americans",
+   "matchNames": [
+    "Americans"
+   ],
+   "units": [
+    "c12/10",
+    "c12/17"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "digger-indians",
+   "label": "Digger Indians",
+   "matchNames": [
+    "Digger Indians"
+   ],
+   "units": [
+    "c1/1",
+    "c1/10"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "psalm-singers",
+   "label": "Psalm-singers",
+   "matchNames": [
+    "Psalm-singers"
+   ],
+   "units": [
+    "c5/5",
+    "c5/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "episcopal-church",
+   "label": "Episcopal church",
+   "matchNames": [
+    "Episcopal church"
+   ],
+   "units": [
+    "c12/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hudson-s-bay-company",
+   "label": "Hudson's Bay Company",
+   "matchNames": [
+    "Hudson's Bay Company"
+   ],
+   "units": [
+    "c14/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "irish-yankees",
+   "label": "Irish Yankees",
+   "matchNames": [
+    "Irish Yankees"
+   ],
+   "units": [
+    "c11/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mormons",
+   "label": "Mormons",
+   "matchNames": [
+    "Mormons"
+   ],
+   "units": [
+    "c3/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reformed-presbyterians",
+   "label": "Reformed Presbyterians",
+   "matchNames": [
+    "Reformed Presbyterians"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scottish-covenanters",
+   "label": "Scottish Covenanters",
+   "matchNames": [
+    "Scottish Covenanters"
+   ],
+   "units": [
+    "c5/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "titans",
+   "label": "Titans",
+   "matchNames": [
+    "Titans"
+   ],
+   "units": [
+    "c6/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "union-pacific-railroad",
+   "label": "Union Pacific Railroad",
+   "matchNames": [
+    "Union Pacific Railroad"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "united-states-government",
+   "label": "United States Government",
+   "matchNames": [
+    "United States Government"
+   ],
+   "units": [
+    "c14/5"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ute",
+   "label": "Ute",
+   "matchNames": [
+    "Ute"
+   ],
+   "units": [
+    "c9/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ute-indians",
+   "label": "Ute Indians",
+   "matchNames": [
+    "Ute Indians"
+   ],
+   "units": [
+    "c12/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Birdie",
+   "kind": "other"
+  },
+  {
+   "label": "Ring",
+   "kind": "other"
+  },
+  {
+   "label": "West",
+   "kind": "other"
+  },
+  {
+   "label": "Link",
+   "kind": "no name"
+  },
+  {
+   "label": "Mr. and Mrs. Dewy",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Pacific Railroad",
+   "kind": "other"
+  },
+  {
+   "label": "Rio Grande Railroad",
+   "kind": "other"
+  },
+  {
+   "label": "Rocky Mountain",
+   "kind": "a title written before names"
+  },
+  {
+   "label": "American Matterhorn",
+   "kind": "other"
+  },
+  {
+   "label": "Boston's Fourfold State",
+   "kind": "other"
+  },
+  {
+   "label": "Charles's Wain",
+   "kind": "other"
+  },
+  {
+   "label": "Denver and Rio Grande Railroad",
+   "kind": "other"
+  },
+  {
+   "label": "Dewys",
+   "kind": "no name"
+  },
+  {
+   "label": "Dr. and Mrs. Hughes",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Edwardses",
+   "kind": "no name"
+  },
+  {
+   "label": "Evans's house",
+   "kind": "no name"
+  },
+  {
+   "label": "Greeley Tribune",
+   "kind": "other"
+  },
+  {
+   "label": "Judge Lynch",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Kansas Pacific Railroad",
+   "kind": "other"
+  },
+  {
+   "label": "Lord Dundreary",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Mephitis",
+   "kind": "other"
+  },
+  {
+   "label": "Mesa",
+   "kind": "no name"
+  },
+  {
+   "label": "Mexican",
+   "kind": "other"
+  },
+  {
+   "label": "Mormon",
+   "kind": "other"
+  },
+  {
+   "label": "Mountains",
+   "kind": "other"
+  },
+  {
+   "label": "Mr. Skunk",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Mrs. Grundy",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "NAMELESS REGION",
+   "kind": "other"
+  },
+  {
+   "label": "Out West",
+   "kind": "other"
+  },
+  {
+   "label": "Plunk",
+   "kind": "other"
+  },
+  {
+   "label": "Queen Anne",
+   "kind": "other"
+  },
+  {
+   "label": "Ranch",
+   "kind": "other"
+  },
+  {
+   "label": "RANCH",
+   "kind": "other"
+  },
+  {
+   "label": "Rocky Mountain News",
+   "kind": "other"
+  },
+  {
+   "label": "Silver Palace",
+   "kind": "other"
+  },
+  {
+   "label": "Springfield Republican",
+   "kind": "other"
+  },
+  {
+   "label": "the West",
+   "kind": "other"
+  },
+  {
+   "label": "Virginia",
+   "kind": "other"
+  },
+  {
+   "label": "Wonderland",
+   "kind": "other"
+  }
+ ],
+ "relations": [
+  {
+   "person": "miss-kingsley",
+   "place": "cape-horn",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "lake-tahoe",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "pacific",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "san-francisco",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "tahoe",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "truckee",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "lake-tahoe",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "tahoe",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "lake-tahoe",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "tahoe",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "california",
+   "unit": "c1/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "san-francisco",
+   "unit": "c1/4",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "oakland",
+   "unit": "c1/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "sierras",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "colorado",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "sandwich-islands",
+   "unit": "c1/6",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "england",
+   "unit": "c1/6",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "colfax",
+   "unit": "c1/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "truckee",
+   "unit": "c1/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "truckee",
+   "unit": "c1/18",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "truckee-river",
+   "unit": "c1/18",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "california",
+   "unit": "c1/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "truckee",
+   "unit": "c1/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "san-francisco",
+   "unit": "c2/3",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs",
+   "place": "truckee",
+   "unit": "c2/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-donner",
+   "place": "sierras",
+   "unit": "c2/5",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-donner",
+   "place": "truckee-river",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-donner",
+   "place": "california",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-donner",
+   "place": "donner-lake",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-donner",
+   "place": "sierras",
+   "unit": "c2/5",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-donner",
+   "place": "truckee-river",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-donner",
+   "place": "california",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-donner",
+   "place": "donner-lake",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "colorado",
+   "unit": "c3/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "greeley",
+   "unit": "c3/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "greeley-temperance-colony",
+   "unit": "c3/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "colorado",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "greeley",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "greeley",
+   "unit": "c3/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "rocky-mountains",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "platte",
+   "unit": "c3/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "river-cache-a-la-poudre",
+   "unit": "c3/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "fort-collins",
+   "unit": "c3/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "plains",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "the-great-lone-land",
+   "unit": "c5/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "colorado",
+   "unit": "c5/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "illinois",
+   "unit": "c5/5",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "united-states",
+   "unit": "c5/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "foot-hill",
+   "unit": "c5/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "foot-hills",
+   "unit": "c5/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "colonel-kittridge",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "donner",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-hughes",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "edwards",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "governor-hunt",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miller",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-b",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-buchan",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-k",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-link",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-perry",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-hughes",
+   "place": "rocky-mountains-2",
+   "unit": "c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "canyon",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "long",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "long-s-peak",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "north-park",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "peak",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "snowy-range",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "canyon",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "long",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "long-s-peak",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "north-park",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "peak",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "snowy-range",
+   "unit": "c5/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chalmers",
+   "place": "estes-park",
+   "unit": "c5/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "big-thompson-river",
+   "unit": "c5/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "estes-park",
+   "unit": "c5/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "long",
+   "unit": "c5/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "long-s-peak",
+   "unit": "c5/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-johnson",
+   "place": "peak",
+   "unit": "c5/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "estes-park",
+   "unit": "c5/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "colorado",
+   "unit": "c6/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "england",
+   "unit": "c6/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "london",
+   "unit": "c6/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "longmount",
+   "unit": "c6/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "colorado",
+   "unit": "c6/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "england",
+   "unit": "c6/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "london",
+   "unit": "c6/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "longmount",
+   "unit": "c6/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "colorado",
+   "unit": "c6/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "colorado",
+   "unit": "c6/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-h",
+   "place": "rocky-mountains",
+   "unit": "c6/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "colorado",
+   "unit": "c6/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "rocky-mountains",
+   "unit": "c6/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "st-vrain",
+   "unit": "c6/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-h",
+   "place": "rocky-mountains",
+   "unit": "c6/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "rocky-mountain-jim",
+   "place": "plains",
+   "unit": "c6/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "llanberis",
+   "unit": "c6/27",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "long",
+   "unit": "c6/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "long-s-peak",
+   "unit": "c6/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "peak",
+   "unit": "c6/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c7/5",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long-s-peak",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long-s-peak",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "peak",
+   "unit": "c7/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long",
+   "unit": "c7/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long-s-peak",
+   "unit": "c7/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long",
+   "unit": "c7/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long-s-peak",
+   "unit": "c7/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "peak",
+   "unit": "c7/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "rocky-range",
+   "unit": "c7/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "plains",
+   "unit": "c7/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "lava-beds",
+   "unit": "c7/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "lava-beds",
+   "unit": "c7/13",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long",
+   "unit": "c7/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "long-s-peak",
+   "unit": "c7/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "notch",
+   "unit": "c7/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "notch",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "dog-s-lift",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "ledge",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "lift",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "notch",
+   "unit": "c7/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "peak",
+   "unit": "c7/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "peak",
+   "unit": "c7/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "ledge",
+   "unit": "c7/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "lift",
+   "unit": "c7/23",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "notch",
+   "unit": "c7/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "ledge",
+   "unit": "c7/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "lift",
+   "unit": "c7/23",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "notch",
+   "unit": "c7/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "lava-beds",
+   "unit": "c7/26",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "lava-beds",
+   "unit": "c7/26",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "estes-park",
+   "unit": "c7/28",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "estes-park",
+   "unit": "c7/28",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "colorado",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "estes-park",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "colorado-territory",
+   "unit": "c8/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park-2",
+   "unit": "c8/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "long",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "long-s-peak",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "peak",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "territories",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park",
+   "unit": "c8/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park",
+   "unit": "c8/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park",
+   "unit": "c8/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griffith-evans",
+   "place": "estes-park",
+   "unit": "c8/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "estes-park",
+   "unit": "c8/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "estes-park",
+   "unit": "c8/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "edwards",
+   "place": "estes-park",
+   "unit": "c8/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park",
+   "unit": "c8/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "griff",
+   "place": "estes-park",
+   "unit": "c8/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "black-canyon",
+   "unit": "c8/12",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long-s-peak",
+   "unit": "c8/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-dewy",
+   "place": "america",
+   "unit": "c8/12",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "america",
+   "unit": "c8/12",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c8/21",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "plains",
+   "unit": "c8/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "longmount",
+   "unit": "c8/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "longmount-trail",
+   "unit": "c8/23",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-buchan",
+   "place": "denver",
+   "unit": "c8/23",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "platte",
+   "unit": "c8/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c8/26",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c8/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "big-thompson",
+   "unit": "c8/28",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "the-big-thompson",
+   "unit": "c8/28",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "thompson",
+   "unit": "c8/28",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "long",
+   "unit": "c9/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "long-s-peak",
+   "unit": "c9/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "peak",
+   "unit": "c9/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "platte",
+   "unit": "c9/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "denver",
+   "unit": "c9/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "the-island-valley-of-avillon",
+   "unit": "c9/18",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "long",
+   "unit": "c9/18",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "foot-hill",
+   "unit": "c9/18",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "foot-hills",
+   "unit": "c9/18",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "st-vrain",
+   "unit": "c9/18",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "longmount",
+   "unit": "c9/18",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "colorado",
+   "unit": "c9/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "longmount",
+   "unit": "c9/20",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "western-states",
+   "unit": "c9/20",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "plains",
+   "unit": "c9/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "denver",
+   "unit": "c9/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "illinois",
+   "unit": "c9/21",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "wet-mountain-valley",
+   "unit": "c9/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c9/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "denver",
+   "unit": "c9/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "buffalo-bill",
+   "place": "denver",
+   "unit": "c9/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "denver",
+   "unit": "c9/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "denver",
+   "unit": "c9/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "wild-bill",
+   "place": "denver",
+   "unit": "c9/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "governor-hunt",
+   "place": "denver",
+   "unit": "c9/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "plains",
+   "unit": "c9/25",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "laramie",
+   "unit": "c9/27",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "rocky-mountains",
+   "unit": "c9/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bird",
+   "place": "fort-laramie",
+   "unit": "c9/27",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-perry",
+   "place": "colorado",
+   "unit": "c10/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-perry",
+   "place": "pleasant-park",
+   "unit": "c10/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-perry",
+   "place": "pleasant-park",
+   "unit": "c10/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-perry",
+   "place": "colorado",
+   "unit": "c10/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-perry",
+   "place": "perry-s-park",
+   "unit": "c10/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-iliff",
+   "place": "colorado",
+   "unit": "c10/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-iliff",
+   "place": "south-platte",
+   "unit": "c10/8",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "continental-divide",
+   "unit": "c10/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "eisenau",
+   "unit": "c10/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "colorado-city",
+   "unit": "c10/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "colorado-springs",
+   "unit": "c10/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "foot-hill",
+   "unit": "c10/11",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "glen-eyrie",
+   "unit": "c10/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "monument-park",
+   "unit": "c10/11",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "plains",
+   "unit": "c10/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "colorado",
+   "unit": "c10/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "colorado-springs",
+   "unit": "c10/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "glen-eyrie",
+   "unit": "c10/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "garden-of-the-gods",
+   "unit": "c10/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "fountain-river",
+   "unit": "c10/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-kingsley",
+   "place": "bergens-park-2",
+   "unit": "c10/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "fountain-river",
+   "unit": "c10/18",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "the-ute-pass",
+   "unit": "c10/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "ute-pass",
+   "unit": "c10/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "bergens-park",
+   "unit": "c10/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "colonel-kittridge",
+   "place": "colorado",
+   "unit": "c10/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-bell",
+   "place": "london",
+   "unit": "c10/20",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "bergens-park",
+   "unit": "c10/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "manitou",
+   "place": "colorado",
+   "unit": "c10/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-thornton",
+   "place": "bergens-park",
+   "unit": "c10/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-t",
+   "place": "cambridge",
+   "unit": "c10/21",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-link",
+   "place": "rocky-mountains",
+   "unit": "c10/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "continental-divide",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "excelsior",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "hall-s-gulch",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "south-park",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "tarryall-creek",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "the-great-divide",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "comanche-bill",
+   "place": "the-red-range",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-link",
+   "place": "denver",
+   "unit": "c11/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-link",
+   "place": "denver-wagon-road",
+   "unit": "c11/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bob-craik",
+   "place": "denver",
+   "unit": "c11/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-l",
+   "place": "colorado",
+   "unit": "c11/15",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-l",
+   "place": "estes-park",
+   "unit": "c11/15",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-l",
+   "place": "denver",
+   "unit": "c11/15",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "south-park",
+   "unit": "c12/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "hall-s-gulch",
+   "unit": "c12/5",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "denver",
+   "unit": "c12/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-c",
+   "place": "denver",
+   "unit": "c12/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "deer-valley",
+   "unit": "c12/9",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "turkey-creek-canyon-2",
+   "unit": "c12/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "foot-hills",
+   "unit": "c12/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c12/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park",
+   "unit": "c12/11",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-and-mrs-edwards",
+   "place": "denver",
+   "unit": "c12/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-waller",
+   "place": "denver",
+   "unit": "c12/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mrs-dewy",
+   "place": "denver",
+   "unit": "c12/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "denver",
+   "unit": "c12/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-k",
+   "place": "idaho-springs",
+   "unit": "c12/19",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-k",
+   "place": "georgetown",
+   "unit": "c12/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "clear-creek",
+   "unit": "c13/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "green-lake",
+   "unit": "c13/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "georgetown",
+   "unit": "c13/8",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "idaho",
+   "unit": "c13/8",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "golden-city",
+   "unit": "c13/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "golden-city",
+   "unit": "c13/9",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "longmount-2",
+   "unit": "c13/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "estes-park-2",
+   "unit": "c13/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "longmount",
+   "unit": "c13/14",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "st-vrain",
+   "unit": "c13/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "m-ginn-s-gulch",
+   "unit": "c13/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-buchan",
+   "place": "longmount",
+   "unit": "c13/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-kavan",
+   "place": "longmount",
+   "unit": "c13/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "black-canyon",
+   "unit": "c14/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "united-states",
+   "unit": "c14/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "plains",
+   "unit": "c14/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "denver",
+   "unit": "c14/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "missouri",
+   "unit": "c14/6",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "colorado",
+   "unit": "c14/6",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "snowy-range",
+   "unit": "c14/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "territory",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "long",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "long-s-peak",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "peak",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "long-s-peak",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "peak",
+   "unit": "c15/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "mr-nugent-s-cabin",
+   "unit": "c15/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "long",
+   "unit": "c15/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "long-s-peak",
+   "unit": "c15/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyman",
+   "place": "peak",
+   "unit": "c15/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-hughes",
+   "place": "colorado-2",
+   "unit": "c16/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-hughes",
+   "place": "lower-canyon",
+   "unit": "c16/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-hughes",
+   "place": "m-ginn-s-gulch",
+   "unit": "c16/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-hughes",
+   "place": "st-vrain",
+   "unit": "c16/8",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "edwards",
+   "place": "estes-park",
+   "unit": "c16/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "st-vrain-canyon",
+   "unit": "c16/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "longmount",
+   "unit": "c16/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "longmount",
+   "unit": "c16/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "peak",
+   "unit": "c16/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "st-vrain",
+   "unit": "c16/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "st-vrain-canyon",
+   "unit": "c16/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-and-mrs-h",
+   "place": "storm-peak",
+   "unit": "c16/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "evans",
+   "place": "longmount",
+   "unit": "c16/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "foot-hill",
+   "unit": "c17/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "foot-hills",
+   "unit": "c17/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "plains",
+   "unit": "c17/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "st-vrain",
+   "unit": "c17/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miller",
+   "place": "foot-hill",
+   "unit": "c17/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "miller",
+   "place": "foot-hills",
+   "unit": "c17/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "st-vrain",
+   "unit": "c17/7",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "plains",
+   "unit": "c17/7",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-nugent",
+   "place": "st-vrain",
+   "unit": "c17/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "namaqua",
+   "unit": "c17/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jim",
+   "place": "st-louis",
+   "unit": "c17/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "plains",
+   "unit": "c17/13",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "estes-park",
+   "unit": "c17/13",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-fodder",
+   "place": "lower-canyon-2",
+   "unit": "c17/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "plains",
+   "unit": "c17/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "greeley",
+   "unit": "c17/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mountain-jim",
+   "place": "rocky-mountains",
+   "unit": "c17/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  }
+ ]
+}

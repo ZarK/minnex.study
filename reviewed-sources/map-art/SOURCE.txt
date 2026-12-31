@@ -1,0 +1,69 @@
+Engraved world-map art build sources
+
+Reviewed: 2026-08-25
+
+The terrain and water inputs in sources.json are exact source artifacts used
+only by the offline map-art builder. Large source files and generated tile
+packs stay outside Git. A pack is accepted only when its embedded source URLs,
+byte counts, SHA-256 digests, licenses, and attributions match the reviewed
+manifest.
+
+ETOPO 2022
+
+The terrain input is NOAA NCEI's ETOPO 2022 v1 global 30 arc-second surface
+elevation GeoTIFF. Its metadata identifies WGS 84 horizontally and EGM2008
+vertically. NOAA dedicates this dataset under CC0 1.0. It is a relief model,
+not navigation data and not a historical reconstruction.
+
+  DOI: https://doi.org/10.25921/fd45-gt74
+  Product page: https://www.ncei.noaa.gov/products/etopo-global-relief-model
+  License metadata: https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem%3Aetopo_2022%3Bview%3Diso
+
+Natural Earth bathymetry
+
+The water-depth input is the complete Natural Earth 1:10m bathymetry archive,
+version 4.1.0. The URL includes the immutable S3 object version. All twelve
+published depth bands, from 10,000 m through the zero-depth coastal band, must
+be present. Natural Earth data is in the public domain.
+
+  Product page: https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-bathymetry/
+  Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+Natural Earth land
+
+The placement water mask starts with the Natural Earth 1:50m land archive,
+version 5.1.2. Its polygon boundaries decide whether an ecoregion sample is on
+mapped land; RESOLVE polygons never define land by themselves. The separate
+Natural Earth 1:50m lakes archive is then subtracted because the land polygons
+include major inland lakes. This keeps vegetation, washes, and relief shading
+off mapped ocean and inland water. Both sources are in the public domain and
+form a present-day generalized physical mask, not a historical coastline.
+
+  Product page: https://www.naturalearthdata.com/downloads/50m-physical-vectors/
+  Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+Natural Earth lakes
+
+The inland-water mask is the Natural Earth 1:50m lakes archive, version 5.1.2.
+It contains 412 published polygon records. The builder subtracts these
+polygons from land placement and raster relief. The source is in the public
+domain.
+
+  Product page: https://www.naturalearthdata.com/downloads/50m-physical-vectors/
+  Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+Natural Earth rivers and lake centerlines
+
+The riparian placement input is the Natural Earth 1:50m rivers and lake
+centerlines archive, version 5.1.2. Its published scalerank limits the build to
+appropriate major river corridors. The source is in the public domain. It is
+present-day physical geometry used as an artistic placement guide, not a claim
+that every channel had the same course in every historical year.
+
+  Product page: https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-physical-labels/
+  Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+RESOLVE ecoregions and HYDE land-use inputs are already pinned by the World
+environment resource. The engraved-art build additionally requires HYDE's
+matching population archives for the built-up fraction. A missing built-up
+grid is an error; it must never be treated as an all-zero surface.

@@ -1,0 +1,116 @@
+{
+  "format": "minnex.catalog/1",
+  "id": "nordic-press-chronicles",
+  "title": "Nordic Press Historical & Literary Packs",
+  "summary": "Third-party publisher catalog hosting regional editions, custom world atlases, and high-detail terrain tiers.",
+  "version": "2026-12-30",
+  "revision": 3,
+  "updatedAt": "2026-12-30T10:00:00Z",
+  "trustTier": "publisher",
+  "publisher": {
+    "name": "Nordic Historical Press",
+    "homepage": "https://packs.nordichistoricalpress.example/",
+    "licensePolicyUrl": "https://packs.nordichistoricalpress.example/licensing"
+  },
+  "packs": [
+    {
+      "id": "chronicle-of-iron",
+      "version": "1.2.0",
+      "title": "The Chronicle of the Iron Coast",
+      "summary": "Complete three-book chronicle set in the Iron Coast of Aethelgard, packaged with verified people and places.",
+      "worldId": "aethelgard",
+      "trustTier": "publisher",
+      "packKind": "corpus",
+      "category": "histories-and-chronicles",
+      "language": "eng",
+      "languageName": "English",
+      "sourceName": "Nordic Historical Press",
+      "sourceUrl": "https://packs.nordichistoricalpress.example/works/chronicle-of-iron",
+      "estimatedDownloadBytes": 428140,
+      "requiredDiskBytes": 1200000,
+      "license": {
+        "spdx": "LicenseRef-NordicPress-Reader-1.0",
+        "url": "https://packs.nordichistoricalpress.example/licenses/reader-1.0.txt",
+        "file": "LICENSE.txt",
+        "commercial": "restricted",
+        "limits": [
+          "Licensed for personal reading and study inside Minnex Study.",
+          "Redistribution outside this publisher feed is not permitted."
+        ],
+        "attribution": "The Chronicle of the Iron Coast, published by Nordic Historical Press.",
+        "acceptance": "required"
+      },
+      "assets": [
+        {
+          "id": "corpus-manifest",
+          "name": "corpus.json",
+          "path": "corpus.json",
+          "url": "https://packs.nordichistoricalpress.example/releases/v1.2.0/corpus.json",
+          "sha256": "a1b2c3d4e5f60718293a4b5c6d7e8f90112233445566778899aabbccddeeff00",
+          "bytes": 2140,
+          "mediaType": "application/json",
+          "role": "manifest"
+        },
+        {
+          "id": "text-bundle",
+          "name": "chapters.json",
+          "path": "editions/eng/chapters.json",
+          "url": "https://packs.nordichistoricalpress.example/releases/v1.2.0/chapters.json",
+          "sha256": "11223344556677889900aabbccddeeff00112233445566778899aabbccddeeff",
+          "bytes": 423800,
+          "mediaType": "application/json",
+          "role": "text"
+        },
+        {
+          "id": "license-text",
+          "name": "LICENSE.txt",
+          "path": "LICENSE.txt",
+          "url": "https://packs.nordichistoricalpress.example/releases/v1.2.0/LICENSE.txt",
+          "sha256": "ffeeddccbbaa99887766554433221100ffeeddccbbaa99887766554433221100",
+          "bytes": 2200,
+          "mediaType": "text/plain",
+          "role": "license"
+        }
+      ]
+    },
+    {
+      "id": "aethelgard-relief-compact",
+      "version": "1.0.0",
+      "title": "Aethelgard terrain relief (Compact)",
+      "summary": "Offline grayscale elevation pyramid for Aethelgard covering zooms 0 through 4.",
+      "worldId": "aethelgard",
+      "surfaceId": "iron-coast",
+      "trustTier": "publisher",
+      "packKind": "terrain",
+      "category": "maps",
+      "tierGroup": "aethelgard-relief",
+      "tier": "compact",
+      "tierLabel": "Compact (zooms 0-4)",
+      "sourceName": "Nordic Historical Press",
+      "sourceUrl": "https://packs.nordichistoricalpress.example/worlds/aethelgard",
+      "estimatedDownloadBytes": 18450000,
+      "requiredDiskBytes": 20000000,
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "attribution": "Aethelgard heightmap by Nordic Historical Press (CC BY-SA 4.0).",
+        "acceptance": "none"
+      },
+      "assets": [
+        {
+          "id": "relief-pmtiles",
+          "name": "aethelgard-relief-z4.pmtiles",
+          "path": "terrain/aethelgard-relief-z4.pmtiles",
+          "url": "https://packs.nordichistoricalpress.example/releases/v1.0.0/aethelgard-relief-z4.pmtiles",
+          "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+          "bytes": 18450000,
+          "mediaType": "application/vnd.pmtiles",
+          "role": "terrain"
+        }
+      ]
+    }
+  ],
+  "withdrawn": []
+}

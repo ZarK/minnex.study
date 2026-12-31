@@ -1,0 +1,1540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Letters Written during a Short Residence in Sweden, Norway, and Denmark</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="32"/>
+        <measure unit="place" quantity="66"/>
+        <measure unit="event" quantity="2"/>
+        <measure unit="group" quantity="16"/>
+        <measure unit="identified" quantity="7"/>
+        <measure unit="located" quantity="38"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Minnex Study</publisher>
+        <idno type="workId">wollstonecraft-letters-scandinavia</idno>
+        <idno type="editionId">standard-ebooks-wollstonecraft-letters-scandinavia</idno>
+        <idno type="release">names-2026-12-31</idno>
+        <idno type="URI">https://github.com/minnexapp/study-packs/releases/download/names-2026-12-31/wollstonecraft-letters-scandinavia.names.tei.xml</idno>
+        <date when="2026-12-30"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Prepared by Minnex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Letters Written during a Short Residence in Sweden, Norway, and Denmark</title>
+          <title type="alt">Letters Written During a Short Residence in Sweden, Norway, and Denmark</title>
+          <author>Mary Wollstonecraft</author>
+          <edition>commit 993e876d08f7 (2026-12-14)</edition>
+          <publisher>Standard Ebooks</publisher>
+          <idno type="editionId">standard-ebooks-wollstonecraft-letters-scandinavia</idno>
+          <ref target="https://github.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark">https://github.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark</ref>
+          <note type="attribution">Letters Written during a Short Residence in Sweden, Norway, and Denmark by Mary Wollstonecraft, with an introduction by Henry Morley; produced by Standard Ebooks.</note>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/content.opf">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/content.opf</ref><idno type="sha256">892e4da204edd459dcfd6d01c1b24c9ee59945f60fa0c4873422591199bd3fa9</idno><measure unit="byte" quantity="14181"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/introduction.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/introduction.xhtml</ref><idno type="sha256">ac78f25822c00dcf8612777c32750fb9af3eb6e93cf05602c6075a4b32f9c625</idno><measure unit="byte" quantity="15135"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-1.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-1.xhtml</ref><idno type="sha256">17eb88c0268c4ecf761ae2ba363d03840510aac8c579ef7ae21b97cf4af21e96</idno><measure unit="byte" quantity="20224"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-2.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-2.xhtml</ref><idno type="sha256">199dca671bfea926ecf9202943da48cbab442d746fe06515f79dbb1a08e34b19</idno><measure unit="byte" quantity="8785"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-3.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-3.xhtml</ref><idno type="sha256">ccf571cd93031f96228d9a226a18f491fc6ae1938a7bd403855e57dc2011aedf</idno><measure unit="byte" quantity="11795"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-4.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-4.xhtml</ref><idno type="sha256">30fc82a7d2f8c58a39a10157ce7da58878443effa3c7773a6699cd8917ed1c66</idno><measure unit="byte" quantity="6445"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-5.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-5.xhtml</ref><idno type="sha256">ef7008dff5d4de2bd5837359a44494ac5ad242bdea89a22c9978d75843e5cd03</idno><measure unit="byte" quantity="24743"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-6.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-6.xhtml</ref><idno type="sha256">bd367cddad412e4e866cf8e4d7ab8daaca182a87961735fd9bf55513052b67b9</idno><measure unit="byte" quantity="10930"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-7.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-7.xhtml</ref><idno type="sha256">37fe56ef1df28c84a2f6f440a7115bca9a299d764b96368e357f5d71f0d2550a</idno><measure unit="byte" quantity="20901"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-8.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-8.xhtml</ref><idno type="sha256">5a1d77a6dc958a2ee1a5865b61faaa1607708f3432b53c97dec1e66e60833d51</idno><measure unit="byte" quantity="17156"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-9.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-9.xhtml</ref><idno type="sha256">19330381c5cbda0caf84272b333a6733a2001d555e1320cfa7f3f5d57755a86f</idno><measure unit="byte" quantity="12073"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-10.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-10.xhtml</ref><idno type="sha256">59b85765d0879d8bdb12233261f70ad4b5f7a679af3b5b70b06b4d274b69b43c</idno><measure unit="byte" quantity="14757"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-11.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-11.xhtml</ref><idno type="sha256">c1c9e7d5d1a3cbe60dd4227d2663774558dc65e72bd28f29451136ad6eec71c6</idno><measure unit="byte" quantity="10886"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-12.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-12.xhtml</ref><idno type="sha256">87e8e5512589d42b4739ac3f2d6ced0f78a6f247f92736f793565180cd1cda2e</idno><measure unit="byte" quantity="5591"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-13.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-13.xhtml</ref><idno type="sha256">2c3d2d1fbcfc0ea87fdb6088e81b05ce68cb8f3ca5f1f0855adb4e3034934511</idno><measure unit="byte" quantity="21290"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-14.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-14.xhtml</ref><idno type="sha256">2cb150cf3a922ec03114356026103fbea52b98cf7b1a03c3b88169f65bae3446</idno><measure unit="byte" quantity="7928"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-15.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-15.xhtml</ref><idno type="sha256">2e6d10de60611ca35e381028f61f5af4bf13d63e8df096ba39422081884f3068</idno><measure unit="byte" quantity="7477"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-16.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-16.xhtml</ref><idno type="sha256">6613773f1ebce82fa1d0d79d2ff5efd1cd0f34fc42673a98c83049c8e1fee852</idno><measure unit="byte" quantity="12006"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-17.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-17.xhtml</ref><idno type="sha256">3c26a708722f38efb00886c84db6838f10d090cb5d067eb73fc5dff40b964a0d</idno><measure unit="byte" quantity="9274"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-18.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-18.xhtml</ref><idno type="sha256">d312c9b30256d994493a92f9f7774bdba001a5967bb4dcb49fbc401556024eca</idno><measure unit="byte" quantity="11341"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-19.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-19.xhtml</ref><idno type="sha256">335ff94ff3e1af91e24427dec1c532664ff41aa5c27721df825620f2c8cd93c8</idno><measure unit="byte" quantity="13478"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-20.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-20.xhtml</ref><idno type="sha256">037e822cbda2bbd4329f8bbbc3db85ad4417b22727a6e6262cde701c632c6069</idno><measure unit="byte" quantity="10689"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-21.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-21.xhtml</ref><idno type="sha256">437cac4db98581c1709c3b3b0f88b6c2096f23330a9e4dc0710d01ffa66fb417</idno><measure unit="byte" quantity="5542"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-22.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-22.xhtml</ref><idno type="sha256">ed534509be97c3cbb7dab4fb43299b309c7c607ada6d85badc50bb0bc8240c70</idno><measure unit="byte" quantity="18898"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-23.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-23.xhtml</ref><idno type="sha256">17b867e7e3884c8d779f7ad2d47f0c219e99faa0a00c5227320582aac25c5b5e</idno><measure unit="byte" quantity="9172"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-24.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-24.xhtml</ref><idno type="sha256">9552a43af23dc93bee3539d6b0d7e4a8b2fbe0a869932aeac204124e8d695979</idno><measure unit="byte" quantity="5241"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-25.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/chapter-25.xhtml</ref><idno type="sha256">18bbc6c7b6312d81181bd5e49f7b65fcab4523c35a42074337e1b64a9e68cda1</idno><measure unit="byte" quantity="2454"/></bibl></relatedItem>
+          <relatedItem type="file"><bibl><ref target="https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/appendix.xhtml">https://raw.githubusercontent.com/standardebooks/mary-wollstonecraft_letters-written-during-a-short-residence-in-sweden-norway-and-denmark/993e876d08f76194c2690776139ac363a311002d/src/epub/text/appendix.xhtml</ref><idno type="sha256">881fa43ab1eec9b4f528d259b92ed9de57823eb12e71657ba31e236796dbdb8a</idno><measure unit="byte" quantity="2466"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-30</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="minnex-work-names" version="3">
+          <label>Minnex names builder, format minnex.work-names/3</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Direct OpenAI-compatible HTTP.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="c1"/> <ref cRef="c13"/> <ref cRef="c24"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="1"/><measure type="checkedEntries" quantity="27"/><measure type="referenceNames" quantity="22"/><measure type="referenceRecurring" quantity="15"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Minnex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="1795" to="1795">1795 to 1795</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="count-bernstorff">
+        <persName type="main" xml:lang="en">Count Bernstorff</persName>
+        <persName type="printed" xml:lang="en">Count Bernstorff</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/27"/>
+          <ptr cRef="c18/8"/>
+          <ptr cRef="c18/14"/>
+          <ptr cRef="c19/9"/>
+          <ptr cRef="c20/13"/>
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </person>
+      <person xml:id="marguerite">
+        <persName type="main" xml:lang="en">Marguerite</persName>
+        <persName type="printed" xml:lang="en">Marguerite</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/8"/>
+          <ptr cRef="c1/13"/>
+          <ptr cRef="c1/29"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c24/1"/>
+        </listRef>
+      </person>
+      <person xml:id="matilda">
+        <persName type="main" xml:lang="en">Matilda</persName>
+        <persName type="printed" xml:lang="en">Matilda</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/10"/>
+          <ptr cRef="c18/11"/>
+          <ptr cRef="c18/15"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c20/7"/>
+        </listRef>
+      </person>
+      <person xml:id="charles-xii">
+        <persName type="main" xml:lang="en">Charles XII</persName>
+        <persName type="printed" xml:lang="en">Charles XII</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q52934</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c5/41"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-anker">
+        <persName type="main" xml:lang="en">Mr. Anker</persName>
+        <persName type="printed" xml:lang="en">Mr. Anker</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/20"/>
+        </listRef>
+      </person>
+      <person xml:id="prometheus">
+        <persName type="main" xml:lang="en">Prometheus</persName>
+        <persName type="printed" xml:lang="en">Prometheus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/25"/>
+          <ptr cRef="c16/13"/>
+        </listRef>
+      </person>
+      <person xml:id="struensee">
+        <persName type="main" xml:lang="en">Struensee</persName>
+        <persName type="printed" xml:lang="en">Struensee</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q61879</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/13"/>
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </person>
+      <person xml:id="alexander">
+        <persName type="main" xml:lang="en">Alexander</persName>
+        <persName type="printed" xml:lang="en">Alexander</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/42"/>
+        </listRef>
+      </person>
+      <person xml:id="cassandra">
+        <persName type="main" xml:lang="en">Cassandra</persName>
+        <persName type="printed" xml:lang="en">Cassandra</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/10"/>
+        </listRef>
+      </person>
+      <person xml:id="charles-of-hesse-cassel">
+        <persName type="main" xml:lang="en">Charles of Hesse-Cassel</persName>
+        <persName type="printed" xml:lang="en">Charles of Hesse-Cassel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/13"/>
+        </listRef>
+      </person>
+      <person xml:id="dr-franklin">
+        <persName type="main" xml:lang="en">Dr. Franklin</persName>
+        <persName type="printed" xml:lang="en">Dr. Franklin</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/5"/>
+        </listRef>
+      </person>
+      <person xml:id="dr-johnson">
+        <persName type="main" xml:lang="en">Dr. Johnson</persName>
+        <persName type="printed" xml:lang="en">Dr. Johnson</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q183266</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/24"/>
+        </listRef>
+      </person>
+      <person xml:id="dr-price">
+        <persName type="main" xml:lang="en">Dr. Price</persName>
+        <persName type="printed" xml:lang="en">Dr. Price</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/2"/>
+        </listRef>
+      </person>
+      <person xml:id="dryden">
+        <persName type="main" xml:lang="en">Dryden</persName>
+        <persName type="printed" xml:lang="en">Dryden</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/4"/>
+        </listRef>
+      </person>
+      <person xml:id="frances">
+        <persName type="main" xml:lang="en">Frances</persName>
+        <persName type="printed" xml:lang="en">Frances</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/26"/>
+        </listRef>
+      </person>
+      <person xml:id="james-vi">
+        <persName type="main" xml:lang="en">James VI</persName>
+        <persName type="printed" xml:lang="en">James VI</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/35"/>
+        </listRef>
+      </person>
+      <person xml:id="jesus-christ">
+        <persName type="main" xml:lang="en">Jesus Christ</persName>
+        <persName type="printed" xml:lang="en">Jesus Christ</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/28"/>
+        </listRef>
+      </person>
+      <person xml:id="klopstock">
+        <persName type="main" xml:lang="en">Klopstock</persName>
+        <persName type="printed" xml:lang="en">Klopstock</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/2"/>
+        </listRef>
+      </person>
+      <person xml:id="lavater">
+        <persName type="main" xml:lang="en">Lavater</persName>
+        <persName type="printed" xml:lang="en">Lavater</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/2"/>
+        </listRef>
+      </person>
+      <person xml:id="madame-la-fayette">
+        <persName type="main" xml:lang="en">Madame la Fayette</persName>
+        <persName type="printed" xml:lang="en">Madame la Fayette</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/6"/>
+        </listRef>
+      </person>
+      <person xml:id="maria">
+        <persName type="main" xml:lang="en">Maria</persName>
+        <persName type="printed" xml:lang="en">Maria</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/3"/>
+        </listRef>
+      </person>
+      <person xml:id="mary">
+        <persName type="main" xml:lang="en">Mary</persName>
+        <persName type="printed" xml:lang="en">Mary</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/7"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-coxe">
+        <persName type="main" xml:lang="en">Mr. Coxe</persName>
+        <persName type="printed" xml:lang="en">Mr. Coxe</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/19"/>
+        </listRef>
+      </person>
+      <person xml:id="mr-pitt">
+        <persName type="main" xml:lang="en">Mr. Pitt</persName>
+        <persName type="printed" xml:lang="en">Mr. Pitt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/4"/>
+        </listRef>
+      </person>
+      <person xml:id="muhammad">
+        <persName type="main" xml:lang="en">Muhammad</persName>
+        <persName type="printed" xml:lang="en">Muhammad</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q9458</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/22"/>
+        </listRef>
+      </person>
+      <person xml:id="necker">
+        <persName type="main" xml:lang="en">Necker</persName>
+        <persName type="printed" xml:lang="en">Necker</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </person>
+      <person xml:id="robespierre">
+        <persName type="main" xml:lang="en">Robespierre</persName>
+        <persName type="printed" xml:lang="en">Robespierre</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q44197</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/13"/>
+        </listRef>
+      </person>
+      <person xml:id="roger">
+        <persName type="main" xml:lang="en">Roger</persName>
+        <persName type="printed" xml:lang="en">Roger</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/25"/>
+        </listRef>
+      </person>
+      <person xml:id="rousseau">
+        <persName type="main" xml:lang="en">Rousseau</persName>
+        <persName type="printed" xml:lang="en">Rousseau</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q6527</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/12"/>
+        </listRef>
+      </person>
+      <person xml:id="sterne">
+        <persName type="main" xml:lang="en">Sterne</persName>
+        <persName type="printed" xml:lang="en">Sterne</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/3"/>
+        </listRef>
+      </person>
+      <person xml:id="swift">
+        <persName type="main" xml:lang="en">Swift</persName>
+        <persName type="printed" xml:lang="en">Swift</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/25"/>
+        </listRef>
+      </person>
+      <person xml:id="ugolino">
+        <persName type="main" xml:lang="en">Ugolino</persName>
+        <persName type="printed" xml:lang="en">Ugolino</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/7"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="norway">
+        <placeName type="main" xml:lang="en">Norway</placeName>
+        <placeName type="printed" xml:lang="en">Norway</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q20" cert="medium">
+          <geo>59.93333333333333 10.683333333333334</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q20</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c5/2"/>
+          <ptr cRef="c5/28"/>
+          <ptr cRef="c5/29"/>
+          <ptr cRef="c5/36"/>
+          <ptr cRef="c5/43"/>
+          <ptr cRef="c5/48"/>
+          <ptr cRef="c6/2"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/11"/>
+          <ptr cRef="c7/14"/>
+          <ptr cRef="c7/20"/>
+          <ptr cRef="c7/27"/>
+          <ptr cRef="c7/34"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/26"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/3"/>
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c9/12"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/7"/>
+          <ptr cRef="c10/30"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/3"/>
+          <ptr cRef="c13/10"/>
+          <ptr cRef="c13/15"/>
+          <ptr cRef="c13/16"/>
+          <ptr cRef="c13/23"/>
+          <ptr cRef="c14/4"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/7"/>
+          <ptr cRef="c14/12"/>
+          <ptr cRef="c14/13"/>
+          <ptr cRef="c15/2"/>
+          <ptr cRef="c15/13"/>
+          <ptr cRef="c17/9"/>
+          <ptr cRef="c17/11"/>
+          <ptr cRef="c17/15"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c19/2"/>
+          <ptr cRef="c20/7"/>
+          <ptr cRef="c21/3"/>
+          <ptr cRef="c21/7"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/10"/>
+          <ptr cRef="c25/4"/>
+        </listRef>
+      </place>
+      <place xml:id="sweden">
+        <placeName type="main" xml:lang="en">Sweden</placeName>
+        <placeName type="printed" xml:lang="en">Sweden</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/30"/>
+          <ptr cRef="c2/7"/>
+          <ptr cRef="c2/9"/>
+          <ptr cRef="c3/1"/>
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c5/2"/>
+          <ptr cRef="c5/4"/>
+          <ptr cRef="c5/12"/>
+          <ptr cRef="c5/25"/>
+          <ptr cRef="c5/30"/>
+          <ptr cRef="c6/14"/>
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/23"/>
+          <ptr cRef="c8/4"/>
+          <ptr cRef="c8/7"/>
+          <ptr cRef="c8/19"/>
+          <ptr cRef="c8/26"/>
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c17/8"/>
+          <ptr cRef="c17/9"/>
+          <ptr cRef="c17/10"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/10"/>
+          <ptr cRef="c22/11"/>
+          <ptr cRef="c22/20"/>
+          <ptr cRef="c25/4"/>
+        </listRef>
+      </place>
+      <place xml:id="copenhagen">
+        <placeName type="main" xml:lang="en">Copenhagen</placeName>
+        <placeName type="printed" xml:lang="en">Copenhagen</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1748" cert="medium"><geo>55.676111111111 12.568888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1748</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/11"/>
+          <ptr cRef="c7/16"/>
+          <ptr cRef="c7/19"/>
+          <ptr cRef="c7/34"/>
+          <ptr cRef="c8/23"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c13/23"/>
+          <ptr cRef="c13/24"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c17/19"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c18/2"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c21/6"/>
+          <ptr cRef="c21/8"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c22/6"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="england">
+        <placeName type="main" xml:lang="en">England</placeName>
+        <placeName type="printed" xml:lang="en">England</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q21" cert="medium">
+          <geo>53 -1</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q21</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/30"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c4/4"/>
+          <ptr cRef="c4/5"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c7/17"/>
+          <ptr cRef="c7/35"/>
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c13/2"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c13/14"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c17/17"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/18"/>
+          <ptr cRef="c22/23"/>
+          <ptr cRef="c22/24"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="christiania">
+        <placeName type="main" xml:lang="en">Christiania</placeName>
+        <placeName type="printed" xml:lang="en">Christiania</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q585" cert="medium"><geo>59.913333333333334 10.738888888888889</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q585</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/22"/>
+          <ptr cRef="c7/23"/>
+          <ptr cRef="c7/24"/>
+          <ptr cRef="c7/25"/>
+          <ptr cRef="c7/34"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/18"/>
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/20"/>
+          <ptr cRef="c13/22"/>
+          <ptr cRef="c13/23"/>
+          <ptr cRef="c13/32"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/13"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c18/7"/>
+        </listRef>
+      </place>
+      <place xml:id="france">
+        <placeName type="main" xml:lang="en">France</placeName>
+        <placeName type="printed" xml:lang="en">France</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q142" cert="medium">
+          <geo>47 2</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q142</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/19"/>
+          <ptr cRef="c1/30"/>
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c11/12"/>
+          <ptr cRef="c13/4"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c19/16"/>
+          <ptr cRef="c19/17"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c22/23"/>
+          <ptr cRef="c23/8"/>
+          <ptr cRef="c23/9"/>
+          <ptr cRef="c24/7"/>
+        </listRef>
+      </place>
+      <place xml:id="gothenburg">
+        <placeName type="main" xml:lang="en">Gothenburg</placeName>
+        <placeName type="printed" xml:lang="en">Gothenburg</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q25287" cert="medium"><geo>57.7075 11.9675</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q25287</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c1/7"/>
+          <ptr cRef="c1/24"/>
+          <ptr cRef="c1/30"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c3/16"/>
+          <ptr cRef="c7/24"/>
+          <ptr cRef="c8/26"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c17/8"/>
+          <ptr cRef="c17/12"/>
+          <ptr cRef="c17/14"/>
+          <ptr cRef="c22/3"/>
+        </listRef>
+      </place>
+      <place xml:id="tonsberg">
+        <placeName type="main" xml:lang="en">Tonsberg</placeName>
+        <placeName type="printed" xml:lang="en">Tonsberg</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/12"/>
+          <ptr cRef="c6/19"/>
+          <ptr cRef="c7/30"/>
+          <ptr cRef="c7/34"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/4"/>
+          <ptr cRef="c8/9"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/11"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c11/12"/>
+          <ptr cRef="c12/3"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c14/5"/>
+        </listRef>
+      </place>
+      <place xml:id="denmark">
+        <placeName type="main" xml:lang="en">Denmark</placeName>
+        <placeName type="printed" xml:lang="en">Denmark</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q35" cert="medium">
+          <geo>56 10</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q35</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/27"/>
+          <ptr cRef="c10/10"/>
+          <ptr cRef="c13/7"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c18/8"/>
+          <ptr cRef="c19/6"/>
+          <ptr cRef="c20/2"/>
+          <ptr cRef="c22/3"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/10"/>
+          <ptr cRef="c22/11"/>
+          <ptr cRef="c22/12"/>
+          <ptr cRef="c22/17"/>
+        </listRef>
+      </place>
+      <place xml:id="hamburg">
+        <placeName type="main" xml:lang="en">Hamburg</placeName>
+        <placeName type="printed" xml:lang="en">Hamburg</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1055" cert="medium"><geo>53.55 10</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1055</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/7"/>
+          <ptr cRef="c22/22"/>
+          <ptr cRef="c22/25"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c23/3"/>
+          <ptr cRef="c23/4"/>
+          <ptr cRef="c23/8"/>
+          <ptr cRef="c23/10"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/6"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="stromstad">
+        <placeName type="main" xml:lang="en">Stromstad</placeName>
+        <placeName type="printed" xml:lang="en">Stromstad</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/2"/>
+          <ptr cRef="c5/8"/>
+          <ptr cRef="c5/23"/>
+          <ptr cRef="c5/46"/>
+          <ptr cRef="c10/17"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/2"/>
+          <ptr cRef="c16/3"/>
+          <ptr cRef="c16/6"/>
+          <ptr cRef="c17/16"/>
+        </listRef>
+      </place>
+      <place xml:id="altona">
+        <placeName type="main" xml:lang="en">Altona</placeName>
+        <placeName type="printed" xml:lang="en">Altona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1630" cert="medium"><geo>53.55 9.9333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1630</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/26"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c23/6"/>
+          <ptr cRef="c23/7"/>
+          <ptr cRef="c23/9"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="laurvig">
+        <placeName type="main" xml:lang="en">Laurvig</placeName>
+        <placeName type="printed" xml:lang="en">Laurvig</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/4"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/5"/>
+          <ptr cRef="c10/8"/>
+          <ptr cRef="c10/9"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c13/12"/>
+        </listRef>
+      </place>
+      <place xml:id="america">
+        <placeName type="main" xml:lang="en">America</placeName>
+        <placeName type="printed" xml:lang="en">America</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q828" cert="medium">
+          <geo>19 -96</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q828</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/4"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c10/27"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c19/9"/>
+        </listRef>
+      </place>
+      <place xml:id="moss">
+        <placeName type="main" xml:lang="en">Moss</placeName>
+        <placeName type="printed" xml:lang="en">Moss</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q13418001" cert="medium"><geo>59.433888888889 10.6575</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q13418001</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/10"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/20"/>
+          <ptr cRef="c15/12"/>
+        </listRef>
+      </place>
+      <place xml:id="quistram">
+        <placeName type="main" xml:lang="en">Quistram</placeName>
+        <placeName type="printed" xml:lang="en">Quistram</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/8"/>
+          <ptr cRef="c5/9"/>
+          <ptr cRef="c7/22"/>
+          <ptr cRef="c16/9"/>
+          <ptr cRef="c16/10"/>
+          <ptr cRef="c16/12"/>
+        </listRef>
+      </place>
+      <place xml:id="elsineur">
+        <placeName type="main" xml:lang="en">Elsineur</placeName>
+        <placeName type="printed" xml:lang="en">Elsineur</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c1/5"/>
+          <ptr cRef="c17/14"/>
+          <ptr cRef="c17/18"/>
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </place>
+      <place xml:id="europe">
+        <placeName type="main" xml:lang="en">Europe</placeName>
+        <placeName type="printed" xml:lang="en">Europe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46" cert="medium">
+          <geo>48.690959 9.14062</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/11"/>
+          <ptr cRef="c7/27"/>
+          <ptr cRef="c13/7"/>
+          <ptr cRef="c19/19"/>
+          <ptr cRef="c20/1"/>
+        </listRef>
+      </place>
+      <place xml:id="fredericshall">
+        <placeName type="main" xml:lang="en">Fredericshall</placeName>
+        <placeName type="printed" xml:lang="en">Fredericshall</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/29"/>
+          <ptr cRef="c5/41"/>
+          <ptr cRef="c5/43"/>
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/24"/>
+        </listRef>
+      </place>
+      <place xml:id="germany">
+        <placeName type="main" xml:lang="en">Germany</placeName>
+        <placeName type="printed" xml:lang="en">Germany</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c7/30"/>
+          <ptr cRef="c22/12"/>
+          <ptr cRef="c25/2"/>
+        </listRef>
+      </place>
+      <place xml:id="london">
+        <placeName type="main" xml:lang="en">London</placeName>
+        <placeName type="printed" xml:lang="en">London</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c25/5"/>
+        </listRef>
+      </place>
+      <place xml:id="paris">
+        <placeName type="main" xml:lang="en">Paris</placeName>
+        <placeName type="printed" xml:lang="en">Paris</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q90" cert="medium"><geo>48.85666666666667 2.352222222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q90</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c20/9"/>
+          <ptr cRef="c22/5"/>
+        </listRef>
+      </place>
+      <place xml:id="fredericstadt">
+        <placeName type="main" xml:lang="en">Fredericstadt</placeName>
+        <placeName type="printed" xml:lang="en">Fredericstadt</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c15/3"/>
+          <ptr cRef="c16/1"/>
+        </listRef>
+      </place>
+      <place xml:id="helgeraac">
+        <placeName type="main" xml:lang="en">Helgeraac</placeName>
+        <placeName type="printed" xml:lang="en">Helgeraac</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/16"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c12/2"/>
+        </listRef>
+      </place>
+      <place xml:id="ireland">
+        <placeName type="main" xml:lang="en">Ireland</placeName>
+        <placeName type="printed" xml:lang="en">Ireland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q215530" cert="medium">
+          <geo>53.333333333333 -6.25</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q215530</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/5"/>
+          <ptr cRef="c7/16"/>
+          <ptr cRef="c22/18"/>
+        </listRef>
+      </place>
+      <place xml:id="trolhættæ">
+        <placeName type="main" xml:lang="en">Trolhættæ</placeName>
+        <placeName type="printed" xml:lang="en">Trolhættæ</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c17/14"/>
+        </listRef>
+      </place>
+      <place xml:id="arendall">
+        <placeName type="main" xml:lang="en">Arendall</placeName>
+        <placeName type="printed" xml:lang="en">Arendall</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c11/5"/>
+        </listRef>
+      </place>
+      <place xml:id="dover">
+        <placeName type="main" xml:lang="en">Dover</placeName>
+        <placeName type="printed" xml:lang="en">Dover</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q179224" cert="medium"><geo>51.1275 1.3122222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q179224</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/3"/>
+          <ptr cRef="c25/4"/>
+        </listRef>
+      </place>
+      <place xml:id="east-rusoer">
+        <placeName type="main" xml:lang="en">East Rusoer</placeName>
+        <placeName type="printed" xml:lang="en">East Rusoer</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/24"/>
+          <ptr cRef="c12/1"/>
+        </listRef>
+      </place>
+      <place xml:id="elbe">
+        <placeName type="main" xml:lang="en">Elbe</placeName>
+        <placeName type="printed" xml:lang="en">Elbe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1644" cert="medium">
+          <geo>53.922222222222224 8.722222222222221</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1644</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/2"/>
+          <ptr cRef="c24/3"/>
+        </listRef>
+      </place>
+      <place xml:id="great-belt">
+        <placeName type="main" xml:lang="en">Great Belt</placeName>
+        <placeName type="printed" xml:lang="en">Great Belt</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q204715" cert="medium">
+          <geo>55.333 11</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q204715</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/7"/>
+        </listRef>
+      </place>
+      <place xml:id="hull">
+        <placeName type="main" xml:lang="en">Hull</placeName>
+        <placeName type="printed" xml:lang="en">Hull</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q128147" cert="medium"><geo>53.74444444444445 -0.33249999999999996</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q128147</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/26"/>
+          <ptr cRef="c11/12"/>
+        </listRef>
+      </place>
+      <place xml:id="lisbon">
+        <placeName type="main" xml:lang="en">Lisbon</placeName>
+        <placeName type="printed" xml:lang="en">Lisbon</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q597" cert="medium"><geo>38.708042 -9.139016</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q597</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/11"/>
+          <ptr cRef="c15/5"/>
+        </listRef>
+      </place>
+      <place xml:id="sleswick">
+        <placeName type="main" xml:lang="en">Sleswick</placeName>
+        <placeName type="printed" xml:lang="en">Sleswick</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/13"/>
+          <ptr cRef="c22/20"/>
+        </listRef>
+      </place>
+      <place xml:id="stockholm">
+        <placeName type="main" xml:lang="en">Stockholm</placeName>
+        <placeName type="printed" xml:lang="en">Stockholm</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1754" cert="medium"><geo>59.329444444444 18.068611111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1754</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/7"/>
+          <ptr cRef="c5/1"/>
+        </listRef>
+      </place>
+      <place xml:id="switzerland">
+        <placeName type="main" xml:lang="en">Switzerland</placeName>
+        <placeName type="printed" xml:lang="en">Switzerland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q435583" cert="medium">
+          <geo>47.056806 7.920113</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q435583</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/32"/>
+          <ptr cRef="c25/2"/>
+        </listRef>
+      </place>
+      <place xml:id="the-sound">
+        <placeName type="main" xml:lang="en">the Sound</placeName>
+        <placeName type="printed" xml:lang="en">the Sound</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q104662" cert="medium">
+          <geo>55.75 12.75</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q104662</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/3"/>
+          <ptr cRef="c17/18"/>
+        </listRef>
+      </place>
+      <place xml:id="uddervalla">
+        <placeName type="main" xml:lang="en">Uddervalla</placeName>
+        <placeName type="printed" xml:lang="en">Uddervalla</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c16/9"/>
+          <ptr cRef="c16/11"/>
+        </listRef>
+      </place>
+      <place xml:id="wales">
+        <placeName type="main" xml:lang="en">Wales</placeName>
+        <placeName type="printed" xml:lang="en">Wales</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q25" cert="medium">
+          <geo>52.35 -3.6333333333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q25</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/5"/>
+          <ptr cRef="c17/16"/>
+        </listRef>
+      </place>
+      <place xml:id="yorkshire">
+        <placeName type="main" xml:lang="en">Yorkshire</placeName>
+        <placeName type="printed" xml:lang="en">Yorkshire</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q163" cert="medium">
+          <geo>53.958333333333 -1.0833333333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q163</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/10"/>
+          <ptr cRef="c13/12"/>
+        </listRef>
+      </place>
+      <place xml:id="baltic">
+        <placeName type="main" xml:lang="en">Baltic</placeName>
+        <placeName type="printed" xml:lang="en">Baltic</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q545" cert="medium">
+          <geo>58 20</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q545</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/10"/>
+        </listRef>
+      </place>
+      <place xml:id="calais">
+        <placeName type="main" xml:lang="en">Calais</placeName>
+        <placeName type="printed" xml:lang="en">Calais</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q6454" cert="medium"><geo>50.9475 1.8555555555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q6454</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/16"/>
+        </listRef>
+      </place>
+      <place xml:id="cattegate">
+        <placeName type="main" xml:lang="en">Cattegate</placeName>
+        <placeName type="printed" xml:lang="en">Cattegate</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/3"/>
+        </listRef>
+      </place>
+      <place xml:id="corsoer">
+        <placeName type="main" xml:lang="en">Corsoer</placeName>
+        <placeName type="printed" xml:lang="en">Corsoer</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/1"/>
+        </listRef>
+      </place>
+      <place xml:id="dublin">
+        <placeName type="main" xml:lang="en">Dublin</placeName>
+        <placeName type="printed" xml:lang="en">Dublin</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1761" cert="medium"><geo>53.34972222222222 -6.260277777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1761</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/7"/>
+        </listRef>
+      </place>
+      <place xml:id="elysium">
+        <placeName type="main" xml:lang="en">Elysium</placeName>
+        <placeName type="printed" xml:lang="en">Elysium</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/3"/>
+        </listRef>
+      </place>
+      <place xml:id="falckersberg">
+        <placeName type="main" xml:lang="en">Falckersberg</placeName>
+        <placeName type="printed" xml:lang="en">Falckersberg</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/15"/>
+        </listRef>
+      </place>
+      <place xml:id="hirsholm">
+        <placeName type="main" xml:lang="en">Hirsholm</placeName>
+        <placeName type="printed" xml:lang="en">Hirsholm</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3436686" cert="medium">
+          <geo>57.4851 10.6235</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3436686</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/7"/>
+        </listRef>
+      </place>
+      <place xml:id="holstein">
+        <placeName type="main" xml:lang="en">Holstein</placeName>
+        <placeName type="printed" xml:lang="en">Holstein</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q111224" cert="medium">
+          <geo>54.1667 9.66667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q111224</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/12"/>
+        </listRef>
+      </place>
+      <place xml:id="itzchol">
+        <placeName type="main" xml:lang="en">Itzchol</placeName>
+        <placeName type="printed" xml:lang="en">Itzchol</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/20"/>
+        </listRef>
+      </place>
+      <place xml:id="little-belt">
+        <placeName type="main" xml:lang="en">Little Belt</placeName>
+        <placeName type="printed" xml:lang="en">Little Belt</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q211008" cert="medium">
+          <geo>55.183333333333 9.8333333333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q211008</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/6"/>
+        </listRef>
+      </place>
+      <place xml:id="nootka-sound">
+        <placeName type="main" xml:lang="en">Nootka Sound</placeName>
+        <placeName type="printed" xml:lang="en">Nootka Sound</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q459810" cert="medium"><geo>49.783 -126.633</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q459810</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/27"/>
+        </listRef>
+      </place>
+      <place xml:id="poland">
+        <placeName type="main" xml:lang="en">Poland</placeName>
+        <placeName type="printed" xml:lang="en">Poland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q36" cert="medium">
+          <geo>52 19</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q36</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/12"/>
+        </listRef>
+      </place>
+      <place xml:id="portoer">
+        <placeName type="main" xml:lang="en">Portoer</placeName>
+        <placeName type="printed" xml:lang="en">Portoer</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/1"/>
+        </listRef>
+      </place>
+      <place xml:id="portsmouth">
+        <placeName type="main" xml:lang="en">Portsmouth</placeName>
+        <placeName type="printed" xml:lang="en">Portsmouth</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q72259" cert="medium"><geo>50.805833333333 -1.0872222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q72259</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/12"/>
+        </listRef>
+      </place>
+      <place xml:id="rhine">
+        <placeName type="main" xml:lang="en">Rhine</placeName>
+        <placeName type="printed" xml:lang="en">Rhine</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q584" cert="medium">
+          <geo>51.980833333333 4.0930555555556</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q584</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/3"/>
+        </listRef>
+      </place>
+      <place xml:id="rosembourg">
+        <placeName type="main" xml:lang="en">Rosembourg</placeName>
+        <placeName type="printed" xml:lang="en">Rosembourg</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/4"/>
+        </listRef>
+      </place>
+      <place xml:id="royal-gardens">
+        <placeName type="main" xml:lang="en">Royal Gardens</placeName>
+        <placeName type="printed" xml:lang="en">Royal Gardens</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/4"/>
+        </listRef>
+      </place>
+      <place xml:id="rusoer">
+        <placeName type="main" xml:lang="en">Rusoer</placeName>
+        <placeName type="printed" xml:lang="en">Rusoer</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/3"/>
+        </listRef>
+      </place>
+      <place xml:id="scotland">
+        <placeName type="main" xml:lang="en">Scotland</placeName>
+        <placeName type="printed" xml:lang="en">Scotland</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q22" cert="medium">
+          <geo>57 -5</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q22</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/35"/>
+        </listRef>
+      </place>
+      <place xml:id="shakespeare-s-magic-island">
+        <placeName type="main" xml:lang="en">Shakespeare’s magic island</placeName>
+        <placeName type="printed" xml:lang="en">Shakespeare’s magic island</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/15"/>
+        </listRef>
+      </place>
+      <place xml:id="st-ubes">
+        <placeName type="main" xml:lang="en">St. Ubes</placeName>
+        <placeName type="printed" xml:lang="en">St. Ubes</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/31"/>
+        </listRef>
+      </place>
+      <place xml:id="vienna">
+        <placeName type="main" xml:lang="en">Vienna</placeName>
+        <placeName type="printed" xml:lang="en">Vienna</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1741" cert="medium"><geo>48.208333333333336 16.3725</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1741</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/6"/>
+        </listRef>
+      </place>
+      <place xml:id="virgin-land">
+        <placeName type="main" xml:lang="en">Virgin Land</placeName>
+        <placeName type="printed" xml:lang="en">Virgin Land</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/22"/>
+        </listRef>
+      </place>
+      <place xml:id="west-indies">
+        <placeName type="main" xml:lang="en">West Indies</placeName>
+        <placeName type="printed" xml:lang="en">West Indies</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q669037" cert="medium">
+          <geo>21.98333333 -79.03333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q669037</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/16"/>
+        </listRef>
+      </place>
+      <place xml:id="windsor">
+        <placeName type="main" xml:lang="en">Windsor</placeName>
+        <placeName type="printed" xml:lang="en">Windsor</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q464955" cert="medium"><geo>51.483333333333 -0.6</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q464955</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/34"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listEvent>
+      <event xml:id="french-revolution">
+        <eventName type="main" xml:lang="en">French Revolution</eventName>
+        <eventName type="printed" xml:lang="en">French Revolution</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/11"/>
+          <ptr cRef="c7/19"/>
+          <ptr cRef="c21/2"/>
+        </listRef>
+      </event>
+      <event xml:id="revolution">
+        <eventName type="main" xml:lang="en">Revolution</eventName>
+        <eventName type="printed" xml:lang="en">Revolution</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/1"/>
+        </listRef>
+      </event>
+    </listEvent>
+    <listOrg>
+      <org xml:id="norwegians">
+        <orgName type="main" xml:lang="en">Norwegians</orgName>
+        <orgName type="printed" xml:lang="en">Norwegians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/14"/>
+          <ptr cRef="c5/36"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c6/15"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/7"/>
+          <ptr cRef="c7/18"/>
+          <ptr cRef="c7/35"/>
+          <ptr cRef="c8/13"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c13/23"/>
+          <ptr cRef="c13/29"/>
+          <ptr cRef="c17/17"/>
+          <ptr cRef="c19/9"/>
+          <ptr cRef="c21/3"/>
+        </listRef>
+      </org>
+      <org xml:id="danes">
+        <orgName type="main" xml:lang="en">Danes</orgName>
+        <orgName type="printed" xml:lang="en">Danes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/14"/>
+          <ptr cRef="c13/21"/>
+          <ptr cRef="c17/3"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c18/6"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c19/9"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c21/3"/>
+        </listRef>
+      </org>
+      <org xml:id="swedes">
+        <orgName type="main" xml:lang="en">Swedes</orgName>
+        <orgName type="printed" xml:lang="en">Swedes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/9"/>
+          <ptr cRef="c3/3"/>
+          <ptr cRef="c3/12"/>
+          <ptr cRef="c5/14"/>
+          <ptr cRef="c5/36"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c17/13"/>
+        </listRef>
+      </org>
+      <org xml:id="christian">
+        <orgName type="main" xml:lang="en">Christian</orgName>
+        <orgName type="printed" xml:lang="en">Christian</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/28"/>
+          <ptr cRef="c19/18"/>
+          <ptr cRef="c21/2"/>
+        </listRef>
+      </org>
+      <org xml:id="dutch">
+        <orgName type="main" xml:lang="en">Dutch</orgName>
+        <orgName type="printed" xml:lang="en">Dutch</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c9/12"/>
+          <ptr cRef="c22/17"/>
+        </listRef>
+      </org>
+      <org xml:id="lutherans">
+        <orgName type="main" xml:lang="en">Lutherans</orgName>
+        <orgName type="printed" xml:lang="en">Lutherans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/24"/>
+          <ptr cRef="c19/11"/>
+          <ptr cRef="c19/18"/>
+        </listRef>
+      </org>
+      <org xml:id="americans">
+        <orgName type="main" xml:lang="en">Americans</orgName>
+        <orgName type="printed" xml:lang="en">Americans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/13"/>
+        </listRef>
+      </org>
+      <org xml:id="capulets">
+        <orgName type="main" xml:lang="en">Capulets</orgName>
+        <orgName type="printed" xml:lang="en">Capulets</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </org>
+      <org xml:id="catholics">
+        <orgName type="main" xml:lang="en">Catholics</orgName>
+        <orgName type="printed" xml:lang="en">Catholics</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c19/18"/>
+        </listRef>
+      </org>
+      <org xml:id="english-government">
+        <orgName type="main" xml:lang="en">English Government</orgName>
+        <orgName type="printed" xml:lang="en">English Government</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/21"/>
+        </listRef>
+      </org>
+      <org xml:id="europeans">
+        <orgName type="main" xml:lang="en">Europeans</orgName>
+        <orgName type="printed" xml:lang="en">Europeans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/13"/>
+        </listRef>
+      </org>
+      <org xml:id="hesse-cassel">
+        <orgName type="main" xml:lang="en">Hesse-Cassel</orgName>
+        <orgName type="printed" xml:lang="en">Hesse-Cassel</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/15"/>
+        </listRef>
+      </org>
+      <org xml:id="hottentots">
+        <orgName type="main" xml:lang="en">Hottentots</orgName>
+        <orgName type="printed" xml:lang="en">Hottentots</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/30"/>
+        </listRef>
+      </org>
+      <org xml:id="laplanders">
+        <orgName type="main" xml:lang="en">Laplanders</orgName>
+        <orgName type="printed" xml:lang="en">Laplanders</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/10"/>
+        </listRef>
+      </org>
+      <org xml:id="lutheranism">
+        <orgName type="main" xml:lang="en">Lutheranism</orgName>
+        <orgName type="printed" xml:lang="en">Lutheranism</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/8"/>
+        </listRef>
+      </org>
+      <org xml:id="methodism">
+        <orgName type="main" xml:lang="en">Methodism</orgName>
+        <orgName type="printed" xml:lang="en">Methodism</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/10"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

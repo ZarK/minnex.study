@@ -1,0 +1,5322 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "volsunga-saga",
+ "editionId": "morris-magnusson-gutenberg",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-29",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-29",
+ "setting": {
+  "startYear": 400,
+  "endYear": 550
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 134,
+  "places": 48,
+  "events": 0,
+  "groups": 31,
+  "identified": 1,
+  "located": 3,
+  "relations": 104
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c28",
+   "appendix/lament-of-oddrun"
+  ],
+  "reference": {
+   "names": 32,
+   "recurring": 21
+  },
+  "coverage": 0.9047,
+  "correctness": 1,
+  "checkedEntries": 29
+ },
+ "people": [
+  {
+   "key": "sigurd",
+   "label": "Sigurd",
+   "matchNames": [
+    "Sigurd"
+   ],
+   "units": [
+    "c13/1",
+    "c13/2",
+    "c13/3",
+    "c13/5",
+    "c13/6",
+    "c13/8",
+    "c13/10",
+    "c13/11",
+    "c13/13",
+    "c13/15",
+    "c13/16",
+    "c13/18",
+    "c13/20",
+    "c13/21",
+    "c13/23",
+    "c13/25",
+    "c13/27",
+    "c13/29",
+    "c14/11",
+    "c15/1",
+    "c15/3",
+    "c15/5",
+    "c15/8",
+    "c15/10",
+    "c15/11",
+    "c15/13",
+    "c15/14",
+    "c16/1",
+    "c16/3",
+    "c17/1",
+    "c17/3",
+    "c17/4",
+    "c17/9",
+    "c17/19",
+    "c17/20",
+    "c17/21",
+    "c17/22",
+    "c17/23",
+    "c17/25",
+    "c18/1",
+    "c18/4",
+    "c18/6",
+    "c18/7",
+    "c18/9",
+    "c18/10",
+    "c18/13",
+    "c18/15",
+    "c18/17",
+    "c18/19",
+    "c18/21",
+    "c18/23",
+    "c18/25",
+    "c18/29",
+    "c18/31",
+    "c18/33",
+    "c19/1",
+    "c19/3",
+    "c19/6",
+    "c19/8",
+    "c19/9",
+    "c19/10",
+    "c19/16",
+    "c19/18",
+    "c19/20",
+    "c19/22",
+    "c19/28",
+    "c20/1",
+    "c20/6",
+    "c20/7",
+    "c20/14",
+    "c20/16",
+    "c20/32",
+    "c21/1",
+    "c21/14",
+    "c22/1",
+    "c22/3",
+    "c23/1",
+    "c23/4",
+    "c24/1",
+    "c24/2",
+    "c24/4",
+    "c24/6",
+    "c24/8",
+    "c24/10",
+    "c24/12",
+    "c24/13",
+    "c24/14",
+    "c24/20",
+    "c24/26",
+    "c24/28",
+    "c24/30",
+    "c25/20",
+    "c25/22",
+    "c25/26",
+    "c26/1",
+    "c26/5",
+    "c26/8",
+    "c26/9",
+    "c26/10",
+    "c26/13",
+    "c26/17",
+    "c26/18",
+    "c26/20",
+    "c26/22",
+    "c26/23",
+    "c26/25",
+    "c26/27",
+    "c26/28",
+    "c27/4",
+    "c27/6",
+    "c27/7",
+    "c27/10",
+    "c27/11",
+    "c27/15",
+    "c27/22",
+    "c27/24",
+    "c27/25",
+    "c28/5",
+    "c28/8",
+    "c28/10",
+    "c28/17",
+    "c28/23",
+    "c28/25",
+    "c28/26",
+    "c28/29",
+    "c28/31",
+    "c29/2",
+    "c29/7",
+    "c29/16",
+    "c29/17",
+    "c29/20",
+    "c29/22",
+    "c29/25",
+    "c29/27",
+    "c29/29",
+    "c29/30",
+    "c29/31",
+    "c29/33",
+    "c29/37",
+    "c29/39",
+    "c29/41",
+    "c29/45",
+    "c29/47",
+    "c29/50",
+    "c29/51",
+    "c29/52",
+    "c29/53",
+    "c29/54",
+    "c30/1",
+    "c30/2",
+    "c30/3",
+    "c30/4",
+    "c30/7",
+    "c30/8",
+    "c30/14",
+    "c30/15",
+    "c30/16",
+    "c30/22",
+    "c31/1",
+    "c31/13",
+    "c31/17",
+    "c31/18",
+    "c31/21",
+    "c31/22",
+    "c31/27",
+    "c32/2",
+    "c32/8",
+    "c32/9",
+    "c32/11",
+    "c33/1",
+    "c33/2",
+    "c33/17",
+    "c34/10",
+    "c37/2",
+    "c39/23",
+    "c40/1",
+    "c42/2",
+    "c42/7",
+    "c42/8",
+    "appendix/short-lay-of-sigurd/1",
+    "appendix/short-lay-of-sigurd/2",
+    "appendix/short-lay-of-sigurd/3",
+    "appendix/short-lay-of-sigurd/4",
+    "appendix/short-lay-of-sigurd/6",
+    "appendix/short-lay-of-sigurd/8",
+    "appendix/short-lay-of-sigurd/11",
+    "appendix/short-lay-of-sigurd/13",
+    "appendix/short-lay-of-sigurd/17",
+    "appendix/short-lay-of-sigurd/22",
+    "appendix/short-lay-of-sigurd/23",
+    "appendix/short-lay-of-sigurd/25",
+    "appendix/short-lay-of-sigurd/64",
+    "appendix/short-lay-of-sigurd/65",
+    "appendix/short-lay-of-sigurd/66",
+    "appendix/hell-ride-of-brynhild/1",
+    "appendix/hell-ride-of-brynhild/15",
+    "appendix/hell-ride-of-brynhild/16",
+    "appendix/fragments-of-brynhild/1",
+    "appendix/fragments-of-brynhild/2",
+    "appendix/fragments-of-brynhild/6",
+    "appendix/fragments-of-brynhild/7",
+    "appendix/fragments-of-brynhild/8",
+    "appendix/fragments-of-brynhild/9",
+    "appendix/fragments-of-brynhild/10",
+    "appendix/fragments-of-brynhild/12",
+    "appendix/fragments-of-brynhild/22",
+    "appendix/second-lay-of-gudrun/2",
+    "appendix/second-lay-of-gudrun/3",
+    "appendix/second-lay-of-gudrun/4",
+    "appendix/second-lay-of-gudrun/5",
+    "appendix/second-lay-of-gudrun/8",
+    "appendix/second-lay-of-gudrun/9",
+    "appendix/second-lay-of-gudrun/12",
+    "appendix/second-lay-of-gudrun/13",
+    "appendix/second-lay-of-gudrun/30",
+    "appendix/second-lay-of-gudrun/31",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/7",
+    "appendix/whetting-of-gudrun/13",
+    "appendix/whetting-of-gudrun/20",
+    "appendix/whetting-of-gudrun/22",
+    "appendix/whetting-of-gudrun/23",
+    "appendix/lay-of-hamdir/7",
+    "appendix/lay-of-hamdir/8",
+    "appendix/lament-of-oddrun/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gudrun",
+   "label": "Gudrun",
+   "matchNames": [
+    "Gudrun",
+    "O Gudrun"
+   ],
+   "units": [
+    "c24/27",
+    "c25/1",
+    "c25/4",
+    "c25/7",
+    "c25/9",
+    "c25/11",
+    "c25/13",
+    "c25/15",
+    "c25/17",
+    "c25/19",
+    "c25/21",
+    "c25/23",
+    "c25/25",
+    "c25/27",
+    "c26/17",
+    "c26/23",
+    "c26/25",
+    "c28/1",
+    "c28/3",
+    "c28/5",
+    "c28/7",
+    "c28/9",
+    "c28/11",
+    "c28/14",
+    "c28/16",
+    "c28/18",
+    "c28/20",
+    "c28/22",
+    "c28/26",
+    "c28/28",
+    "c28/30",
+    "c28/32",
+    "c28/34",
+    "c28/36",
+    "c29/9",
+    "c29/11",
+    "c29/13",
+    "c29/17",
+    "c29/19",
+    "c29/21",
+    "c29/47",
+    "c29/54",
+    "c30/16",
+    "c30/18",
+    "c30/22",
+    "c31/1",
+    "c31/2",
+    "c31/3",
+    "c31/5",
+    "c31/11",
+    "c31/14",
+    "c31/15",
+    "c31/16",
+    "c31/18",
+    "c31/23",
+    "c32/8",
+    "c33/2",
+    "c33/3",
+    "c33/4",
+    "c33/14",
+    "c33/16",
+    "c33/18",
+    "c33/20",
+    "c33/23",
+    "c33/24",
+    "c34/1",
+    "c34/3",
+    "c34/7",
+    "c34/13",
+    "c34/18",
+    "c34/19",
+    "c35/2",
+    "c37/2",
+    "c37/7",
+    "c38/17",
+    "c38/19",
+    "c39/1",
+    "c39/6",
+    "c39/7",
+    "c39/11",
+    "c39/13",
+    "c39/17",
+    "c39/18",
+    "c39/19",
+    "c39/21",
+    "c39/23",
+    "c39/27",
+    "c40/1",
+    "c40/2",
+    "c41/6",
+    "c42/1",
+    "c42/3",
+    "c42/6",
+    "c43/1",
+    "appendix/short-lay-of-sigurd/2",
+    "appendix/short-lay-of-sigurd/7",
+    "appendix/short-lay-of-sigurd/8",
+    "appendix/short-lay-of-sigurd/25",
+    "appendix/short-lay-of-sigurd/26",
+    "appendix/short-lay-of-sigurd/30",
+    "appendix/short-lay-of-sigurd/55",
+    "appendix/short-lay-of-sigurd/57",
+    "appendix/short-lay-of-sigurd/61",
+    "appendix/short-lay-of-sigurd/62",
+    "appendix/short-lay-of-sigurd/65",
+    "appendix/hell-ride-of-brynhild/15",
+    "appendix/fragments-of-brynhild/3",
+    "appendix/fragments-of-brynhild/7",
+    "appendix/fragments-of-brynhild/12",
+    "appendix/fragments-of-brynhild/22",
+    "appendix/second-lay-of-gudrun/1",
+    "appendix/second-lay-of-gudrun/11",
+    "appendix/second-lay-of-gudrun/27",
+    "appendix/second-lay-of-gudrun/42",
+    "appendix/song-of-atli/1",
+    "appendix/song-of-atli/33",
+    "appendix/song-of-atli/38",
+    "appendix/song-of-atli/43",
+    "appendix/song-of-atli/46",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/2",
+    "appendix/whetting-of-gudrun/3",
+    "appendix/whetting-of-gudrun/10",
+    "appendix/whetting-of-gudrun/12",
+    "appendix/whetting-of-gudrun/22",
+    "appendix/lay-of-hamdir/2",
+    "appendix/lay-of-hamdir/10",
+    "appendix/lay-of-hamdir/11",
+    "appendix/lay-of-hamdir/12",
+    "appendix/lament-of-oddrun/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnar",
+   "label": "Gunnar",
+   "matchNames": [
+    "Gunnar"
+   ],
+   "units": [
+    "c25/1",
+    "c26/8",
+    "c26/12",
+    "c26/21",
+    "c26/26",
+    "c26/28",
+    "c27/2",
+    "c27/3",
+    "c27/4",
+    "c27/7",
+    "c27/13",
+    "c27/17",
+    "c27/21",
+    "c27/22",
+    "c27/25",
+    "c27/26",
+    "c28/23",
+    "c29/1",
+    "c29/2",
+    "c29/3",
+    "c29/5",
+    "c29/13",
+    "c29/14",
+    "c29/28",
+    "c29/32",
+    "c29/37",
+    "c29/53",
+    "c30/2",
+    "c30/3",
+    "c30/6",
+    "c30/8",
+    "c30/9",
+    "c30/10",
+    "c30/17",
+    "c30/19",
+    "c31/21",
+    "c32/2",
+    "c32/3",
+    "c32/4",
+    "c32/8",
+    "c32/9",
+    "c33/5",
+    "c33/10",
+    "c34/10",
+    "c34/11",
+    "c34/14",
+    "c34/16",
+    "c34/21",
+    "c34/24",
+    "c36/1",
+    "c36/7",
+    "c37/3",
+    "c37/10",
+    "c38/3",
+    "c38/8",
+    "c38/9",
+    "c38/11",
+    "c38/14",
+    "c38/19",
+    "c42/1",
+    "c42/2",
+    "c42/7",
+    "appendix/short-lay-of-sigurd/7",
+    "appendix/short-lay-of-sigurd/10",
+    "appendix/short-lay-of-sigurd/13",
+    "appendix/short-lay-of-sigurd/29",
+    "appendix/short-lay-of-sigurd/32",
+    "appendix/short-lay-of-sigurd/34",
+    "appendix/short-lay-of-sigurd/35",
+    "appendix/short-lay-of-sigurd/43",
+    "appendix/short-lay-of-sigurd/54",
+    "appendix/fragments-of-brynhild/12",
+    "appendix/fragments-of-brynhild/13",
+    "appendix/fragments-of-brynhild/17",
+    "appendix/fragments-of-brynhild/19",
+    "appendix/second-lay-of-gudrun/8",
+    "appendix/second-lay-of-gudrun/19",
+    "appendix/second-lay-of-gudrun/33",
+    "appendix/song-of-atli/2",
+    "appendix/song-of-atli/4",
+    "appendix/song-of-atli/7",
+    "appendix/song-of-atli/10",
+    "appendix/song-of-atli/12",
+    "appendix/song-of-atli/16",
+    "appendix/song-of-atli/17",
+    "appendix/song-of-atli/20",
+    "appendix/song-of-atli/22",
+    "appendix/song-of-atli/23",
+    "appendix/song-of-atli/24",
+    "appendix/song-of-atli/25",
+    "appendix/song-of-atli/27",
+    "appendix/song-of-atli/34",
+    "appendix/song-of-atli/36",
+    "appendix/song-of-atli/39",
+    "appendix/whetting-of-gudrun/6",
+    "appendix/whetting-of-gudrun/20",
+    "appendix/lay-of-hamdir/6",
+    "appendix/lay-of-hamdir/8",
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/14",
+    "appendix/lament-of-oddrun/22",
+    "appendix/lament-of-oddrun/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brynhild",
+   "label": "Brynhild",
+   "matchNames": [
+    "Brynhild"
+   ],
+   "units": [
+    "c19/13",
+    "c20/9",
+    "c20/13",
+    "c20/16",
+    "c23/1",
+    "c24/1",
+    "c24/2",
+    "c24/5",
+    "c24/17",
+    "c24/23",
+    "c24/25",
+    "c24/27",
+    "c25/2",
+    "c25/11",
+    "c25/12",
+    "c25/16",
+    "c25/18",
+    "c25/20",
+    "c25/22",
+    "c25/24",
+    "c25/26",
+    "c26/9",
+    "c26/13",
+    "c26/27",
+    "c27/11",
+    "c27/15",
+    "c27/22",
+    "c27/24",
+    "c27/25",
+    "c27/26",
+    "c28/1",
+    "c28/2",
+    "c28/4",
+    "c28/5",
+    "c28/11",
+    "c28/12",
+    "c28/13",
+    "c28/15",
+    "c28/17",
+    "c28/19",
+    "c28/21",
+    "c28/23",
+    "c28/27",
+    "c28/29",
+    "c28/31",
+    "c28/33",
+    "c28/35",
+    "c29/1",
+    "c29/4",
+    "c29/11",
+    "c29/18",
+    "c29/22",
+    "c29/23",
+    "c29/26",
+    "c29/30",
+    "c29/32",
+    "c29/36",
+    "c29/38",
+    "c29/40",
+    "c29/42",
+    "c29/46",
+    "c29/49",
+    "c29/54",
+    "c30/1",
+    "c30/2",
+    "c30/3",
+    "c30/5",
+    "c30/9",
+    "c30/10",
+    "c30/17",
+    "c30/18",
+    "c30/21",
+    "c31/22",
+    "c31/23",
+    "c31/25",
+    "c31/27",
+    "c32/1",
+    "c32/11",
+    "appendix/short-lay-of-sigurd/3",
+    "appendix/short-lay-of-sigurd/15",
+    "appendix/short-lay-of-sigurd/20",
+    "appendix/short-lay-of-sigurd/28",
+    "appendix/short-lay-of-sigurd/31",
+    "appendix/hell-ride-of-brynhild/1",
+    "appendix/hell-ride-of-brynhild/2",
+    "appendix/hell-ride-of-brynhild/6",
+    "appendix/fragments-of-brynhild/3",
+    "appendix/fragments-of-brynhild/9",
+    "appendix/fragments-of-brynhild/11",
+    "appendix/fragments-of-brynhild/15",
+    "appendix/second-lay-of-gudrun/29",
+    "appendix/lament-of-oddrun/18",
+    "appendix/lament-of-oddrun/19",
+    "appendix/lament-of-oddrun/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hogni",
+   "label": "Hogni",
+   "matchNames": [
+    "Hogni"
+   ],
+   "units": [
+    "c9/3",
+    "c9/7",
+    "c9/12",
+    "c9/23",
+    "c25/1",
+    "c26/8",
+    "c26/12",
+    "c27/3",
+    "c29/5",
+    "c29/15",
+    "c30/5",
+    "c30/7",
+    "c30/21",
+    "c32/4",
+    "c32/5",
+    "c34/16",
+    "c34/18",
+    "c34/20",
+    "c34/24",
+    "c35/1",
+    "c36/10",
+    "c36/12",
+    "c36/18",
+    "c36/22",
+    "c36/24",
+    "c37/5",
+    "c37/10",
+    "c37/14",
+    "c38/3",
+    "c38/5",
+    "c38/6",
+    "c38/8",
+    "c38/10",
+    "c38/12",
+    "c38/13",
+    "c38/15",
+    "c39/4",
+    "c39/17",
+    "c39/18",
+    "c39/19",
+    "c39/21",
+    "c42/1",
+    "c42/2",
+    "c42/7",
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/21",
+    "appendix/second-lay-of-helgi/26",
+    "appendix/short-lay-of-sigurd/16",
+    "appendix/short-lay-of-sigurd/18",
+    "appendix/short-lay-of-sigurd/45",
+    "appendix/short-lay-of-sigurd/46",
+    "appendix/fragments-of-brynhild/8",
+    "appendix/second-lay-of-gudrun/8",
+    "appendix/second-lay-of-gudrun/10",
+    "appendix/second-lay-of-gudrun/11",
+    "appendix/second-lay-of-gudrun/19",
+    "appendix/second-lay-of-gudrun/33",
+    "appendix/song-of-atli/7",
+    "appendix/song-of-atli/13",
+    "appendix/song-of-atli/22",
+    "appendix/song-of-atli/24",
+    "appendix/song-of-atli/26",
+    "appendix/song-of-atli/27",
+    "appendix/song-of-atli/28",
+    "appendix/song-of-atli/30",
+    "appendix/whetting-of-gudrun/6",
+    "appendix/whetting-of-gudrun/7",
+    "appendix/whetting-of-gudrun/21",
+    "appendix/lay-of-hamdir/6",
+    "appendix/lay-of-hamdir/7",
+    "appendix/lament-of-oddrun/10",
+    "appendix/lament-of-oddrun/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atli",
+   "label": "Atli",
+   "matchNames": [
+    "Atli the king",
+    "Atli"
+   ],
+   "units": [
+    "c25/2",
+    "c25/26",
+    "c27/25",
+    "c30/19",
+    "c30/20",
+    "c31/25",
+    "c32/2",
+    "c32/8",
+    "c33/15",
+    "c33/16",
+    "c33/24",
+    "c34/4",
+    "c34/10",
+    "c34/11",
+    "c35/12",
+    "c37/4",
+    "c37/10",
+    "c37/11",
+    "c37/13",
+    "c38/13",
+    "c38/15",
+    "c38/17",
+    "c39/1",
+    "c39/20",
+    "c39/22",
+    "c39/27",
+    "appendix/short-lay-of-sigurd/33",
+    "appendix/short-lay-of-sigurd/34",
+    "appendix/short-lay-of-sigurd/37",
+    "appendix/short-lay-of-sigurd/41",
+    "appendix/short-lay-of-sigurd/57",
+    "appendix/short-lay-of-sigurd/59",
+    "appendix/short-lay-of-sigurd/60",
+    "appendix/short-lay-of-sigurd/61",
+    "appendix/fragments-of-brynhild/6",
+    "appendix/second-lay-of-gudrun/1",
+    "appendix/second-lay-of-gudrun/28",
+    "appendix/second-lay-of-gudrun/41",
+    "appendix/song-of-atli/1",
+    "appendix/song-of-atli/2",
+    "appendix/song-of-atli/4",
+    "appendix/song-of-atli/15",
+    "appendix/song-of-atli/16",
+    "appendix/song-of-atli/18",
+    "appendix/song-of-atli/29",
+    "appendix/song-of-atli/32",
+    "appendix/song-of-atli/33",
+    "appendix/song-of-atli/34",
+    "appendix/song-of-atli/37",
+    "appendix/song-of-atli/38",
+    "appendix/song-of-atli/39",
+    "appendix/song-of-atli/40",
+    "appendix/song-of-atli/43",
+    "appendix/song-of-atli/46",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/14",
+    "appendix/lay-of-hamdir/9",
+    "appendix/lament-of-oddrun/22",
+    "appendix/lament-of-oddrun/23",
+    "appendix/lament-of-oddrun/25",
+    "appendix/lament-of-oddrun/26",
+    "appendix/lament-of-oddrun/27",
+    "appendix/lament-of-oddrun/33",
+    "appendix/lament-of-oddrun/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigmund",
+   "label": "Sigmund",
+   "matchNames": [
+    "Sigmund"
+   ],
+   "units": [
+    "c2/5",
+    "c3/5",
+    "c3/7",
+    "c5/13",
+    "c6/1",
+    "c6/2",
+    "c6/3",
+    "c6/5",
+    "c6/7",
+    "c7/7",
+    "c7/9",
+    "c7/11",
+    "c7/13",
+    "c8/1",
+    "c8/2",
+    "c8/3",
+    "c8/6",
+    "c8/7",
+    "c8/8",
+    "c8/10",
+    "c8/14",
+    "c8/15",
+    "c8/16",
+    "c8/17",
+    "c8/18",
+    "c8/21",
+    "c8/24",
+    "c8/25",
+    "c8/26",
+    "c10/2",
+    "c10/9",
+    "c10/13",
+    "c10/17",
+    "c10/19",
+    "c10/20",
+    "c11/1",
+    "c11/4",
+    "c11/5",
+    "c11/6",
+    "c11/7",
+    "c11/8",
+    "c11/9",
+    "c12/2",
+    "c12/8",
+    "c15/8",
+    "c16/3",
+    "c17/4",
+    "c17/19",
+    "c18/15",
+    "c20/7",
+    "c25/20",
+    "c25/22",
+    "c26/5",
+    "c26/25",
+    "c32/2",
+    "c33/3",
+    "c33/17",
+    "appendix/second-lay-of-helgi/29",
+    "appendix/short-lay-of-sigurd/39",
+    "appendix/second-lay-of-gudrun/16",
+    "appendix/second-lay-of-gudrun/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giuki",
+   "label": "Giuki",
+   "matchNames": [
+    "Giuki"
+   ],
+   "units": [
+    "c19/22",
+    "c24/27",
+    "c25/1",
+    "c25/2",
+    "c25/13",
+    "c25/28",
+    "c26/1",
+    "c26/6",
+    "c26/9",
+    "c26/12",
+    "c26/14",
+    "c26/19",
+    "c27/13",
+    "c29/2",
+    "c29/29",
+    "c29/30",
+    "c31/4",
+    "c31/12",
+    "c31/16",
+    "c31/17",
+    "c31/18",
+    "c31/20",
+    "c31/24",
+    "appendix/short-lay-of-sigurd/1",
+    "appendix/short-lay-of-sigurd/2",
+    "appendix/short-lay-of-sigurd/4",
+    "appendix/short-lay-of-sigurd/31",
+    "appendix/hell-ride-of-brynhild/6",
+    "appendix/hell-ride-of-brynhild/7",
+    "appendix/hell-ride-of-brynhild/15",
+    "appendix/fragments-of-brynhild/7",
+    "appendix/fragments-of-brynhild/10",
+    "appendix/fragments-of-brynhild/12",
+    "appendix/fragments-of-brynhild/22",
+    "appendix/second-lay-of-gudrun/2",
+    "appendix/second-lay-of-gudrun/3",
+    "appendix/second-lay-of-gudrun/42",
+    "appendix/song-of-atli/1",
+    "appendix/song-of-atli/2",
+    "appendix/whetting-of-gudrun/12",
+    "appendix/lay-of-hamdir/2",
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/23",
+    "appendix/lament-of-oddrun/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "regin",
+   "label": "Regin",
+   "matchNames": [
+    "Regin"
+   ],
+   "units": [
+    "c13/3",
+    "c13/4",
+    "c13/6",
+    "c13/9",
+    "c13/21",
+    "c13/24",
+    "c13/26",
+    "c13/28",
+    "c14/1",
+    "c14/2",
+    "c14/9",
+    "c14/10",
+    "c14/12",
+    "c15/1",
+    "c15/2",
+    "c15/3",
+    "c15/4",
+    "c15/5",
+    "c15/11",
+    "c15/12",
+    "c16/1",
+    "c16/2",
+    "c17/23",
+    "c18/1",
+    "c18/2",
+    "c18/3",
+    "c18/5",
+    "c18/6",
+    "c18/27",
+    "c19/1",
+    "c19/2",
+    "c19/3",
+    "c19/5",
+    "c19/7",
+    "c19/8",
+    "c19/11",
+    "c19/16",
+    "c19/17",
+    "c24/1",
+    "c27/10",
+    "c29/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fafnir",
+   "label": "Fafnir",
+   "matchNames": [
+    "Fafnir"
+   ],
+   "notNames": [
+    "Fafnir's Hoard",
+    "Fafnir's bane",
+    "Fafnir's helm"
+   ],
+   "units": [
+    "c13/24",
+    "c14/1",
+    "c14/9",
+    "c14/12",
+    "c15/12",
+    "c16/2",
+    "c17/24",
+    "c18/1",
+    "c18/12",
+    "c18/14",
+    "c18/16",
+    "c18/18",
+    "c18/20",
+    "c18/22",
+    "c18/23",
+    "c18/24",
+    "c18/26",
+    "c18/30",
+    "c18/32",
+    "c18/33",
+    "c18/34",
+    "c19/1",
+    "c19/8",
+    "c19/10",
+    "c19/13",
+    "c19/28",
+    "c22/2",
+    "c27/20",
+    "c28/3",
+    "c28/23",
+    "appendix/hell-ride-of-brynhild/12",
+    "appendix/lament-of-oddrun/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi",
+   "label": "Helgi",
+   "matchNames": [
+    "Helgi"
+   ],
+   "units": [
+    "c8/26",
+    "c8/27",
+    "c9/1",
+    "c9/2",
+    "c9/3",
+    "c9/4",
+    "c9/6",
+    "c9/9",
+    "c9/11",
+    "c9/12",
+    "c9/13",
+    "c9/19",
+    "c9/22",
+    "c9/24",
+    "c9/26",
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/3",
+    "appendix/second-lay-of-helgi/6",
+    "appendix/second-lay-of-helgi/10",
+    "appendix/second-lay-of-helgi/11",
+    "appendix/second-lay-of-helgi/12",
+    "appendix/second-lay-of-helgi/14",
+    "appendix/second-lay-of-helgi/18",
+    "appendix/second-lay-of-helgi/19",
+    "appendix/second-lay-of-helgi/21",
+    "appendix/second-lay-of-helgi/22",
+    "appendix/second-lay-of-helgi/25",
+    "appendix/second-lay-of-helgi/28",
+    "appendix/second-lay-of-helgi/29",
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sinfjotli",
+   "label": "Sinfjotli",
+   "matchNames": [
+    "Sinfjotli"
+   ],
+   "units": [
+    "c7/7",
+    "c7/9",
+    "c7/13",
+    "c8/1",
+    "c8/3",
+    "c8/5",
+    "c8/6",
+    "c8/7",
+    "c8/8",
+    "c8/11",
+    "c8/14",
+    "c8/15",
+    "c8/17",
+    "c8/18",
+    "c8/21",
+    "c8/23",
+    "c8/24",
+    "c8/27",
+    "c9/12",
+    "c9/15",
+    "c9/17",
+    "c10/1",
+    "c10/10",
+    "c10/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siggeir",
+   "label": "Siggeir",
+   "matchNames": [
+    "Siggeir"
+   ],
+   "units": [
+    "c3/1",
+    "c3/5",
+    "c3/7",
+    "c4/1",
+    "c4/4",
+    "c5/1",
+    "c5/2",
+    "c5/4",
+    "c5/6",
+    "c5/7",
+    "c5/9",
+    "c5/14",
+    "c6/1",
+    "c6/2",
+    "c8/1",
+    "c8/6",
+    "c8/7",
+    "c8/11",
+    "c8/23",
+    "c8/24",
+    "c9/16",
+    "c33/3",
+    "appendix/second-lay-of-gudrun/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimhild",
+   "label": "Grimhild",
+   "matchNames": [
+    "Grimhild"
+   ],
+   "units": [
+    "c25/2",
+    "c25/26",
+    "c26/9",
+    "c26/14",
+    "c26/26",
+    "c27/7",
+    "c27/25",
+    "c28/27",
+    "c29/2",
+    "c30/13",
+    "c33/4",
+    "c33/7",
+    "c33/14",
+    "c33/17",
+    "c33/19",
+    "c33/21",
+    "appendix/second-lay-of-gudrun/18",
+    "appendix/second-lay-of-gudrun/22",
+    "appendix/second-lay-of-gudrun/31",
+    "appendix/second-lay-of-gudrun/35",
+    "appendix/lament-of-oddrun/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-atli",
+   "label": "King Atli",
+   "matchNames": [
+    "King Atli"
+   ],
+   "units": [
+    "c34/1",
+    "c34/13",
+    "c34/15",
+    "c34/23",
+    "c35/11",
+    "c37/1",
+    "c38/1",
+    "c38/3",
+    "c38/4",
+    "c38/6",
+    "c38/9",
+    "c38/16",
+    "c39/6",
+    "c39/7",
+    "c39/12",
+    "c39/17",
+    "c39/19",
+    "c39/24",
+    "c42/7",
+    "appendix/song-of-atli/4",
+    "appendix/song-of-atli/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swanhild",
+   "label": "Swanhild",
+   "matchNames": [
+    "Swanhild"
+   ],
+   "units": [
+    "c32/8",
+    "c40/1",
+    "c40/2",
+    "c41/1",
+    "c41/3",
+    "c41/4",
+    "c41/7",
+    "c41/10",
+    "c41/14",
+    "c42/1",
+    "c42/4",
+    "c42/7",
+    "appendix/short-lay-of-sigurd/56",
+    "appendix/short-lay-of-sigurd/64",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/2",
+    "appendix/whetting-of-gudrun/11",
+    "appendix/whetting-of-gudrun/18",
+    "appendix/whetting-of-gudrun/19",
+    "appendix/lay-of-hamdir/2",
+    "appendix/lay-of-hamdir/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "volsung",
+   "label": "Volsung",
+   "matchNames": [
+    "Volsung"
+   ],
+   "notNames": [
+    "Volsung's kin"
+   ],
+   "units": [
+    "c2/4",
+    "c2/5",
+    "c2/6",
+    "c3/1",
+    "c3/5",
+    "c4/1",
+    "c4/4",
+    "c5/1",
+    "c5/3",
+    "c5/4",
+    "c5/6",
+    "c7/8",
+    "c8/7",
+    "c8/23",
+    "c8/25",
+    "c10/15",
+    "c17/7",
+    "appendix/short-lay-of-sigurd/1",
+    "appendix/short-lay-of-sigurd/3",
+    "appendix/short-lay-of-sigurd/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "signy",
+   "label": "Signy",
+   "matchNames": [
+    "Signy"
+   ],
+   "units": [
+    "c2/5",
+    "c3/1",
+    "c4/1",
+    "c5/2",
+    "c5/4",
+    "c5/6",
+    "c5/7",
+    "c5/12",
+    "c5/13",
+    "c6/1",
+    "c6/2",
+    "c6/6",
+    "c6/7",
+    "c7/1",
+    "c7/3",
+    "c7/4",
+    "c7/7",
+    "c8/8",
+    "c8/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "odin",
+   "label": "Odin",
+   "matchNames": [
+    "Odin"
+   ],
+   "units": [
+    "c1/1",
+    "c1/5",
+    "c2/2",
+    "c2/3",
+    "c12/3",
+    "c13/20",
+    "c14/2",
+    "c14/7",
+    "c19/26",
+    "c20/10",
+    "c20/13",
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/7",
+    "appendix/second-lay-of-helgi/12",
+    "appendix/second-lay-of-helgi/20",
+    "appendix/second-lay-of-helgi/29",
+    "appendix/hell-ride-of-brynhild/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hamdir",
+   "label": "Hamdir",
+   "matchNames": [
+    "Hamdir"
+   ],
+   "units": [
+    "c40/2",
+    "c42/2",
+    "c42/4",
+    "c43/4",
+    "c43/9",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/7",
+    "appendix/whetting-of-gudrun/11",
+    "appendix/lay-of-hamdir/7",
+    "appendix/lay-of-hamdir/12",
+    "appendix/lay-of-hamdir/22",
+    "appendix/lay-of-hamdir/27",
+    "appendix/lay-of-hamdir/30",
+    "appendix/lay-of-hamdir/33",
+    "appendix/lay-of-hamdir/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "budli",
+   "label": "Budli",
+   "matchNames": [
+    "Budli"
+   ],
+   "units": [
+    "c24/5",
+    "c25/2",
+    "c31/23",
+    "c31/25",
+    "c31/27",
+    "appendix/short-lay-of-sigurd/15",
+    "appendix/short-lay-of-sigurd/31",
+    "appendix/short-lay-of-sigurd/57",
+    "appendix/short-lay-of-sigurd/71",
+    "appendix/hell-ride-of-brynhild/6",
+    "appendix/fragments-of-brynhild/9",
+    "appendix/fragments-of-brynhild/15",
+    "appendix/second-lay-of-gudrun/28",
+    "appendix/second-lay-of-gudrun/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jormunrek",
+   "label": "Jormunrek",
+   "matchNames": [
+    "Jormunrek"
+   ],
+   "units": [
+    "c32/8",
+    "c41/1",
+    "c41/4",
+    "c42/1",
+    "c42/2",
+    "c43/9",
+    "appendix/short-lay-of-sigurd/65",
+    "appendix/whetting-of-gudrun/4",
+    "appendix/whetting-of-gudrun/8",
+    "appendix/lay-of-hamdir/3",
+    "appendix/lay-of-hamdir/20",
+    "appendix/lay-of-hamdir/21",
+    "appendix/lay-of-hamdir/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigrun",
+   "label": "Sigrun",
+   "matchNames": [
+    "Sigrun"
+   ],
+   "units": [
+    "c9/3",
+    "c9/12",
+    "c9/24",
+    "c9/26",
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/14",
+    "appendix/second-lay-of-helgi/17",
+    "appendix/second-lay-of-helgi/18",
+    "appendix/second-lay-of-helgi/19",
+    "appendix/second-lay-of-helgi/22",
+    "appendix/second-lay-of-helgi/24",
+    "appendix/second-lay-of-helgi/28",
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "erp",
+   "label": "Erp",
+   "matchNames": [
+    "Erp"
+   ],
+   "units": [
+    "c40/2",
+    "c43/2",
+    "c43/5",
+    "c43/8",
+    "c43/10",
+    "c43/11",
+    "appendix/song-of-atli/42",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/lay-of-hamdir/9",
+    "appendix/lay-of-hamdir/12",
+    "appendix/lay-of-hamdir/15",
+    "appendix/lay-of-hamdir/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bikki",
+   "label": "Bikki",
+   "matchNames": [
+    "Bikki"
+   ],
+   "units": [
+    "c32/8",
+    "c41/1",
+    "c41/8",
+    "c41/10",
+    "c41/13",
+    "c41/14",
+    "c41/16",
+    "appendix/short-lay-of-sigurd/65",
+    "appendix/song-of-atli/15",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guttorm",
+   "label": "Guttorm",
+   "matchNames": [
+    "Guttorm"
+   ],
+   "units": [
+    "c25/1",
+    "c30/6",
+    "c30/10",
+    "c30/12",
+    "c30/15",
+    "c32/11",
+    "appendix/short-lay-of-sigurd/21",
+    "appendix/short-lay-of-sigurd/23",
+    "appendix/fragments-of-brynhild/5",
+    "appendix/second-lay-of-gudrun/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hjordis",
+   "label": "Hjordis",
+   "matchNames": [
+    "Hjordis"
+   ],
+   "units": [
+    "c11/1",
+    "c11/5",
+    "c11/6",
+    "c12/2",
+    "c12/6",
+    "c12/10",
+    "c12/18",
+    "c13/1",
+    "c13/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jonakr",
+   "label": "Jonakr",
+   "matchNames": [
+    "Jonakr"
+   ],
+   "units": [
+    "c32/8",
+    "c40/2",
+    "c41/1",
+    "c41/3",
+    "appendix/short-lay-of-sigurd/63",
+    "appendix/short-lay-of-sigurd/64",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/17",
+    "appendix/lay-of-hamdir/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oddrun",
+   "label": "Oddrun",
+   "matchNames": [
+    "Oddrun"
+   ],
+   "units": [
+    "c32/8",
+    "appendix/short-lay-of-sigurd/59",
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/3",
+    "appendix/lament-of-oddrun/6",
+    "appendix/lament-of-oddrun/9",
+    "appendix/lament-of-oddrun/13",
+    "appendix/lament-of-oddrun/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "randver",
+   "label": "Randver",
+   "matchNames": [
+    "Randver"
+   ],
+   "units": [
+    "c41/1",
+    "c41/2",
+    "c41/4",
+    "c41/8",
+    "c41/11",
+    "c41/13",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/whetting-of-gudrun/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sorli",
+   "label": "Sorli",
+   "matchNames": [
+    "Sorli"
+   ],
+   "units": [
+    "c40/2",
+    "c43/6",
+    "c43/9",
+    "appendix/whetting-of-gudrun/1",
+    "appendix/lay-of-hamdir/10",
+    "appendix/lay-of-hamdir/12",
+    "appendix/lay-of-hamdir/22",
+    "appendix/lay-of-hamdir/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alf",
+   "label": "Alf",
+   "matchNames": [
+    "Alf"
+   ],
+   "units": [
+    "c9/2",
+    "c12/8",
+    "c12/10",
+    "c13/2",
+    "c25/22",
+    "c33/3",
+    "c33/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alswid",
+   "label": "Alswid",
+   "matchNames": [
+    "Alswid"
+   ],
+   "units": [
+    "c23/2",
+    "c23/3",
+    "c24/3",
+    "c24/5",
+    "c24/9",
+    "c24/11",
+    "c24/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "granmar",
+   "label": "Granmar",
+   "matchNames": [
+    "Granmar"
+   ],
+   "units": [
+    "c9/7",
+    "c9/14",
+    "c9/16",
+    "c9/18",
+    "c9/19",
+    "c9/20",
+    "c9/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lyngi",
+   "label": "Lyngi",
+   "matchNames": [
+    "Lyngi"
+   ],
+   "units": [
+    "c11/1",
+    "c11/5",
+    "c11/6",
+    "c12/1",
+    "c17/19",
+    "c17/20",
+    "c17/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vingi",
+   "label": "Vingi",
+   "matchNames": [
+    "Vingi"
+   ],
+   "units": [
+    "c34/11",
+    "c34/13",
+    "c34/15",
+    "c34/19",
+    "c34/22",
+    "c36/15",
+    "c36/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eylimi",
+   "label": "Eylimi",
+   "matchNames": [
+    "Eylimi"
+   ],
+   "units": [
+    "c11/1",
+    "c11/5",
+    "c11/7",
+    "c11/9",
+    "c12/8",
+    "c25/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hjalli",
+   "label": "Hjalli",
+   "matchNames": [
+    "Hjalli"
+   ],
+   "units": [
+    "c38/6",
+    "c38/12",
+    "c38/15",
+    "appendix/song-of-atli/25",
+    "appendix/song-of-atli/26",
+    "appendix/song-of-atli/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "andvari",
+   "label": "Andvari",
+   "matchNames": [
+    "Andvari"
+   ],
+   "notNames": [
+    "Andvari's force"
+   ],
+   "units": [
+    "c14/2",
+    "c14/6",
+    "c14/7",
+    "c27/20",
+    "c28/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heimir",
+   "label": "Heimir",
+   "matchNames": [
+    "Heimir"
+   ],
+   "units": [
+    "c23/1",
+    "c23/2",
+    "c24/1",
+    "c27/2",
+    "c27/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hodbrod",
+   "label": "Hodbrod",
+   "matchNames": [
+    "Hodbrod"
+   ],
+   "units": [
+    "c9/7",
+    "c9/12",
+    "c9/13",
+    "c9/20",
+    "c9/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigi",
+   "label": "Sigi",
+   "matchNames": [
+    "Sigi"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c1/4",
+    "c1/5",
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borgny",
+   "label": "Borgny",
+   "matchNames": [
+    "Borgny"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/6",
+    "appendix/lament-of-oddrun/7",
+    "appendix/lament-of-oddrun/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bredi",
+   "label": "Bredi",
+   "matchNames": [
+    "Bredi"
+   ],
+   "notNames": [
+    "Bredi's Drift"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c1/3",
+    "c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hjalprek",
+   "label": "Hjalprek",
+   "matchNames": [
+    "Hjalprek"
+   ],
+   "units": [
+    "c12/8",
+    "c13/1",
+    "c13/2",
+    "c28/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hreidmar",
+   "label": "Hreidmar",
+   "matchNames": [
+    "Hreidmar"
+   ],
+   "units": [
+    "c13/3",
+    "c14/1",
+    "c14/2",
+    "c14/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hunding",
+   "label": "Hunding",
+   "matchNames": [
+    "Hunding"
+   ],
+   "units": [
+    "c9/1",
+    "c11/1",
+    "c17/19",
+    "appendix/second-lay-of-helgi/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-budli",
+   "label": "King Budli",
+   "matchNames": [
+    "King Budli"
+   ],
+   "units": [
+    "c27/1",
+    "c29/2",
+    "c29/29",
+    "c39/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kostbera",
+   "label": "Kostbera",
+   "matchNames": [
+    "Kostbera"
+   ],
+   "units": [
+    "c34/20",
+    "c35/1",
+    "c36/12",
+    "c36/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rerir",
+   "label": "Rerir",
+   "matchNames": [
+    "Rerir"
+   ],
+   "units": [
+    "c2/1",
+    "c2/2",
+    "c2/3",
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borghild",
+   "label": "Borghild",
+   "matchNames": [
+    "Borghild"
+   ],
+   "units": [
+    "c8/26",
+    "c10/1",
+    "c10/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "glaumvor",
+   "label": "Glaumvor",
+   "matchNames": [
+    "Glaumvor"
+   ],
+   "units": [
+    "c34/21",
+    "c36/1",
+    "c36/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gullrond",
+   "label": "Gullrond",
+   "matchNames": [
+    "Gullrond"
+   ],
+   "units": [
+    "c31/12",
+    "c31/17",
+    "c31/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnar-the-king",
+   "label": "Gunnar the King",
+   "matchNames": [
+    "Gunnar the King"
+   ],
+   "units": [
+    "c28/3",
+    "c28/26",
+    "c29/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hnikar",
+   "label": "Hnikar",
+   "matchNames": [
+    "Hnikar"
+   ],
+   "units": [
+    "c17/7",
+    "c17/10",
+    "c17/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "loki",
+   "label": "Loki",
+   "matchNames": [
+    "Loki"
+   ],
+   "units": [
+    "c14/2",
+    "c14/6",
+    "c14/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigurd-fafnir-s-bane",
+   "label": "Sigurd Fafnir's-bane",
+   "matchNames": [
+    "Sigurd Fafnir's-bane"
+   ],
+   "units": [
+    "c32/11",
+    "c41/1",
+    "c42/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atil",
+   "label": "Atil",
+   "matchNames": [
+    "Atil"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bekkhild",
+   "label": "Bekkhild",
+   "matchNames": [
+    "Bekkhild"
+   ],
+   "units": [
+    "c23/1",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eymod",
+   "label": "Eymod",
+   "matchNames": [
+    "Eymod"
+   ],
+   "units": [
+    "c33/8",
+    "appendix/second-lay-of-gudrun/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fjolnir",
+   "label": "Fjolnir",
+   "matchNames": [
+    "Fjolnir"
+   ],
+   "units": [
+    "c17/7",
+    "c17/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "freyia",
+   "label": "Freyia",
+   "matchNames": [
+    "Freyia"
+   ],
+   "units": [
+    "c2/2",
+    "appendix/lament-of-oddrun/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grimhild-the-wise-wife",
+   "label": "Grimhild the Wise-wife",
+   "matchNames": [
+    "Grimhild the Wise-wife"
+   ],
+   "units": [
+    "c25/1",
+    "c32/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hagbard",
+   "label": "Hagbard",
+   "matchNames": [
+    "Hagbard"
+   ],
+   "units": [
+    "c9/2",
+    "c25/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heidrik",
+   "label": "Heidrik",
+   "matchNames": [
+    "Heidrik"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hrimnir",
+   "label": "Hrimnir",
+   "matchNames": [
+    "Hrimnir"
+   ],
+   "units": [
+    "c2/2",
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jarisleif",
+   "label": "Jarisleif",
+   "matchNames": [
+    "Jarisleif"
+   ],
+   "units": [
+    "c33/8",
+    "appendix/second-lay-of-gudrun/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "knefrud",
+   "label": "Knefrud",
+   "matchNames": [
+    "Knefrud"
+   ],
+   "units": [
+    "appendix/song-of-atli/2",
+    "appendix/song-of-atli/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otter",
+   "label": "Otter",
+   "matchNames": [
+    "Otter"
+   ],
+   "units": [
+    "c14/1",
+    "c14/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigar",
+   "label": "Sigar",
+   "matchNames": [
+    "Sigar"
+   ],
+   "units": [
+    "c25/19",
+    "c33/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigmund-the-king",
+   "label": "Sigmund the King",
+   "matchNames": [
+    "Sigmund the King"
+   ],
+   "units": [
+    "c11/7",
+    "c11/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "skadi",
+   "label": "Skadi",
+   "matchNames": [
+    "Skadi"
+   ],
+   "units": [
+    "c1/1",
+    "c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thora",
+   "label": "Thora",
+   "matchNames": [
+    "Thora"
+   ],
+   "units": [
+    "c33/3",
+    "appendix/second-lay-of-gudrun/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vilmund",
+   "label": "Vilmund",
+   "matchNames": [
+    "Vilmund"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/1",
+    "appendix/lament-of-oddrun/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adrad",
+   "label": "Adrad",
+   "matchNames": [
+    "Adrad"
+   ],
+   "units": [
+    "appendix/short-lay-of-sigurd/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "agnar",
+   "label": "Agnar",
+   "matchNames": [
+    "Agnar"
+   ],
+   "units": [
+    "c20/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alf-the-old",
+   "label": "Alf the Old",
+   "matchNames": [
+    "Alf the Old"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aslaug",
+   "label": "Aslaug",
+   "matchNames": [
+    "Aslaug"
+   ],
+   "units": [
+    "c27/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aswid",
+   "label": "Aswid",
+   "matchNames": [
+    "Aswid"
+   ],
+   "units": [
+    "c24/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aud",
+   "label": "Aud",
+   "matchNames": [
+    "Aud"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "audi",
+   "label": "Audi",
+   "matchNames": [
+    "Audi"
+   ],
+   "units": [
+    "c20/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bragi",
+   "label": "Bragi",
+   "matchNames": [
+    "Bragi"
+   ],
+   "units": [
+    "c20/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "budli-the-king",
+   "label": "Budli the King",
+   "matchNames": [
+    "Budli the King"
+   ],
+   "units": [
+    "c27/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dag",
+   "label": "Dag",
+   "matchNames": [
+    "Dag"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dvalin",
+   "label": "Dvalin",
+   "matchNames": [
+    "Dvalin"
+   ],
+   "units": [
+    "c18/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eiril",
+   "label": "Eiril",
+   "matchNames": [
+    "Eiril"
+   ],
+   "units": [
+    "appendix/song-of-atli/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyolf",
+   "label": "Eyolf",
+   "matchNames": [
+    "Eyolf"
+   ],
+   "units": [
+    "c9/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "feng",
+   "label": "Feng",
+   "matchNames": [
+    "Feng"
+   ],
+   "units": [
+    "c17/7"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3742434"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "fiornir",
+   "label": "Fiornir",
+   "matchNames": [
+    "Fiornir"
+   ],
+   "units": [
+    "appendix/song-of-atli/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fjornir",
+   "label": "Fjornir",
+   "matchNames": [
+    "Fjornir"
+   ],
+   "units": [
+    "c36/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frey",
+   "label": "Frey",
+   "matchNames": [
+    "Frey"
+   ],
+   "units": [
+    "appendix/short-lay-of-sigurd/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "geirmund",
+   "label": "Geirmund",
+   "matchNames": [
+    "Geirmund"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giaflaug",
+   "label": "Giaflaug",
+   "matchNames": [
+    "Giaflaug"
+   ],
+   "units": [
+    "c31/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gold-byrny",
+   "label": "Gold Byrny",
+   "matchNames": [
+    "Gold Byrny"
+   ],
+   "units": [
+    "c19/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "golnir",
+   "label": "Golnir",
+   "matchNames": [
+    "Golnir"
+   ],
+   "units": [
+    "c9/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grifir",
+   "label": "Grifir",
+   "matchNames": [
+    "Grifir"
+   ],
+   "units": [
+    "c16/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hacon",
+   "label": "Hacon",
+   "matchNames": [
+    "Hacon"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "haki",
+   "label": "Haki",
+   "matchNames": [
+    "Haki"
+   ],
+   "units": [
+    "c25/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hakon",
+   "label": "Hakon",
+   "matchNames": [
+    "Hakon"
+   ],
+   "units": [
+    "c33/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "halfdan",
+   "label": "Halfdan",
+   "matchNames": [
+    "Halfdan"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hamund",
+   "label": "Hamund",
+   "matchNames": [
+    "Hamund"
+   ],
+   "units": [
+    "c8/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi-the-scathe-of-hadding",
+   "label": "Helgi the Scathe of Hadding",
+   "matchNames": [
+    "Helgi the Scathe of Hadding"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helm-gunnar",
+   "label": "Helm Gunnar",
+   "matchNames": [
+    "Helm Gunnar"
+   ],
+   "units": [
+    "c20/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helmgunnar",
+   "label": "Helmgunnar",
+   "matchNames": [
+    "Helmgunnar"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herborg",
+   "label": "Herborg",
+   "matchNames": [
+    "Herborg"
+   ],
+   "units": [
+    "c31/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herjan",
+   "label": "Herjan",
+   "matchNames": [
+    "Herjan"
+   ],
+   "units": [
+    "c31/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herward",
+   "label": "Herward",
+   "matchNames": [
+    "Herward"
+   ],
+   "units": [
+    "c9/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hild",
+   "label": "Hild",
+   "matchNames": [
+    "Hild"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hjorward",
+   "label": "Hjorward",
+   "matchNames": [
+    "Hjorward"
+   ],
+   "units": [
+    "c17/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hoenir",
+   "label": "Hoenir",
+   "matchNames": [
+    "Hoenir"
+   ],
+   "units": [
+    "c14/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hropt",
+   "label": "Hropt",
+   "matchNames": [
+    "Hropt"
+   ],
+   "units": [
+    "c20/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hrothglod",
+   "label": "Hrothglod",
+   "matchNames": [
+    "Hrothglod"
+   ],
+   "units": [
+    "appendix/lay-of-hamdir/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jormunrek-the-mighty",
+   "label": "Jormunrek the Mighty",
+   "matchNames": [
+    "Jormunrek the Mighty"
+   ],
+   "units": [
+    "appendix/whetting-of-gudrun/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kara",
+   "label": "Kara",
+   "matchNames": [
+    "Kara"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "leif",
+   "label": "Leif",
+   "matchNames": [
+    "Leif"
+   ],
+   "units": [
+    "c9/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ljod",
+   "label": "Ljod",
+   "matchNames": [
+    "Ljod"
+   ],
+   "units": [
+    "c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lodver",
+   "label": "Lodver",
+   "matchNames": [
+    "Lodver"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "niblung",
+   "label": "Niblung",
+   "matchNames": [
+    "Niblung"
+   ],
+   "units": [
+    "c39/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oinn",
+   "label": "Oinn",
+   "matchNames": [
+    "Oinn"
+   ],
+   "units": [
+    "c14/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orkning",
+   "label": "Orkning",
+   "matchNames": [
+    "Orkning"
+   ],
+   "units": [
+    "c36/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ran",
+   "label": "Ran",
+   "matchNames": [
+    "Ran"
+   ],
+   "units": [
+    "c14/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "refir",
+   "label": "Refir",
+   "matchNames": [
+    "Refir"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ring",
+   "label": "Ring",
+   "matchNames": [
+    "Ring"
+   ],
+   "units": [
+    "c9/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siggar",
+   "label": "Siggar",
+   "matchNames": [
+    "Siggar"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigurd-sigmundson",
+   "label": "Sigurd Sigmundson",
+   "matchNames": [
+    "Sigurd Sigmundson"
+   ],
+   "units": [
+    "c20/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "snaevar",
+   "label": "Snaevar",
+   "matchNames": [
+    "Snaevar"
+   ],
+   "units": [
+    "c36/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solar",
+   "label": "Solar",
+   "matchNames": [
+    "Solar"
+   ],
+   "units": [
+    "c36/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "surt",
+   "label": "Surt",
+   "matchNames": [
+    "Surt"
+   ],
+   "units": [
+    "c18/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swaflod",
+   "label": "Swaflod",
+   "matchNames": [
+    "Swaflod"
+   ],
+   "units": [
+    "c29/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tyr",
+   "label": "Tyr",
+   "matchNames": [
+    "Tyr"
+   ],
+   "units": [
+    "c20/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ull",
+   "label": "Ull",
+   "matchNames": [
+    "Ull"
+   ],
+   "units": [
+    "appendix/song-of-atli/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valdarr",
+   "label": "Valdarr",
+   "matchNames": [
+    "Valdarr"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vinskornir",
+   "label": "Vinskornir",
+   "matchNames": [
+    "Vinskornir"
+   ],
+   "units": [
+    "c19/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "waldemar",
+   "label": "Waldemar",
+   "matchNames": [
+    "Waldemar"
+   ],
+   "units": [
+    "c33/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "hunland",
+   "label": "Hunland",
+   "matchNames": [
+    "Hunland"
+   ],
+   "units": [
+    "c2/4",
+    "c11/5",
+    "c11/6",
+    "c31/6",
+    "appendix/lament-of-oddrun/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhine",
+   "label": "Rhine",
+   "matchNames": [
+    "Rhine"
+   ],
+   "units": [
+    "c25/1",
+    "appendix/short-lay-of-sigurd/17",
+    "appendix/fragments-of-brynhild/6",
+    "appendix/song-of-atli/20",
+    "appendix/song-of-atli/31"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q584"
+   },
+   "point": {
+    "lon": 4.0930555555556,
+    "lat": 51.980833333333,
+    "featureId": "wikidata:Q584",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sevafell",
+   "label": "Sevafell",
+   "matchNames": [
+    "Sevafell"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/9",
+    "appendix/second-lay-of-helgi/18",
+    "appendix/second-lay-of-helgi/22",
+    "appendix/second-lay-of-helgi/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "denmark",
+   "label": "Denmark",
+   "matchNames": [
+    "Denmark"
+   ],
+   "units": [
+    "c12/8",
+    "c33/3",
+    "c33/8",
+    "appendix/second-lay-of-gudrun/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q35"
+   },
+   "point": {
+    "lon": 10,
+    "lat": 56,
+    "featureId": "wikidata:Q35",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gothland",
+   "label": "Gothland",
+   "matchNames": [
+    "Gothland"
+   ],
+   "units": [
+    "c3/1",
+    "c4/4",
+    "c5/1",
+    "appendix/second-lay-of-gudrun/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1027830"
+   },
+   "point": {
+    "lon": 18.55,
+    "lat": 57.5,
+    "featureId": "wikidata:Q1027830",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hell",
+   "label": "Hell",
+   "matchNames": [
+    "Hell"
+   ],
+   "units": [
+    "c18/33",
+    "appendix/hell-ride-of-brynhild/2",
+    "appendix/hell-ride-of-brynhild/10",
+    "appendix/whetting-of-gudrun/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gnitaheath",
+   "label": "Gnitaheath",
+   "matchNames": [
+    "Gnitaheath"
+   ],
+   "units": [
+    "c34/17",
+    "appendix/song-of-atli/6",
+    "appendix/song-of-atli/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hindfell",
+   "label": "Hindfell",
+   "matchNames": [
+    "Hindfell"
+   ],
+   "units": [
+    "c19/13",
+    "c19/24",
+    "c20/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "southland",
+   "label": "Southland",
+   "matchNames": [
+    "Southland"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/15",
+    "appendix/song-of-atli/3",
+    "appendix/song-of-atli/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "southlands",
+   "label": "Southlands",
+   "matchNames": [
+    "Southlands"
+   ],
+   "units": [
+    "c31/6",
+    "appendix/second-lay-of-helgi/22",
+    "appendix/lament-of-oddrun/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fetter-grove",
+   "label": "Fetter-grove",
+   "matchNames": [
+    "Fetter-grove"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/1",
+    "appendix/second-lay-of-helgi/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fion",
+   "label": "Fion",
+   "matchNames": [
+    "Fion"
+   ],
+   "units": [
+    "c33/3",
+    "appendix/second-lay-of-gudrun/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hadding",
+   "label": "Hadding",
+   "matchNames": [
+    "Hadding"
+   ],
+   "units": [
+    "c33/12",
+    "appendix/second-lay-of-gudrun/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hlymdale",
+   "label": "Hlymdale",
+   "matchNames": [
+    "Hlymdale"
+   ],
+   "units": [
+    "c27/2",
+    "c27/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norvi-sound",
+   "label": "Norvi Sound",
+   "matchNames": [
+    "Norvi Sound"
+   ],
+   "units": [
+    "c9/9",
+    "c9/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valhall",
+   "label": "Valhall",
+   "matchNames": [
+    "Valhall"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/12",
+    "appendix/short-lay-of-sigurd/70"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asgarth",
+   "label": "Asgarth",
+   "matchNames": [
+    "Asgarth"
+   ],
+   "units": [
+    "c9/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bravoll",
+   "label": "Bravoll",
+   "matchNames": [
+    "Bravoll"
+   ],
+   "units": [
+    "c9/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "busil-tarn",
+   "label": "Busil-tarn",
+   "matchNames": [
+    "Busil-tarn"
+   ],
+   "units": [
+    "c13/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gnipalund",
+   "label": "Gnipalund",
+   "matchNames": [
+    "Gnipalund"
+   ],
+   "units": [
+    "c9/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gnita-heath",
+   "label": "Gnita-heath",
+   "matchNames": [
+    "Gnita-heath"
+   ],
+   "units": [
+    "c13/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grindur",
+   "label": "Grindur",
+   "matchNames": [
+    "Grindur"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "half",
+   "label": "Half",
+   "matchNames": [
+    "Half"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hedinsey",
+   "label": "Hedinsey",
+   "matchNames": [
+    "Hedinsey"
+   ],
+   "units": [
+    "c9/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hlesey",
+   "label": "Hlesey",
+   "matchNames": [
+    "Hlesey"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hunwood",
+   "label": "Hunwood",
+   "matchNames": [
+    "Hunwood"
+   ],
+   "units": [
+    "appendix/song-of-atli/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jarizskar",
+   "label": "Jarizskar",
+   "matchNames": [
+    "Jarizskar"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lowness",
+   "label": "Lowness",
+   "matchNames": [
+    "Lowness"
+   ],
+   "units": [
+    "c9/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morna-land",
+   "label": "Morna-land",
+   "matchNames": [
+    "Morna-land"
+   ],
+   "units": [
+    "appendix/lament-of-oddrun/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "murkwood",
+   "label": "Murkwood",
+   "matchNames": [
+    "Murkwood"
+   ],
+   "units": [
+    "appendix/song-of-atli/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-berg",
+   "label": "Red-Berg",
+   "matchNames": [
+    "Red-Berg"
+   ],
+   "units": [
+    "c9/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rhine-river",
+   "label": "Rhine river",
+   "matchNames": [
+    "Rhine river"
+   ],
+   "units": [
+    "c38/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigry",
+   "label": "Sigry",
+   "matchNames": [
+    "Sigry"
+   ],
+   "units": [
+    "appendix/song-of-atli/34"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skata-grove",
+   "label": "Skata grove",
+   "matchNames": [
+    "Skata grove"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sok",
+   "label": "Sok",
+   "matchNames": [
+    "Sok"
+   ],
+   "units": [
+    "c9/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sunfells",
+   "label": "Sunfells",
+   "matchNames": [
+    "Sunfells"
+   ],
+   "units": [
+    "c9/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swarin-s-cairn",
+   "label": "Swarin's Cairn",
+   "matchNames": [
+    "Swarin's Cairn"
+   ],
+   "units": [
+    "c9/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-worm-close",
+   "label": "the Worm-close",
+   "matchNames": [
+    "the Worm-close"
+   ],
+   "units": [
+    "c42/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thrasness",
+   "label": "Thrasness",
+   "matchNames": [
+    "Thrasness"
+   ],
+   "units": [
+    "c9/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valberg",
+   "label": "Valberg",
+   "matchNames": [
+    "Valberg"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valbjorg",
+   "label": "Valbjorg",
+   "matchNames": [
+    "Valbjorg"
+   ],
+   "units": [
+    "c33/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vandil",
+   "label": "Vandil",
+   "matchNames": [
+    "Vandil"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "varin-s-firth",
+   "label": "Varin's firth",
+   "matchNames": [
+    "Varin's firth"
+   ],
+   "units": [
+    "c9/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vigdale",
+   "label": "Vigdale",
+   "matchNames": [
+    "Vigdale"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vinbjorg",
+   "label": "Vinbjorg",
+   "matchNames": [
+    "Vinbjorg"
+   ],
+   "units": [
+    "c33/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "windhelm-s-bridge",
+   "label": "Windhelm's bridge",
+   "matchNames": [
+    "Windhelm's bridge"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/27"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wineberg",
+   "label": "Wineberg",
+   "matchNames": [
+    "Wineberg"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/36"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wolfstone",
+   "label": "Wolfstone",
+   "matchNames": [
+    "Wolfstone"
+   ],
+   "units": [
+    "c9/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "huns",
+   "label": "Huns",
+   "matchNames": [
+    "Huns"
+   ],
+   "units": [
+    "c1/5",
+    "c32/9",
+    "c33/15",
+    "c38/15",
+    "appendix/second-lay-of-gudrun/16",
+    "appendix/second-lay-of-gudrun/28",
+    "appendix/song-of-atli/3",
+    "appendix/song-of-atli/5",
+    "appendix/song-of-atli/8",
+    "appendix/song-of-atli/17",
+    "appendix/song-of-atli/19",
+    "appendix/song-of-atli/31",
+    "appendix/song-of-atli/39",
+    "appendix/whetting-of-gudrun/6",
+    "appendix/lay-of-hamdir/17"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "volsungs",
+   "label": "Volsungs",
+   "matchNames": [
+    "Volsungs"
+   ],
+   "units": [
+    "c2/5",
+    "c6/1",
+    "c7/7",
+    "c8/1",
+    "c8/21",
+    "c8/26",
+    "c9/13",
+    "c9/22",
+    "c10/1",
+    "c11/6",
+    "c12/1",
+    "c13/26",
+    "c17/2",
+    "c17/19",
+    "c39/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goths",
+   "label": "Goths",
+   "matchNames": [
+    "Goths"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/10",
+    "appendix/fragments-of-brynhild/10",
+    "appendix/song-of-atli/23",
+    "appendix/whetting-of-gudrun/5",
+    "appendix/whetting-of-gudrun/11",
+    "appendix/whetting-of-gudrun/19",
+    "appendix/lay-of-hamdir/3",
+    "appendix/lay-of-hamdir/26",
+    "appendix/lay-of-hamdir/33"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "giukings",
+   "label": "Giukings",
+   "matchNames": [
+    "Giukings"
+   ],
+   "units": [
+    "c25/3",
+    "c31/26",
+    "c38/1",
+    "c39/28",
+    "c43/18",
+    "appendix/short-lay-of-sigurd/36",
+    "appendix/lay-of-hamdir/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "niblungs",
+   "label": "Niblungs",
+   "matchNames": [
+    "Niblungs"
+   ],
+   "units": [
+    "appendix/fragments-of-brynhild/18",
+    "appendix/song-of-atli/12",
+    "appendix/song-of-atli/20",
+    "appendix/song-of-atli/24",
+    "appendix/song-of-atli/30",
+    "appendix/song-of-atli/31",
+    "appendix/whetting-of-gudrun/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norns",
+   "label": "Norns",
+   "matchNames": [
+    "Norns"
+   ],
+   "units": [
+    "c8/26",
+    "c18/23",
+    "c19/27",
+    "appendix/short-lay-of-sigurd/7",
+    "appendix/second-lay-of-gudrun/42",
+    "appendix/whetting-of-gudrun/16",
+    "appendix/lay-of-hamdir/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hunding-s-sons",
+   "label": "Hunding's sons",
+   "matchNames": [
+    "sons of Hunding",
+    "Hunding's sons"
+   ],
+   "units": [
+    "c9/2",
+    "c17/2",
+    "c17/18",
+    "c17/21",
+    "c25/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aesir",
+   "label": "Aesir",
+   "matchNames": [
+    "Aesir"
+   ],
+   "units": [
+    "c18/24",
+    "c18/25",
+    "c20/12",
+    "c20/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gauls",
+   "label": "Gauls",
+   "matchNames": [
+    "Gauls"
+   ],
+   "units": [
+    "c32/9",
+    "appendix/short-lay-of-sigurd/67",
+    "appendix/hell-ride-of-brynhild/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hun",
+   "label": "Hun",
+   "matchNames": [
+    "Hun"
+   ],
+   "notNames": [
+    "Hun King"
+   ],
+   "units": [
+    "appendix/song-of-atli/16",
+    "appendix/song-of-atli/43",
+    "appendix/whetting-of-gudrun/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "norn",
+   "label": "Norn",
+   "matchNames": [
+    "Norn"
+   ],
+   "units": [
+    "c14/5",
+    "c20/28",
+    "appendix/song-of-atli/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "danes",
+   "label": "Danes",
+   "matchNames": [
+    "Danes"
+   ],
+   "units": [
+    "c29/29",
+    "appendix/hell-ride-of-brynhild/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "elves",
+   "label": "Elves",
+   "matchNames": [
+    "Elves"
+   ],
+   "units": [
+    "c20/29",
+    "appendix/lay-of-hamdir/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "franks",
+   "label": "Franks",
+   "matchNames": [
+    "Franks"
+   ],
+   "units": [
+    "c20/1",
+    "c33/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hun-folk",
+   "label": "Hun-folk",
+   "matchNames": [
+    "Hun-folk"
+   ],
+   "units": [
+    "c30/5",
+    "appendix/song-of-atli/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "longbeards",
+   "label": "Longbeards",
+   "matchNames": [
+    "Longbeards"
+   ],
+   "units": [
+    "c33/8",
+    "appendix/second-lay-of-gudrun/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asyniur",
+   "label": "Asyniur",
+   "matchNames": [
+    "Asyniur"
+   ],
+   "units": [
+    "c20/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "budlungs",
+   "label": "Budlungs",
+   "matchNames": [
+    "Budlungs"
+   ],
+   "units": [
+    "appendix/song-of-atli/48"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgundians",
+   "label": "Burgundians",
+   "matchNames": [
+    "Burgundians"
+   ],
+   "units": [
+    "appendix/song-of-atli/23"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dane-folk",
+   "label": "Dane-folk",
+   "matchNames": [
+    "Dane-folk"
+   ],
+   "units": [
+    "appendix/second-lay-of-gudrun/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "elfin-kin",
+   "label": "Elfin kin",
+   "matchNames": [
+    "Elfin kin"
+   ],
+   "units": [
+    "c18/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "good-folks",
+   "label": "Good-folks",
+   "matchNames": [
+    "Good-folks"
+   ],
+   "units": [
+    "c20/23"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gothfolk",
+   "label": "Gothfolk",
+   "matchNames": [
+    "Gothfolk"
+   ],
+   "units": [
+    "appendix/lay-of-hamdir/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "c27/17"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hlymdale-people",
+   "label": "Hlymdale people",
+   "matchNames": [
+    "Hlymdale people"
+   ],
+   "units": [
+    "appendix/hell-ride-of-brynhild/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hunnish-people",
+   "label": "Hunnish people",
+   "matchNames": [
+    "Hunnish people"
+   ],
+   "units": [
+    "c31/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saxons",
+   "label": "Saxons",
+   "matchNames": [
+    "Saxons"
+   ],
+   "units": [
+    "c33/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valkyrie",
+   "label": "Valkyrie",
+   "matchNames": [
+    "Valkyrie"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vanir",
+   "label": "Vanir",
+   "matchNames": [
+    "Vanir"
+   ],
+   "units": [
+    "c20/29"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "voerings",
+   "label": "Voerings",
+   "matchNames": [
+    "Voerings"
+   ],
+   "units": [
+    "c22/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ylfings",
+   "label": "Ylfings",
+   "matchNames": [
+    "Ylfings"
+   ],
+   "units": [
+    "appendix/second-lay-of-helgi/25"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Grani",
+   "kind": "other"
+  },
+  {
+   "label": "Gram",
+   "kind": "other"
+  },
+  {
+   "label": "the Thing",
+   "kind": "other"
+  },
+  {
+   "label": "Hun King",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Sleipnir",
+   "kind": "other"
+  },
+  {
+   "label": "All-knowing's hoof",
+   "kind": "other"
+  },
+  {
+   "label": "Andvari's force",
+   "kind": "other"
+  },
+  {
+   "label": "Branstock",
+   "kind": "other"
+  },
+  {
+   "label": "Bredi's Drift",
+   "kind": "other"
+  },
+  {
+   "label": "Byrny",
+   "kind": "other"
+  },
+  {
+   "label": "Danpi",
+   "kind": "other"
+  },
+  {
+   "label": "Early-waking's ear",
+   "kind": "other"
+  },
+  {
+   "label": "Eitil",
+   "kind": "other"
+  },
+  {
+   "label": "Fafnir's Hoard",
+   "kind": "other"
+  },
+  {
+   "label": "Fafnir's-bane",
+   "kind": "other"
+  },
+  {
+   "label": "Gungnir",
+   "kind": "other"
+  },
+  {
+   "label": "Helm of Awe",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Holkvi",
+   "kind": "other"
+  },
+  {
+   "label": "Huginn",
+   "kind": "other"
+  },
+  {
+   "label": "Kiar",
+   "kind": "other"
+  },
+  {
+   "label": "Menia's Meal",
+   "kind": "other"
+  },
+  {
+   "label": "Ridil",
+   "kind": "other"
+  },
+  {
+   "label": "Rognir's chariot",
+   "kind": "other"
+  },
+  {
+   "label": "Rotti",
+   "kind": "other"
+  },
+  {
+   "label": "Sveggjud",
+   "kind": "other"
+  },
+  {
+   "label": "Sveipud",
+   "kind": "other"
+  },
+  {
+   "label": "Fafnir's bane",
+   "kind": "not a name of Fafnir"
+  },
+  {
+   "label": "Fafnir's helm",
+   "kind": "not a name of Fafnir"
+  },
+  {
+   "label": "Volsung's kin",
+   "kind": "not a name of Volsung"
+  },
+  {
+   "label": "Andvari's-loom",
+   "kind": "not a name of Andvari"
+  }
+ ],
+ "relations": [
+  {
+   "person": "volsung",
+   "place": "hunland",
+   "unit": "c2/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggeir",
+   "place": "gothland",
+   "unit": "c3/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggeir",
+   "place": "gothland",
+   "unit": "c5/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigmund",
+   "place": "gothland",
+   "unit": "c5/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "gothland",
+   "unit": "c5/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "volsung",
+   "place": "gothland",
+   "unit": "c5/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "red-berg",
+   "unit": "c9/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "leif",
+   "place": "norvi-sound",
+   "unit": "c9/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "varin-s-firth",
+   "unit": "c9/11",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hodbrod",
+   "place": "swarin-s-cairn",
+   "unit": "c9/12",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "gnipalund",
+   "unit": "c9/12",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sinfjotli",
+   "place": "lowness",
+   "unit": "c9/15",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sinfjotli",
+   "place": "bravoll",
+   "unit": "c9/17",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "granmar",
+   "place": "sunfells",
+   "unit": "c9/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hodbrod",
+   "place": "sunfells",
+   "unit": "c9/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "wolfstone",
+   "unit": "c9/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hodbrod",
+   "place": "wolfstone",
+   "unit": "c9/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "wolfstone",
+   "unit": "c9/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eylimi",
+   "place": "hunland",
+   "unit": "c11/5",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigmund",
+   "place": "hunland",
+   "unit": "c11/5",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hjordis",
+   "place": "hunland",
+   "unit": "c11/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lyngi",
+   "place": "hunland",
+   "unit": "c11/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigmund",
+   "place": "hunland",
+   "unit": "c11/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "alf",
+   "place": "denmark",
+   "unit": "c12/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "fafnir",
+   "place": "gnita-heath",
+   "unit": "c13/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "hindfell",
+   "unit": "c19/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "hindfell",
+   "unit": "c19/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "hindfell",
+   "unit": "c20/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "hlymdale",
+   "unit": "c27/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "heimir",
+   "place": "hlymdale",
+   "unit": "c27/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "hlymdale",
+   "unit": "c27/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "hlymdale",
+   "unit": "c27/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "hlymdale",
+   "unit": "c27/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herborg",
+   "place": "hunland",
+   "unit": "c31/6",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gudrun",
+   "place": "denmark",
+   "unit": "c33/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigar",
+   "place": "fion",
+   "unit": "c33/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggeir",
+   "place": "fion",
+   "unit": "c33/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thora",
+   "place": "denmark",
+   "unit": "c33/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eymod",
+   "place": "denmark",
+   "unit": "c33/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jarisleif",
+   "place": "denmark",
+   "unit": "c33/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "waldemar",
+   "place": "denmark",
+   "unit": "c33/8",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dag",
+   "place": "fetter-grove",
+   "unit": "appendix/second-lay-of-helgi/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dag",
+   "place": "sevafell",
+   "unit": "appendix/second-lay-of-helgi/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "fetter-grove",
+   "unit": "appendix/second-lay-of-helgi/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "sevafell",
+   "unit": "appendix/second-lay-of-helgi/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "valhall",
+   "unit": "appendix/second-lay-of-helgi/12",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odin",
+   "place": "valhall",
+   "unit": "appendix/second-lay-of-helgi/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "sevafell",
+   "unit": "appendix/second-lay-of-helgi/22",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "southland",
+   "unit": "appendix/second-lay-of-helgi/22",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "southlands",
+   "unit": "appendix/second-lay-of-helgi/22",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "hadding",
+   "unit": "appendix/second-lay-of-helgi/31",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "hell",
+   "unit": "appendix/hell-ride-of-brynhild/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "hell",
+   "unit": "appendix/hell-ride-of-brynhild/10",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "skata-grove",
+   "unit": "appendix/hell-ride-of-brynhild/11",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "rhine",
+   "unit": "appendix/fragments-of-brynhild/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gudrun",
+   "place": "denmark",
+   "unit": "appendix/second-lay-of-gudrun/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gudrun",
+   "place": "half",
+   "unit": "appendix/second-lay-of-gudrun/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hacon",
+   "place": "denmark",
+   "unit": "appendix/second-lay-of-gudrun/14",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thora",
+   "place": "denmark",
+   "unit": "appendix/second-lay-of-gudrun/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thora",
+   "place": "half",
+   "unit": "appendix/second-lay-of-gudrun/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gudrun",
+   "place": "southland",
+   "unit": "appendix/second-lay-of-gudrun/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggar",
+   "place": "fion",
+   "unit": "appendix/second-lay-of-gudrun/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggeir",
+   "place": "fion",
+   "unit": "appendix/second-lay-of-gudrun/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "grimhild",
+   "place": "gothland",
+   "unit": "appendix/second-lay-of-gudrun/18",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eymod",
+   "place": "jarizskar",
+   "unit": "appendix/second-lay-of-gudrun/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jarisleif",
+   "place": "jarizskar",
+   "unit": "appendix/second-lay-of-gudrun/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "valdarr",
+   "place": "jarizskar",
+   "unit": "appendix/second-lay-of-gudrun/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "knefrud",
+   "place": "southland",
+   "unit": "appendix/song-of-atli/3",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bikki",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brynhild",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "budli",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eiril",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "erp",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fafnir",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fiornir",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "giuki",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "grimhild",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gudrun",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guttorm",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hamdir",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hjalli",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hjordis",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hogni",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hunding",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jonakr",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jormunrek",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "knefrud",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "oddrun",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odin",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "regin",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "siggeir",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigmund",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "signy",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrun",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigurd",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sinfjotli",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "swanhild",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ull",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "volsung",
+   "place": "hunwood",
+   "unit": "appendix/song-of-atli/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "southland",
+   "unit": "appendix/song-of-atli/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bikki",
+   "place": "southland",
+   "unit": "appendix/song-of-atli/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

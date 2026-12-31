@@ -1,0 +1,141 @@
+{
+  "format": "azgaar-import/1",
+  "worldId": "valdris-archipelago",
+  "surfaceId": "valdris-main",
+  "title": "Valdris Archipelago",
+  "summary": "Converted from an Azgaar Fantasy Map Generator Full JSON export into a planar Study world and starter lineage.",
+  "trustTier": "local",
+  "source": {
+    "mapFile": "valdris-archipelago.json",
+    "info": {
+      "mapName": "Valdris Archipelago",
+      "seed": "849201745",
+      "width": 1600,
+      "height": 900,
+      "version": "1.99.0",
+      "era": "Age of Sails",
+      "eraShort": "AS",
+      "year": 742
+    },
+    "settings": {
+      "era": "Age of Sails",
+      "eraShort": "AS",
+      "distanceUnit": "km",
+      "distanceScale": 3,
+      "populationRate": 1000
+    },
+    "pack": {
+      "states": [
+        {
+          "i": 0,
+          "name": "Neutrals"
+        },
+        {
+          "i": 1,
+          "name": "Valdris",
+          "fullName": "Grand Kingdom of Valdris",
+          "form": "Monarchy",
+          "formName": "Grand Kingdom",
+          "color": "#7c98b3",
+          "capital": 1,
+          "center": 4,
+          "pole": [620, 410]
+        },
+        {
+          "i": 2,
+          "name": "Oakhaven",
+          "fullName": "Free League of Oakhaven",
+          "form": "Republic",
+          "formName": "Free League",
+          "color": "#9db487",
+          "capital": 2,
+          "center": 7,
+          "pole": [1040, 520]
+        }
+      ],
+      "burgs": [
+        {},
+        {
+          "i": 1,
+          "name": "Valdrisport",
+          "x": 612.4,
+          "y": 405.8,
+          "state": 1,
+          "population": 42.6,
+          "capital": 1,
+          "port": 1,
+          "citadel": 1,
+          "walls": 1
+        },
+        {
+          "i": 2,
+          "name": "Oakhaven",
+          "x": 1035.2,
+          "y": 518.1,
+          "state": 2,
+          "population": 31.4,
+          "capital": 1,
+          "port": 1,
+          "citadel": 0,
+          "walls": 1
+        }
+      ],
+      "rivers": [
+        {
+          "i": 1,
+          "name": "Silverrun",
+          "type": "River",
+          "cells": [2, 3, 4, 5],
+          "length": 184.5,
+          "basin": 1
+        }
+      ],
+      "routes": [
+        {
+          "i": 1,
+          "group": "roads",
+          "feature": 1,
+          "points": [
+            [612.4, 405.8, 4],
+            [820.0, 465.0, 6],
+            [1035.2, 518.1, 7]
+          ]
+        }
+      ],
+      "cells": {
+        "h": [12, 18, 22, 35, 48, 26, 41, 30, 15, 8]
+      }
+    }
+  },
+  "mapping": {
+    "spatial": {
+      "crs": "planar-bounds",
+      "unitScaleKm": 3,
+      "heightmapSeaLevel": 20,
+      "maxElevationMeters": 4800
+    },
+    "calendar": {
+      "eraId": "age-of-sails",
+      "eraLabel": "Age of Sails",
+      "eraShortLabel": "AS",
+      "currentTick": 742,
+      "minTick": 1,
+      "maxTick": 1200
+    },
+    "semanticSlots": {
+      "states": "polities",
+      "burgs": "settlements",
+      "rivers": "environment",
+      "routes": "detail-network",
+      "heightmap": "relief"
+    },
+    "lineage": {
+      "extractStateOffices": true,
+      "stateFormToOfficeTitle": {
+        "Monarchy": "Monarch",
+        "Republic": "First Consul",
+        "Theocracy": "High Prelate"
+      }
+    }
+  }
+}

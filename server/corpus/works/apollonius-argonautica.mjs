@@ -1,0 +1,65 @@
+// The Argonautica: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as APOLLONIUS_ARGONAUTICA_ASSETS, DOWNLOAD_BYTES as APOLLONIUS_ARGONAUTICA_DOWNLOAD_BYTES } from '../sources/apollonius-argonautica-source.mjs'
+
+export const WORK = {
+  id: 'apollonius-argonautica',
+  title: 'The Argonautica',
+  originalTitle: 'Ἀργοναυτικά',
+  authors: ['Apollonius of Rhodes'],
+  originalLanguage: 'grc',
+  firstPublished: -245,
+  editions: [{
+    id: 'seaton-gutenberg-argonautica',
+    resourceId: 'apollonius-argonautica',
+    label: 'Seaton translation (Loeb 1912)',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: APOLLONIUS_ARGONAUTICA_ASSETS[0].id,
+    assetIds: [APOLLONIUS_ARGONAUTICA_ASSETS[0].id],
+    returnNotes: true,
+    leaveOutDivisions: ['by Apollonius Rhodius', 'Contents', 'THE ARGONAUTICA'],
+    spinePaths: ['introduction', 'b1', 'b2', 'b3', 'b4'],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'apollonius-argonautica',
+  shelf: { author: 'Apollonius of Rhodes', region: 'Europe', setting: 'The Aegean, the Black Sea and Colchis, the Adriatic and Libya', startYear: -1300, endYear: -1290 },
+  kind: 'corpus',
+  category: 'classical',
+  language: 'eng',
+  languageName: 'English',
+  title: 'The Argonautica',
+  summary: 'The voyage of Jason and the Argonauts for the Golden Fleece, and the love of Medea: the epic of Apollonius of Rhodes in R. C. Seaton’s prose translation.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/830',
+  reviewedVersion: 'eBook #830 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #830 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Apollonius of Rhodes wrote in the third century BCE and the translator R. C. Seaton died in 1915; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'The Argonautica by Apollonius Rhodius, translated by R. C. Seaton (William Heinemann, 1912); electronic text from Project Gutenberg.',
+  scope: 'The introduction and all 4 books in 431 paragraphs and 60,750 words, with 39 notes',
+  estimatedDownloadBytes: APOLLONIUS_ARGONAUTICA_DOWNLOAD_BYTES,
+  requiredDiskBytes: 2_000_000,
+  dependentCapabilities: ['The Argonautica reading', 'The Argonautica search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'apollonius-argonautica',
+    editionId: 'seaton-gutenberg-argonautica',
+    books: 5,
+    firstBook: 'introduction',
+    lastBook: 'b4',
+    units: 431,
+    words: 60750,
+    footnotes: 39,
+    divisionsSha256: '4d657e618f319d7565957afd71b886b8e846b54a38c892c2f786ca7e265d9277',
+    title: 'The Argonautica',
+    author: 'Apollonius Rhodius',
+    samples: [
+      ['introduction', 1, 'Much has been written about the chronolo'],
+      ['b2', 1, 'Here were the oxstalls and farm of Amycu'],
+      ['b4', 109, 'Be gracious, race of blessed chieftains!'],
+    ],
+  },
+  assets: APOLLONIUS_ARGONAUTICA_ASSETS,
+}

@@ -1,0 +1,70 @@
+// Peter and Alexis: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as PETER_AND_ALEXIS_ASSETS, DOWNLOAD_BYTES as PETER_AND_ALEXIS_DOWNLOAD_BYTES } from '../sources/peter-and-alexis-source.mjs'
+
+export const WORK = {
+  id: 'peter-and-alexis',
+  title: 'Peter and Alexis',
+  originalTitle: 'Антихрист. Пётр и Алексей',
+  authors: ['Dmitry Merezhkovsky'],
+  originalLanguage: 'rus',
+  firstPublished: 1904,
+  series: { id: 'christ-and-antichrist', title: 'Christ and Antichrist', position: 3 },
+  editions: [{
+    id: 'gutenberg-peter-and-alexis',
+    resourceId: 'peter-and-alexis',
+    label: 'Authorised translation of 1905 (Project Gutenberg 61235)',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: PETER_AND_ALEXIS_ASSETS[0].id,
+    assetIds: [PETER_AND_ALEXIS_ASSETS[0].id],
+    spinePaths: [
+      'prefatory-note', 'b1/c1', 'b1/c2', 'b1/c3', 'b2/c1', 'b2/c2', 'b2/c3', 'b2/c4', 'b3/c1', 'b3/c2', 'b3/c3',
+      'b4/c1', 'b4/c2', 'b4/c3', 'b4/c4', 'b5/c1', 'b5/c2', 'b5/c3', 'b5/c4', 'b5/c5', 'b6/c1', 'b6/c2', 'b6/c3',
+      'b6/c4', 'b6/c5', 'b6/c6', 'b6/c7', 'b7/c1', 'b7/c2', 'b7/c3', 'b7/c4', 'b7/c5', 'b7/c6', 'b7/c7', 'b7/c8',
+      'b8/c1', 'b8/c2', 'b8/c3', 'b8/c4', 'b8/c5', 'b9/c1', 'b9/c2', 'b9/c3', 'b9/c4', 'b9/c5', 'b10/c1', 'b10/c2',
+      'b10/c3', 'b10/c4', 'b10/c5', 'b10/c6', 'b10/c7', 'b10/c8', 'b10/c9', 'b10/c10',
+      'epilogue-the-coming-christ/c1', 'epilogue-the-coming-christ/c2', 'epilogue-the-coming-christ/c3',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'peter-and-alexis',
+  shelf: { author: 'Dmitry Merezhkovsky', series: { id: 'christ-and-antichrist', title: 'Christ and Antichrist', position: 3 }, region: 'Europe', setting: 'Russia under Peter the Great', startYear: 1715, endYear: 1718 },
+  kind: 'corpus',
+  category: 'historical-novels',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Peter and Alexis',
+  summary: 'Dmitry Merezhkovsky’s novel of Peter the Great and his son the Tsarevich Alexis, the last part of his trilogy Christ and Antichrist. In the authorised English translation of 1905.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/61235',
+  reviewedVersion: 'eBook #61235 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #61235 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Dmitry Merezhkovsky died in 1941; the translation of 1905 names no translator, so it is free in the United States and, as an anonymous work published more than seventy years ago, in Norway. The Project Gutenberg license applies to the ebook file.',
+  attribution: 'Peter and Alexis by Dmitry Merezhkovsky, in the authorised English translation of 1905; electronic text from Project Gutenberg.',
+  scope: 'The prefatory note, ten books and the epilogue in 57 chapters, 3,849 paragraphs and 184,310 words, with 2 notes',
+  estimatedDownloadBytes: PETER_AND_ALEXIS_DOWNLOAD_BYTES,
+  requiredDiskBytes: 4_000_000,
+  dependentCapabilities: ['Peter and Alexis reading', 'Peter and Alexis search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'peter-and-alexis',
+    editionId: 'gutenberg-peter-and-alexis',
+    books: 58,
+    firstBook: 'prefatory-note',
+    lastBook: 'epilogue-the-coming-christ/c3',
+    units: 3849,
+    words: 184_310,
+    footnotes: 2,
+    divisionsSha256: '1abd1227aa29454c85cad9923f1bcb491e00856c0d0c471fd08f70e381d6bc23',
+    title: 'The Project Gutenberg eBook of Peter and Alexis, by Dmitri Merejkowski.',
+    samples: [
+      ['prefatory-note', 1, 'This remarkable novel, the first by Mere'],
+      ['b7/c3', 1, 'Peter drove in his cabriolet along the q'],
+      ['epilogue-the-coming-christ/c3', 151, 'FINIS'],
+    ],
+  },
+  assets: PETER_AND_ALEXIS_ASSETS,
+}

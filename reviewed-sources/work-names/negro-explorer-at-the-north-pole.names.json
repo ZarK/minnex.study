@@ -1,0 +1,9619 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "negro-explorer-at-the-north-pole",
+ "editionId": "standard-ebooks-negro-explorer-at-the-north-pole",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-31",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-31",
+ "setting": {
+  "startYear": 1891,
+  "endYear": 1909
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 108,
+  "places": 158,
+  "events": 2,
+  "groups": 9,
+  "identified": 11,
+  "located": 78,
+  "relations": 478
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c12",
+   "c21"
+  ],
+  "reference": {
+   "names": 96,
+   "recurring": 34
+  },
+  "coverage": 1,
+  "correctness": 0.9907,
+  "checkedEntries": 108
+ },
+ "people": [
+  {
+   "key": "commander-peary",
+   "label": "Commander Peary",
+   "matchNames": [
+    "Commander Peary",
+    "Mrs. Peary",
+    "Peary"
+   ],
+   "notNames": [
+    "Peary family",
+    "Peary’s Path"
+   ],
+   "units": [
+    "c1/2",
+    "c1/3",
+    "c1/6",
+    "c1/7",
+    "c1/8",
+    "c1/9",
+    "c1/11",
+    "c1/12",
+    "c1/13",
+    "c1/14",
+    "c1/17",
+    "c1/19",
+    "c1/20",
+    "c1/21",
+    "c1/22",
+    "c1/23",
+    "c1/26",
+    "c1/27",
+    "c2/5",
+    "c2/10",
+    "c2/11",
+    "c2/15",
+    "c3/8",
+    "c3/9",
+    "c4/11",
+    "c5/1",
+    "c5/2",
+    "c6/1",
+    "c6/2",
+    "c6/4",
+    "c7/3",
+    "c9/9",
+    "c9/11",
+    "c9/12",
+    "c10/2",
+    "c10/7",
+    "c10/9",
+    "c11/6",
+    "c11/7",
+    "c11/11",
+    "c11/13",
+    "c11/14",
+    "c11/17",
+    "c11/19",
+    "c12/2",
+    "c12/4",
+    "c12/5",
+    "c12/6",
+    "c13/6",
+    "c13/8",
+    "c13/9",
+    "c13/17",
+    "c13/18",
+    "c14/2",
+    "c14/11",
+    "c14/18",
+    "c15/2",
+    "c15/4",
+    "c15/5",
+    "c15/6",
+    "c15/7",
+    "c15/8",
+    "c15/10",
+    "c15/11",
+    "c15/12",
+    "c15/13",
+    "c15/15",
+    "c15/17",
+    "c15/18",
+    "c15/19",
+    "c15/20",
+    "c16/2",
+    "c16/4",
+    "c16/5",
+    "c16/9",
+    "c17/2",
+    "c17/3",
+    "c17/4",
+    "c17/5",
+    "c17/6",
+    "c17/8",
+    "c17/9",
+    "c18/2",
+    "c18/4",
+    "c18/5",
+    "c18/6",
+    "c19/10",
+    "c20/3",
+    "c20/5",
+    "c20/6",
+    "c20/9",
+    "c20/14",
+    "c21/9",
+    "c21/16",
+    "c21/19",
+    "c21/23",
+    "c21/25",
+    "c21/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-bartlett",
+   "label": "Captain Bartlett",
+   "matchNames": [
+    "Captain Bartlett",
+    "Bartlett"
+   ],
+   "units": [
+    "c1/7",
+    "c2/10",
+    "c2/12",
+    "c2/17",
+    "c2/23",
+    "c3/16",
+    "c7/3",
+    "c7/6",
+    "c7/13",
+    "c8/6",
+    "c9/5",
+    "c9/12",
+    "c10/3",
+    "c10/5",
+    "c10/6",
+    "c11/2",
+    "c11/11",
+    "c11/13",
+    "c11/19",
+    "c12/2",
+    "c13/8",
+    "c13/9",
+    "c13/14",
+    "c13/20",
+    "c14/1",
+    "c14/5",
+    "c14/11",
+    "c14/17",
+    "c14/18",
+    "c14/19",
+    "c14/20",
+    "c15/2",
+    "c15/5",
+    "c15/6",
+    "c15/10",
+    "c16/7",
+    "c17/5",
+    "c17/6",
+    "c17/8",
+    "c17/9",
+    "c17/10",
+    "c18/14",
+    "c20/14"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q5075061"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "professor-marvin",
+   "label": "Professor Marvin",
+   "matchNames": [
+    "Professor Marvin",
+    "Marvin"
+   ],
+   "units": [
+    "c1/9",
+    "c2/10",
+    "c2/13",
+    "c6/3",
+    "c6/7",
+    "c7/3",
+    "c8/7",
+    "c8/8",
+    "c9/6",
+    "c9/7",
+    "c9/8",
+    "c10/7",
+    "c11/9",
+    "c11/10",
+    "c11/15",
+    "c11/24",
+    "c11/26",
+    "c12/2",
+    "c12/4",
+    "c12/6",
+    "c12/13",
+    "c12/15",
+    "c13/8",
+    "c13/9",
+    "c13/14",
+    "c13/18",
+    "c13/21",
+    "c13/23",
+    "c14/2",
+    "c17/1",
+    "c17/6",
+    "c17/7",
+    "c17/8",
+    "c17/10",
+    "c17/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "borup",
+   "label": "Borup",
+   "matchNames": [
+    "Mr. Borup",
+    "Borup"
+   ],
+   "notNames": [
+    "Mr. Borup’s father"
+   ],
+   "units": [
+    "c2/7",
+    "c8/7",
+    "c9/4",
+    "c11/9",
+    "c11/10",
+    "c11/14",
+    "c11/24",
+    "c11/26",
+    "c12/2",
+    "c12/4",
+    "c12/6",
+    "c12/13",
+    "c13/7",
+    "c13/8",
+    "c13/18",
+    "c17/5",
+    "c17/6",
+    "c17/8",
+    "c17/10",
+    "c18/4",
+    "c18/5",
+    "c20/3",
+    "c21/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-goodsell",
+   "label": "Dr. Goodsell",
+   "matchNames": [
+    "Dr. Goodsell",
+    "Goodsell"
+   ],
+   "units": [
+    "c3/4",
+    "c7/6",
+    "c8/3",
+    "c8/4",
+    "c8/11",
+    "c9/3",
+    "c10/7",
+    "c11/13",
+    "c11/19",
+    "c12/3",
+    "c12/5",
+    "c12/6",
+    "c12/7",
+    "c17/5",
+    "c17/6",
+    "c17/10",
+    "c18/6",
+    "c18/7",
+    "c18/8",
+    "c20/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "macmillan",
+   "label": "MacMillan",
+   "matchNames": [
+    "MacMillan"
+   ],
+   "units": [
+    "c7/14",
+    "c8/7",
+    "c10/7",
+    "c11/9",
+    "c11/14",
+    "c11/17",
+    "c12/2",
+    "c12/5",
+    "c12/14",
+    "c17/5",
+    "c17/6",
+    "c17/8",
+    "c17/10",
+    "c18/4",
+    "c18/5",
+    "c21/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ootah",
+   "label": "Ootah",
+   "matchNames": [
+    "Ootah"
+   ],
+   "units": [
+    "c7/14",
+    "c9/4",
+    "c11/6",
+    "c11/9",
+    "c11/11",
+    "c12/8",
+    "c12/12",
+    "c13/5",
+    "c15/2",
+    "c15/8",
+    "c15/17",
+    "c15/19",
+    "c15/20",
+    "c17/3",
+    "c19/4",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "professor-macmillan",
+   "label": "Professor MacMillan",
+   "matchNames": [
+    "Professor MacMillan"
+   ],
+   "units": [
+    "c2/7",
+    "c7/8",
+    "c7/11",
+    "c7/13",
+    "c9/4",
+    "c11/17",
+    "c11/20",
+    "c12/3",
+    "c12/6",
+    "c18/7",
+    "c20/3",
+    "c20/4",
+    "c20/5",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-cook",
+   "label": "Dr. Cook",
+   "matchNames": [
+    "Dr. Cook"
+   ],
+   "units": [
+    "c3/4",
+    "c3/5",
+    "c3/6",
+    "c19/11",
+    "c20/1",
+    "c20/9",
+    "c20/12",
+    "c20/13",
+    "c20/14",
+    "c20/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "whitney",
+   "label": "Whitney",
+   "matchNames": [
+    "Harry Whitney",
+    "Mr. Whitney",
+    "Whitney"
+   ],
+   "units": [
+    "c2/27",
+    "c2/28",
+    "c3/1",
+    "c3/6",
+    "c3/7",
+    "c20/1",
+    "c20/8",
+    "c20/12",
+    "c20/13",
+    "c21/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q14380257"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "egingwah",
+   "label": "Egingwah",
+   "matchNames": [
+    "Egingwah",
+    "Karko"
+   ],
+   "units": [
+    "c3/9",
+    "c10/5",
+    "c12/3",
+    "c13/12",
+    "c15/2",
+    "c15/17",
+    "c15/19",
+    "c17/2",
+    "c19/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ooqueah",
+   "label": "Ooqueah",
+   "matchNames": [
+    "Ooqueah"
+   ],
+   "units": [
+    "c10/5",
+    "c12/3",
+    "c15/2",
+    "c15/17",
+    "c15/18",
+    "c17/3",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "george-borup",
+   "label": "George Borup",
+   "matchNames": [
+    "George Borup"
+   ],
+   "units": [
+    "c7/8",
+    "c8/7",
+    "c9/12",
+    "c10/5",
+    "c10/6",
+    "c12/13"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q96484430"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "kudlooktoo",
+   "label": "Kudlooktoo",
+   "matchNames": [
+    "Kudlooktoo"
+   ],
+   "units": [
+    "c1/11",
+    "c2/24",
+    "c9/11",
+    "c11/6",
+    "c17/10",
+    "c18/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "seegloo",
+   "label": "Seegloo",
+   "matchNames": [
+    "Seegloo"
+   ],
+   "units": [
+    "c2/30",
+    "c10/5",
+    "c15/2",
+    "c15/17",
+    "c15/20",
+    "c17/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "murphy",
+   "label": "Murphy",
+   "matchNames": [
+    "Murphy"
+   ],
+   "units": [
+    "c3/5",
+    "c3/6",
+    "c3/15",
+    "c20/8",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pooadloonah",
+   "label": "Pooadloonah",
+   "matchNames": [
+    "Pooadloonah"
+   ],
+   "units": [
+    "c9/4",
+    "c10/5",
+    "c11/23",
+    "c17/8",
+    "c20/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chief-wardwell",
+   "label": "Chief Wardwell",
+   "matchNames": [
+    "Chief Wardwell"
+   ],
+   "units": [
+    "c2/2",
+    "c17/6",
+    "c17/10",
+    "c20/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-harry-whitney",
+   "label": "Mr. Harry Whitney",
+   "matchNames": [
+    "Mr. Harry Whitney"
+   ],
+   "units": [
+    "c2/5",
+    "c3/7",
+    "c20/8",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prof",
+   "label": "Prof",
+   "matchNames": [
+    "Prof"
+   ],
+   "units": [
+    "c17/12",
+    "c18/4",
+    "c18/5",
+    "c21/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "billy-pritchard",
+   "label": "Billy Pritchard",
+   "matchNames": [
+    "Billy Pritchard",
+    "Billy"
+   ],
+   "units": [
+    "c3/5",
+    "c3/6",
+    "c3/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charley",
+   "label": "Charley",
+   "matchNames": [
+    "Charley"
+   ],
+   "units": [
+    "c2/24",
+    "c4/10",
+    "c17/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gushue",
+   "label": "Gushue",
+   "matchNames": [
+    "Gushue"
+   ],
+   "units": [
+    "c11/23",
+    "c18/5",
+    "c18/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panikpah",
+   "label": "Panikpah",
+   "matchNames": [
+    "Panikpah"
+   ],
+   "units": [
+    "c11/23",
+    "c17/8",
+    "c20/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "president-roosevelt",
+   "label": "President Roosevelt",
+   "matchNames": [
+    "President Roosevelt"
+   ],
+   "units": [
+    "c1/28",
+    "c2/3",
+    "c4/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ahpellah",
+   "label": "Ahpellah",
+   "matchNames": [
+    "Ahpellah"
+   ],
+   "units": [
+    "c20/9",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ahwatingwah",
+   "label": "Ahwatingwah",
+   "matchNames": [
+    "Ahwatingwah"
+   ],
+   "units": [
+    "c12/8",
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brainard",
+   "label": "Brainard",
+   "matchNames": [
+    "Brainard"
+   ],
+   "units": [
+    "c1/21",
+    "c18/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "charley-percy",
+   "label": "Charley Percy",
+   "matchNames": [
+    "Charley Percy"
+   ],
+   "units": [
+    "c2/10",
+    "c2/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "etookahshoo",
+   "label": "Etookahshoo",
+   "matchNames": [
+    "Etookahshoo"
+   ],
+   "units": [
+    "c20/9",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harrigan",
+   "label": "Harrigan",
+   "matchNames": [
+    "Harrigan"
+   ],
+   "units": [
+    "c10/5",
+    "c17/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugh-j-lee",
+   "label": "Hugh J. Lee",
+   "matchNames": [
+    "Hugh J. Lee"
+   ],
+   "units": [
+    "c1/12",
+    "c6/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inighito",
+   "label": "Inighito",
+   "matchNames": [
+    "Inighito"
+   ],
+   "units": [
+    "c10/10",
+    "c19/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "keshungwah",
+   "label": "Keshungwah",
+   "matchNames": [
+    "Keshungwah"
+   ],
+   "units": [
+    "c10/5",
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "koolootingwah",
+   "label": "Koolootingwah",
+   "matchNames": [
+    "Koolootingwah"
+   ],
+   "units": [
+    "c12/8",
+    "c20/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lee",
+   "label": "Lee",
+   "matchNames": [
+    "Lee"
+   ],
+   "units": [
+    "c1/14",
+    "c1/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lockwood",
+   "label": "Lockwood",
+   "matchNames": [
+    "Lockwood"
+   ],
+   "units": [
+    "c1/21",
+    "c18/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matt",
+   "label": "Matt",
+   "matchNames": [
+    "Matt"
+   ],
+   "units": [
+    "c2/25",
+    "c17/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-george-borup",
+   "label": "Mr. George Borup",
+   "matchNames": [
+    "Mr. George Borup"
+   ],
+   "units": [
+    "c2/9",
+    "c10/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nipsangwah",
+   "label": "Nipsangwah",
+   "matchNames": [
+    "Nipsangwah"
+   ],
+   "units": [
+    "c3/9",
+    "c3/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ooblooyah",
+   "label": "Ooblooyah",
+   "matchNames": [
+    "Ooblooyah"
+   ],
+   "units": [
+    "c9/4",
+    "c10/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pritchard",
+   "label": "Pritchard",
+   "matchNames": [
+    "Pritchard"
+   ],
+   "units": [
+    "c20/8",
+    "c20/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rudolph-franke",
+   "label": "Rudolph Franke",
+   "matchNames": [
+    "Rudolph Franke"
+   ],
+   "units": [
+    "c3/1",
+    "c3/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shakespeare",
+   "label": "Shakespeare",
+   "matchNames": [
+    "Shakespeare"
+   ],
+   "units": [
+    "c8/11",
+    "c19/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q692"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "slocum",
+   "label": "Slocum",
+   "matchNames": [
+    "Slocum"
+   ],
+   "units": [
+    "c10/10",
+    "c19/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adams",
+   "label": "Adams",
+   "matchNames": [
+    "Adams"
+   ],
+   "units": [
+    "c21/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ahlikahsingwah",
+   "label": "Ahlikahsingwah",
+   "matchNames": [
+    "Ahlikahsingwah"
+   ],
+   "units": [
+    "c9/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ahsayoo",
+   "label": "Ahsayoo",
+   "matchNames": [
+    "Ahsayoo"
+   ],
+   "units": [
+    "c19/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alexander-the-great",
+   "label": "Alexander the Great",
+   "matchNames": [
+    "Alexander the Great"
+   ],
+   "units": [
+    "c14/13"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q8409"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "alphonse",
+   "label": "Alphonse",
+   "matchNames": [
+    "Alphonse"
+   ],
+   "units": [
+    "c7/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ann-eliza-johnson",
+   "label": "Ann Eliza Johnson",
+   "matchNames": [
+    "Ann Eliza Johnson"
+   ],
+   "units": [
+    "c8/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arco",
+   "label": "Arco",
+   "matchNames": [
+    "Arco"
+   ],
+   "units": [
+    "c12/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ariel",
+   "label": "Ariel",
+   "matchNames": [
+    "Ariel"
+   ],
+   "units": [
+    "c19/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-bob",
+   "label": "Captain Bob",
+   "matchNames": [
+    "Captain Bob"
+   ],
+   "units": [
+    "c20/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "captain-hall",
+   "label": "Captain Hall",
+   "matchNames": [
+    "Captain Hall"
+   ],
+   "units": [
+    "c7/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chief-engineer-wardwell",
+   "label": "Chief Engineer Wardwell",
+   "matchNames": [
+    "Chief Engineer Wardwell"
+   ],
+   "units": [
+    "c2/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chief-engineer-mr-wardwell",
+   "label": "Chief Engineer, Mr. Wardwell",
+   "matchNames": [
+    "Chief Engineer, Mr. Wardwell"
+   ],
+   "units": [
+    "c2/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dickens",
+   "label": "Dickens",
+   "matchNames": [
+    "Dickens"
+   ],
+   "units": [
+    "c4/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doctor-goodsell",
+   "label": "Doctor Goodsell",
+   "matchNames": [
+    "Doctor Goodsell"
+   ],
+   "units": [
+    "c7/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-f-a-cook",
+   "label": "Dr. F. A. Cook",
+   "matchNames": [
+    "Dr. F. A. Cook"
+   ],
+   "units": [
+    "c3/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-frederick-a-cook",
+   "label": "Dr. Frederick A. Cook",
+   "matchNames": [
+    "Dr. Frederick A. Cook"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ernest-h-shackleton",
+   "label": "Ernest H. Shackleton",
+   "matchNames": [
+    "Ernest H. Shackleton"
+   ],
+   "units": [
+    "c21/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "george",
+   "label": "George",
+   "matchNames": [
+    "George"
+   ],
+   "units": [
+    "c21/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greely",
+   "label": "Greely",
+   "matchNames": [
+    "Greely"
+   ],
+   "units": [
+    "c18/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grenfell",
+   "label": "Grenfell",
+   "matchNames": [
+    "Grenfell"
+   ],
+   "units": [
+    "c21/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hall",
+   "label": "Hall",
+   "matchNames": [
+    "Hall"
+   ],
+   "units": [
+    "c19/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugh-lee",
+   "label": "Hugh Lee",
+   "matchNames": [
+    "Hugh Lee"
+   ],
+   "units": [
+    "c1/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ikwah",
+   "label": "Ikwah",
+   "matchNames": [
+    "Ikwah"
+   ],
+   "units": [
+    "c15/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jack-barnes",
+   "label": "Jack Barnes",
+   "matchNames": [
+    "Jack Barnes"
+   ],
+   "units": [
+    "c18/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-m-verhoeff",
+   "label": "John M. Verhoeff",
+   "matchNames": [
+    "John M. Verhoeff"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-r-bradley",
+   "label": "John R. Bradley",
+   "matchNames": [
+    "John R. Bradley"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-w-goodsell",
+   "label": "John W. Goodsell",
+   "matchNames": [
+    "John W. Goodsell"
+   ],
+   "units": [
+    "c2/7"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q94507747"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "kipling",
+   "label": "Kipling",
+   "matchNames": [
+    "Kipling"
+   ],
+   "units": [
+    "c4/11"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q34743"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "koodlootinah",
+   "label": "Koodlootinah",
+   "matchNames": [
+    "Koodlootinah"
+   ],
+   "units": [
+    "c3/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kyutah",
+   "label": "Kyutah",
+   "matchNames": [
+    "Kyutah"
+   ],
+   "units": [
+    "c11/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lieutenant-peary",
+   "label": "Lieutenant Peary",
+   "matchNames": [
+    "Lieutenant Peary"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marie-ahnighito-peary",
+   "label": "Marie Ahnighito Peary",
+   "matchNames": [
+    "Marie Ahnighito Peary"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q21549681"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "matt-henson",
+   "label": "Matt Henson",
+   "matchNames": [
+    "Matt Henson"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q976683"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "matthew-a-henson",
+   "label": "Matthew A. Henson",
+   "matchNames": [
+    "Matthew A. Henson"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q976683"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "matthew-alexander-henson",
+   "label": "Matthew Alexander Henson",
+   "matchNames": [
+    "Matthew Alexander Henson"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q976683"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "mene",
+   "label": "Mene",
+   "matchNames": [
+    "Mene"
+   ],
+   "units": [
+    "c21/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "merktoshah",
+   "label": "Merktoshah",
+   "matchNames": [
+    "Merktoshah"
+   ],
+   "units": [
+    "c19/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-bill",
+   "label": "Miss “Bill",
+   "matchNames": [
+    "Miss “Bill"
+   ],
+   "units": [
+    "c6/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-anadore",
+   "label": "Miss Anadore",
+   "matchNames": [
+    "Miss Anadore"
+   ],
+   "units": [
+    "c15/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miss-bill-2",
+   "label": "Miss Bill",
+   "matchNames": [
+    "Miss Bill"
+   ],
+   "units": [
+    "c1/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "morris-k-jesup",
+   "label": "Morris K. Jesup",
+   "matchNames": [
+    "Morris K. Jesup"
+   ],
+   "units": [
+    "c15/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-bradley",
+   "label": "Mr. Bradley",
+   "matchNames": [
+    "Mr. Bradley"
+   ],
+   "units": [
+    "c20/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-eivind-astrüp",
+   "label": "Mr. Eivind Astrüp",
+   "matchNames": [
+    "Mr. Eivind Astrüp"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-langdon-gibson",
+   "label": "Mr. Langdon Gibson",
+   "matchNames": [
+    "Mr. Langdon Gibson"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-larned",
+   "label": "Mr. Larned",
+   "matchNames": [
+    "Mr. Larned"
+   ],
+   "units": [
+    "c3/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-norton",
+   "label": "Mr. Norton",
+   "matchNames": [
+    "Mr. Norton"
+   ],
+   "units": [
+    "c3/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-stokes",
+   "label": "Mr. Stokes",
+   "matchNames": [
+    "Mr. Stokes"
+   ],
+   "units": [
+    "c8/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mr-wardwell",
+   "label": "Mr. Wardwell",
+   "matchNames": [
+    "Mr. Wardwell"
+   ],
+   "units": [
+    "c7/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mrs-cross",
+   "label": "Mrs. Cross",
+   "matchNames": [
+    "Mrs. Cross"
+   ],
+   "units": [
+    "c1/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "othello",
+   "label": "Othello",
+   "matchNames": [
+    "Othello"
+   ],
+   "units": [
+    "c21/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "percy",
+   "label": "Percy",
+   "matchNames": [
+    "Percy"
+   ],
+   "units": [
+    "c17/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prof-donald-b-macmillan",
+   "label": "Prof. Donald B. MacMillan",
+   "matchNames": [
+    "Prof. Donald B. MacMillan"
+   ],
+   "units": [
+    "c12/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "professor-donald-b-macmillan",
+   "label": "Professor Donald B. MacMillan",
+   "matchNames": [
+    "Professor Donald B. MacMillan"
+   ],
+   "units": [
+    "c2/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rood",
+   "label": "Rood",
+   "matchNames": [
+    "Rood"
+   ],
+   "units": [
+    "c21/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ross-g-marvin",
+   "label": "Ross G. Marvin",
+   "matchNames": [
+    "Ross G. Marvin"
+   ],
+   "units": [
+    "c1/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "samuel-bartlett",
+   "label": "Samuel Bartlett",
+   "matchNames": [
+    "Samuel Bartlett"
+   ],
+   "units": [
+    "c21/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sipsoo",
+   "label": "Sipsoo",
+   "matchNames": [
+    "Sipsoo"
+   ],
+   "units": [
+    "c2/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tawchingwah",
+   "label": "Tawchingwah",
+   "matchNames": [
+    "Tawchingwah"
+   ],
+   "units": [
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teddylingwah",
+   "label": "Teddylingwah",
+   "matchNames": [
+    "Teddylingwah"
+   ],
+   "units": [
+    "c19/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thomas-hood",
+   "label": "Thomas Hood",
+   "matchNames": [
+    "Thomas Hood"
+   ],
+   "units": [
+    "c4/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tommy",
+   "label": "Tommy",
+   "matchNames": [
+    "Tommy"
+   ],
+   "units": [
+    "c11/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tungwingwah",
+   "label": "Tungwingwah",
+   "matchNames": [
+    "Tungwingwah"
+   ],
+   "units": [
+    "c19/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wesharkoupsi",
+   "label": "Wesharkoupsi",
+   "matchNames": [
+    "Wesharkoupsi"
+   ],
+   "units": [
+    "c12/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "arctic",
+   "label": "Arctic",
+   "matchNames": [
+    "Arctic"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c1/4",
+    "c1/6",
+    "c1/8",
+    "c1/20",
+    "c3/4",
+    "c3/8",
+    "c4/1",
+    "c4/6",
+    "c4/11",
+    "c5/1",
+    "c5/9",
+    "c5/10",
+    "c6/2",
+    "c6/4",
+    "c7/4",
+    "c7/8",
+    "c8/1",
+    "c8/15",
+    "c10/9",
+    "c11/25",
+    "c14/4",
+    "c14/18",
+    "c15/4",
+    "c15/12",
+    "c17/2",
+    "c18/4",
+    "c21/28"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q25322"
+   },
+   "point": {
+    "lon": 0,
+    "lat": 89.9997,
+    "featureId": "wikidata:Q25322",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pole",
+   "label": "Pole",
+   "matchNames": [
+    "Pole"
+   ],
+   "units": [
+    "c1/7",
+    "c1/23",
+    "c1/26",
+    "c2/1",
+    "c4/5",
+    "c4/11",
+    "c6/3",
+    "c6/6",
+    "c7/3",
+    "c7/4",
+    "c7/5",
+    "c8/19",
+    "c9/1",
+    "c13/16",
+    "c13/18",
+    "c14/7",
+    "c14/18",
+    "c15/1",
+    "c15/5",
+    "c15/6",
+    "c15/10",
+    "c16/4",
+    "c16/5",
+    "c16/6",
+    "c16/7",
+    "c16/10",
+    "c17/9",
+    "c18/5",
+    "c20/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-columbia",
+   "label": "Cape Columbia",
+   "matchNames": [
+    "Cape Columbia"
+   ],
+   "units": [
+    "c1/7",
+    "c6/3",
+    "c7/1",
+    "c7/2",
+    "c7/4",
+    "c7/5",
+    "c7/6",
+    "c7/16",
+    "c7/17",
+    "c7/18",
+    "c7/19",
+    "c8/3",
+    "c8/5",
+    "c8/6",
+    "c8/10",
+    "c8/18",
+    "c8/19",
+    "c9/4",
+    "c9/5",
+    "c11/15",
+    "c12/13",
+    "c16/5",
+    "c16/6",
+    "c17/2",
+    "c17/3",
+    "c18/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1728311"
+   },
+   "point": {
+    "lon": -69.9583,
+    "lat": 83.1114,
+    "featureId": "wikidata:Q1728311",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "north-pole",
+   "label": "North Pole",
+   "matchNames": [
+    "North Pole"
+   ],
+   "units": [
+    "c1/2",
+    "c1/3",
+    "c1/7",
+    "c1/13",
+    "c1/20",
+    "c1/28",
+    "c1/29",
+    "c2/3",
+    "c5/11",
+    "c10/2",
+    "c15/12",
+    "c15/16",
+    "c15/17",
+    "c16/5",
+    "c16/6",
+    "c18/2",
+    "c20/9",
+    "c20/12",
+    "c20/14",
+    "c21/16",
+    "c21/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q934"
+   },
+   "point": {
+    "lon": 0,
+    "lat": 90,
+    "featureId": "wikidata:Q934",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-sheridan",
+   "label": "Cape Sheridan",
+   "matchNames": [
+    "Cape Sheridan"
+   ],
+   "units": [
+    "c1/7",
+    "c1/24",
+    "c3/17",
+    "c3/20",
+    "c4/1",
+    "c4/2",
+    "c6/2",
+    "c6/5",
+    "c7/4",
+    "c7/5",
+    "c8/18",
+    "c17/2",
+    "c18/3",
+    "c18/5",
+    "c18/12",
+    "c19/2",
+    "c20/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2915189"
+   },
+   "point": {
+    "lon": -61.5126,
+    "lat": 82.4722,
+    "featureId": "wikidata:Q2915189",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "etah",
+   "label": "Etah",
+   "matchNames": [
+    "Etah"
+   ],
+   "units": [
+    "c2/1",
+    "c3/2",
+    "c3/3",
+    "c3/7",
+    "c3/15",
+    "c3/17",
+    "c5/6",
+    "c11/23",
+    "c19/10",
+    "c20/1",
+    "c20/7",
+    "c20/8",
+    "c20/9",
+    "c20/11",
+    "c21/1",
+    "c21/2",
+    "c21/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q583358"
+   },
+   "point": {
+    "lon": -72.609722222222,
+    "lat": 78.313888888889,
+    "featureId": "wikidata:Q583358",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "big-lead",
+   "label": "Big Lead",
+   "matchNames": [
+    "Big Lead"
+   ],
+   "units": [
+    "c1/7",
+    "c1/21",
+    "c11/1",
+    "c11/22",
+    "c11/25",
+    "c12/4",
+    "c12/10",
+    "c12/14",
+    "c13/23",
+    "c15/20",
+    "c18/9",
+    "c20/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-greenland",
+   "label": "North Greenland",
+   "matchNames": [
+    "North Greenland"
+   ],
+   "units": [
+    "c1/8",
+    "c1/13",
+    "c1/14",
+    "c1/22",
+    "c2/17",
+    "c6/4",
+    "c10/2",
+    "c20/11",
+    "c21/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arctic-ocean",
+   "label": "Arctic Ocean",
+   "matchNames": [
+    "Arctic Ocean"
+   ],
+   "units": [
+    "c1/9",
+    "c1/25",
+    "c4/6",
+    "c9/12",
+    "c12/4",
+    "c16/5",
+    "c20/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q788"
+   },
+   "point": {
+    "lon": -3.23897,
+    "lat": 79.13864,
+    "featureId": "wikidata:Q788",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greenland",
+   "label": "Greenland",
+   "matchNames": [
+    "Greenland"
+   ],
+   "units": [
+    "c1/12",
+    "c1/14",
+    "c1/18",
+    "c1/26",
+    "c2/20",
+    "c7/4",
+    "c19/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q223"
+   },
+   "point": {
+    "lon": -40,
+    "lat": 72,
+    "featureId": "wikidata:Q223",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-york",
+   "label": "Cape York",
+   "matchNames": [
+    "Cape York",
+    "York"
+   ],
+   "units": [
+    "c1/8",
+    "c2/18",
+    "c2/22",
+    "c2/31",
+    "c21/11",
+    "c21/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grant-land",
+   "label": "Grant Land",
+   "matchNames": [
+    "Grant Land"
+   ],
+   "units": [
+    "c3/5",
+    "c3/20",
+    "c6/4",
+    "c7/2",
+    "c8/14",
+    "c17/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5596310"
+   },
+   "point": {
+    "lon": -72,
+    "lat": 82.5,
+    "featureId": "wikidata:Q5596310",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-york",
+   "label": "New York",
+   "matchNames": [
+    "New York"
+   ],
+   "units": [
+    "c1/17",
+    "c1/19",
+    "c1/26",
+    "c2/20",
+    "c18/13",
+    "c21/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anniversary-lodge",
+   "label": "Anniversary Lodge",
+   "matchNames": [
+    "Anniversary Lodge"
+   ],
+   "units": [
+    "c1/12",
+    "c1/14",
+    "c1/15",
+    "c6/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-colan",
+   "label": "Cape Colan",
+   "matchNames": [
+    "Cape Colan"
+   ],
+   "units": [
+    "c7/15",
+    "c8/4",
+    "c9/4",
+    "c17/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22419458"
+   },
+   "point": {
+    "lon": -66.32425,
+    "lat": 82.91882,
+    "featureId": "wikidata:Q22419458",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "columbia",
+   "label": "Columbia",
+   "matchNames": [
+    "Columbia"
+   ],
+   "units": [
+    "c7/8",
+    "c8/1",
+    "c9/7",
+    "c17/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crane-city",
+   "label": "Crane City",
+   "matchNames": [
+    "Crane City"
+   ],
+   "units": [
+    "c9/9",
+    "c10/7",
+    "c16/7",
+    "c17/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ellesmere-land",
+   "label": "Ellesmere Land",
+   "matchNames": [
+    "Ellesmere Land"
+   ],
+   "units": [
+    "c3/16",
+    "c19/11",
+    "c20/9",
+    "c20/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "karnah",
+   "label": "Karnah",
+   "matchNames": [
+    "Karnah"
+   ],
+   "units": [
+    "c19/16",
+    "c20/2",
+    "c20/6",
+    "c20/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "black-cliff-bay",
+   "label": "Black Cliff Bay",
+   "matchNames": [
+    "Black Cliff Bay"
+   ],
+   "units": [
+    "c17/4",
+    "c18/7",
+    "c18/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buchanan-bay",
+   "label": "Buchanan Bay",
+   "matchNames": [
+    "Buchanan Bay"
+   ],
+   "units": [
+    "c3/16",
+    "c19/8",
+    "c19/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4982564"
+   },
+   "point": {
+    "lon": -75.179719,
+    "lat": 78.968576,
+    "featureId": "wikidata:Q4982564",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-aldrich",
+   "label": "Cape Aldrich",
+   "matchNames": [
+    "Cape Aldrich"
+   ],
+   "units": [
+    "c8/5",
+    "c9/4",
+    "c9/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22416575"
+   },
+   "point": {
+    "lon": -104.38662,
+    "lat": 76.09325,
+    "featureId": "wikidata:Q22416575",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-sabine",
+   "label": "Cape Sabine",
+   "matchNames": [
+    "Cape Sabine"
+   ],
+   "units": [
+    "c3/16",
+    "c19/8",
+    "c19/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5035025"
+   },
+   "point": {
+    "lon": -74.1,
+    "lat": 78.7319,
+    "featureId": "wikidata:Q5035025",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lady-franklin-bay",
+   "label": "Lady Franklin Bay",
+   "matchNames": [
+    "Lady Franklin Bay"
+   ],
+   "units": [
+    "c3/19",
+    "c19/6",
+    "c19/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2879471"
+   },
+   "point": {
+    "lon": -65.33220903,
+    "lat": 81.59578722,
+    "featureId": "wikidata:Q2879471",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lincoln-bay",
+   "label": "Lincoln Bay",
+   "matchNames": [
+    "Lincoln Bay"
+   ],
+   "units": [
+    "c3/19",
+    "c19/3",
+    "c19/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22543474"
+   },
+   "point": {
+    "lon": -61.82403,
+    "lat": 82.11863,
+    "featureId": "wikidata:Q22543474",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-york-city",
+   "label": "New York City",
+   "matchNames": [
+    "New York City",
+    "York City"
+   ],
+   "units": [
+    "c1/2",
+    "c21/9",
+    "c21/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q60"
+   },
+   "point": {
+    "lon": -74.00611111111111,
+    "lat": 40.71277777777778,
+    "featureId": "wikidata:Q60",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "porter-bay",
+   "label": "Porter Bay",
+   "matchNames": [
+    "Porter Bay"
+   ],
+   "units": [
+    "c7/6",
+    "c7/8",
+    "c17/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22555487"
+   },
+   "point": {
+    "lon": -63.65703,
+    "lat": 82.702,
+    "featureId": "wikidata:Q22555487",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sail-harbor",
+   "label": "Sail Harbor",
+   "matchNames": [
+    "Sail Harbor"
+   ],
+   "units": [
+    "c7/12",
+    "c7/13",
+    "c17/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sheridan",
+   "label": "Sheridan",
+   "matchNames": [
+    "Sheridan"
+   ],
+   "units": [
+    "c5/6",
+    "c9/7",
+    "c17/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "smith-sound",
+   "label": "Smith Sound",
+   "matchNames": [
+    "Smith Sound"
+   ],
+   "units": [
+    "c3/15",
+    "c19/10",
+    "c19/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1164842"
+   },
+   "point": {
+    "lon": -74,
+    "lat": 78.4167,
+    "featureId": "wikidata:Q1164842",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sydney",
+   "label": "Sydney",
+   "matchNames": [
+    "Sydney"
+   ],
+   "units": [
+    "c2/16",
+    "c21/25",
+    "c21/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "turnavik",
+   "label": "Turnavik",
+   "matchNames": [
+    "Turnavik"
+   ],
+   "units": [
+    "c2/16",
+    "c21/14",
+    "c21/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battle-harbor",
+   "label": "Battle Harbor",
+   "matchNames": [
+    "Battle Harbor"
+   ],
+   "units": [
+    "c21/20",
+    "c21/21"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bellows-valley",
+   "label": "Bellows Valley",
+   "matchNames": [
+    "Bellows Valley"
+   ],
+   "units": [
+    "c18/6",
+    "c18/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brooklyn-ny",
+   "label": "Brooklyn, NY",
+   "matchNames": [
+    "Brooklyn, NY"
+   ],
+   "units": [
+    "c1/8",
+    "c4/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q18419"
+   },
+   "point": {
+    "lon": -73.94972222222222,
+    "lat": 40.65083333333333,
+    "featureId": "wikidata:Q18419",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-chalon",
+   "label": "Cape Chalon",
+   "matchNames": [
+    "Cape Chalon"
+   ],
+   "units": [
+    "c19/10",
+    "c19/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-good-point",
+   "label": "Cape Good Point",
+   "matchNames": [
+    "Cape Good Point"
+   ],
+   "units": [
+    "c7/16",
+    "c7/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-jesup",
+   "label": "Cape Jesup",
+   "matchNames": [
+    "Cape Jesup"
+   ],
+   "units": [
+    "c17/8",
+    "c18/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-rawson",
+   "label": "Cape Rawson",
+   "matchNames": [
+    "Cape Rawson"
+   ],
+   "units": [
+    "c18/12",
+    "c18/17"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22428362"
+   },
+   "point": {
+    "lon": -61.23987,
+    "lat": 82.41862,
+    "featureId": "wikidata:Q22428362",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-richardson",
+   "label": "Cape Richardson",
+   "matchNames": [
+    "Cape Richardson"
+   ],
+   "units": [
+    "c7/8",
+    "c7/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22428563"
+   },
+   "point": {
+    "lon": -62.90682,
+    "lat": 82.56859,
+    "featureId": "wikidata:Q22428563",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "clements-markham-inlet",
+   "label": "Clements Markham Inlet",
+   "matchNames": [
+    "Clements Markham Inlet"
+   ],
+   "units": [
+    "c7/14",
+    "c18/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q116685966"
+   },
+   "point": {
+    "lon": -67,
+    "lat": 82.75,
+    "featureId": "wikidata:Q116685966",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "duck-island",
+   "label": "Duck Island",
+   "matchNames": [
+    "Duck Island"
+   ],
+   "units": [
+    "c2/20",
+    "c2/21"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22598689"
+   },
+   "point": {
+    "lon": -77.2,
+    "lat": 55.758333,
+    "featureId": "wikidata:Q22598689",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "fort-conger",
+   "label": "Fort Conger",
+   "matchNames": [
+    "Fort Conger"
+   ],
+   "units": [
+    "c18/5",
+    "c18/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3077812"
+   },
+   "point": {
+    "lon": -64.716667,
+    "lat": 81.716667,
+    "featureId": "wikidata:Q3077812",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "indian-harbor",
+   "label": "Indian Harbor",
+   "matchNames": [
+    "Indian Harbor"
+   ],
+   "units": [
+    "c21/15",
+    "c21/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kennedy-channel",
+   "label": "Kennedy Channel",
+   "matchNames": [
+    "Kennedy Channel"
+   ],
+   "units": [
+    "c19/6",
+    "c19/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q908591"
+   },
+   "point": {
+    "lon": -66.5,
+    "lat": 80.9167,
+    "featureId": "wikidata:Q908591",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "labrador",
+   "label": "Labrador",
+   "matchNames": [
+    "Labrador"
+   ],
+   "units": [
+    "c21/10",
+    "c21/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q380307"
+   },
+   "point": {
+    "lon": -62,
+    "lat": 54,
+    "featureId": "wikidata:Q380307",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "north-star-bay",
+   "label": "North Star Bay",
+   "matchNames": [
+    "North Star Bay",
+    "Star Bay"
+   ],
+   "units": [
+    "c20/13",
+    "c21/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parr-bay",
+   "label": "Parr Bay",
+   "matchNames": [
+    "Parr Bay"
+   ],
+   "units": [
+    "c7/19",
+    "c8/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22491260"
+   },
+   "point": {
+    "lon": -69.42531,
+    "lat": 83.05639,
+    "featureId": "wikidata:Q22491260",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "robeson-channel",
+   "label": "Robeson Channel",
+   "matchNames": [
+    "Robeson Channel"
+   ],
+   "units": [
+    "c19/3",
+    "c19/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1152327"
+   },
+   "point": {
+    "lon": -61.5,
+    "lat": 82,
+    "featureId": "wikidata:Q1152327",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ruggles-river",
+   "label": "Ruggles River",
+   "matchNames": [
+    "Ruggles River"
+   ],
+   "units": [
+    "c18/6",
+    "c18/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7378585"
+   },
+   "point": {
+    "lon": -70.4447,
+    "lat": 81.7946,
+    "featureId": "wikidata:Q7378585",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-pole",
+   "label": "South Pole",
+   "matchNames": [
+    "South Pole"
+   ],
+   "units": [
+    "c21/4",
+    "c21/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "straits-of-belle-isle",
+   "label": "Straits of Belle Isle",
+   "matchNames": [
+    "Straits of Belle Isle"
+   ],
+   "units": [
+    "c2/16",
+    "c21/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q815831"
+   },
+   "point": {
+    "lon": -56.5,
+    "lat": 51.5,
+    "featureId": "wikidata:Q815831",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sydney-c-b",
+   "label": "Sydney, C.B",
+   "matchNames": [
+    "Sydney, C.B"
+   ],
+   "units": [
+    "c21/18",
+    "c21/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sydney-ns",
+   "label": "Sydney, NS",
+   "matchNames": [
+    "Sydney, NS"
+   ],
+   "units": [
+    "c2/5",
+    "c18/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q932261"
+   },
+   "point": {
+    "lon": -60.1829,
+    "lat": 46.1378,
+    "featureId": "wikidata:Q932261",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "united-states",
+   "label": "United States",
+   "matchNames": [
+    "United States"
+   ],
+   "units": [
+    "c1/12",
+    "c21/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30"
+   },
+   "point": {
+    "lon": -98.5795,
+    "lat": 39.828175,
+    "featureId": "wikidata:Q30",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "washington-dc",
+   "label": "Washington, DC",
+   "matchNames": [
+    "Washington, DC",
+    "Washington"
+   ],
+   "units": [
+    "c1/5",
+    "c1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q61"
+   },
+   "point": {
+    "lon": -77.036666666667,
+    "lat": 38.895,
+    "featureId": "wikidata:Q61",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "whale-sound",
+   "label": "Whale Sound",
+   "matchNames": [
+    "Whale Sound"
+   ],
+   "units": [
+    "c6/7",
+    "c19/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22602411"
+   },
+   "point": {
+    "lon": -84.8157,
+    "lat": 65.91751,
+    "featureId": "wikidata:Q22602411",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "american-museum-of-natural-history",
+   "label": "American Museum of Natural History",
+   "matchNames": [
+    "American Museum of Natural History"
+   ],
+   "units": [
+    "c1/19"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q217717"
+   },
+   "point": {
+    "lon": -73.97444444444444,
+    "lat": 40.780833333333334,
+    "featureId": "wikidata:Q217717",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "andes",
+   "label": "Andes",
+   "matchNames": [
+    "Andes"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5456"
+   },
+   "point": {
+    "lon": -66.698,
+    "lat": -21.826,
+    "featureId": "wikidata:Q5456",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "c16/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48"
+   },
+   "point": {
+    "lon": 87.33111111111111,
+    "lat": 43.681111111111115,
+    "featureId": "wikidata:Q48",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bache-peninsula",
+   "label": "Bache Peninsula",
+   "matchNames": [
+    "Bache Peninsula"
+   ],
+   "units": [
+    "c3/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3899070"
+   },
+   "point": {
+    "lon": -76,
+    "lat": 79.1667,
+    "featureId": "wikidata:Q3899070",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "baffin-s-bay",
+   "label": "Baffin’s Bay",
+   "matchNames": [
+    "Baffin’s Bay"
+   ],
+   "units": [
+    "c2/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "baltimore-md",
+   "label": "Baltimore, MD",
+   "matchNames": [
+    "Baltimore, MD"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5092"
+   },
+   "point": {
+    "lon": -76.615,
+    "lat": 39.286388888889,
+    "featureId": "wikidata:Q5092",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bellot-isle",
+   "label": "Bellot Isle",
+   "matchNames": [
+    "Bellot Isle"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-lead-of-1906",
+   "label": "Big Lead of 1906",
+   "matchNames": [
+    "Big Lead of 1906"
+   ],
+   "units": [
+    "c11/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "black-cape",
+   "label": "Black Cape",
+   "matchNames": [
+    "Black Cape"
+   ],
+   "units": [
+    "c19/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "black-sea",
+   "label": "Black Sea",
+   "matchNames": [
+    "Black Sea"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q166"
+   },
+   "point": {
+    "lon": 34.26,
+    "lat": 43.41,
+    "featureId": "wikidata:Q166",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bowdoin-bay",
+   "label": "Bowdoin Bay",
+   "matchNames": [
+    "Bowdoin Bay"
+   ],
+   "units": [
+    "c5/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp-cagni",
+   "label": "Camp Cagni",
+   "matchNames": [
+    "Camp Cagni"
+   ],
+   "units": [
+    "c15/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp-clay",
+   "label": "Camp Clay",
+   "matchNames": [
+    "Camp Clay"
+   ],
+   "units": [
+    "c19/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp-morris-k-jesup",
+   "label": "Camp Morris K. Jesup",
+   "matchNames": [
+    "Camp Morris K. Jesup"
+   ],
+   "units": [
+    "c15/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp-nansen",
+   "label": "Camp Nansen",
+   "matchNames": [
+    "Camp Nansen"
+   ],
+   "units": [
+    "c15/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "camp-peary",
+   "label": "Camp Peary",
+   "matchNames": [
+    "Camp Peary"
+   ],
+   "units": [
+    "c15/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-albert",
+   "label": "Cape Albert",
+   "matchNames": [
+    "Cape Albert"
+   ],
+   "units": [
+    "c19/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22416517"
+   },
+   "point": {
+    "lon": -74.39621,
+    "lat": 79.05187,
+    "featureId": "wikidata:Q22416517",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-alexander",
+   "label": "Cape Alexander",
+   "matchNames": [
+    "Cape Alexander"
+   ],
+   "units": [
+    "c19/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-beechey",
+   "label": "Cape Beechey",
+   "matchNames": [
+    "Cape Beechey"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22417753"
+   },
+   "point": {
+    "lon": -63.05826,
+    "lat": 81.90195,
+    "featureId": "wikidata:Q22417753",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-chelyuskin",
+   "label": "Cape Chelyuskin",
+   "matchNames": [
+    "Cape Chelyuskin"
+   ],
+   "units": [
+    "c16/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q837325"
+   },
+   "point": {
+    "lon": 104.3,
+    "lat": 77.716666666667,
+    "featureId": "wikidata:Q837325",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-cod",
+   "label": "Cape Cod",
+   "matchNames": [
+    "Cape Cod"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-d-urville",
+   "label": "Cape D’Urville",
+   "matchNames": [
+    "Cape D’Urville"
+   ],
+   "units": [
+    "c19/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-hecla",
+   "label": "Cape Hecla",
+   "matchNames": [
+    "Cape Hecla"
+   ],
+   "units": [
+    "c8/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22423143"
+   },
+   "point": {
+    "lon": -64.85709,
+    "lat": 82.90209,
+    "featureId": "wikidata:Q22423143",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-horn",
+   "label": "Cape Horn",
+   "matchNames": [
+    "Cape Horn"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q4078"
+   },
+   "point": {
+    "lon": -67.289166666667,
+    "lat": -55.98,
+    "featureId": "wikidata:Q4078",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-joseph-henry",
+   "label": "Cape Joseph Henry",
+   "matchNames": [
+    "Cape Joseph Henry"
+   ],
+   "units": [
+    "c8/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22424676"
+   },
+   "point": {
+    "lon": -63.49011,
+    "lat": 82.81874,
+    "featureId": "wikidata:Q22424676",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-morris-k-jesup",
+   "label": "Cape Morris K. Jesup",
+   "matchNames": [
+    "Cape Morris K. Jesup"
+   ],
+   "units": [
+    "c18/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-st-george",
+   "label": "Cape St. George",
+   "matchNames": [
+    "Cape St. George"
+   ],
+   "units": [
+    "c2/16"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q108143604"
+   },
+   "point": {
+    "lon": -59.26525,
+    "lat": 48.46673055555556,
+    "featureId": "wikidata:Q108143604",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-thomas-h-hubbard",
+   "label": "Cape Thomas H. Hubbard",
+   "matchNames": [
+    "Cape Thomas H. Hubbard"
+   ],
+   "units": [
+    "c18/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-tyson",
+   "label": "Cape Tyson",
+   "matchNames": [
+    "Cape Tyson"
+   ],
+   "units": [
+    "c19/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cape-union",
+   "label": "Cape Union",
+   "matchNames": [
+    "Cape Union"
+   ],
+   "units": [
+    "c18/17"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22431104"
+   },
+   "point": {
+    "lon": -61.15694,
+    "lat": 82.23522,
+    "featureId": "wikidata:Q22431104",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cape-york-bay",
+   "label": "Cape York Bay",
+   "matchNames": [
+    "Cape York Bay"
+   ],
+   "units": [
+    "c2/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "casco-bay",
+   "label": "Casco Bay",
+   "matchNames": [
+    "Casco Bay"
+   ],
+   "units": [
+    "c21/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5048261"
+   },
+   "point": {
+    "lon": -70.049444444444,
+    "lat": 43.633333333333,
+    "featureId": "wikidata:Q5048261",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "charles-county",
+   "label": "Charles County",
+   "matchNames": [
+    "Charles County"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q501319"
+   },
+   "point": {
+    "lon": -77.01,
+    "lat": 38.48,
+    "featureId": "wikidata:Q501319",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "matchNames": [
+    "China"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christiania",
+   "label": "Christiania",
+   "matchNames": [
+    "Christiania"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q585"
+   },
+   "point": {
+    "lon": 10.738888888888889,
+    "lat": 59.913333333333334,
+    "featureId": "wikidata:Q585",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cocked-hat-island",
+   "label": "Cocked Hat Island",
+   "matchNames": [
+    "Cocked Hat Island"
+   ],
+   "units": [
+    "c19/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5139570"
+   },
+   "point": {
+    "lon": -74.566667,
+    "lat": 78.783333,
+    "featureId": "wikidata:Q5139570",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colorado",
+   "label": "Colorado",
+   "matchNames": [
+    "Colorado"
+   ],
+   "units": [
+    "c1/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crocker-land",
+   "label": "Crocker Land",
+   "matchNames": [
+    "Crocker Land"
+   ],
+   "units": [
+    "c21/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crown-prince-rudolph-island",
+   "label": "Crown Prince Rudolph Island",
+   "matchNames": [
+    "Crown Prince Rudolph Island"
+   ],
+   "units": [
+    "c4/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crozier-island",
+   "label": "Crozier Island",
+   "matchNames": [
+    "Crozier Island"
+   ],
+   "units": [
+    "c19/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22545543"
+   },
+   "point": {
+    "lon": -64.416667,
+    "lat": 82.866667,
+    "featureId": "wikidata:Q22545543",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "danish-missionary-settlement",
+   "label": "Danish Missionary settlement",
+   "matchNames": [
+    "Danish Missionary settlement"
+   ],
+   "units": [
+    "c21/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "disco-island",
+   "label": "Disco Island",
+   "matchNames": [
+    "Disco Island"
+   ],
+   "units": [
+    "c2/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "discovery-harbor",
+   "label": "Discovery Harbor",
+   "matchNames": [
+    "Discovery Harbor"
+   ],
+   "units": [
+    "c18/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dog-island",
+   "label": "Dog Island",
+   "matchNames": [
+    "Dog Island"
+   ],
+   "units": [
+    "c3/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dumb-bell-bay",
+   "label": "Dumb Bell Bay",
+   "matchNames": [
+    "Dumb Bell Bay"
+   ],
+   "units": [
+    "c18/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eagle-island",
+   "label": "Eagle Island",
+   "matchNames": [
+    "Eagle Island"
+   ],
+   "units": [
+    "c21/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "etah-harbor",
+   "label": "Etah Harbor",
+   "matchNames": [
+    "Etah Harbor"
+   ],
+   "units": [
+    "c2/31"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fielden-peninsula",
+   "label": "Fielden Peninsula",
+   "matchNames": [
+    "Fielden Peninsula"
+   ],
+   "units": [
+    "c7/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "flushing-ny",
+   "label": "Flushing, NY",
+   "matchNames": [
+    "Flushing, NY"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1058775"
+   },
+   "point": {
+    "lon": -73.833084,
+    "lat": 40.76583,
+    "featureId": "wikidata:Q1058775",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "matchNames": [
+    "France"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q142"
+   },
+   "point": {
+    "lon": 2,
+    "lat": 47,
+    "featureId": "wikidata:Q142",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "good-point",
+   "label": "Good Point",
+   "matchNames": [
+    "Good Point"
+   ],
+   "units": [
+    "c7/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22367695"
+   },
+   "point": {
+    "lon": -68.49167,
+    "lat": 83.01888,
+    "featureId": "wikidata:Q22367695",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hades",
+   "label": "Hades",
+   "matchNames": [
+    "Hades"
+   ],
+   "units": [
+    "c7/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hakluyt",
+   "label": "Hakluyt",
+   "matchNames": [
+    "Hakluyt"
+   ],
+   "units": [
+    "c20/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hawks-harbor",
+   "label": "Hawks Harbor",
+   "matchNames": [
+    "Hawks Harbor"
+   ],
+   "units": [
+    "c2/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "igluduhomidy",
+   "label": "Igluduhomidy",
+   "matchNames": [
+    "Igluduhomidy"
+   ],
+   "units": [
+    "c19/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "independence-bay",
+   "label": "Independence Bay",
+   "matchNames": [
+    "Independence Bay"
+   ],
+   "units": [
+    "c1/14"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "itiblu",
+   "label": "Itiblu",
+   "matchNames": [
+    "Itiblu"
+   ],
+   "units": [
+    "c20/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "james-ross-bay",
+   "label": "James Ross Bay",
+   "matchNames": [
+    "James Ross Bay"
+   ],
+   "units": [
+    "c7/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22470130"
+   },
+   "point": {
+    "lon": -64.40707,
+    "lat": 82.83537,
+    "featureId": "wikidata:Q22470130",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "matchNames": [
+    "Japan"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q17"
+   },
+   "point": {
+    "lon": 136,
+    "lat": 35,
+    "featureId": "wikidata:Q17",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kane-basin",
+   "label": "Kane Basin",
+   "matchNames": [
+    "Kane Basin"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1510928"
+   },
+   "point": {
+    "lon": -73.0861,
+    "lat": 79.075,
+    "featureId": "wikidata:Q1510928",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kangerdlooksoah",
+   "label": "Kangerdlooksoah",
+   "matchNames": [
+    "Kangerdlooksoah"
+   ],
+   "units": [
+    "c2/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kennedy-and-robeson-channels",
+   "label": "Kennedy and Robeson Channels",
+   "matchNames": [
+    "Kennedy and Robeson Channels"
+   ],
+   "units": [
+    "c3/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kookan",
+   "label": "Kookan",
+   "matchNames": [
+    "Kookan"
+   ],
+   "units": [
+    "c19/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lake-hazen",
+   "label": "Lake Hazen",
+   "matchNames": [
+    "Lake Hazen"
+   ],
+   "units": [
+    "c18/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1233614"
+   },
+   "point": {
+    "lon": -71.01666666666667,
+    "lat": 81.79722222222222,
+    "featureId": "wikidata:Q1233614",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "land-of-ice-and-snow",
+   "label": "Land of Ice and Snow",
+   "matchNames": [
+    "Land of Ice and Snow"
+   ],
+   "units": [
+    "c1/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "league-island-navy-yard",
+   "label": "League Island Navy Yard",
+   "matchNames": [
+    "League Island Navy Yard"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1548690"
+   },
+   "point": {
+    "lon": -75.18,
+    "lat": 39.89,
+    "featureId": "wikidata:Q1548690",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "littleton-island",
+   "label": "Littleton Island",
+   "matchNames": [
+    "Littleton Island"
+   ],
+   "units": [
+    "c3/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6653124"
+   },
+   "point": {
+    "lon": -72.853,
+    "lat": 78.367,
+    "featureId": "wikidata:Q6653124",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "long-island-sound",
+   "label": "Long Island Sound",
+   "matchNames": [
+    "Long Island Sound"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q867460"
+   },
+   "point": {
+    "lon": -72.881111111111,
+    "lat": 41.096666666667,
+    "featureId": "wikidata:Q867460",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "maine",
+   "label": "Maine",
+   "matchNames": [
+    "Maine"
+   ],
+   "units": [
+    "c21/26"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q724"
+   },
+   "point": {
+    "lon": -69,
+    "lat": 45.5,
+    "featureId": "wikidata:Q724",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "manilla",
+   "label": "Manilla",
+   "matchNames": [
+    "Manilla"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maryland",
+   "label": "Maryland",
+   "matchNames": [
+    "Maryland"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1391"
+   },
+   "point": {
+    "lon": -76.7,
+    "lat": 39,
+    "featureId": "wikidata:Q1391",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "massachusetts",
+   "label": "Massachusetts",
+   "matchNames": [
+    "Massachusetts"
+   ],
+   "units": [
+    "c2/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q771"
+   },
+   "point": {
+    "lon": -71.8,
+    "lat": 42.3,
+    "featureId": "wikidata:Q771",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mediterranean",
+   "label": "Mediterranean",
+   "matchNames": [
+    "Mediterranean"
+   ],
+   "units": [
+    "c8/17"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "n-street-school",
+   "label": "N Street School",
+   "matchNames": [
+    "N Street School"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nerke",
+   "label": "Nerke",
+   "matchNames": [
+    "Nerke"
+   ],
+   "units": [
+    "c19/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-haven",
+   "label": "New Haven",
+   "matchNames": [
+    "New Haven"
+   ],
+   "units": [
+    "c20/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49145"
+   },
+   "point": {
+    "lon": -72.925,
+    "lat": 41.308333333333,
+    "featureId": "wikidata:Q49145",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-york-bay",
+   "label": "New York Bay",
+   "matchNames": [
+    "New York Bay"
+   ],
+   "units": [
+    "c3/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1190104"
+   },
+   "point": {
+    "lon": -74.05,
+    "lat": 40.64,
+    "featureId": "wikidata:Q1190104",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "newfoundland",
+   "label": "Newfoundland",
+   "matchNames": [
+    "Newfoundland"
+   ],
+   "units": [
+    "c20/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48335"
+   },
+   "point": {
+    "lon": -56.1249997,
+    "lat": 48.5416666,
+    "featureId": "wikidata:Q48335",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "nicaragua",
+   "label": "Nicaragua",
+   "matchNames": [
+    "Nicaragua"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q811"
+   },
+   "point": {
+    "lon": -85,
+    "lat": 13,
+    "featureId": "wikidata:Q811",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "north-africa",
+   "label": "North Africa",
+   "matchNames": [
+    "North Africa"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q27381"
+   },
+   "point": {
+    "lon": 9.6817138888889,
+    "lat": 30.440741666667,
+    "featureId": "wikidata:Q27381",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "northumberland-island",
+   "label": "Northumberland Island",
+   "matchNames": [
+    "Northumberland Island"
+   ],
+   "units": [
+    "c20/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1133799"
+   },
+   "point": {
+    "lon": -71.93333333333334,
+    "lat": 77.38333333333334,
+    "featureId": "wikidata:Q1133799",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "northumberland-islands",
+   "label": "Northumberland Islands",
+   "matchNames": [
+    "Northumberland Islands"
+   ],
+   "units": [
+    "c20/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "matchNames": [
+    "Norway"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q20"
+   },
+   "point": {
+    "lon": 10.683333333333334,
+    "lat": 59.93333333333333,
+    "featureId": "wikidata:Q20",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "oyster-bay",
+   "label": "Oyster Bay",
+   "matchNames": [
+    "Oyster Bay"
+   ],
+   "units": [
+    "c2/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "payer-harbor",
+   "label": "Payer Harbor",
+   "matchNames": [
+    "Payer Harbor"
+   ],
+   "units": [
+    "c19/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peter-ar-wick",
+   "label": "Peter-ar-wick",
+   "matchNames": [
+    "Peter-ar-wick"
+   ],
+   "units": [
+    "c19/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "point-moss",
+   "label": "Point Moss",
+   "matchNames": [
+    "Point Moss"
+   ],
+   "units": [
+    "c17/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q22415428"
+   },
+   "point": {
+    "lon": -67.14118,
+    "lat": 82.96885,
+    "featureId": "wikidata:Q22415428",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "polar-ocean",
+   "label": "Polar ocean",
+   "matchNames": [
+    "Polar ocean"
+   ],
+   "units": [
+    "c8/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "potomac-river",
+   "label": "Potomac River",
+   "matchNames": [
+    "Potomac River"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179444"
+   },
+   "point": {
+    "lon": -78.58777777777777,
+    "lat": 39.528333333333336,
+    "featureId": "wikidata:Q179444",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "red-cliffs",
+   "label": "Red Cliffs",
+   "matchNames": [
+    "Red Cliffs"
+   ],
+   "units": [
+    "c1/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sandy-hook",
+   "label": "Sandy Hook",
+   "matchNames": [
+    "Sandy Hook"
+   ],
+   "units": [
+    "c21/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santo-domingo",
+   "label": "Santo Domingo",
+   "matchNames": [
+    "Santo Domingo"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "south-america",
+   "label": "South America",
+   "matchNames": [
+    "South America"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q18"
+   },
+   "point": {
+    "lon": -59,
+    "lat": -21,
+    "featureId": "wikidata:Q18",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "south-greenland",
+   "label": "South Greenland",
+   "matchNames": [
+    "South Greenland"
+   ],
+   "units": [
+    "c2/17"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q7567388"
+   },
+   "point": {
+    "lon": -45,
+    "lat": 61,
+    "featureId": "wikidata:Q7567388",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "southern-russia",
+   "label": "Southern Russia",
+   "matchNames": [
+    "Southern Russia"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29"
+   },
+   "point": {
+    "lon": -3.5,
+    "lat": 40.2,
+    "featureId": "wikidata:Q29",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "st-john-nf",
+   "label": "St. John, NF",
+   "matchNames": [
+    "St. John, NF"
+   ],
+   "units": [
+    "c21/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-paul-s-island",
+   "label": "St. Paul’s Island",
+   "matchNames": [
+    "St. Paul’s Island"
+   ],
+   "units": [
+    "c2/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "western-hemisphere",
+   "label": "Western Hemisphere",
+   "matchNames": [
+    "Western Hemisphere"
+   ],
+   "units": [
+    "c7/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q181982"
+   },
+   "point": {
+    "lon": -90,
+    "lat": 0,
+    "featureId": "wikidata:Q181982",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "worcester",
+   "label": "Worcester",
+   "matchNames": [
+    "Worcester"
+   ],
+   "units": [
+    "c2/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wrangell-bay",
+   "label": "Wrangell Bay",
+   "matchNames": [
+    "Wrangell Bay"
+   ],
+   "units": [
+    "c19/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "lady-franklin-bay-expedition",
+   "label": "Lady Franklin Bay Expedition",
+   "matchNames": [
+    "Lady Franklin Bay Expedition"
+   ],
+   "units": [
+    "c18/7"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-greenland-expedition",
+   "label": "North Greenland Expedition",
+   "matchNames": [
+    "North Greenland Expedition"
+   ],
+   "units": [
+    "c1/8"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "eskimos",
+   "label": "Eskimos",
+   "matchNames": [
+    "Eskimos"
+   ],
+   "units": [
+    "c1/10",
+    "c2/1",
+    "c2/23",
+    "c2/26",
+    "c2/27",
+    "c3/5",
+    "c3/7",
+    "c3/12",
+    "c3/13",
+    "c3/14",
+    "c3/16",
+    "c4/8",
+    "c4/10",
+    "c5/3",
+    "c5/10",
+    "c6/1",
+    "c6/6",
+    "c6/7",
+    "c7/9",
+    "c7/14",
+    "c9/6",
+    "c10/7",
+    "c11/13",
+    "c11/14",
+    "c11/17",
+    "c11/20",
+    "c11/21",
+    "c11/22",
+    "c12/2",
+    "c12/9",
+    "c12/13",
+    "c13/7",
+    "c13/8",
+    "c13/14",
+    "c13/19",
+    "c14/7",
+    "c14/8",
+    "c14/10",
+    "c14/11",
+    "c15/2",
+    "c15/4",
+    "c15/5",
+    "c15/11",
+    "c15/17",
+    "c15/20",
+    "c16/4",
+    "c18/8",
+    "c18/12",
+    "c19/3",
+    "c19/4",
+    "c19/10",
+    "c19/11",
+    "c20/6",
+    "c20/7",
+    "c20/8",
+    "c21/2",
+    "c21/3",
+    "c21/8",
+    "c21/12",
+    "c21/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peary-arctic-club",
+   "label": "Peary Arctic Club",
+   "matchNames": [
+    "Peary Arctic Club"
+   ],
+   "units": [
+    "c1/2",
+    "c1/7",
+    "c5/7",
+    "c18/5",
+    "c21/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "united-states-navy",
+   "label": "United States Navy",
+   "matchNames": [
+    "United States Navy"
+   ],
+   "units": [
+    "c1/6",
+    "c10/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "associated-press",
+   "label": "Associated Press",
+   "matchNames": [
+    "Associated Press"
+   ],
+   "units": [
+    "c21/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "british-antarctic-expedition",
+   "label": "British Antarctic Expedition",
+   "matchNames": [
+    "British Antarctic Expedition"
+   ],
+   "units": [
+    "c21/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "daughters-of-the-revolution-peace-society",
+   "label": "Daughters of the Revolution Peace Society",
+   "matchNames": [
+    "Daughters of the Revolution Peace Society"
+   ],
+   "units": [
+    "c15/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eskimo-people",
+   "label": "Eskimo people",
+   "matchNames": [
+    "Eskimo people"
+   ],
+   "units": [
+    "c20/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "navy-league",
+   "label": "Navy League",
+   "matchNames": [
+    "Navy League"
+   ],
+   "units": [
+    "c15/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yale",
+   "label": "Yale",
+   "matchNames": [
+    "Yale"
+   ],
+   "units": [
+    "c21/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Roosevelt",
+   "kind": "other"
+  },
+  {
+   "label": "Eskimo",
+   "kind": "other"
+  },
+  {
+   "label": "America",
+   "kind": "other"
+  },
+  {
+   "label": "Arkeo",
+   "kind": "other"
+  },
+  {
+   "label": "Clermont",
+   "kind": "other"
+  },
+  {
+   "label": "Columbian meridian",
+   "kind": "other"
+  },
+  {
+   "label": "Conn",
+   "kind": "other"
+  },
+  {
+   "label": "Cornell University",
+   "kind": "other"
+  },
+  {
+   "label": "Douglas H. Thomas",
+   "kind": "other"
+  },
+  {
+   "label": "Duke d’Abruzzi",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Dundee Whaling Fleet Morning Star",
+   "kind": "other"
+  },
+  {
+   "label": "Erik",
+   "kind": "other"
+  },
+  {
+   "label": "European",
+   "kind": "other"
+  },
+  {
+   "label": "Half Moon",
+   "kind": "other"
+  },
+  {
+   "label": "Harvard",
+   "kind": "other"
+  },
+  {
+   "label": "King Nalegaksoah",
+   "kind": "other"
+  },
+  {
+   "label": "Mr. Borup’s father",
+   "kind": "other"
+  },
+  {
+   "label": "Myah",
+   "kind": "other"
+  },
+  {
+   "label": "Nalegaksoah",
+   "kind": "other"
+  },
+  {
+   "label": "Peary family",
+   "kind": "no name"
+  },
+  {
+   "label": "Peary’s Path",
+   "kind": "other"
+  },
+  {
+   "label": "Tyrian",
+   "kind": "other"
+  },
+  {
+   "label": "Ultima Thule",
+   "kind": "other"
+  },
+  {
+   "label": "Young American",
+   "kind": "other"
+  }
+ ],
+ "relations": [
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c1/2",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c1/2",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "north-pole",
+   "unit": "c1/2",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "pole",
+   "unit": "c1/2",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matthew-alexander-henson",
+   "place": "arctic",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matthew-a-henson",
+   "place": "north-pole",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matthew-a-henson",
+   "place": "pole",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "baltimore-md",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "black-sea",
+   "unit": "c1/5",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "china",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "france",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "japan",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "manilla",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "n-street-school",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "north-africa",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "southern-russia",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "spain",
+   "unit": "c1/5",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "washington-dc",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "washington-dc",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "arctic",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "league-island-navy-yard",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "nicaragua",
+   "unit": "c1/6",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "united-states",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "washington-dc",
+   "unit": "c1/6",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "arctic",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "big-lead",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "cape-columbia",
+   "unit": "c1/7",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "cape-sheridan",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "columbia",
+   "unit": "c1/7",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "north-pole",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "pole",
+   "unit": "c1/7",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "sheridan",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-greenland",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-frederick-a-cook",
+   "place": "brooklyn-ny",
+   "unit": "c1/8",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-frederick-a-cook",
+   "place": "flushing-ny",
+   "unit": "c1/8",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "arctic",
+   "unit": "c1/8",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "greenland",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "north-greenland",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "john-m-verhoeff",
+   "place": "arctic",
+   "unit": "c1/9",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt-henson",
+   "place": "land-of-ice-and-snow",
+   "unit": "c1/10",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-j-lee",
+   "place": "united-states",
+   "unit": "c1/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "marie-ahnighito-peary",
+   "place": "greenland",
+   "unit": "c1/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "miss-bill-2",
+   "place": "greenland",
+   "unit": "c1/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-greenland",
+   "unit": "c1/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c1/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c1/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "greenland",
+   "unit": "c1/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "north-greenland",
+   "unit": "c1/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "north-pole",
+   "unit": "c1/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "pole",
+   "unit": "c1/13",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/14",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "independence-bay",
+   "unit": "c1/14",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-greenland",
+   "unit": "c1/14",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "anniversary-lodge",
+   "unit": "c1/14",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "greenland",
+   "unit": "c1/14",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "independence-bay",
+   "unit": "c1/14",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "north-greenland",
+   "unit": "c1/14",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "anniversary-lodge",
+   "unit": "c1/14",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "anniversary-lodge",
+   "unit": "c1/15",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hugh-lee",
+   "place": "anniversary-lodge",
+   "unit": "c1/15",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "new-york",
+   "unit": "c1/19",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/22",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-greenland",
+   "unit": "c1/22",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-sheridan",
+   "unit": "c1/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sheridan",
+   "unit": "c1/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c1/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic-ocean",
+   "unit": "c1/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c1/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "new-york",
+   "unit": "c1/26",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sydney",
+   "unit": "c2/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sydney-ns",
+   "unit": "c2/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-donald-b-macmillan",
+   "place": "massachusetts",
+   "unit": "c2/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-donald-b-macmillan",
+   "place": "worcester",
+   "unit": "c2/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "sydney",
+   "unit": "c2/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "st-paul-s-island",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-st-george",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "hawks-harbor",
+   "unit": "c2/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "straits-of-belle-isle",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "sydney",
+   "unit": "c2/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "st-paul-s-island",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "cape-st-george",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "hawks-harbor",
+   "unit": "c2/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "straits-of-belle-isle",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "sydney",
+   "unit": "c2/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "st-paul-s-island",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "cape-st-george",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "hawks-harbor",
+   "unit": "c2/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "straits-of-belle-isle",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sydney",
+   "unit": "c2/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "st-paul-s-island",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-st-george",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "hawks-harbor",
+   "unit": "c2/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "straits-of-belle-isle",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "sydney",
+   "unit": "c2/16",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "st-paul-s-island",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "cape-st-george",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "hawks-harbor",
+   "unit": "c2/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "straits-of-belle-isle",
+   "unit": "c2/16",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "disco-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "baffin-s-bay",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "duck-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "disco-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "baffin-s-bay",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "duck-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "disco-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "baffin-s-bay",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "duck-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "disco-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "baffin-s-bay",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "duck-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "disco-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "baffin-s-bay",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "duck-island",
+   "unit": "c2/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "duck-island",
+   "unit": "c2/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "duck-island",
+   "unit": "c2/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "duck-island",
+   "unit": "c2/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "duck-island",
+   "unit": "c2/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "duck-island",
+   "unit": "c2/21",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-york-bay",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-york",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "cape-york-bay",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley-percy",
+   "place": "cape-york",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "cape-york-bay",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-engineer-wardwell",
+   "place": "cape-york",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york-bay",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "cape-york-bay",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "cape-york",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "kangerdlooksoah",
+   "unit": "c2/28",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "kangerdlooksoah",
+   "unit": "c2/28",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "cape-york",
+   "unit": "c2/31",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "etah-harbor",
+   "unit": "c2/31",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "whitney",
+   "place": "etah",
+   "unit": "c3/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-f-a-cook",
+   "place": "etah",
+   "unit": "c3/3",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "rudolph-franke",
+   "place": "etah",
+   "unit": "c3/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c3/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "arctic",
+   "unit": "c3/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "rudolph-franke",
+   "place": "arctic",
+   "unit": "c3/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-f-a-cook",
+   "place": "grant-land",
+   "unit": "c3/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "etah",
+   "unit": "c3/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-larned",
+   "place": "etah",
+   "unit": "c3/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-norton",
+   "place": "etah",
+   "unit": "c3/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "etah",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "smith-sound",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "littleton-island",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "smith-sound",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "littleton-island",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "etah",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "smith-sound",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "littleton-island",
+   "unit": "c3/15",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-sabine",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "bache-peninsula",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "ellesmere-land",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "buchanan-bay",
+   "unit": "c3/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "etah",
+   "unit": "c3/17",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "cape-sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "etah",
+   "unit": "c3/17",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "etah",
+   "unit": "c3/17",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "cape-sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "sheridan",
+   "unit": "c3/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "lincoln-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "lady-franklin-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "lincoln-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "lady-franklin-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "lincoln-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "lady-franklin-bay",
+   "unit": "c3/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "kane-basin",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "kennedy-and-robeson-channels",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "robeson-channel",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "grant-land",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "cape-sheridan",
+   "unit": "c3/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "kane-basin",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "kennedy-and-robeson-channels",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "robeson-channel",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "grant-land",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-sheridan",
+   "unit": "c3/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "kane-basin",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "kennedy-and-robeson-channels",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "robeson-channel",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "grant-land",
+   "unit": "c3/20",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "cape-sheridan",
+   "unit": "c3/20",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c4/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-sheridan",
+   "unit": "c4/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sheridan",
+   "unit": "c4/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley",
+   "place": "cape-sheridan",
+   "unit": "c4/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley",
+   "place": "sheridan",
+   "unit": "c4/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-sheridan",
+   "unit": "c4/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sheridan",
+   "unit": "c4/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley",
+   "place": "arctic",
+   "unit": "c4/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c4/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c5/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c6/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "cape-columbia",
+   "unit": "c6/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "columbia",
+   "unit": "c6/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "anniversary-lodge",
+   "unit": "c6/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "pole",
+   "unit": "c7/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c7/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "pole",
+   "unit": "c7/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "arctic",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "cape-columbia",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "cape-sheridan",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "columbia",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "greenland",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-hall",
+   "place": "sheridan",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "president-roosevelt",
+   "place": "cape-sheridan",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "president-roosevelt",
+   "place": "sheridan",
+   "unit": "c7/4",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "george-borup",
+   "place": "porter-bay",
+   "unit": "c7/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "arctic",
+   "unit": "c7/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "columbia",
+   "unit": "c7/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "porter-bay",
+   "unit": "c7/8",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "cape-richardson",
+   "unit": "c7/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "sail-harbor",
+   "unit": "c7/13",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "sail-harbor",
+   "unit": "c7/13",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "sail-harbor",
+   "unit": "c7/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "clements-markham-inlet",
+   "unit": "c7/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "clements-markham-inlet",
+   "unit": "c7/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-colan",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-colan",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-colan",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-colan",
+   "unit": "c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-good-point",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-good-point",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-good-point",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-good-point",
+   "unit": "c7/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-good-point",
+   "unit": "c7/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-columbia",
+   "unit": "c7/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-good-point",
+   "unit": "c7/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-columbia",
+   "unit": "c7/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-good-point",
+   "unit": "c7/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-columbia",
+   "unit": "c7/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-good-point",
+   "unit": "c7/18",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-columbia",
+   "unit": "c7/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "parr-bay",
+   "unit": "c7/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-columbia",
+   "unit": "c7/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "parr-bay",
+   "unit": "c7/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-columbia",
+   "unit": "c7/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "parr-bay",
+   "unit": "c7/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-columbia",
+   "unit": "c7/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "parr-bay",
+   "unit": "c7/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-columbia",
+   "unit": "c7/19",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "arctic",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "columbia",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-columbia",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "columbia",
+   "unit": "c8/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-colan",
+   "unit": "c8/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-aldrich",
+   "unit": "c8/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c8/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "columbia",
+   "unit": "c8/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "cape-columbia",
+   "unit": "c8/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "columbia",
+   "unit": "c8/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "parr-bay",
+   "unit": "c8/6",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c8/10",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "columbia",
+   "unit": "c8/10",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "polar-ocean",
+   "unit": "c8/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "grant-land",
+   "unit": "c8/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-sheridan",
+   "unit": "c8/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "sheridan",
+   "unit": "c8/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "cape-columbia",
+   "unit": "c8/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "columbia",
+   "unit": "c8/19",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "cape-colan",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "cape-aldrich",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooblooyah",
+   "place": "cape-colan",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooblooyah",
+   "place": "cape-aldrich",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-colan",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-aldrich",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "cape-colan",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "cape-aldrich",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "cape-colan",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "cape-aldrich",
+   "unit": "c9/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "sheridan",
+   "unit": "c9/7",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "columbia",
+   "unit": "c9/7",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "arctic-ocean",
+   "unit": "c9/12",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "george-borup",
+   "place": "arctic-ocean",
+   "unit": "c9/12",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "greenland",
+   "unit": "c10/2",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-greenland",
+   "unit": "c10/2",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "united-states",
+   "unit": "c10/2",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "crane-city",
+   "unit": "c10/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "crane-city",
+   "unit": "c10/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "crane-city",
+   "unit": "c10/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-marvin",
+   "place": "crane-city",
+   "unit": "c10/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panikpah",
+   "place": "etah",
+   "unit": "c11/23",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "etah",
+   "unit": "c11/23",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "charley",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-wardwell",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chief-wardwell",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-goodsell",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "egingwah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "egingwah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "gushue",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gushue",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "harrigan",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "harrigan",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "kudlooktoo",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "kudlooktoo",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "kyutah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "kyutah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "panikpah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panikpah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "professor-macmillan",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "arctic",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "big-lead",
+   "unit": "c11/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "arctic",
+   "unit": "c14/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c14/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "arctic",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "pole",
+   "unit": "c15/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/6",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "pole",
+   "unit": "c15/6",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "camp-morris-k-jesup",
+   "unit": "c15/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "camp-peary",
+   "unit": "c15/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c15/12",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c15/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c15/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "egingwah",
+   "place": "north-pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "egingwah",
+   "place": "pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "north-pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "north-pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "north-pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "pole",
+   "unit": "c15/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c16/4",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c16/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic-ocean",
+   "unit": "c16/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c16/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "columbia",
+   "unit": "c16/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c16/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c16/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c16/6",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "columbia",
+   "unit": "c16/6",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-pole",
+   "unit": "c16/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-chelyuskin",
+   "unit": "c16/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c16/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bartlett",
+   "place": "crane-city",
+   "unit": "c16/7",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c16/7",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "pole",
+   "unit": "c16/10",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-sheridan",
+   "unit": "c17/2",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "arctic",
+   "unit": "c17/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c17/2",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "columbia",
+   "unit": "c17/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sheridan",
+   "unit": "c17/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "egingwah",
+   "place": "cape-columbia",
+   "unit": "c17/2",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "cape-columbia",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "crane-city",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "grant-land",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "cape-columbia",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "crane-city",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ooqueah",
+   "place": "grant-land",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "cape-columbia",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "crane-city",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ootah",
+   "place": "grant-land",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "cape-columbia",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "crane-city",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "seegloo",
+   "place": "grant-land",
+   "unit": "c17/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "point-moss",
+   "unit": "c17/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "porter-bay",
+   "unit": "c17/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-colan",
+   "unit": "c17/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sail-harbor",
+   "unit": "c17/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "point-moss",
+   "unit": "c17/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "porter-bay",
+   "unit": "c17/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "black-cliff-bay",
+   "unit": "c17/4",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "cape-colan",
+   "unit": "c17/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "sail-harbor",
+   "unit": "c17/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "borup",
+   "place": "cape-jesup",
+   "unit": "c17/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "macmillan",
+   "place": "cape-jesup",
+   "unit": "c17/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matt",
+   "place": "pole",
+   "unit": "c17/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "borup",
+   "place": "clements-markham-inlet",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "high"
+  },
+  {
+   "person": "borup",
+   "place": "cape-columbia",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "high"
+  },
+  {
+   "person": "commander-peary",
+   "place": "clements-markham-inlet",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-columbia",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack-barnes",
+   "place": "fort-conger",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "kudlooktoo",
+   "place": "fort-conger",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "macmillan",
+   "place": "fort-conger",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "prof",
+   "place": "fort-conger",
+   "unit": "c18/5",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "commander-peary",
+   "place": "bellows-valley",
+   "unit": "c18/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "low"
+  },
+  {
+   "person": "greely",
+   "place": "discovery-harbor",
+   "unit": "c18/7",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "high"
+  },
+  {
+   "person": "gushue",
+   "place": "new-york",
+   "unit": "c18/13",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gushue",
+   "place": "cape-rawson",
+   "unit": "c18/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gushue",
+   "place": "cape-union",
+   "unit": "c18/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "etah",
+   "unit": "c19/10",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "high"
+  },
+  {
+   "person": "hall",
+   "place": "smith-sound",
+   "unit": "c19/15",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "merktoshah",
+   "place": "igluduhomidy",
+   "unit": "c19/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "merktoshah",
+   "place": "smith-sound",
+   "unit": "c19/15",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bob",
+   "place": "hakluyt",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bob",
+   "place": "northumberland-island",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "captain-bob",
+   "place": "northumberland-islands",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "hakluyt",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "northumberland-island",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "northumberland-islands",
+   "unit": "c20/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "panikpah",
+   "place": "etah",
+   "unit": "c20/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pooadloonah",
+   "place": "etah",
+   "unit": "c20/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "billy-pritchard",
+   "place": "etah",
+   "unit": "c20/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "etah",
+   "unit": "c20/8",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "new-haven",
+   "unit": "c20/8",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "etah",
+   "unit": "c20/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ahpellah",
+   "place": "etah",
+   "unit": "c20/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "ellesmere-land",
+   "unit": "c20/9",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "north-pole",
+   "unit": "c20/9",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "pole",
+   "unit": "c20/9",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "etookahshoo",
+   "place": "etah",
+   "unit": "c20/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "etah",
+   "unit": "c20/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "greenland",
+   "unit": "c20/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "north-greenland",
+   "unit": "c20/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ahpellah",
+   "place": "arctic-ocean",
+   "unit": "c20/12",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ahpellah",
+   "place": "ellesmere-land",
+   "unit": "c20/12",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "ellesmere-land",
+   "unit": "c20/12",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "north-pole",
+   "unit": "c20/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "pole",
+   "unit": "c20/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "etookahshoo",
+   "place": "arctic-ocean",
+   "unit": "c20/12",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "etookahshoo",
+   "place": "ellesmere-land",
+   "unit": "c20/12",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "cape-sheridan",
+   "unit": "c20/12",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "sheridan",
+   "unit": "c20/12",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "murphy",
+   "place": "newfoundland",
+   "unit": "c20/12",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pritchard",
+   "place": "newfoundland",
+   "unit": "c20/12",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-cook",
+   "place": "north-star-bay",
+   "unit": "c20/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "koolootingwah",
+   "place": "north-star-bay",
+   "unit": "c20/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "etah",
+   "unit": "c21/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "new-york",
+   "unit": "c21/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york",
+   "unit": "c21/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "etah",
+   "unit": "c21/2",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "etah",
+   "unit": "c21/3",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "samuel-bartlett",
+   "place": "st-john-nf",
+   "unit": "c21/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ernest-h-shackleton",
+   "place": "pole",
+   "unit": "c21/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ernest-h-shackleton",
+   "place": "south-pole",
+   "unit": "c21/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "north-star-bay",
+   "unit": "c21/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mene",
+   "place": "greenland",
+   "unit": "c21/9",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mene",
+   "place": "new-york-city",
+   "unit": "c21/9",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mene",
+   "place": "north-greenland",
+   "unit": "c21/9",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mr-harry-whitney",
+   "place": "labrador",
+   "unit": "c21/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york",
+   "unit": "c21/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "cape-york",
+   "unit": "c21/12",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "indian-harbor",
+   "unit": "c21/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "low"
+  },
+  {
+   "person": "grenfell",
+   "place": "battle-harbor",
+   "unit": "c21/20",
+   "role": "travels-to",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sydney",
+   "unit": "c21/25",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "united-states",
+   "unit": "c21/25",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sydney",
+   "unit": "c21/26",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "new-york-city",
+   "unit": "c21/26",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "casco-bay",
+   "unit": "c21/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "maine",
+   "unit": "c21/26",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "eagle-island",
+   "unit": "c21/26",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "commander-peary",
+   "place": "sandy-hook",
+   "unit": "c21/26",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  }
+ ]
+}

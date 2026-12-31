@@ -1,0 +1,67 @@
+// Cyropaedia: The Education of Cyrus: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as XENOPHON_CYROPAEDIA_ASSETS, DOWNLOAD_BYTES as XENOPHON_CYROPAEDIA_DOWNLOAD_BYTES } from '../sources/xenophon-cyropaedia-source.mjs'
+
+export const WORK = {
+  id: 'xenophon-cyropaedia',
+  title: 'Cyropaedia: The Education of Cyrus',
+  originalTitle: 'Κύρου παιδεία',
+  authors: ['Xenophon'],
+  originalLanguage: 'grc',
+  firstPublished: -370,
+  editions: [{
+    id: 'dakyns-gutenberg-cyropaedia',
+    resourceId: 'xenophon-cyropaedia',
+    label: 'Dakyns translation, revised by Stawell (Everyman 1914)',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: XENOPHON_CYROPAEDIA_ASSETS[0].id,
+    assetIds: [XENOPHON_CYROPAEDIA_ASSETS[0].id],
+    encoding: 'latin1',
+    divisionLevels: [2],
+    leaveOutDivisions: ['THE EDUCATION OF CYRUS', 'By Xenophon', 'Contents'],
+    spinePaths: ['introduction', 'editor-s-note', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8'],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'xenophon-cyropaedia',
+  shelf: { author: 'Xenophon', region: 'Asia', setting: 'Persia, Media, Assyria and Lydia', startYear: -600, endYear: -530 },
+  kind: 'corpus',
+  category: 'classical',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Cyropaedia',
+  summary: 'Xenophon’s life of Cyrus the Great, founder of the Persian Empire, told as the making of an ideal ruler, in H. G. Dakyns’s translation with his notes after each book.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/2085',
+  reviewedVersion: 'eBook #2085 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #2085 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Xenophon wrote in the fourth century BCE, the translator H. G. Dakyns died in 1911 and F. M. Stawell, who revised the translation for the press in 1914, died in 1936; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Cyropaedia: The Education of Cyrus by Xenophon, translated by Henry Graham Dakyns and revised by F. M. Stawell (J. M. Dent, 1914); electronic text from Project Gutenberg.',
+  scope: 'The introduction, the editor’s note and all 8 books in 1,161 paragraphs and 118,417 words, the translator’s notes printed after each book. The title pages, with the dedication to Clifton College, are left out',
+  estimatedDownloadBytes: XENOPHON_CYROPAEDIA_DOWNLOAD_BYTES,
+  requiredDiskBytes: 3_000_000,
+  dependentCapabilities: ['Cyropaedia reading', 'Cyropaedia search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'xenophon-cyropaedia',
+    editionId: 'dakyns-gutenberg-cyropaedia',
+    books: 10,
+    firstBook: 'introduction',
+    lastBook: 'b8',
+    units: 1161,
+    words: 118417,
+    footnotes: 0,
+    divisionsSha256: 'ed6636221c244406e8e61e2122abbd576e306097722dbb261d494dafb7c8db85',
+    title: 'Cyropaedia',
+    author: 'Xenophon',
+    translator: 'Henry Graham Dakyns',
+    samples: [
+      ['introduction', 1, 'A very few words may suffice by way of i'],
+      ['b4', 1, '(C.1) Cyrus waited, with his troops as t'],
+      ['b8', 237, '(C8. It has been doubted whether C8 is b'],
+    ],
+  },
+  assets: XENOPHON_CYROPAEDIA_ASSETS,
+}

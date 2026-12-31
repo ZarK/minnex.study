@@ -1,0 +1,178 @@
+Settlement art anchors reviewed 2026-08-25
+================================================
+
+Scope
+-----
+
+This directory contains the reviewed source mapping for the optional local
+settlement-art pack. It does not create settlement claims or generated art.
+`settlement-art-review.json` pins the sources, 60 S3 display bands,
+representative coordinates, exact settlement mappings, reviewed territory
+fallbacks, exact part evidence, rights notes, and uncertainties.
+
+Part evidence uses two explicit paths. `installed-landmark` rows resolve only
+through the exact installed identity named by the row. `reviewed-claim` rows are
+available because that exact cited claim is present in the validated pack. The
+runtime does not join parts by label, spelling, or proximity.
+
+Calendar
+--------
+
+The product uses astronomical year numbering. Thus 1457 BCE is internal year
+-1456. The Karnak annals give regnal dates. The requested 1457 BCE sample must not
+be presented as a new resolution of the disputed absolute chronology.
+
+Era bands
+---------
+
+The 60 era ranges are conservative product display bands for the 20 S3 families.
+They are mapping interpretations, not claims that the named historical periods
+began and ended everywhere in those exact years. Gaps are intentional and resolve
+to the neutral settlement. Exact settlement mappings can select one reviewed S3
+era without making the same choice for every place inside a broad territory.
+
+Only the Roman Empire (Q2277) and Mongol Empire (Q12557) have reviewed territory
+fallback rows. Exact settlement rows take priority. The manifest does not add
+territory mappings merely to avoid neutral results.
+
+Reviewed decisions
+------------------
+
+* Gaza uses Pleiades 687902. Pleiades attests the place in the New Kingdom and
+  Late Bronze periods. The Karnak annals explicitly name Gaza in the route. The
+  selected Pleiades point is representative. It is not a port point. No harbor
+  specialization is approved for the 1457 BCE scene.
+* Megiddo uses the UNESCO Tel Megiddo component point. The official park source
+  dates a Canaanite gate and palace to the fifteenth century BCE. A generic gate
+  cue is approved. An exact architectural reconstruction is not.
+* Yehem is textually attested in the route, but it has no approved identity or
+  coordinate. It is not renderable from this manifest. Do not infer a point by
+  route geometry or proximity.
+* Hazor is a separate Late Bronze regional anchor. It is not an alias, location,
+  or substitute for Yehem.
+* Rome reuses the existing reviewed settlement identity. The Colosseum is an
+  explicit first-century amphitheatre association. Aqua Claudia was inaugurated
+  in 52 CE and is an explicit aqueduct association. Aqua Claudia is linear, so
+  this manifest does not invent a point coordinate.
+* Karakorum is supported as the Mongol capital in 1240. Its Wikidata point has
+  weak statement provenance and is only a representative archaeological-site
+  point. The UNESCO coordinate covers the wider Orkhon Valley and is not used as
+  the city point. No palace or ger-ring silhouette is approved.
+* Tenochtitlan reuses the existing reviewed settlement identity. INAH explicitly
+  links the Templo Mayor to Tenochtitlan and dates a construction stage to
+  1427-1440. The approved cue is period-generic, not the final pre-conquest phase.
+* Djenne uses the UNESCO component coordinate and the Sahel early-modern family.
+  UNESCO supports its earthen, market, trade, and Islamic character. A predecessor
+  mosque existed in 1600. The present Great Mosque dates to 1906-1907 and must not
+  supply the 1600 entity, point, or silhouette.
+* Oslo reuses the existing reviewed identity. Port of Oslo sources explicitly
+  link the harbor and city and document the harbor in 1939-1940 and the 1940s.
+  The scene maps to modern / interwar, not industrial.
+* Byzantion, Constantinople, and Istanbul remain one stable canonical settlement
+  identity with dated name phases. The representative point is not a claim of
+  unchanged geometry. The current art taxonomy has no medieval Byzantine family,
+  so 477-1452 uses the neutral fallback rather than a borrowed European or Islamic
+  skyline.
+* The Hippodrome, Theodosian Walls, and Hagia Sophia use exact Pleiades place
+  records as reviewed part evidence. Their generic cues change with the selected
+  year but do not claim an architectural reconstruction.
+
+Historical media
+----------------
+
+Rome has one redistributable historical-plan override: the Plan of Ancient Rome
+from The New Student's Reference Work, via Wikimedia Commons. The pinned original
+is 432,349 bytes, 1153 by 1002 pixels, with SHA-256
+2c3923b2af9ccb7fcf4f68a6cc7c6c365f1d2bb7f2a62c233d468bb217d267d7.
+Wikimedia Commons marks it as public domain and free of known copyright
+restrictions. The plan was published long after antiquity, combines principal
+buildings from different Roman periods, and is not a contemporary or year-exact
+survey. The Rome override is therefore limited to internal years -26 through
+476 and always carries that limitation in its caption.
+
+Other installed states continue to use the captioned type portraits. A
+historical media override is accepted only when its exact inspector asset is
+installed and its source records include distributable rights, a license URL,
+attribution, and a pinned revision. Citation-only records and missing image keys
+cannot override a type portrait.
+
+Source inventory and rights
+---------------------------
+
+* Memex.Study settlement art program and S3 asset manifest. Project GPL-3.0-only
+  source. The JSON pins SHA-256 fingerprints for both repository files.
+  ../../design/settlement-art-plan.md
+  ../../design/art/generated/S3-ASSET-MANIFEST.json
+* The New Student's Reference Work, Plan of Ancient Rome, via Wikimedia Commons,
+  pinned page revision 146559291. Public domain; Public Domain Mark 1.0.
+  Original SHA-256:
+  2c3923b2af9ccb7fcf4f68a6cc7c6c365f1d2bb7f2a62c233d468bb217d267d7.
+  https://commons.wikimedia.org/w/index.php?title=File:NSRW_Plan_of_Ancient_Rome.png&oldid=146559291
+  https://upload.wikimedia.org/wikipedia/commons/1/11/NSRW_Plan_of_Ancient_Rome.png
+* Pleiades place 687902, release 4.1, pinned commit
+  b6a6790f71c45e4a4ef60fce296c506f28f458bf. CC BY 3.0.
+  https://pleiades.stoa.org/places/687902
+* James Henry Breasted, Ancient Records of Egypt, volume II, 1906, sections
+  417-420. Public domain in the United States. Internet Archive file identifier
+  ancientrecordsof02brea_0; SHA-1
+  65c1aff0eb97478d3617f263391d229e130ffe78.
+  https://archive.org/download/ancientrecordsof02brea_0/ancientrecordsof02brea_0.pdf
+* Bibliotheca Alexandrina, Annals of Thutmosis III, inscription 13, monument 5205.
+  Citation-only use.
+  https://inscriptionslibrary.bibalex.org/presentation/monument.aspx?ins_id=13&lang=en&mon_id=5205
+* UNESCO World Heritage List 1108, Biblical Tels - Megiddo, Hazor, Beer Sheba,
+  including its component map. Description CC BY-SA 3.0 IGO.
+  https://whc.unesco.org/en/list/1108
+  https://whc.unesco.org/en/list/1108/maps/
+* Israel Nature and Parks Authority, Tel Megiddo National Park. Citation-only use.
+  https://www.parks.org.il/new/megido-3/
+* Parco archeologico del Colosseo, The Colosseum. Citation-only use.
+  https://colosseo.it/en/area/the-colosseum/
+* Parco Archeologico dell'Appia Antica, Torre del Fiscale e Acquedotti PDF.
+  Citation-only use.
+  https://www.parcoarcheologicoappiaantica.it/wp-content/uploads/2019/04/Torre-del-Fiscale-e-Acquedotti.pdf
+* UNESCO World Heritage List 1081, Orkhon Valley Cultural Landscape. Description
+  CC BY-SA 3.0 IGO.
+  https://whc.unesco.org/en/list/1081
+* Instituto Nacional de Antropologia e Historia, Templo Mayor archaeological zone
+  guide and place record. Citation-only use.
+  https://www.templomayor.inah.gob.mx/images/home/tripticos/zona_arqueologica_eng.pdf
+  https://lugares.inah.gob.mx/en/node/5502
+* UNESCO World Heritage List 116, Old Towns of Djenne, including its component
+  map. Description CC BY-SA 3.0 IGO.
+  https://whc.unesco.org/en/list/116
+  https://whc.unesco.org/en/list/116/maps/
+* Mission culturelle de Djenne report, UNESCO document 120171. Citation-only use.
+  https://whc.unesco.org/document/120171
+* Port of Oslo official history and Port of Dreams feature. Citation-only use.
+  https://www.oslohavn.no/en/menu/about-us/history---port-of-oslo/
+  https://www.oslohavn.no/en/news/port-of-dreams/
+* UNESCO World Heritage List 356, Historic Areas of Istanbul. Description
+  CC BY-SA 3.0 IGO.
+  https://whc.unesco.org/en/list/356
+* Istanbul Metropolitan Municipality offering circular, November 2022.
+  Citation-only use.
+  https://finansman.ibb.istanbul/en/wp-content/uploads/2022/11/OfferingCircular1.pdf
+* Pleiades release 4.1 place records 773739435 (Hippodrome of Constantinople),
+  525483 (Theodosian Walls), and 307220778 (Hagia Sophia), pinned commit
+  b6a6790f71c45e4a4ef60fce296c506f28f458bf. CC BY 3.0.
+  https://pleiades.stoa.org/places/773739435
+  https://pleiades.stoa.org/places/525483
+  https://pleiades.stoa.org/places/307220778
+* Wikidata revisions Q10285/2536163009, Q622930/2344926842, Q62677/2522091772,
+  Q774021/2514151815, Q1542098/2455077583, Q220/2532854751,
+  Q2277/2534497255, Q12557/2532535339, Q13695/2518065234,
+  Q585/2532334624, and Q16869/2523392602. Structured data CC0 1.0. These records
+  supply stable identifiers, reviewed territory identities, and representative
+  coordinates only where the JSON manifest says so.
+
+Open ambiguities
+----------------
+
+* Yehem needs a reviewed authoritative identification before it can render.
+* Gaza needs direct source evidence for any Late Bronze harbor cue.
+* Karakorum needs a stronger surveyed city-point source if point precision matters.
+* The product taxonomy needs an explicit medieval Byzantine family decision. Until
+  then, neutral fallback is the honest result.
+* Djenne needs a separate reviewed historical-geometry study before any exact 1600
+  mosque form or position can render.

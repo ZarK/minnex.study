@@ -1,0 +1,156 @@
+name: Suggest a public-domain work
+description: Suggest a book, chronicle, saga, or historical text for Minnex Study (includes 4-point rights check).
+title: "[Corpus]: "
+labels: ["corpus-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a work for Minnex Study.
+
+        Every work in the official catalog must be clearly in the public domain under **Norway/EU Life+70** (creator died at least 71 years ago) or explicitly released under **CC0**, **CC BY**, or **CC BY-SA** with **no Non-Commercial (NC) and no No-Derivatives (ND)** limits.
+
+        **Watch out for the translation trap:** even if an ancient author died 2,000 years ago, a modern translation or critical edition has its own copyright. See `docs/contributing-corpus.md` for a 30-second guide, or `docs/creating-packs-and-worlds.md` if you want to import a personal copyrighted book privately on your own device.
+
+  - type: input
+    id: work_title
+    attributes:
+      label: Work title
+      description: Full title of the book, saga, chronicle, or historical work.
+      placeholder: e.g. Heimskringla, An Egyptian Princess, The Odyssey
+    validations:
+      required: true
+
+  - type: input
+    id: original_language
+    attributes:
+      label: Original language
+      description: Language the work was first written in.
+      placeholder: e.g. Old Norse, Ancient Greek, Norwegian, German, English
+    validations:
+      required: true
+
+  - type: input
+    id: edition_language
+    attributes:
+      label: Edition language
+      description: Language of the specific text edition you are linking below.
+      placeholder: e.g. Norwegian (Bokmål), Norwegian (Nynorsk), English, French
+    validations:
+      required: true
+
+  - type: input
+    id: world_and_era
+    attributes:
+      label: World, region, and historical era
+      description: Historical world, geographic region, and approximate time setting.
+      placeholder: e.g. Earth · Norway and Iceland, 850–1177 CE
+    validations:
+      required: true
+
+  - type: input
+    id: upstream_url
+    attributes:
+      label: Upstream HTTPS URL
+      description: Direct HTTPS link to the edition page or raw source at an approved open repository.
+      placeholder: https://standardebooks.org/ebooks/...
+    validations:
+      required: true
+
+  - type: input
+    id: author_name
+    attributes:
+      label: Original author
+      description: Name of the original author, or "Anonymous / Traditional" for ancient epics and sagas.
+      placeholder: e.g. Georg Ebers, Fridtjof Nansen, Homer
+    validations:
+      required: true
+
+  - type: input
+    id: author_rights
+    attributes:
+      label: Original author death year or open license
+      description: Year of death (must satisfy Norway/EU Life+70, i.e. 71+ years ago), "Ancient / pre-1500", or an explicit open license (CC0 / CC BY / CC BY-SA).
+      placeholder: e.g. 1898, Ancient / pre-1500, or CC0-1.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: edition_kind
+    attributes:
+      label: Is this a translation or modern critical edition?
+      description: Translations and modern critical editions have their own separate copyright term.
+      options:
+        - Original language text (no translator or modern critical edition)
+        - Translation of an older work
+        - Modern critical edition / annotated transcription
+    validations:
+      required: true
+
+  - type: input
+    id: translator_name
+    attributes:
+      label: Translator or critical editor name
+      description: Required when suggesting a translation or modern critical edition. Leave blank for original-language unedited texts.
+      placeholder: e.g. Eleanor Grove, Samuel Butler, Gustav Storm
+    validations:
+      required: false
+
+  - type: input
+    id: translator_rights
+    attributes:
+      label: Translator / critical editor death year or open license
+      description: Required for translations and modern critical editions. Must ALSO satisfy Norway/EU Life+70 (or explicit CC0 / CC BY / CC BY-SA).
+      placeholder: e.g. 1905, 1902, or CC-BY-SA-4.0
+    validations:
+      required: false
+
+  - type: dropdown
+    id: source_license
+    attributes:
+      label: Source / transcription license
+      description: License of the digitized text itself. Non-Commercial (NC) and No-Derivatives (ND) sources are not eligible.
+      options:
+        - Standard Ebooks (CC0 1.0 Public Domain Dedication)
+        - Project Gutenberg (Public Domain)
+        - Perseus Digital Library (CC BY-SA 4.0)
+        - Wikisource (CC BY-SA 4.0 / Public Domain)
+        - Bokselskap.no / Heimskringla.no / Project Runeberg / Nasjonalbiblioteket NB.no (Public Domain)
+        - eBible.org (Public Domain / CC0 / CC BY / CC BY-SA)
+        - Other open license (CC0 / CC BY / CC BY-SA — no NC or ND)
+        - Non-commercial (CC BY-NC) or No-Derivatives (CC BY-ND) — NOT ELIGIBLE
+        - Unclear / Unknown / Still in copyright — needs review
+    validations:
+      required: true
+
+  - type: input
+    id: rights_proof_url
+    attributes:
+      label: Direct rights / colophon proof URL
+      description: Direct HTTPS link to the page stating the edition's public-domain status, colophon, or open license.
+      placeholder: https://standardebooks.org/ebooks/.../text/colophon
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Optional notes about chapter layout, historical setting dates, other language editions, or local testing with minnex-study pack.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: attestations
+    attributes:
+      label: Licensing attestations
+      description: Please confirm all four points before submitting.
+      options:
+        - label: I confirmed the original author died more than 70 years ago (Norway/EU Life+70) or released the work under CC0 / CC BY / CC BY-SA.
+          required: true
+        - label: If this is a translation or critical edition, I confirmed the translator/editor ALSO died more than 70 years ago or released it under CC0 / CC BY / CC BY-SA.
+          required: true
+        - label: I confirmed the source transcription has NO Non-Commercial (NC) and NO No-Derivatives (ND) restrictions.
+          required: true
+        - label: I understand copyrighted or personal books cannot join the official catalog and can instead be imported privately as a local pack.
+          required: true

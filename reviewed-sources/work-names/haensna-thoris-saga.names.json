@@ -1,0 +1,2779 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "haensna-thoris-saga",
+ "editionId": "morris-magnusson-sagadb-haensna-thoris-saga",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-29",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-29",
+ "setting": {
+  "startYear": 960,
+  "endYear": 965
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 52,
+  "places": 46,
+  "events": 2,
+  "groups": 3,
+  "identified": 1,
+  "located": 3,
+  "relations": 105
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c9",
+   "c17"
+  ],
+  "reference": {
+   "names": 60,
+   "recurring": 20
+  },
+  "coverage": 1,
+  "correctness": 0.9661,
+  "checkedEntries": 59
+ },
+ "people": [
+  {
+   "key": "blundketil",
+   "label": "Blundketil",
+   "matchNames": [
+    "Blundketil"
+   ],
+   "units": [
+    "c1/4",
+    "c3/1",
+    "c3/2",
+    "c3/3",
+    "c3/4",
+    "c3/5",
+    "c4/1",
+    "c4/2",
+    "c4/3",
+    "c4/4",
+    "c4/5",
+    "c5/1",
+    "c5/4",
+    "c5/5",
+    "c5/7",
+    "c5/8",
+    "c5/9",
+    "c5/10",
+    "c5/11",
+    "c5/13",
+    "c5/15",
+    "c5/17",
+    "c5/18",
+    "c5/20",
+    "c5/23",
+    "c5/24",
+    "c6/2",
+    "c6/4",
+    "c6/10",
+    "c7/7",
+    "c7/18",
+    "c7/23",
+    "c7/25",
+    "c8/1",
+    "c8/2",
+    "c8/3",
+    "c8/4",
+    "c8/6",
+    "c8/9",
+    "c9/1",
+    "c9/2",
+    "c9/4",
+    "c10/5",
+    "c10/14",
+    "c10/19",
+    "c11/2",
+    "c11/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorir",
+   "label": "Thorir",
+   "matchNames": [
+    "Thorir"
+   ],
+   "units": [
+    "c1/6",
+    "c1/7",
+    "c2/1",
+    "c2/2",
+    "c2/4",
+    "c5/4",
+    "c5/5",
+    "c5/6",
+    "c5/7",
+    "c5/9",
+    "c5/11",
+    "c5/12",
+    "c5/14",
+    "c5/16",
+    "c5/17",
+    "c5/19",
+    "c5/21",
+    "c5/24",
+    "c6/1",
+    "c6/2",
+    "c6/6",
+    "c6/8",
+    "c6/9",
+    "c6/10",
+    "c6/11",
+    "c6/12",
+    "c7/1",
+    "c7/2",
+    "c7/3",
+    "c7/7",
+    "c7/9",
+    "c7/17",
+    "c7/20",
+    "c7/23",
+    "c7/25",
+    "c7/26",
+    "c8/1",
+    "c8/2",
+    "c8/6",
+    "c8/7",
+    "c9/2",
+    "c9/3",
+    "c15/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnar",
+   "label": "Gunnar",
+   "matchNames": [
+    "Gunnar"
+   ],
+   "units": [
+    "c10/9",
+    "c10/10",
+    "c10/11",
+    "c10/12",
+    "c10/13",
+    "c10/14",
+    "c10/15",
+    "c10/17",
+    "c10/19",
+    "c10/20",
+    "c11/1",
+    "c11/3",
+    "c11/4",
+    "c11/5",
+    "c11/6",
+    "c11/9",
+    "c11/10",
+    "c11/11",
+    "c11/13",
+    "c11/14",
+    "c11/15",
+    "c11/17",
+    "c12/1",
+    "c12/3",
+    "c12/6",
+    "c13/6",
+    "c16/1",
+    "c16/2",
+    "c16/3",
+    "c16/4",
+    "c16/5",
+    "c17/7",
+    "c17/10",
+    "c17/12",
+    "c17/14",
+    "c17/15",
+    "c17/20"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q96748311"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "odd-a-tongue",
+   "label": "Odd-a-Tongue",
+   "matchNames": [
+    "Odd-a-Tongue",
+    "Odd"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c2/5",
+    "c2/7",
+    "c2/9",
+    "c3/2",
+    "c3/3",
+    "c3/5",
+    "c5/8",
+    "c5/15",
+    "c6/8",
+    "c6/9",
+    "c6/11",
+    "c7/1",
+    "c9/6",
+    "c9/7",
+    "c11/2",
+    "c12/6",
+    "c13/2",
+    "c13/3",
+    "c13/4",
+    "c14/3",
+    "c14/4",
+    "c14/5",
+    "c14/6",
+    "c16/2",
+    "c17/1",
+    "c17/2",
+    "c17/4",
+    "c17/5",
+    "c17/15",
+    "c17/17",
+    "c17/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "herstein",
+   "label": "Herstein",
+   "matchNames": [
+    "Herstein"
+   ],
+   "units": [
+    "c1/4",
+    "c3/1",
+    "c3/2",
+    "c3/3",
+    "c9/4",
+    "c9/6",
+    "c9/7",
+    "c9/8",
+    "c10/7",
+    "c10/14",
+    "c10/16",
+    "c10/18",
+    "c11/1",
+    "c11/9",
+    "c12/2",
+    "c12/9",
+    "c13/6",
+    "c14/2",
+    "c15/1",
+    "c15/2",
+    "c15/4",
+    "c15/5",
+    "c15/6",
+    "c15/7",
+    "c15/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorwald",
+   "label": "Thorwald",
+   "matchNames": [
+    "Thorwald"
+   ],
+   "units": [
+    "c1/1",
+    "c7/1",
+    "c7/4",
+    "c7/5",
+    "c7/7",
+    "c7/8",
+    "c7/10",
+    "c7/12",
+    "c7/14",
+    "c7/15",
+    "c7/16",
+    "c7/18",
+    "c7/19",
+    "c7/20",
+    "c7/21",
+    "c7/22",
+    "c7/24",
+    "c7/25",
+    "c8/1",
+    "c8/2",
+    "c8/3",
+    "c9/1",
+    "c12/9",
+    "c15/10",
+    "c17/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arngrim",
+   "label": "Arngrim",
+   "matchNames": [
+    "Arn-grim",
+    "Arngrim"
+   ],
+   "units": [
+    "c1/3",
+    "c2/2",
+    "c2/3",
+    "c2/4",
+    "c5/8",
+    "c5/15",
+    "c6/1",
+    "c6/3",
+    "c6/5",
+    "c6/7",
+    "c7/4",
+    "c7/5",
+    "c7/6",
+    "c7/10",
+    "c7/11",
+    "c7/13",
+    "c7/18",
+    "c7/21",
+    "c7/24",
+    "c8/1",
+    "c8/7",
+    "c8/8",
+    "c12/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thord",
+   "label": "Thord",
+   "matchNames": [
+    "Thord"
+   ],
+   "units": [
+    "c11/1",
+    "c11/2",
+    "c11/4",
+    "c11/5",
+    "c11/6",
+    "c11/8",
+    "c11/9",
+    "c11/11",
+    "c11/12",
+    "c11/13",
+    "c11/15",
+    "c11/16",
+    "c12/1",
+    "c12/4",
+    "c12/5",
+    "c12/7",
+    "c13/3",
+    "c13/4",
+    "c14/2",
+    "c14/3",
+    "c14/4",
+    "c15/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorod",
+   "label": "Thorod",
+   "matchNames": [
+    "Thorod"
+   ],
+   "units": [
+    "c1/1",
+    "c16/2",
+    "c16/3",
+    "c16/4",
+    "c16/6",
+    "c17/3",
+    "c17/4",
+    "c17/5",
+    "c17/6",
+    "c17/7",
+    "c17/9",
+    "c17/11",
+    "c17/13",
+    "c17/14",
+    "c17/15",
+    "c17/16",
+    "c17/17",
+    "c17/18"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorkel",
+   "label": "Thorkel",
+   "matchNames": [
+    "Thorkel"
+   ],
+   "units": [
+    "c10/1",
+    "c10/2",
+    "c10/3",
+    "c10/4",
+    "c10/6",
+    "c10/8",
+    "c10/9",
+    "c10/10",
+    "c10/12",
+    "c10/13",
+    "c10/14",
+    "c10/19",
+    "c10/20",
+    "c11/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi",
+   "label": "Helgi",
+   "matchNames": [
+    "Helgi"
+   ],
+   "units": [
+    "c1/3",
+    "c1/5",
+    "c2/1",
+    "c2/4",
+    "c5/4",
+    "c6/1",
+    "c6/3",
+    "c6/4",
+    "c6/11",
+    "c6/12",
+    "c8/6",
+    "c13/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hen-thorir",
+   "label": "Hen Thorir",
+   "matchNames": [
+    "Hen Thorir"
+   ],
+   "units": [
+    "c1/6",
+    "c1/7",
+    "c5/1",
+    "c7/15",
+    "c12/9",
+    "c13/1",
+    "c15/8",
+    "c17/16",
+    "c17/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jofrid",
+   "label": "Jofrid",
+   "matchNames": [
+    "Jofrid"
+   ],
+   "units": [
+    "c1/1",
+    "c10/9",
+    "c16/1",
+    "c16/2",
+    "c16/3",
+    "c16/4",
+    "c17/11",
+    "c17/17",
+    "c17/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arngrim-the-priest",
+   "label": "Arngrim the priest",
+   "matchNames": [
+    "Arngrim the priest"
+   ],
+   "units": [
+    "c1/3",
+    "c2/1",
+    "c8/6",
+    "c10/20",
+    "c12/2",
+    "c13/2",
+    "c15/10",
+    "c15/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbiorn",
+   "label": "Thorbiorn",
+   "matchNames": [
+    "the Strider",
+    "Thorbiorn"
+   ],
+   "units": [
+    "c9/4",
+    "c9/6",
+    "c9/7",
+    "c9/8",
+    "c10/1",
+    "c10/2",
+    "c10/5",
+    "c10/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "erne",
+   "label": "Erne",
+   "matchNames": [
+    "Erne"
+   ],
+   "units": [
+    "c2/5",
+    "c2/6",
+    "c2/8",
+    "c3/2",
+    "c3/3",
+    "c3/4",
+    "c8/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorkel-welt",
+   "label": "Thorkel Welt",
+   "matchNames": [
+    "Thorkel Welt"
+   ],
+   "units": [
+    "c1/5",
+    "c10/1",
+    "c10/9",
+    "c11/1",
+    "c12/1",
+    "c13/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thord-gellir",
+   "label": "Thord Gellir",
+   "matchNames": [
+    "Thord Gellir"
+   ],
+   "units": [
+    "c10/9",
+    "c10/15",
+    "c11/1",
+    "c13/3",
+    "c14/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorwald-oddson",
+   "label": "Thorwald Oddson",
+   "matchNames": [
+    "Thorwald Oddson"
+   ],
+   "units": [
+    "c7/1",
+    "c10/20",
+    "c12/3",
+    "c12/9",
+    "c15/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thurid",
+   "label": "Thurid",
+   "matchNames": [
+    "Thurid"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c10/9",
+    "c10/14",
+    "c11/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ornolf",
+   "label": "Ornolf",
+   "matchNames": [
+    "Ornolf"
+   ],
+   "units": [
+    "c15/1",
+    "c15/7",
+    "c15/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helga",
+   "label": "Helga",
+   "matchNames": [
+    "Helga"
+   ],
+   "units": [
+    "c1/5",
+    "c10/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jorun",
+   "label": "Jorun",
+   "matchNames": [
+    "Jorun"
+   ],
+   "units": [
+    "c1/1",
+    "c13/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vidfari",
+   "label": "Vidfari",
+   "matchNames": [
+    "Vidfari"
+   ],
+   "units": [
+    "c7/1",
+    "c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alf-a-dales",
+   "label": "Alf-a-dales",
+   "matchNames": [
+    "Alf-a-dales"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "blund-ketil",
+   "label": "Blund-ketil",
+   "matchNames": [
+    "Blund-ketil"
+   ],
+   "units": [
+    "c11/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eastman-erne",
+   "label": "Eastman Erne",
+   "matchNames": [
+    "Eastman Erne"
+   ],
+   "units": [
+    "c13/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "erne-the-eastman",
+   "label": "Erne the Eastman",
+   "matchNames": [
+    "Erne the Eastman"
+   ],
+   "units": [
+    "c8/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ernie",
+   "label": "Ernie",
+   "matchNames": [
+    "Ernie"
+   ],
+   "units": [
+    "c8/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "geir-the-wealthy",
+   "label": "Geir the Wealthy",
+   "matchNames": [
+    "Geir the Wealthy"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goi",
+   "label": "Goi",
+   "matchNames": [
+    "Goi"
+   ],
+   "units": [
+    "c4/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnar-hlifarson",
+   "label": "Gunnar Hlifarson",
+   "matchNames": [
+    "Gunnar Hlifarson"
+   ],
+   "units": [
+    "c16/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnar-of-lithend",
+   "label": "Gunnar of Lithend",
+   "matchNames": [
+    "Gunnar of Lithend"
+   ],
+   "units": [
+    "c17/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnwald",
+   "label": "Gunnwald",
+   "matchNames": [
+    "Gunnwald"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "helgi-arngrimson",
+   "label": "Helgi Arngrimson",
+   "matchNames": [
+    "Helgi Arngrimson"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hlifar",
+   "label": "Hlifar",
+   "matchNames": [
+    "Hlifar"
+   ],
+   "units": [
+    "c10/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hogni",
+   "label": "Hogni",
+   "matchNames": [
+    "Hogni"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hromund",
+   "label": "Hromund",
+   "matchNames": [
+    "Hromund"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ketil-blund",
+   "label": "Ketil Blund",
+   "matchNames": [
+    "Ketil Blund"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "onund-broadbeard",
+   "label": "Onund Broadbeard",
+   "matchNames": [
+    "Onund Broadbeard"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orlyg-of-esjuberg",
+   "label": "Orlyg of Esjuberg",
+   "matchNames": [
+    "Orlyg of Esjuberg"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-biorn",
+   "label": "Red Biorn",
+   "matchNames": [
+    "Red Biorn"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgeir-of-withymere",
+   "label": "Thorgeir of Withymere",
+   "matchNames": [
+    "Thorgeir of Withymere"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorir-the-stamper",
+   "label": "Thorir the Stamper",
+   "matchNames": [
+    "Thorir the Stamper"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorolf-fox",
+   "label": "Thorolf Fox",
+   "matchNames": [
+    "Thorolf Fox"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorstein-egilson-of-burg",
+   "label": "Thorstein Egilson of Burg",
+   "matchNames": [
+    "Thorstein Egilson of Burg"
+   ],
+   "units": [
+    "c17/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torfi",
+   "label": "Torfi",
+   "matchNames": [
+    "Torfi"
+   ],
+   "units": [
+    "c17/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torn",
+   "label": "Torn",
+   "matchNames": [
+    "Torn"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valbrand",
+   "label": "Valbrand",
+   "matchNames": [
+    "Valbrand"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valthiof",
+   "label": "Valthiof",
+   "matchNames": [
+    "Valthiof"
+   ],
+   "units": [
+    "c1/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "welt",
+   "label": "Welt",
+   "matchNames": [
+    "Welt"
+   ],
+   "units": [
+    "c10/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wolf-of-fitiar",
+   "label": "Wolf of Fitiar",
+   "matchNames": [
+    "Wolf of Fitiar"
+   ],
+   "units": [
+    "c1/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "ornolfsdale",
+   "label": "Ornolfsdale",
+   "matchNames": [
+    "Ornolfsdale"
+   ],
+   "units": [
+    "c1/4",
+    "c9/6",
+    "c13/6",
+    "c15/1",
+    "c16/1",
+    "c16/2",
+    "c17/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hwamm",
+   "label": "Hwamm",
+   "matchNames": [
+    "Hwamm"
+   ],
+   "units": [
+    "c1/5",
+    "c11/1",
+    "c11/11",
+    "c12/1",
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northtongue",
+   "label": "Northtongue",
+   "matchNames": [
+    "Northtongue"
+   ],
+   "units": [
+    "c1/3",
+    "c2/1",
+    "c6/1",
+    "c7/1",
+    "c12/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gunnarstead",
+   "label": "Gunnarstead",
+   "matchNames": [
+    "Gunnarstead"
+   ],
+   "units": [
+    "c10/9",
+    "c12/1",
+    "c13/6",
+    "c14/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broadlairstead",
+   "label": "Broadlairstead",
+   "matchNames": [
+    "Broadlairstead"
+   ],
+   "units": [
+    "c1/1",
+    "c1/2",
+    "c6/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgfirth",
+   "label": "Burgfirth",
+   "matchNames": [
+    "Burgfirth"
+   ],
+   "units": [
+    "c1/1",
+    "c2/5",
+    "c12/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lithe",
+   "label": "Lithe",
+   "matchNames": [
+    "Lithe"
+   ],
+   "units": [
+    "c4/1",
+    "c8/1",
+    "c16/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-tongue",
+   "label": "North-tongue",
+   "matchNames": [
+    "North-tongue"
+   ],
+   "units": [
+    "c1/7",
+    "c7/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northwater",
+   "label": "Northwater",
+   "matchNames": [
+    "Northwater"
+   ],
+   "units": [
+    "c1/5",
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northwaterdale",
+   "label": "Northwaterdale",
+   "matchNames": [
+    "Northwaterdale"
+   ],
+   "units": [
+    "c1/5",
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reekdale",
+   "label": "Reekdale",
+   "matchNames": [
+    "Reekdale"
+   ],
+   "units": [
+    "c1/1",
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thwartwaterlithe",
+   "label": "Thwartwaterlithe",
+   "matchNames": [
+    "Thwartwaterlithe"
+   ],
+   "units": [
+    "c13/2",
+    "c16/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "whitewater",
+   "label": "Whitewater",
+   "matchNames": [
+    "Whitewater"
+   ],
+   "units": [
+    "c13/2",
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "akraness",
+   "label": "Akraness",
+   "matchNames": [
+    "Akraness"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armans-fell",
+   "label": "Armans-fell",
+   "matchNames": [
+    "Armans-fell"
+   ],
+   "units": [
+    "c14/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "blundwater",
+   "label": "Blundwater",
+   "matchNames": [
+    "Blundwater"
+   ],
+   "units": [
+    "c1/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broadfirth",
+   "label": "Broadfirth",
+   "matchNames": [
+    "Broadfirth"
+   ],
+   "units": [
+    "c13/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "broadlair-stead",
+   "label": "Broadlair-stead",
+   "matchNames": [
+    "Broadlair-stead"
+   ],
+   "units": [
+    "c9/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dales",
+   "label": "Dales",
+   "matchNames": [
+    "Dales"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyiaford",
+   "label": "Eyiaford",
+   "matchNames": [
+    "Eyiaford"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heigiwater",
+   "label": "Heigiwater",
+   "matchNames": [
+    "Heigiwater"
+   ],
+   "units": [
+    "c2/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "holtbeacon-heath",
+   "label": "Holtbeacon Heath",
+   "matchNames": [
+    "Holtbeacon Heath"
+   ],
+   "units": [
+    "c1/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iceland",
+   "label": "Iceland",
+   "matchNames": [
+    "Iceland"
+   ],
+   "units": [
+    "c17/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3740828"
+   },
+   "point": {
+    "lon": -18,
+    "lat": 65,
+    "featureId": "wikidata:Q3740828",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "nether-mires",
+   "label": "Nether Mires",
+   "matchNames": [
+    "Nether Mires"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-water",
+   "label": "North water",
+   "matchNames": [
+    "North water"
+   ],
+   "units": [
+    "c9/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northwater-dale",
+   "label": "Northwater-dale",
+   "matchNames": [
+    "Northwater-dale"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "matchNames": [
+    "Norway"
+   ],
+   "units": [
+    "c17/18"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q20"
+   },
+   "point": {
+    "lon": 10.683333333333334,
+    "lat": 59.93333333333333,
+    "featureId": "wikidata:Q20",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ornolfe-dale",
+   "label": "Ornolfe-dale",
+   "matchNames": [
+    "Ornolfe-dale"
+   ],
+   "units": [
+    "c9/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ornolfs-dale",
+   "label": "Ornolfs-dale",
+   "matchNames": [
+    "Ornolfs-dale"
+   ],
+   "units": [
+    "c17/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scotland",
+   "label": "Scotland",
+   "matchNames": [
+    "Scotland"
+   ],
+   "units": [
+    "c15/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q230791"
+   },
+   "point": {
+    "lon": -5,
+    "lat": 57,
+    "featureId": "wikidata:Q230791",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "skaney-fell",
+   "label": "Skaney-fell",
+   "matchNames": [
+    "Skaney-fell"
+   ],
+   "units": [
+    "c17/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skorradale",
+   "label": "Skorradale",
+   "matchNames": [
+    "Skorradale"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "staff-holt",
+   "label": "Staff holt",
+   "matchNames": [
+    "Staff holt"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "staff-holts-tongue",
+   "label": "Staff holts-tongue",
+   "matchNames": [
+    "Staff holts-tongue"
+   ],
+   "units": [
+    "c9/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "staffholtstongue",
+   "label": "Staffholtstongue",
+   "matchNames": [
+    "Staffholtstongue"
+   ],
+   "units": [
+    "c13/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stoneford",
+   "label": "Stoneford",
+   "matchNames": [
+    "Stoneford"
+   ],
+   "units": [
+    "c17/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swigni-skarth",
+   "label": "Swigni-skarth",
+   "matchNames": [
+    "Swigni-skarth"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swigniskarth",
+   "label": "Swigniskarth",
+   "matchNames": [
+    "Swigniskarth"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-neck",
+   "label": "the Neck",
+   "matchNames": [
+    "the Neck"
+   ],
+   "units": [
+    "c17/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-strand",
+   "label": "the Strand",
+   "matchNames": [
+    "the Strand"
+   ],
+   "units": [
+    "c10/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-tongue",
+   "label": "the Tongue",
+   "matchNames": [
+    "the Tongue"
+   ],
+   "units": [
+    "c17/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-water",
+   "label": "the Water",
+   "matchNames": [
+    "the Water"
+   ],
+   "units": [
+    "c1/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thingstead",
+   "label": "Thingstead",
+   "matchNames": [
+    "Thingstead"
+   ],
+   "units": [
+    "c14/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thrall-stream",
+   "label": "Thrall stream",
+   "matchNames": [
+    "Thrall stream"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thwartlithe",
+   "label": "Thwartlithe",
+   "matchNames": [
+    "Thwartlithe"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "woodstrand",
+   "label": "Woodstrand",
+   "matchNames": [
+    "Woodstrand"
+   ],
+   "units": [
+    "c10/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "althing",
+   "label": "Althing",
+   "matchNames": [
+    "Althing"
+   ],
+   "units": [
+    "c5/11",
+    "c11/2",
+    "c12/2",
+    "c12/3",
+    "c13/4"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thing-of-thingness",
+   "label": "Thing of Thingness",
+   "matchNames": [
+    "Thing of Thingness"
+   ],
+   "units": [
+    "c12/9"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "eastmen",
+   "label": "Eastmen",
+   "matchNames": [
+    "Eastmen"
+   ],
+   "units": [
+    "c2/9",
+    "c3/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "east-men",
+   "label": "East-men",
+   "matchNames": [
+    "East-men"
+   ],
+   "units": [
+    "c9/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "odd-s-folk",
+   "label": "Odd's folk",
+   "matchNames": [
+    "Odd's folk"
+   ],
+   "units": [
+    "c13/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "the Thing",
+   "kind": "other"
+  },
+  {
+   "label": "Sleepthorn",
+   "kind": "other"
+  },
+  {
+   "label": "Thorri-tide",
+   "kind": "other"
+  }
+ ],
+ "relations": [
+  {
+   "person": "jorun",
+   "place": "broadlairstead",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "broadlairstead",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "burgfirth",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "reekdale",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thurid",
+   "place": "broadlairstead",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "torn",
+   "place": "broadlairstead",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim",
+   "place": "northtongue",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "blundketil",
+   "place": "ornolfsdale",
+   "unit": "c1/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "hwamm",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "northwaterdale",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "swigniskarth",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "holtbeacon-heath",
+   "unit": "c1/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "north-tongue",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "the-water",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim-the-priest",
+   "place": "northtongue",
+   "unit": "c2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "northtongue",
+   "unit": "c2/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "heigiwater",
+   "unit": "c2/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "heigiwater",
+   "unit": "c2/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "erne",
+   "place": "burgfirth",
+   "unit": "c2/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "akraness",
+   "unit": "c3/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "blundketil",
+   "place": "lithe",
+   "unit": "c4/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim",
+   "place": "northtongue",
+   "unit": "c6/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "northtongue",
+   "unit": "c6/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "northtongue",
+   "unit": "c6/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "broadlairstead",
+   "unit": "c6/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "broadlairstead",
+   "unit": "c6/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorwald-oddson",
+   "place": "northtongue",
+   "unit": "c7/1",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vidfari",
+   "place": "northtongue",
+   "unit": "c7/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "north-tongue",
+   "unit": "c7/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim",
+   "place": "lithe",
+   "unit": "c8/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi-arngrimson",
+   "place": "lithe",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "lithe",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorwald",
+   "place": "lithe",
+   "unit": "c8/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vidfari",
+   "place": "lithe",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "blundketil",
+   "place": "ornolfe-dale",
+   "unit": "c9/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorwald",
+   "place": "ornolfe-dale",
+   "unit": "c9/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "broadlair-stead",
+   "unit": "c9/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "ornolfsdale",
+   "unit": "c9/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "broadlair-stead",
+   "unit": "c9/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "ornolfsdale",
+   "unit": "c9/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "broadlair-stead",
+   "unit": "c9/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "ornolfsdale",
+   "unit": "c9/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "staff-holts-tongue",
+   "unit": "c9/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "north-water",
+   "unit": "c9/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "staff-holts-tongue",
+   "unit": "c9/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "north-water",
+   "unit": "c9/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "swigni-skarth",
+   "unit": "c10/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar-hlifarson",
+   "place": "gunnarstead",
+   "unit": "c10/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar-hlifarson",
+   "place": "the-strand",
+   "unit": "c10/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "woodstrand",
+   "unit": "c10/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "gunnarstead",
+   "unit": "c10/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "the-strand",
+   "unit": "c10/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "hwamm",
+   "unit": "c11/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "hwamm",
+   "unit": "c11/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "hwamm",
+   "unit": "c11/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "hwamm",
+   "unit": "c11/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "gunnarstead",
+   "unit": "c12/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord",
+   "place": "gunnarstead",
+   "unit": "c12/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "gunnarstead",
+   "unit": "c12/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "burgfirth",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "northtongue",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "burgfirth",
+   "unit": "c12/9",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord",
+   "place": "burgfirth",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord",
+   "place": "northtongue",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "burgfirth",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "northtongue",
+   "unit": "c12/9",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim-the-priest",
+   "place": "thwartwaterlithe",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arngrim-the-priest",
+   "place": "northwater-dale",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "helgi",
+   "place": "hwamm",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "dales",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "reekdale",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "skorradale",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "nether-mires",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "staffholtstongue",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel-welt",
+   "place": "northwaterdale",
+   "unit": "c13/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "whitewater",
+   "unit": "c13/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "thrall-stream",
+   "unit": "c13/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "northwater",
+   "unit": "c13/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "eyiaford",
+   "unit": "c13/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "staff-holt",
+   "unit": "c13/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "whitewater",
+   "unit": "c13/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "thrall-stream",
+   "unit": "c13/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "broadfirth",
+   "unit": "c13/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eastman-erne",
+   "place": "ornolfsdale",
+   "unit": "c13/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "ornolfsdale",
+   "unit": "c13/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "gunnarstead",
+   "unit": "c13/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "gunnarstead",
+   "unit": "c14/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "gunnarstead",
+   "unit": "c14/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord-gellir",
+   "place": "armans-fell",
+   "unit": "c14/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "thingstead",
+   "unit": "c14/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thord",
+   "place": "thingstead",
+   "unit": "c14/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "herstein",
+   "place": "ornolfsdale",
+   "unit": "c15/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorwald-oddson",
+   "place": "scotland",
+   "unit": "c15/10",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar-hlifarson",
+   "place": "ornolfsdale",
+   "unit": "c16/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jofrid",
+   "place": "ornolfsdale",
+   "unit": "c16/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jofrid",
+   "place": "ornolfsdale",
+   "unit": "c16/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorod",
+   "place": "thwartwaterlithe",
+   "unit": "c16/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorod",
+   "place": "ornolfsdale",
+   "unit": "c16/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "lithe",
+   "unit": "c16/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd-a-tongue",
+   "place": "stoneford",
+   "unit": "c17/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "torfi",
+   "place": "the-neck",
+   "unit": "c17/5",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "torfi",
+   "place": "stoneford",
+   "unit": "c17/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "gunnar",
+   "place": "ornolfsdale",
+   "unit": "c17/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorod",
+   "place": "ornolfsdale",
+   "unit": "c17/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorod",
+   "place": "norway",
+   "unit": "c17/18",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

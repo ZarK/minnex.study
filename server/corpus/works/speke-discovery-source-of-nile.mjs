@@ -1,0 +1,77 @@
+// Journal of the Discovery of the Source of the Nile: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as SPEKE_DISCOVERY_SOURCE_OF_NILE_ASSETS, DOWNLOAD_BYTES as SPEKE_DISCOVERY_SOURCE_OF_NILE_DOWNLOAD_BYTES } from '../sources/speke-discovery-source-of-nile-source.mjs'
+
+export const WORK = {
+  id: 'speke-discovery-source-of-nile',
+  title: 'Journal of the Discovery of the Source of the Nile',
+  authors: ['John Hanning Speke'],
+  originalLanguage: 'eng',
+  firstPublished: 1863,
+  editions: [{
+    id: 'gutenberg-speke-discovery-source-of-nile',
+    resourceId: 'speke-discovery-source-of-nile',
+    label: 'Project Gutenberg 3284',
+    language: 'eng',
+    format: 'gutenberg-html',
+    encoding: 'declared',
+    textAssetId: SPEKE_DISCOVERY_SOURCE_OF_NILE_ASSETS[0].id,
+    assetIds: [SPEKE_DISCOVERY_SOURCE_OF_NILE_ASSETS[0].id],
+    leaveOutDivisions: [
+      'By John Hanning Speke',
+      'Editor\'s Note',
+    ],
+    spinePaths: [
+      'discovery-of-the-source-of-the/introduction', 'discovery-of-the-source-of-the/geography', 'discovery-of-the-source-of-the/atmospheric-agents',
+      'discovery-of-the-source-of-the/flora', 'discovery-of-the-source-of-the/fauna', 'discovery-of-the-source-of-the/wanguana-or-freed-men',
+      'journal-of-the-discovery-of-the/c1', 'journal-of-the-discovery-of-the/c2', 'journal-of-the-discovery-of-the/c3',
+      'journal-of-the-discovery-of-the/c4', 'journal-of-the-discovery-of-the/c5', 'journal-of-the-discovery-of-the/c6',
+      'journal-of-the-discovery-of-the/c7', 'journal-of-the-discovery-of-the/c8', 'journal-of-the-discovery-of-the/c9',
+      'journal-of-the-discovery-of-the/c10', 'journal-of-the-discovery-of-the/c11', 'journal-of-the-discovery-of-the/c12',
+      'journal-of-the-discovery-of-the/c13', 'journal-of-the-discovery-of-the/c14', 'journal-of-the-discovery-of-the/c15',
+      'journal-of-the-discovery-of-the/c16', 'journal-of-the-discovery-of-the/c17', 'journal-of-the-discovery-of-the/c18',
+      'journal-of-the-discovery-of-the/c19', 'journal-of-the-discovery-of-the/c20', 'journal-of-the-discovery-of-the/conclusion',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'speke-discovery-source-of-nile',
+  shelf: { author: 'John Hanning Speke', region: 'Africa', setting: 'Zanzibar, Karagwe, Buganda, Lake Victoria and the Upper Nile', startYear: 1860, endYear: 1863 },
+  kind: 'corpus',
+  category: 'travels-and-expeditions',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Journal of the Discovery of the Source of the Nile',
+  summary: 'John Hanning Speke’s journal of his march with James Grant from Zanzibar to Lake Victoria, his months at the courts of Karagwe, Buganda and Bunyoro, and the journey down the Nile to Gondokoro.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/3284',
+  reviewedVersion: 'eBook #3284 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #3284 as HTML, read on 2026-12-14',
+  rights: 'Public domain: John Hanning Speke died in 1864; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Journal of the Discovery of the Source of the Nile by John Hanning Speke; electronic text from Project Gutenberg.',
+  scope: 'An introduction, 20 chapters and a conclusion in 1,173 paragraphs and 206,642 words',
+  estimatedDownloadBytes: SPEKE_DISCOVERY_SOURCE_OF_NILE_DOWNLOAD_BYTES,
+  requiredDiskBytes: 4_000_000,
+  dependentCapabilities: ['Journal of the Discovery of the Source of the Nile reading', 'Journal of the Discovery of the Source of the Nile search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'speke-discovery-source-of-nile',
+    editionId: 'gutenberg-speke-discovery-source-of-nile',
+    books: 27,
+    firstBook: 'discovery-of-the-source-of-the/introduction',
+    lastBook: 'journal-of-the-discovery-of-the/conclusion',
+    units: 1173,
+    words: 206_642,
+    footnotes: 28,
+    divisionsSha256: 'a275e60d6c902cddbe1a500038d4effb900132e72e8e640f60484eeabae3a4f8',
+    title: 'The Discovery of the Source of the Nile',
+    author: 'John Hanning Speke',
+    samples: [
+      ['discovery-of-the-source-of-the/introduction', 1, 'In the following pages I have endeavoure'],
+      ['journal-of-the-discovery-of-the/c8', 1, 'Relief from Protectors and Pillagers—The'],
+      ['journal-of-the-discovery-of-the/conclusion', 12, 'Since then, I have heard that Captain Bo'],
+    ],
+  },
+  assets: SPEKE_DISCOVERY_SOURCE_OF_NILE_ASSETS,
+}

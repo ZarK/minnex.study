@@ -1,0 +1,118 @@
+{
+  "format": "minnex.study-lineage/1",
+  "worldId": "aethelgard",
+  "version": "1.0.0",
+  "title": "Rulers of the Iron Coast",
+  "source": "Aethelgard World Atlas",
+  "builtAt": "2026-12-30",
+  "trustTier": "publisher",
+  "license": {
+    "spdx": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial": "allowed",
+    "limits": [],
+    "attribution": "Aethelgard Lineage Registry (CC BY-SA 4.0).",
+    "acceptance": "none"
+  },
+  "offices": [
+    {
+      "officeId": "world:aethelgard:office:iron-crown",
+      "label": "Monarch of the Iron Coast",
+      "realmId": "world:aethelgard:realm:iron-coast",
+      "surfaceId": "iron-coast",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Iron_Crown"
+    }
+  ],
+  "houses": [
+    {
+      "houseId": "world:aethelgard:house:skarn",
+      "label": "House of Skarn",
+      "parentHouseId": null,
+      "foundedTick": -120,
+      "colorHex": "#6d4c3d",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/House_of_Skarn"
+    },
+    {
+      "houseId": "world:aethelgard:house:ravenhold-skarn",
+      "label": "House of Ravenhold-Skarn",
+      "parentHouseId": "world:aethelgard:house:skarn",
+      "foundedTick": 28,
+      "colorHex": "#4a5d6e",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/House_of_Ravenhold-Skarn"
+    }
+  ],
+  "people": [
+    {
+      "personId": "world:aethelgard:person:aldric-i",
+      "label": "Aldric I",
+      "aliases": [
+        "Aldric the Founder"
+      ],
+      "houseIds": [
+        "world:aethelgard:house:skarn"
+      ],
+      "parentIds": [],
+      "spouseIds": [
+        "world:aethelgard:person:astrid-of-vel"
+      ],
+      "birthTick": -24,
+      "deathTick": 34,
+      "birthPlaceId": "world:aethelgard:place:old-skarn",
+      "deathPlaceId": "world:aethelgard:place:ravenhold",
+      "summary": "Unifier of the seven ironholds.",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Aldric_I"
+    },
+    {
+      "personId": "world:aethelgard:person:astrid-of-vel",
+      "label": "Astrid of Vel",
+      "houseIds": [
+        "world:aethelgard:house:skarn"
+      ],
+      "parentIds": [],
+      "spouseIds": [
+        "world:aethelgard:person:aldric-i"
+      ],
+      "birthTick": -20,
+      "deathTick": 41,
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Astrid_of_Vel"
+    },
+    {
+      "personId": "world:aethelgard:person:freya-i",
+      "label": "Freya I",
+      "houseIds": [
+        "world:aethelgard:house:ravenhold-skarn"
+      ],
+      "parentIds": [
+        "world:aethelgard:person:aldric-i",
+        "world:aethelgard:person:astrid-of-vel"
+      ],
+      "spouseIds": [],
+      "birthTick": 4,
+      "deathTick": 72,
+      "summary": "Builder of Ravenhold Citadel.",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Freya_I"
+    }
+  ],
+  "reigns": [
+    {
+      "reignId": "world:aethelgard:reign:aldric-i-crown",
+      "personId": "world:aethelgard:person:aldric-i",
+      "officeId": "world:aethelgard:office:iron-crown",
+      "realmId": "world:aethelgard:realm:iron-coast",
+      "startTick": 1,
+      "endTick": 34,
+      "succeededByPersonId": "world:aethelgard:person:freya-i",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Aldric_I#Reign"
+    },
+    {
+      "reignId": "world:aethelgard:reign:freya-i-crown",
+      "personId": "world:aethelgard:person:freya-i",
+      "officeId": "world:aethelgard:office:iron-crown",
+      "realmId": "world:aethelgard:realm:iron-coast",
+      "startTick": 34,
+      "endTick": 72,
+      "precededByPersonId": "world:aethelgard:person:aldric-i",
+      "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Freya_I#Reign"
+    }
+  ]
+}

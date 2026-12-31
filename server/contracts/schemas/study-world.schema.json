@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minnex.app/schemas/study/study-world.v1.schema.json",
+  "title": "Minnex Study World Manifest (minnex.study-world/1)",
+  "description": "Multi-surface universe manifest defining custom worlds, calendars, spatial projections, semantic layer slots, craft capabilities, and cross-surface portals.",
+  "type": "object",
+  "required": [
+    "format",
+    "worldId",
+    "version",
+    "title",
+    "summary",
+    "defaultSurfaceId",
+    "entityNamespace",
+    "calendar",
+    "surfaces"
+  ],
+  "properties": {
+    "format": { "const": "minnex.study-world/1" },
+    "worldId": { "$ref": "#/$defs/slug" },
+    "version": { "$ref": "#/$defs/version" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "defaultSurfaceId": { "$ref": "#/$defs/slug" },
+    "entityNamespace": {
+      "type": "string",
+      "pattern": "^world:[a-z0-9][a-z0-9._-]{0,63}$",
+      "description": "Canonical identity prefix for entities belonging to this world, e.g. world:aethelgard."
+    },
+    "trustTier": {
+      "type": "string",
+      "enum": ["official", "publisher", "local"]
+    },
+    "license": { "$ref": "#/$defs/license" },
+    "calendar": { "$ref": "#/$defs/calendar" },
+    "surfaces": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/surface" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z._+-]{0,63}$"
+    },
+    "position": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "hexColor": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "license": {
+      "type": "object",
+      "required": ["spdx", "commercial", "limits", "attribution", "acceptance"],
+      "properties": {
+        "spdx": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "file": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "commercial": { "type": "string", "enum": ["allowed", "restricted", "unknown"] },
+        "limits": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 300 }
+        },
+        "attribution": { "type": ["string", "null"], "maxLength": 1000 },
+        "acceptance": { "type": "string", "enum": ["required", "none"] }
+      },
+      "if": {
+        "properties": { "acceptance": { "const": "required" } },
+        "required": ["acceptance"]
+      },
+      "then": { "required": ["file"] },
+      "additionalProperties": false
+    },
+    "era": {
+      "type": "object",
+      "required": ["id", "label", "shortLabel", "direction", "startTick", "endTick"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "shortLabel": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "direction": { "type": "string", "enum": ["down", "up"] },
+        "startTick": { "type": ["integer", "null"] },
+        "endTick": { "type": ["integer", "null"] },
+        "displayOrigin": { "type": "integer", "minimum": 0, "maximum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "milestone": {
+      "type": "object",
+      "required": ["tick", "label"],
+      "properties": {
+        "tick": { "type": "integer" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "surfaceId": { "$ref": "#/$defs/slug" }
+      },
+      "additionalProperties": false
+    },
+    "calendar": {
+      "type": "object",
+      "required": ["id", "label", "epochTick", "minTick", "maxTick", "defaultTick", "eras", "scrubberMilestones"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "unitLabel": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "epochTick": { "type": "integer" },
+        "minTick": { "type": "integer" },
+        "maxTick": { "type": "integer" },
+        "defaultTick": { "type": "integer" },
+        "eras": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/era" }
+        },
+        "scrubberMilestones": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/milestone" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "level": {
+      "type": "object",
+      "required": ["levelId", "label", "elevationOrder"],
+      "properties": {
+        "levelId": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "elevationOrder": { "type": "integer" },
+        "default": { "type": "boolean" },
+        "floorplanAsset": { "type": "string", "minLength": 1, "maxLength": 260 }
+      },
+      "additionalProperties": false
+    },
+    "spatialSpherical": {
+      "type": "object",
+      "required": ["crs"],
+      "properties": {
+        "crs": { "const": "spherical-lonlat" },
+        "radiusKm": { "type": "number", "exclusiveMinimum": 0 },
+        "bounds": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "defaultCenter": { "$ref": "#/$defs/position" },
+        "defaultZoom": { "type": "number", "minimum": 0, "maximum": 24 },
+        "minZoom": { "type": "number", "minimum": 0, "maximum": 24 },
+        "maxZoom": { "type": "number", "minimum": 0, "maximum": 24 }
+      },
+      "additionalProperties": false
+    },
+    "spatialPlanar": {
+      "type": "object",
+      "required": ["crs", "bounds", "unitScaleKm"],
+      "properties": {
+        "crs": { "const": "planar-bounds" },
+        "bounds": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "unitScaleKm": { "type": "number", "exclusiveMinimum": 0 },
+        "origin": { "type": "string", "enum": ["bottom-left", "top-left", "center"] },
+        "defaultCenter": { "$ref": "#/$defs/position" },
+        "defaultZoom": { "type": "number", "minimum": 0, "maximum": 24 },
+        "minZoom": { "type": "number", "minimum": 0, "maximum": 24 },
+        "maxZoom": { "type": "number", "minimum": 0, "maximum": 24 }
+      },
+      "additionalProperties": false
+    },
+    "semanticLayerSlot": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "sourceAsset": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "sourceFormat": {
+          "type": "string",
+          "enum": [
+            "geojson",
+            "pmtiles-vector",
+            "pmtiles-raster",
+            "pmtiles-dem",
+            "raster-image",
+            "heightmap-png",
+            "sqlite",
+            "procedural"
+          ]
+        },
+        "timeBehavior": {
+          "type": "string",
+          "enum": ["follows-tick", "follows-year", "nearest-snapshot", "all-times", "reference"]
+        },
+        "defaultVisible": { "type": "boolean" },
+        "defaultOpacity": { "type": "number", "minimum": 0, "maximum": 1 },
+        "defaultBlend": { "type": "string", "enum": ["tint", "multiply", "soft-light"] },
+        "elevationEncoding": { "type": "string", "enum": ["terrarium", "mapbox", "grayscale-heightmap"] },
+        "elevationRangeMeters": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "optionalPackId": { "$ref": "#/$defs/slug" }
+      },
+      "additionalProperties": false
+    },
+    "semanticLayers": {
+      "type": "object",
+      "properties": {
+        "polities": { "$ref": "#/$defs/semanticLayerSlot" },
+        "settlements": { "$ref": "#/$defs/semanticLayerSlot" },
+        "sites": { "$ref": "#/$defs/semanticLayerSlot" },
+        "detail-network": { "$ref": "#/$defs/semanticLayerSlot" },
+        "environment": { "$ref": "#/$defs/semanticLayerSlot" },
+        "traces": { "$ref": "#/$defs/semanticLayerSlot" },
+        "reference-frame": { "$ref": "#/$defs/semanticLayerSlot" },
+        "relief": { "$ref": "#/$defs/semanticLayerSlot" },
+        "imagery": { "$ref": "#/$defs/semanticLayerSlot" },
+        "craft": { "$ref": "#/$defs/semanticLayerSlot" }
+      },
+      "additionalProperties": false
+    },
+    "craft": {
+      "type": "object",
+      "properties": {
+        "waterLines": { "type": "boolean" },
+        "coastalRipples": { "type": "boolean" },
+        "periodShips": { "type": "boolean" },
+        "decals": { "type": "boolean" },
+        "graticule": { "type": "boolean" },
+        "compassRose": { "type": "boolean" },
+        "engravedMapArt": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "stylePreset": {
+      "type": "object",
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "groundHex": { "$ref": "#/$defs/hexColor" },
+        "waterHex": { "$ref": "#/$defs/hexColor" },
+        "inkHex": { "$ref": "#/$defs/hexColor" },
+        "accentHex": { "$ref": "#/$defs/hexColor" },
+        "reliefOn": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "portal": {
+      "type": "object",
+      "required": ["portalId", "label", "fromPosition", "targetSurfaceId"],
+      "properties": {
+        "portalId": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "fromPosition": { "$ref": "#/$defs/position" },
+        "fromLevelId": { "$ref": "#/$defs/slug" },
+        "targetSurfaceId": { "$ref": "#/$defs/slug" },
+        "targetPosition": { "$ref": "#/$defs/position" },
+        "targetLevelId": { "$ref": "#/$defs/slug" },
+        "targetZoom": { "type": "number", "minimum": 0, "maximum": 24 },
+        "kind": {
+          "type": "string",
+          "enum": ["landing-site", "orbital-transfer", "region-zoom", "interior-entry", "warp-lane", "stairwell"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "surface": {
+      "type": "object",
+      "required": ["surfaceId", "title", "kind", "spatial", "semanticLayers"],
+      "properties": {
+        "surfaceId": { "$ref": "#/$defs/slug" },
+        "parentSurfaceId": { "oneOf": [{ "$ref": "#/$defs/slug" }, { "type": "null" }] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "kind": {
+          "type": "string",
+          "enum": ["celestial-overview", "globe", "continent", "structure"]
+        },
+        "levels": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/level" }
+        },
+        "spatial": {
+          "oneOf": [
+            { "$ref": "#/$defs/spatialSpherical" },
+            { "$ref": "#/$defs/spatialPlanar" }
+          ]
+        },
+        "semanticLayers": { "$ref": "#/$defs/semanticLayers" },
+        "craft": { "$ref": "#/$defs/craft" },
+        "stylePresets": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/stylePreset" }
+        },
+        "portals": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/portal" }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

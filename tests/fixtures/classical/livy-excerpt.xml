@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	  <teiHeader xml:lang="eng">
+		    <fileDesc>
+			      <titleStmt>
+				        <title>History of Rome, books 1-10, 21-45</title>
+				        <author>Titus Livius (Livy)</author>
+				        <editor role="translator">Rev. Canon Roberts</editor>
+				        <sponsor>Perseus Project, Tufts University</sponsor>
+				        <principal>Gregory Crane</principal>
+				        <respStmt>
+					          <resp>Prepared under the supervision of</resp>
+					        <name>Bridget Almas</name>
+				        	<name>Lisa Cerrato</name>
+					          <name>William Merrill</name>
+					          <name>David Mimno</name>
+				        	<name>Rashmi Singhal</name>
+					          <name>David Smith</name>
+				        </respStmt>
+				        <funder n="org:NEH">The National Endowment for the Humanities</funder>
+			      </titleStmt>
+			      <extent/>
+			      <publicationStmt>
+				        <publisher>Trustees of Tufts University</publisher>
+				        <pubPlace>Medford, MA</pubPlace>
+				        <authority>Perseus Project</authority>
+			      	<date type="release">1997-10-28</date>
+			      </publicationStmt>
+			      <notesStmt>
+			      <note>Books 21-45 were merged in from phi00121-phi00145 and their book divs carry a source attribute with the originating URN. Books 1-10 were compiled into this file before that per-book directory structure existed and have no recoverable per-book source mapping.</note>
+			      </notesStmt>
+			      <sourceDesc>
+				        <listBibl>
+				        	<biblStruct>
+				        		<monogr>
+				        			<author>Livy</author>
+				        			<title>History of Rome</title>
+				        			<editor role="translator">Rev. Canon Roberts</editor>
+				        			<imprint>
+				        				<pubPlace>London</pubPlace>
+				        				<pubPlace>New York</pubPlace>
+				        				<publisher>J.M. Dent and Sons</publisher>
+				        				<publisher>E. P. Dutton and Co.</publisher>
+				        				<date>1912</date>
+				        			</imprint>
+				        			<biblScope unit="volume">1-2</biblScope>
+				        		</monogr>
+				        		<ref target="https://hdl.handle.net/2027/inu.32000001981283?urlappend=%3Bseq=31%3Bownerid=13510798895862856-45">HathiTrust</ref>
+				        		<ref target="https://hdl.handle.net/2027/wu.89003814845?urlappend=%3Bseq=21%3Bownerid=13510798900510234-25">HathiTrust</ref>
+				        	</biblStruct>
+				        </listBibl>
+			      </sourceDesc>
+		    </fileDesc>
+		    <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+                <p>This pointer pattern extracts book and chapter and section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts book and chapter</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+        </refsDecl>
+			      <!--      <COMPOSITION.HISTORY>Text scanned at Chicago and at Harvard.  B\
+			asic SGML tagging by Scott Ettinger and Roger Travis.</COMPOSITION.HISTORY>
+			&prose.eng.encode;-->
+			<refsDecl>
+				        <refState unit="book"/>
+				        <refState n="chunk" unit="chapter"/>
+			      </refsDecl>
+		    		    <refsDecl xml:id="CTS">
+		    		      <citeStructure match="/TEI/text/body" use="@xml:base">
+		    		        <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
+		    		          <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
+		    		            <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
+		    		          </citeStructure>
+		    		        </citeStructure>
+		    		      </citeStructure>
+		    		    </refsDecl>
+</encodingDesc>
+		    <profileDesc>
+			      <langUsage>
+				        <language ident="eng">English</language>
+				        <language ident="lat">Latin</language>
+				        <language ident="fre">French</language>
+			      </langUsage>
+		    </profileDesc>
+		    <revisionDesc>
+		      <change who="Charles Pletcher" when="2026-09-03">Merged books 21-45 (Rev. Canon Roberts translation, phi00121-phi00145) in as sibling textpart-book divs, converting each book's flat section-milestone markup into nested subtype="section" divs matching the existing books 1-10 structure, dropping stray empty milestones, and renumbering a handful of chapters whose section labels were garbled or out of sequence in the source; tagged each merged book div with a source attribute pointing to its origin URN. Part of the Livy (phi0914) consolidation, MinimumViablePerseus#182. Books 1-10 predate this migration and have no recoverable per-book source mapping (see notesStmt).</change>
+		      <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change><!--
+			<change>
+				<date>10/6/97</date>
+				<respStmt>
+					<name>Jason Bates</name>
+					<resp>ed.</resp>
+				</respStmt>
+				<item> $Log: liv.rob_eng.xml,v $ Revision 1.3 2013-09-13 11:20:29 balmas01 reverting
+					texts back to pre_cts_reorg tagged version Revision 1.1 2009-12-01 18:17:55
+					rsingh04 moved more xml files around based on copyright status Revision 1.13
+					2009/07/17 16:01:58 rsingh04 major fixes to Livy texts. separated english from
+					latin in loeb texts, added separate abbs for each book since texts do not have
+					all the books. got rid of views because they didn't work well and were a pain.
+					things should not link up between different texts much better Revision 1.12
+					2008/11/14 22:05:57 lcerrato fixing author names for consistent sorting Revision
+					1.11 2008/11/14 20:52:40 rsingh04 updated titles Revision 1.10 2006/10/04
+					13:29:18 gcrane small mods Revision 1.1 2006/09/02 14:04:03 gcrane copies of the
+					xlation without any automatigically added sections Revision 1.9 2006/09/02
+					13:54:23 gcrane small fixes Revision 1.8 2006/08/17 12:08:10 gcrane somehow the
+					preface was missing Revision 1.7 2006/04/27 23:50:28 gcrane there were problems
+					with the date tags Revision 1.6 2006/04/27 20:09:24 gcrane small fixes Revision
+					1.5 2006/02/10 20:50:23 packel places/dates now actually tagged Revision 1.4
+					2005/08/01 17:04:15 packel finally Revision 1.3 2005/08/01 17:03:29 packel
+					really removed them this time Revision 1.2 2005/08/01 16:16:33 packel removed
+					stray item tags Revision 1.1 2005/07/25 14:55:30 packel Converted to XML
+					Revision 1.7 2003/07/01 22:17:12 yorkc Updated texts to TEI P4 and Perseus P4
+					extensions; minor cleanup (esp. character encodings and typos.) Revision 1.6
+					2000/03/04 20:34:47 dasmith Added separate funder entity to TEI header. Revision
+					1.5 2000/03/01 02:48:52 dasmith Removed unnecessary top-level header. Prettied
+					up titleStmt. Revision 1.4 2000/01/26 23:17:03 dasmith Fixed busted P tags.
+					Revision 1.3 2000/01/26 21:38:10 amahoney fix refsdecl so we don't try to take
+					the whole book as one chunk: it's too big Revision 1.2 1999/08/04 20:10:59
+					textgod Canonicalized Latin id. Revision 1.1 1997/10/24 21:36:18 textgod Added
+					to repository. Passed SGML parse. </item>
+			</change>-->
+			<change when="2015-01-07" who="Stella Dee">edited markup</change><!--
+			<change>
+				<date>4/26/2006</date>
+				<respStmt>
+					<name>Jason Bates</name>
+					<resp>ed.</resp>
+				</respStmt>
+				<item> $Log: liv.rob_eng2.xml,v $ Revision 1.3 2013-09-13 11:20:31 balmas01 reverting
+					texts back to pre_cts_reorg tagged version Revision 1.1 2009-12-01 18:17:55
+					rsingh04 moved more xml files around based on copyright status Revision 1.6
+					2009/07/17 16:01:55 rsingh04 major fixes to Livy texts. separated english from
+					latin in loeb texts, added separate abbs for each book since texts do not have
+					all the books. got rid of views because they didn't work well and were a pain.
+					things should not link up between different texts much better Revision 1.5
+					2008/11/14 22:05:52 lcerrato fixing author names for consistent sorting Revision
+					1.4 2008/11/14 20:52:40 rsingh04 updated titles Revision 1.3 2008/11/14 18:45:59
+					lcerrato fixed dup books 27, added header for book 28 and book 21 (found online)
+					Revision 1.2 2006/10/04 13:29:19 gcrane small mods Revision 1.1 2006/09/02
+					14:04:03 gcrane copies of the xlation without any automagically added sections
+					Revision 1.1 2006/04/28 02:13:21 gcrane added HEADs for individual books Revision
+					1.1 2005/07/25 14:55:30 packel Added to repository. Passed SGML parse. </item>
+			</change>-->
+		    </revisionDesc>
+	  </teiHeader>
+<text><body>
+<div type="edition" xml:lang="eng" n="urn:cts:latinLit:phi0914.phi001.perseus-eng3">
+<div subtype="book" n="1" type="textpart">
+<head>Book I</head>
+<head>The Earliest Legends</head>
+<div n="0" subtype="chapter" type="textpart">
+
+					          <div n="1" subtype="section" type="textpart">
+						            <p>Whether the task I have undertaken of writing a complete history of the
+							Roman people from the very commencement of its existence will reward me
+							for the labour spent on it, I neither know for certain, nor if I did
+							know would I venture to say. </p>
+					          </div>
+					          <div n="2" subtype="section" type="textpart">
+						            <p> For I see that this is an old-established and a common practice, each
+							fresh writer being invariably persuaded that he will either attain
+							greater certainty in the materials of his narrative, or surpass the
+							rudeness of antiquity in the excellence of his style. </p>
+					          </div>
+					          <div n="3" subtype="section" type="textpart">
+						            <p> However this may be, it will still be a great satisfaction to me to have
+							taken my part, too, in investing, to the utmost of my abilities, the
+							annals of the foremost nation in the world with a deeper interest; and
+							if in such a crowd of writers my own reputation is thrown into the
+							shade, I would console myself with the renown and greatness of those who
+							eclipse my fame. </p>
+					          </div>
+					          <div n="4" subtype="section" type="textpart">
+						            <p> The subject, moreover, is one that demands immense labour. It goes back
+							beyond 700 years and, after starting from small and humble beginnings,
+							has grown to such dimensions that it begins to be overburdened by its
+							greatness. I have very little doubt, too, that for the majority of my
+							readers the earliest times and those immediately succeeding, will
+							possess little attraction; they will hurry on to these modern days in
+							which the might of a long paramount nation is wasting by internal decay.
+						</p>
+					          </div>
+					          <div n="5" subtype="section" type="textpart">
+						            <p> I, on the other hand, shall look for a further reward of my labours in
+							being able to close my eyes to the evils which our generation has
+							witnessed for so many years; so long, at least, as I am devoting all my
+							thoughts to retracing those pristine records, free from all the anxiety
+							which can disturb the historian of his own times even if it cannot warp
+							him from the truth. </p>
+					          </div>
+					          <div n="6" subtype="section" type="textpart">
+						            <p>The traditions of what happened prior to the foundation of the City or
+							whilst it was being built, are more fitted to adorn the creations of the
+							poet than the authentic records of the historian, and I have no
+							intention of establishing either their truth or their falsehood. </p>
+					          </div>
+					          <div n="7" subtype="section" type="textpart">
+						            <p> This much licence is conceded to the ancients, that by intermingling
+							human actions with divine they may confer a more august dignity on the
+							origins of states. Now, if any nation ought to be allowed to claim a
+							sacred origin and point back to a divine paternity that nation is Rome.
+						</p>
+					          </div>
+					          <div n="8" subtype="section" type="textpart">
+						            <p> For such is her renown in war that when she chooses to represent Mars as
+							her own and her founder's father, the nations of the world accept the
+							statement with the same equanimity with which they accept her dominion.
+						</p>
+					          </div>
+					          <div n="9" subtype="section" type="textpart">
+						            <p> But whatever opinions may be formed or criticisms passed upon these and
+							similar traditions, I regard them as of small importance. The subjects
+							to which I would ask each of my readers to devote his earnest attention
+							are these-the life and morals of the community; the men and the
+							qualities by which through domestic policy and foreign war dominion was
+							won and extended. Then as the standard of morality gradually lowers, let
+							him follow the decay of the national character, observing how at first
+							it slowly sinks, then slips downward more and more rapidly, and finally
+							begins to plunge into headlong ruin, until he reaches these days, in
+							which we can bear neither our diseases nor their remedies. </p>
+					          </div>
+					          <div n="10" subtype="section" type="textpart">
+						            <p>There is this exceptionally beneficial and fruitful advantage to be
+							derived from the study of the past, that you see, set in the clear light
+							of historical truth, examples of every possible type. From these you may
+							select for yourself and your country what to imitate, and also what, as
+							being mischievous in its inception and disastrous in its issues, you are
+							to avoid. </p>
+					          </div>
+					          <div n="11" subtype="section" type="textpart">
+						            <p> Unless, however, I am misled by affection for my undertaking, there has
+							never existed any commonwealth greater in power, with a purer morality,
+							or more fertile in good examples; or any state in which avarice and
+							luxury have been so late in making their inroads, or poverty and
+							frugality so highly and continuously honoured, showing so clearly that
+							the less wealth men possessed the less they coveted. </p>
+					          </div>
+					          <div n="12" subtype="section" type="textpart">
+						            <p> In these latter years wealth has brought avarice in its train, and the
+							unlimited command of pleasure has created in men a passion for ruining
+							themselves and everything else through self-indulgence and
+							licentiousness. But criticisms which will be unwelcome, even when
+							perhaps necessary, must not appear in the commencement at all events of
+							this extensive work. </p>
+					          </div>
+					          <div n="13" subtype="section" type="textpart">
+						            <p> We should much prefer to start with favourable omens, and if we could
+							have adopted the poets' custom, it would have been much pleasanter to
+							commence with prayers and supplications to gods and goddesses that they
+							would grant a favourable and successful issue to the great task before
+							us. </p>
+					          </div>
+				        </div>
+</div>
+<div n="6" subtype="book" type="textpart">
+<head>Book VI</head>
+<head>B.C. <date when="-0389">389</date>-<date when="-0366">366</date>
+				        </head>
+<head>The reconciliation of the orders</head>
+<div n="1" subtype="chapter" type="textpart">
+
+					          <div n="1" subtype="section" type="textpart">
+						            <p>THE history of the Romans from the foundation of the City to its capture,
+							first under kings, then under consuls, dictators, decemvirs, and
+							consular tribunes, the record of foreign wars and domestic dissensions,
+							has been set forth in the five preceding books. </p>
+					          </div>
+					          <div n="2" subtype="section" type="textpart">
+						            <p> The subject matter is enveloped in obscurity; partly from its great
+							antiquity, like remote objects which are hardly discernible through the
+							vastness of the distance; partly owing to the fact that written records,
+							which form the only trust- worthy memorials of events, were in those
+							times few and scanty, and even what did exist in the pontifical
+							commentaries and public and private archives nearly all perished in the
+							conflagra- tion of the City. </p>
+					          </div>
+					          <div n="3" subtype="section" type="textpart">
+						            <p> Starting from the second beginnings of the clty which, like a plant cut
+							down to its roots, sprang up in greater beauty and fruitfulness, the
+							details of its history both civil and military will now be exhibited in
+							their proper order, with greater clearness </p>
+					          </div>
+					          <div n="4" subtype="section" type="textpart">
+						            <p> and certainty. At first the State was supported by the same prop by
+							which it had been raised from the ground, M. Furius, its chief, and he
+							was not allowed to resign office until a year had </p>
+					          </div>
+					          <div n="5" subtype="section" type="textpart">
+						            <p>elapsed. It was decided that the consular tribunes, during whose rule the
+							capture of the City had taken place, should not hold the elections for
+							the ensuing year; matters reverted to an inter- regnum. </p>
+					          </div>
+					          <div n="6" subtype="section" type="textpart">
+						            <p> The citizens were taken up with the pressing and laborious task of
+							rebuilding their City, and it was during this interval that Q. Fabius,
+							immediately on laying down his office, was indicted by Cn. Marcius, a
+							tribune of the plebs, on the ground that after being sent as an envoy to
+							the Gauls to speak on behalf of the Clusians, he had, contrary to the
+							law of nations, fought against them. </p>
+					          </div>
+					          <div n="7" subtype="section" type="textpart">
+						            <p> He was saved from the threatened pro- ceedings by death; a death so
+							opportune that many people believed it to be a voluntary one. The
+							interregnum began with P. Cornelius Scipio as the first interrex; he was
+							followed by M. Furius Camillus, under whom the election of military
+							tribunes was conducted. </p>
+					          </div>
+					          <div n="8" subtype="section" type="textpart">
+						            <p> Those elected were L. Valerius Publicola, for the second time, L.
+							Verginius, P. Cornelius, A. Manlius, L. Aemilius, and L. Postumius. </p>
+					          </div>
+					          <div n="9" subtype="section" type="textpart">
+						            <p>
+							              <note anchored="true" type="sum" resp="ed" place="unspecified">Proceedings in the Senate</note>. —They entered upon their office
+							immediately, and their very first case was to submit to the senate
+							measures affecting religion. Orders were made that in the first place
+							search should be made for the treaties and laws — these latter including
+							those of the Twelve Tables and some belonging to the time of the kings
+							—as far as they were still extant. </p>
+					          </div>
+					          <div n="10" subtype="section" type="textpart">
+						            <p> Some were made accessible to the public, but those which dealt with
+							divine worship were kept secret by the pontiff mainly in order that the
+							people might remain dependent on them for religious guidance. Then they
+							entered upon a discussion of the “days of prohibition.”
+								<note anchored="true" n="1" resp="ed" place="unspecified">
+								                <emph>Days of prohibition.</emph> These were days marked by some
+								great disaster to the Roman republic on which it was forbidden to
+								transact any public business, perform any sacred fuctions, commence
+								any undertaking (e.g. a journey), or celebrate a marriage.</note>The
+						</p>
+					          </div>
+					          <div n="11" subtype="section" type="textpart">
+						            <p> 18th of July was marked by a double disaster, for on that day the Fabii
+							were annihilated at the Cremera, and in after years the battle at the
+							Alia which involved the ruin of the City was lost on the same day. From
+							the latter disaster the day was called “the day of the
+							Alia,” and was observed by a religious abstinence from all public
+							and private business. </p>
+					          </div>
+					          <div n="12" subtype="section" type="textpart">
+						            <p> The consular tribune Sulpicius had not offered acceptable sacrifices on
+							July 16 (the day after the Ides), and without having secured the good
+							will of the gods the Roman army was exposed to the enemy two days later.
+							Some think that it was for this reason that on the day after the Ides in
+							each month all religious functions were ordered to be suspended, and
+							hence it became the custom to observe the second and the middle days of
+							the month in the same way. </p>
+					          </div>
+				        </div>
+</div>
+</div>
+</body></text>
+</TEI>

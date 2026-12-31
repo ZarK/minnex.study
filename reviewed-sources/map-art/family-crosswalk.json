@@ -1,0 +1,368 @@
+{
+  "version": 3,
+  "sourceClassification": "RESOLVE Ecoregions 2017",
+  "artRegister": "E2",
+  "minimumPartSpritesPerFamily": 8,
+  "maximumPartSpritesPerFamily": 14,
+  "partTuple": ["spriteId", "subkit", "assetName"],
+  "sharedPartTuple": ["spriteId", "sourceFamily"],
+  "families": {
+    "tropical-moist-forest": {
+      "biomeNumber": 1,
+      "artFamily": "tropical-moist-forest",
+      "fallbackSubkit": "lowland-rainforest",
+      "sprite": "tropical-moist-forest",
+      "parts": [
+        ["tropical-moist-forest", "lowland-rainforest", "glyph-a"],
+        ["tropical-moist-forest-alt", "lowland-rainforest", "glyph-b"],
+        ["tropical-moist-montane-a", "montane-cloud-forest", "glyph-a"],
+        ["tropical-moist-montane-b", "montane-cloud-forest", "glyph-b"],
+        ["tropical-moist-swamp-a", "swamp-forest", "glyph-a"],
+        ["tropical-moist-swamp-b", "swamp-forest", "glyph-b"],
+        ["tropical-moist-amazon-a", "southwestern-amazonian-moist-forest", "glyph-a"],
+        ["tropical-moist-amazon-b", "southwestern-amazonian-moist-forest", "glyph-b"],
+        ["tropical-moist-congo-a", "central-congolian-lowland-forest", "glyph-a"],
+        ["tropical-moist-congo-b", "central-congolian-lowland-forest", "glyph-b"],
+        ["tropical-moist-new-guinea-a", "northern-new-guinea-lowland-rainforest", "glyph-a"],
+        ["tropical-moist-new-guinea-b", "northern-new-guinea-lowland-rainforest", "glyph-b"],
+        ["tropical-moist-southeast-asia-a", "southeast-asian-evergreen", "glyph-a"],
+        ["tropical-moist-southeast-asia-b", "southeast-asian-evergreen", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "tropical-moist-amazon-a": { "ecoregionIds": ["505"] },
+        "tropical-moist-amazon-b": { "ecoregionIds": ["505"] },
+        "tropical-moist-congo-a": { "ecoregionIds": ["3"] },
+        "tropical-moist-congo-b": { "ecoregionIds": ["3"] },
+        "tropical-moist-new-guinea-a": { "ecoregionIds": ["148"] },
+        "tropical-moist-new-guinea-b": { "ecoregionIds": ["148"] },
+        "tropical-moist-southeast-asia-a": { "realms": ["Indomalaya"] },
+        "tropical-moist-southeast-asia-b": { "realms": ["Indomalaya"] }
+      }
+    },
+    "tropical-dry-forest": {
+      "biomeNumber": 2,
+      "artFamily": "tropical-dry-forest",
+      "fallbackSubkit": "deciduous-dry-forest",
+      "sprite": "tropical-dry-forest",
+      "parts": [
+        ["tropical-dry-forest", "deciduous-dry-forest", "glyph-a"],
+        ["tropical-dry-forest-alt", "deciduous-dry-forest", "glyph-b"],
+        ["tropical-dry-thorn-a", "thorn-woodland", "glyph-a"],
+        ["tropical-dry-thorn-b", "thorn-woodland", "glyph-b"],
+        ["tropical-dry-monsoon-a", "monsoon-forest", "glyph-a"],
+        ["tropical-dry-monsoon-b", "monsoon-forest", "glyph-b"],
+        ["tropical-dry-baobab-a", "baobab-bearing", "glyph-a"],
+        ["tropical-dry-baobab-b", "baobab-bearing", "glyph-b"],
+        ["tropical-dry-indochina-a", "southeastern-indochina-dry-evergreen", "glyph-a"],
+        ["tropical-dry-indochina-b", "southeastern-indochina-dry-evergreen", "glyph-b"],
+        ["tropical-dry-miombo-a", "angolan-miombo-woodland", "glyph-a"],
+        ["tropical-dry-miombo-b", "angolan-miombo-woodland", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "tropical-dry-baobab-a": { "ecoregionIds": ["36", "39", "42"] },
+        "tropical-dry-baobab-b": { "ecoregionIds": ["36", "39", "42"] },
+        "tropical-dry-indochina-a": { "ecoregionIds": ["299"] },
+        "tropical-dry-indochina-b": { "ecoregionIds": ["299"] },
+        "tropical-dry-miombo-a": { "ecoregionIds": ["36", "39", "42"] },
+        "tropical-dry-miombo-b": { "ecoregionIds": ["36", "39", "42"] }
+      }
+    },
+    "tropical-conifer-forest": {
+      "biomeNumber": 3,
+      "artFamily": "tropical-conifer",
+      "fallbackSubkit": "pine-oak-highland",
+      "sprite": "tropical-conifer",
+      "parts": [
+        ["tropical-conifer", "pine-oak-highland", "glyph-a"],
+        ["tropical-conifer-alt", "pine-oak-highland", "glyph-b"],
+        ["tropical-conifer-savanna-a", "tropical-pine-savanna", "glyph-a"],
+        ["tropical-conifer-savanna-b", "tropical-pine-savanna", "glyph-b"],
+        ["tropical-conifer-mature-pine-oak", "pine-oak-highland", "mature-pine-oak-group"],
+        ["tropical-conifer-pine-oak-saplings", "pine-oak-highland", "pine-oak-sapling-cluster"],
+        ["tropical-conifer-open-savanna", "tropical-pine-savanna", "open-pine-savanna-pair"],
+        ["tropical-conifer-savanna-regeneration", "tropical-pine-savanna", "pine-savanna-regeneration"]
+      ],
+      "spriteScopes": {
+        "tropical-conifer-mature-pine-oak": { "ecoregionIds": ["326", "327", "553", "556", "557", "558", "559"] },
+        "tropical-conifer-pine-oak-saplings": { "ecoregionIds": ["326", "327", "553", "556", "557", "558", "559"] }
+      }
+    },
+    "temperate-broadleaf-forest": {
+      "biomeNumber": 4,
+      "artFamily": "temperate-broadleaf",
+      "fallbackSubkit": "oak-beech",
+      "sprite": "temperate-broadleaf",
+      "parts": [
+        ["temperate-broadleaf", "oak-beech", "glyph-a"],
+        ["temperate-broadleaf-alt", "oak-beech", "glyph-b"],
+        ["temperate-broadleaf-mixed-a", "mixed-deciduous", "glyph-a"],
+        ["temperate-broadleaf-mixed-b", "mixed-deciduous", "glyph-b"],
+        ["temperate-broadleaf-floodplain-a", "floodplain-hardwood", "glyph-a"],
+        ["temperate-broadleaf-floodplain-b", "floodplain-hardwood", "glyph-b"],
+        ["temperate-broadleaf-submed-a", "sub-mediterranean", "glyph-a"],
+        ["temperate-broadleaf-submed-b", "sub-mediterranean", "glyph-b"],
+        ["temperate-broadleaf-australia-a", "southeast-australia-temperate-forest", "glyph-a"],
+        ["temperate-broadleaf-australia-b", "southeast-australia-temperate-forest", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "temperate-broadleaf-australia-a": { "ecoregionIds": ["176"] },
+        "temperate-broadleaf-australia-b": { "ecoregionIds": ["176"] }
+      }
+    },
+    "temperate-conifer-forest": {
+      "biomeNumber": 5,
+      "artFamily": "temperate-conifer",
+      "fallbackSubkit": "montane-pine",
+      "sprite": "temperate-conifer",
+      "parts": [
+        ["temperate-conifer", "montane-pine", "glyph-a"],
+        ["temperate-conifer-alt", "montane-pine", "glyph-b"],
+        ["temperate-conifer-coastal-a", "coastal-rainforest", "glyph-a"],
+        ["temperate-conifer-coastal-b", "coastal-rainforest", "glyph-b"],
+        ["temperate-conifer-dry-a", "dry-interior-conifer", "glyph-a"],
+        ["temperate-conifer-dry-b", "dry-interior-conifer", "glyph-b"],
+        ["temperate-conifer-cedar-hemlock", "coastal-rainforest", "cedar-hemlock-fern-group"],
+        ["temperate-conifer-windswept", "coastal-rainforest", "windswept-coastal-conifers"]
+      ],
+      "spriteScopes": {
+        "temperate-conifer-cedar-hemlock": { "ecoregionIds": ["349", "351", "359", "360", "364", "365"] }
+      }
+    },
+    "boreal-forest": {
+      "biomeNumber": 6,
+      "artFamily": "boreal",
+      "fallbackSubkit": "closed-spruce",
+      "sprite": "boreal",
+      "parts": [
+        ["boreal", "closed-spruce", "glyph-a"],
+        ["boreal-alt", "closed-spruce", "glyph-b"],
+        ["boreal-lichen-a", "open-lichen-woodland", "glyph-a"],
+        ["boreal-lichen-b", "open-lichen-woodland", "glyph-b"],
+        ["boreal-transition-a", "forest-tundra-transition", "glyph-a"],
+        ["boreal-transition-b", "forest-tundra-transition", "glyph-b"],
+        ["boreal-siberia-a", "east-siberian-taiga", "glyph-a"],
+        ["boreal-siberia-b", "east-siberian-taiga", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "boreal-siberia-a": { "ecoregionIds": ["710"] },
+        "boreal-siberia-b": { "ecoregionIds": ["710"] }
+      }
+    },
+    "tropical-grassland": {
+      "biomeNumber": 7,
+      "artFamily": "tropical-grassland",
+      "fallbackSubkit": "acacia-savanna",
+      "sprite": "tropical-grassland",
+      "parts": [
+        ["tropical-grassland", "acacia-savanna", "glyph-a"],
+        ["tropical-grassland-alt", "acacia-savanna", "glyph-b"],
+        ["tropical-grassland-tall-a", "tallgrass-savanna", "glyph-a"],
+        ["tropical-grassland-tall-b", "tallgrass-savanna", "glyph-b"],
+        ["tropical-grassland-palm-a", "palm-savanna", "glyph-a"],
+        ["tropical-grassland-palm-b", "palm-savanna", "glyph-b"],
+        ["tropical-grassland-thorn-a", "thorn-scrub", "glyph-a"],
+        ["tropical-grassland-thorn-b", "thorn-scrub", "glyph-b"],
+        ["tropical-grassland-namibia-a", "namibian-savanna-woodland", "glyph-a"],
+        ["tropical-grassland-namibia-b", "namibian-savanna-woodland", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "tropical-grassland": { "ecoregionIds": ["47", "51", "53", "55", "57"] },
+        "tropical-grassland-alt": { "ecoregionIds": ["47", "51", "53", "55", "57"] },
+        "tropical-grassland-namibia-a": { "ecoregionIds": ["104"] },
+        "tropical-grassland-namibia-b": { "ecoregionIds": ["104"] }
+      }
+    },
+    "temperate-grassland": {
+      "biomeNumber": 8,
+      "artFamily": "temperate-steppe",
+      "fallbackSubkit": "shortgrass-steppe",
+      "sprite": "temperate-steppe",
+      "parts": [
+        ["temperate-steppe", "shortgrass-steppe", "glyph-a"],
+        ["temperate-steppe-alt", "shortgrass-steppe", "glyph-b"],
+        ["temperate-steppe-tall-a", "tallgrass-prairie", "glyph-a"],
+        ["temperate-steppe-tall-b", "tallgrass-prairie", "glyph-b"],
+        ["temperate-steppe-pampas-a", "pampas", "glyph-a"],
+        ["temperate-steppe-pampas-b", "pampas", "glyph-b"],
+        ["temperate-steppe-wooded-a", "wooded-steppe", "glyph-a"],
+        ["temperate-steppe-wooded-b", "wooded-steppe", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "temperate-steppe-pampas-a": { "ecoregionIds": ["576"] },
+        "temperate-steppe-pampas-b": { "ecoregionIds": ["576"] }
+      }
+    },
+    "flooded-grassland": {
+      "biomeNumber": 9,
+      "artFamily": "flooded-grassland-marsh",
+      "fallbackSubkit": "reed-marsh",
+      "sprite": "flooded-grassland-marsh",
+      "parts": [
+        ["flooded-grassland-marsh", "reed-marsh", "glyph-a"],
+        ["flooded-grassland-marsh-alt", "reed-marsh", "glyph-b"],
+        ["flooded-grassland-seasonal-a", "seasonal-floodplain", "glyph-a"],
+        ["flooded-grassland-seasonal-b", "seasonal-floodplain", "glyph-b"],
+        ["flooded-grassland-papyrus-a", "papyrus-swamp", "glyph-a"],
+        ["flooded-grassland-papyrus-b", "papyrus-swamp", "glyph-b"],
+        ["flooded-grassland-salt-a", "salt-marsh", "glyph-a"],
+        ["flooded-grassland-salt-b", "salt-marsh", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "flooded-grassland-papyrus-a": { "ecoregionIds": ["74", "744"] },
+        "flooded-grassland-papyrus-b": { "ecoregionIds": ["74", "744"] }
+      }
+    },
+    "montane-grassland": {
+      "biomeNumber": 10,
+      "artFamily": "montane-grassland",
+      "fallbackSubkit": "alpine-meadow",
+      "sprite": "montane-grassland",
+      "parts": [
+        ["montane-grassland", "alpine-meadow", "glyph-a"],
+        ["montane-grassland-alt", "alpine-meadow", "glyph-b"],
+        ["montane-grassland-puna-a", "puna", "glyph-a"],
+        ["montane-grassland-puna-b", "puna", "glyph-b"],
+        ["montane-grassland-paramo-a", "paramo", "glyph-a"],
+        ["montane-grassland-paramo-b", "paramo", "glyph-b"],
+        ["montane-grassland-plateau-a", "high-plateau-steppe", "glyph-a"],
+        ["montane-grassland-plateau-b", "high-plateau-steppe", "glyph-b"],
+        ["montane-grassland-tibet-a", "central-tibetan-alpine-steppe", "glyph-a"],
+        ["montane-grassland-tibet-b", "central-tibetan-alpine-steppe", "glyph-b"],
+        ["montane-grassland-north-andes-a", "northern-andean-paramo", "glyph-a"],
+        ["montane-grassland-north-andes-b", "northern-andean-paramo", "glyph-b"],
+        ["montane-grassland-central-andes-a", "central-andean-wet-puna", "glyph-a"],
+        ["montane-grassland-central-andes-b", "central-andean-wet-puna", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "montane-grassland-puna-a": { "ecoregionIds": ["587", "588", "589"] },
+        "montane-grassland-puna-b": { "ecoregionIds": ["587", "588", "589"] },
+        "montane-grassland-paramo-a": { "ecoregionIds": ["590", "591", "593", "594"] },
+        "montane-grassland-paramo-b": { "ecoregionIds": ["590", "591", "593", "594"] },
+        "montane-grassland-tibet-a": { "ecoregionIds": ["750"] },
+        "montane-grassland-tibet-b": { "ecoregionIds": ["750"] },
+        "montane-grassland-north-andes-a": { "ecoregionIds": ["593"] },
+        "montane-grassland-north-andes-b": { "ecoregionIds": ["593"] },
+        "montane-grassland-central-andes-a": { "ecoregionIds": ["589"] },
+        "montane-grassland-central-andes-b": { "ecoregionIds": ["589"] }
+      }
+    },
+    "tundra": {
+      "biomeNumber": 11,
+      "artFamily": "tundra",
+      "fallbackSubkit": "shrub-tundra",
+      "sprite": "tundra",
+      "parts": [
+        ["tundra", "shrub-tundra", "glyph-a"],
+        ["tundra-alt", "shrub-tundra", "glyph-b"],
+        ["tundra-barrens-a", "polar-barrens", "glyph-a"],
+        ["tundra-barrens-b", "polar-barrens", "glyph-b"],
+        ["tundra-ice-margin-a", "ice-cap-margin", "glyph-a"],
+        ["tundra-ice-margin-b", "ice-cap-margin", "glyph-b"],
+        ["tundra-taimyr-a", "taimyr-siberian-tundra", "glyph-a"],
+        ["tundra-taimyr-b", "taimyr-siberian-tundra", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "tundra-taimyr-a": { "ecoregionIds": ["781"] },
+        "tundra-taimyr-b": { "ecoregionIds": ["781"] }
+      }
+    },
+    "mediterranean-woodland": {
+      "biomeNumber": 12,
+      "artFamily": "mediterranean-woodland",
+      "fallbackSubkit": "olive-oak-maquis",
+      "sprite": "mediterranean-woodland",
+      "parts": [
+        ["mediterranean-woodland", "olive-oak-maquis", "glyph-a"],
+        ["mediterranean-woodland-alt", "olive-oak-maquis", "glyph-b"],
+        ["mediterranean-garrigue-a", "garrigue", "glyph-a"],
+        ["mediterranean-garrigue-b", "garrigue", "glyph-b"],
+        ["mediterranean-chaparral-a", "chaparral", "glyph-a"],
+        ["mediterranean-chaparral-b", "chaparral", "glyph-b"],
+        ["mediterranean-sclerophyll-a", "sclerophyll-woodland", "glyph-a"],
+        ["mediterranean-sclerophyll-b", "sclerophyll-woodland", "glyph-b"],
+        ["mediterranean-iberia-a", "southeastern-iberian-woodland", "glyph-a"],
+        ["mediterranean-iberia-b", "southeastern-iberian-woodland", "glyph-b"]
+      ],
+      "sharedParts": [
+        ["tropical-grassland-palm-a", "tropical-grassland"],
+        ["tropical-grassland-palm-b", "tropical-grassland"]
+      ],
+      "spriteScopes": {
+        "mediterranean-woodland": { "realms": ["Palearctic"] },
+        "mediterranean-woodland-alt": { "realms": ["Palearctic"] },
+        "mediterranean-garrigue-a": { "realms": ["Palearctic"] },
+        "mediterranean-garrigue-b": { "realms": ["Palearctic"] },
+        "tropical-grassland-palm-a": { "ecoregionIds": ["791"], "requiresCoast": true },
+        "tropical-grassland-palm-b": { "ecoregionIds": ["791"], "requiresCoast": true },
+        "mediterranean-chaparral-a": { "ecoregionIds": ["422", "423", "424", "425"] },
+        "mediterranean-chaparral-b": { "ecoregionIds": ["422", "423", "424", "425"] },
+        "mediterranean-iberia-a": { "ecoregionIds": ["803"] },
+        "mediterranean-iberia-b": { "ecoregionIds": ["803"] }
+      }
+    },
+    "desert": {
+      "biomeNumber": 13,
+      "artFamily": "desert",
+      "fallbackSubkit": "sand-sea",
+      "sprite": "desert",
+      "parts": [
+        ["desert", "sand-sea", "glyph-a"],
+        ["desert-alt", "sand-sea", "glyph-b"],
+        ["desert-rocky-a", "rocky-hamada", "glyph-a"],
+        ["desert-rocky-b", "rocky-hamada", "glyph-b"],
+        ["desert-salt-a", "salt-pan", "glyph-a"],
+        ["desert-salt-b", "salt-pan", "glyph-b"],
+        ["desert-cold-a", "cold-desert", "glyph-a"],
+        ["desert-cold-b", "cold-desert", "glyph-b"],
+        ["desert-semi-a", "semi-desert-scrub", "glyph-a"],
+        ["desert-semi-b", "semi-desert-scrub", "glyph-b"],
+        ["desert-oasis-a", "oasis", "glyph-a"],
+        ["desert-oasis-b", "oasis", "glyph-b"],
+        ["desert-sonoran-a", "sonoran-desert", "glyph-a"],
+        ["desert-sonoran-b", "sonoran-desert", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "desert-oasis-a": {
+          "realms": ["Afrotropic", "Indomalaya", "Palearctic"],
+          "maximumAbsoluteLatitude": 35
+        },
+        "desert-oasis-b": {
+          "realms": ["Afrotropic", "Indomalaya", "Palearctic"],
+          "maximumAbsoluteLatitude": 35
+        },
+        "desert-sonoran-a": {
+          "ecoregionIds": ["435"]
+        },
+        "desert-sonoran-b": {
+          "ecoregionIds": ["435"]
+        }
+      }
+    },
+    "mangrove": {
+      "biomeNumber": 14,
+      "artFamily": "mangrove",
+      "fallbackSubkit": "tidal-mangrove",
+      "sprite": "mangrove",
+      "parts": [
+        ["mangrove", "tidal-mangrove", "glyph-a"],
+        ["mangrove-alt", "tidal-mangrove", "glyph-b"],
+        ["mangrove-estuarine-a", "estuarine-mangrove", "glyph-a"],
+        ["mangrove-estuarine-b", "estuarine-mangrove", "glyph-b"],
+        ["mangrove-sundarbans-a", "sundarbans-mangrove", "glyph-a"],
+        ["mangrove-sundarbans-b", "sundarbans-mangrove", "glyph-b"],
+        ["mangrove-amazon-orinoco-a", "amazon-orinoco-mangrove", "glyph-a"],
+        ["mangrove-amazon-orinoco-b", "amazon-orinoco-mangrove", "glyph-b"]
+      ],
+      "spriteScopes": {
+        "mangrove-sundarbans-a": { "ecoregionIds": ["323"] },
+        "mangrove-sundarbans-b": { "ecoregionIds": ["323"] },
+        "mangrove-amazon-orinoco-a": { "ecoregionIds": ["611"] },
+        "mangrove-amazon-orinoco-b": { "ecoregionIds": ["611"] }
+      }
+    }
+  },
+  "reliefParts": [
+    "high-range", "rounded-hills", "plateau-escarpment", "canyon", "volcanic-cone", "karst-towers", "dune-field", "glacial-valley", "fjord-walls", "badlands", "alluvial-plain", "coastal-cliffs", "relief-hachure-major", "relief-hachure-secondary", "relief-peak-mark", "relief-pass-mark"
+  ],
+  "shoreParts": ["delta", "estuary", "reef-shallows", "glacier-tongue"]
+}

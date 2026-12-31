@@ -1,0 +1,71 @@
+// Nun and Married, Virgin and Martyr: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as MONJA_Y_CASADA_ASSETS, DOWNLOAD_BYTES as MONJA_Y_CASADA_DOWNLOAD_BYTES } from '../sources/monja-y-casada-source.mjs'
+
+export const WORK = {
+  id: 'monja-y-casada',
+  title: 'Nun and Married, Virgin and Martyr',
+  originalTitle: 'Monja y casada, vírgen y mártir',
+  authors: ['Vicente Riva Palacio'],
+  originalLanguage: 'spa',
+  firstPublished: 1868,
+  editions: [{
+    id: 'spanish-gutenberg-monja-y-casada',
+    resourceId: 'monja-y-casada',
+    label: 'Monja y casada, vírgen y mártir (Project Gutenberg 49560)',
+    language: 'spa',
+    format: 'gutenberg-html',
+    textAssetId: MONJA_Y_CASADA_ASSETS[0].id,
+    assetIds: [MONJA_Y_CASADA_ASSETS[0].id],
+    spinePaths: [
+      'b1/c1', 'b1/c2', 'b1/c3', 'b1/c4', 'b1/c5', 'b1/c6', 'b1/c7', 'b1/c8', 'b1/c9', 'b1/c10', 'b1/c11',
+      'b1/c12', 'b1/c13', 'b1/c14', 'b1/c15', 'b1/c16', 'b1/c17', 'b1/c18', 'b1/c19', 'b1/c20', 'b1/c21', 'b2/c1',
+      'b2/c2', 'b2/c3', 'b2/c4', 'b2/c5', 'b2/c6', 'b2/c7', 'b2/c8', 'b2/c9', 'b2/c10', 'b2/c11', 'b2/c12',
+      'b2/c13', 'b2/c14', 'b3/c1', 'b3/c2', 'b3/c3', 'b3/c4', 'b3/c5', 'b3/c6', 'b3/c7', 'b3/c8', 'b3/c9',
+      'b3/c10', 'b3/c11', 'b3/c12', 'b3/c13', 'b3/c14', 'b3/c15', 'b3/c16', 'b3/c17', 'b3/c18', 'b3/c19', 'b4/c1',
+      'b4/c2', 'b4/c3', 'b4/c4', 'b4/c5', 'b4/c6', 'b4/c7', 'b4/c8', 'b4/c9', 'b4/c10', 'b4/c11', 'b4/c12',
+      'b4/c13', 'b4/c14', 'b4/c15', 'b4/c16', 'b4/c17', 'b4/c18', 'b4/c19', 'b4/c20', 'b4/c21', 'b4/c22', 'b4/c23',
+      'b4/c24',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'monja-y-casada',
+  shelf: { author: 'Vicente Riva Palacio', region: 'North America', setting: 'Mexico City, New Spain', startYear: 1610, endYear: 1625 },
+  kind: 'corpus',
+  category: 'historical-novels',
+  language: 'spa',
+  languageName: 'Spanish',
+  title: 'Nun and Married, Virgin and Martyr',
+  summary: 'Vicente Riva Palacio’s novel of Mexico City under the viceroys and the Inquisition, to the great riot of 1624. In the Spanish of the original.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/49560',
+  reviewedVersion: 'eBook #49560 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #49560 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Vicente Riva Palacio died in 1896; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Monja y casada, vírgen y mártir by Vicente Riva Palacio; electronic text from Project Gutenberg.',
+  scope: 'Four books in 78 chapters, 6,648 paragraphs and 142,860 words, in Spanish',
+  estimatedDownloadBytes: MONJA_Y_CASADA_DOWNLOAD_BYTES,
+  requiredDiskBytes: 4_000_000,
+  dependentCapabilities: ['Nun and Married, Virgin and Martyr reading', 'Nun and Married, Virgin and Martyr search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'monja-y-casada',
+    editionId: 'spanish-gutenberg-monja-y-casada',
+    books: 78,
+    firstBook: 'b1/c1',
+    lastBook: 'b4/c24',
+    units: 6648,
+    words: 142_860,
+    footnotes: 0,
+    divisionsSha256: '91d7caded23fa258d53859d91857bfe0ff119d646a392b940782bfadd8f5e300',
+    title: 'The Project Gutenberg eBook of Monja y casada, por Vicente Riva Palacio.',
+    samples: [
+      ['b1/c1', 1, 'HACE dos siglos y medio, México no era n'],
+      ['b3/c5', 1, 'MARTIN salió de la casa del Arzobispo y '],
+      ['b4/c24', 74, 'FIN.'],
+    ],
+  },
+  assets: MONJA_Y_CASADA_ASSETS,
+}

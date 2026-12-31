@@ -1,0 +1,110 @@
+name: Corpus intake check
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+concurrency:
+  group: corpus-intake-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  evaluate-corpus-suggestion:
+    name: Evaluate corpus licensing pre-check
+    if: >-
+      contains(github.event.issue.labels.*.name, 'corpus-suggestion') ||
+      startsWith(github.event.issue.title, '[Corpus]:')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      issues: write
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Run licensing and duplicate intake check
+        id: intake
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const tempDir = process.env.RUNNER_TEMP || "/tmp";
+            fs.writeFileSync(path.join(tempDir, "intake-issue-body.md"), process.env.ISSUE_BODY ?? "", "utf8");
+          '
+          node scripts/catalog/intake-check.mjs \
+            --issue-body-file "${RUNNER_TEMP}/intake-issue-body.md" \
+            --output-comment "${RUNNER_TEMP}/intake-comment.md" \
+            --output-json "${RUNNER_TEMP}/intake-report.json" \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Apply intake labels and checklist reply
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          LABELS_JSON: ${{ steps.intake.outputs.labels_json }}
+        run: |
+          node -e '
+            const { execFileSync } = require("node:child_process");
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const tempDir = process.env.RUNNER_TEMP || "/tmp";
+            const repo = process.env.REPO;
+            const issueNumber = process.env.ISSUE_NUMBER;
+            const desiredLabels = JSON.parse(process.env.LABELS_JSON || "[]");
+            const managedLabels = [
+              "license:auto-ok",
+              "license:needs-review",
+              "status:duplicate",
+              "status:ready-for-processing",
+            ];
+
+            for (const label of managedLabels) {
+              if (desiredLabels.includes(label)) continue;
+              try {
+                execFileSync("gh", ["api", "-X", "DELETE", `repos/${repo}/issues/${issueNumber}/labels/${encodeURIComponent(label)}`], { stdio: "ignore" });
+              } catch {}
+            }
+            if (desiredLabels.length > 0) {
+              execFileSync(
+                "gh",
+                ["api", "-X", "POST", `repos/${repo}/issues/${issueNumber}/labels`, "--input", "-"],
+                { input: JSON.stringify({ labels: desiredLabels }), stdio: ["pipe", "inherit", "inherit"] },
+              );
+            }
+
+            const commentBody = fs.readFileSync(path.join(tempDir, "intake-comment.md"), "utf8");
+            const existingRaw = execFileSync(
+              "gh",
+              ["api", `repos/${repo}/issues/${issueNumber}/comments?per_page=100`],
+              { encoding: "utf8" },
+            );
+            const comments = JSON.parse(existingRaw);
+            const sentinel = "<!-- minnex-corpus-intake-check -->";
+            const existing = comments.find((entry) => typeof entry.body === "string" && entry.body.includes(sentinel));
+            if (existing) {
+              execFileSync(
+                "gh",
+                ["api", "-X", "PATCH", `repos/${repo}/issues/comments/${existing.id}`, "--input", "-"],
+                { input: JSON.stringify({ body: commentBody }), stdio: ["pipe", "inherit", "inherit"] },
+              );
+            } else {
+              execFileSync(
+                "gh",
+                ["api", "-X", "POST", `repos/${repo}/issues/${issueNumber}/comments`, "--input", "-"],
+                { input: JSON.stringify({ body: commentBody }), stdio: ["pipe", "inherit", "inherit"] },
+              );
+            }
+          '

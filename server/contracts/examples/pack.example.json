@@ -1,0 +1,38 @@
+{
+  "format": "minnex.pack/1",
+  "id": "world-landmarks",
+  "version": "2026-12-28",
+  "title": "World Landmarks",
+  "kind": "map",
+  "engine": "files",
+  "capabilities": [],
+  "origin": "minnex",
+  "derivedFrom": {
+    "url": "https://www.wikidata.org/",
+    "revision": "2026-12-28",
+    "license": "CC0-1.0",
+    "notice": "Selected notable places extracted from Wikidata statements for offline atlas browsing."
+  },
+  "source": {
+    "publisher": "Minnex Study",
+    "homepage": "https://github.com/ZarK/minnex.study",
+    "revision": "2026-12-28"
+  },
+  "license": {
+    "spdx": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial": "allowed",
+    "limits": [],
+    "attribution": "Wikidata contributors (CC0 1.0).",
+    "acceptance": "none"
+  },
+  "files": [
+    {
+      "path": "data/world-landmarks.json.gz",
+      "bytes": 24712840,
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "url": "https://github.com/minnexapp/study-packs/releases/download/map-packs-2026-12-28/world-landmarks.json.gz",
+      "role": "landmarks"
+    }
+  ]
+}

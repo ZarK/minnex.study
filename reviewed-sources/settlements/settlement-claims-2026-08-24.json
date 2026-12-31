@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 2,
+  "reviewedAt": "2026-08-24",
+  "calendar": "Signed astronomical integer years; 0 is 1 BCE.",
+  "sources": [
+    {
+      "id": "reba-chandler",
+      "name": "Chandler city population observations, Reba et al. version 2",
+      "rights": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.6084/m9.figshare.2059494.v3",
+      "revisionUrl": "https://figshare.com/articles/dataset/Chandler/2059494/3",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "reba-modelski-ancient",
+      "name": "Modelski ancient city population observations, Reba et al. version 2",
+      "rights": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.6084/m9.figshare.2059497.v2",
+      "revisionUrl": "https://figshare.com/articles/dataset/Modelski_Ancient/2059497/2",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "reba-modelski-modern",
+      "name": "Modelski modern city population observations, Reba et al. version 2",
+      "rights": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.6084/m9.figshare.2059500.v3",
+      "revisionUrl": "https://figshare.com/articles/dataset/Modelski_Modern/2059500/3",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "reba-combine-method",
+      "name": "Reba et al. city-data combination method",
+      "rights": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.6084/m9.figshare.2059491.v1",
+      "revisionUrl": "https://figshare.com/articles/software/R_Script_to_combine_datasets/2059491/1",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "natural-earth-populated-places",
+      "name": "Natural Earth 5.1.2 populated places",
+      "rights": "Public domain",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+      "revisionUrl": "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "pleiades-4.1",
+      "name": "Pleiades Datasets 4.1",
+      "rights": "CC BY 3.0",
+      "sourceUrl": "https://github.com/isawnyu/pleiades.datasets/releases/tag/v4.1",
+      "revisionUrl": "https://github.com/isawnyu/pleiades.datasets/tree/b6a6790f71c45e4a4ef60fce296c506f28f458bf/data/json",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "oslo-municipality-capital-history",
+      "name": "City of Oslo: historical account of Christiania and Oslo",
+      "rights": "Source citation retained; no source text is redistributed.",
+      "sourceUrl": "https://www.oslo.kommune.no/get-file/1126997/8c65647552c21eca527d549c074eb5fed6d673eed3d24ee92be9ca5f02f31d82",
+      "revisionUrl": "https://www.oslo.kommune.no/get-file/1126997/8c65647552c21eca527d549c074eb5fed6d673eed3d24ee92be9ca5f02f31d82",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q220-r2532854751",
+      "name": "Wikidata: Rome (Q220), revision 2532854751",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q220",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q220&oldid=2532854751",
+      "revisionId": 2532854751,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q87-r2523539011",
+      "name": "Wikidata: Alexandria (Q87), revision 2523539011",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q87",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q87&oldid=2523539011",
+      "revisionId": 2523539011,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q200441-r2526481024",
+      "name": "Wikidata: Antioch (Q200441), revision 2526481024",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q200441",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q200441&oldid=2526481024",
+      "revisionId": 2526481024,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q16869-r2523392602",
+      "name": "Wikidata: Constantinople (Q16869), revision 2523392602",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q16869",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q16869&oldid=2523392602",
+      "revisionId": 2523392602,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q13695-r2518065234",
+      "name": "Wikidata: Tenochtitlan (Q13695), revision 2518065234",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q13695",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q13695&oldid=2518065234",
+      "revisionId": 2518065234,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q174-r2534116807",
+      "name": "Wikidata: São Paulo (Q174), revision 2534116807",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q174",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q174&oldid=2534116807",
+      "revisionId": 2534116807,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q585-r2532334624",
+      "name": "Wikidata: Oslo (Q585), revision 2532334624",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q585",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q585&oldid=2532334624",
+      "revisionId": 2532334624,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q995477-r2524940336",
+      "name": "Wikidata: Drøbak (Q995477), revision 2524940336",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q995477",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q995477&oldid=2524940336",
+      "revisionId": 2524940336,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q2277-r2534497255",
+      "name": "Wikidata: Roman Empire (Q2277), revision 2534497255",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q2277",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q2277&oldid=2534497255",
+      "revisionId": 2534497255,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "wikidata-q20-r2531910857",
+      "name": "Wikidata: Norway (Q20), revision 2531910857",
+      "rights": "CC0 1.0",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityPage/Q20",
+      "revisionUrl": "https://www.wikidata.org/w/index.php?title=Q20&oldid=2531910857",
+      "revisionId": 2531910857,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "ssb-drobak-1960",
+      "name": "Statistics Norway: 1960 census municipality booklet for Drøbak",
+      "rights": "Source citation retained; no source text is redistributed.",
+      "sourceUrl": "https://www.ssb.no/historisk-statistikk/folketellinger/folketellingen-1960/Kommunehefter/_/attachment/inline/9d517435-6a17-4893-8137-d0a599f698c9%3Ae793a39b0877f7fe3961cec3d49d3c494ed0021c/kh_1960_0203.pdf",
+      "revisionUrl": "https://www.ssb.no/historisk-statistikk/folketellinger/folketellingen-1960/Kommunehefter/_/attachment/inline/9d517435-6a17-4893-8137-d0a599f698c9%3Ae793a39b0877f7fe3961cec3d49d3c494ed0021c/kh_1960_0203.pdf",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    },
+    {
+      "id": "snl-drobak-2026-08-24",
+      "name": "Store norske leksikon: Drøbak",
+      "rights": "Source citation retained; no source text is redistributed.",
+      "sourceUrl": "https://snl.no/Dr%C3%B8bak",
+      "revisionUrl": "https://snl.no/Dr%C3%B8bak",
+      "revisionId": null,
+      "retrievedAt": "2026-08-24"
+    }
+  ],
+  "settlements": [
+    {
+      "id": "rome",
+      "label": "Rome",
+      "labelSourceIds": ["wikidata-q220-r2532854751"],
+      "coordinates": {
+        "longitude": 12.482777777778,
+        "latitude": 41.893055555556,
+        "sourceIds": ["wikidata-q220-r2532854751"],
+        "sourceProperty": "P625",
+        "statementId": "Q220$8CA1C970-033E-4D0B-8045-168003421A8D"
+      },
+      "validity": {
+        "startYear": -752,
+        "endYear": null,
+        "precision": "day",
+        "sourceIds": ["wikidata-q220-r2532854751"],
+        "sourceProperty": "P571",
+        "statementId": "Q220$2b03fe9c-40c1-4e38-b4a5-bbe91f148ec1",
+        "sourceStartTime": "-0753-04-21T00:00:00Z",
+        "sourceEndTime": null
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q220",
+          "sourceIds": ["wikidata-q220-r2532854751"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "pleiades",
+          "value": "423025",
+          "sourceIds": ["wikidata-q220-r2532854751"],
+          "sourceProperty": "P1584",
+          "statementId": "Q220$dc1f4cea-4c33-adb4-c724-517cec19b530"
+        },
+        {
+          "system": "geonames",
+          "value": "3169070",
+          "sourceIds": ["wikidata-q220-r2532854751"],
+          "sourceProperty": "P1566",
+          "statementId": "Q220$EC2FEB79-DD01-4665-A32C-132846F5A0FA"
+        },
+        {
+          "system": "chandler",
+          "value": "Rome",
+          "sourceIds": ["wikidata-q220-r2532854751", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Rome",
+          "sourceIds": ["wikidata-q220-r2532854751", "reba-modelski-ancient"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Rome",
+          "sourceIds": ["wikidata-q220-r2532854751", "reba-modelski-modern"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151593",
+          "sourceIds": ["wikidata-q220-r2532854751", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Rome_41.9_12.5",
+          "sourceIds": ["wikidata-q220-r2532854751", "reba-chandler", "reba-modelski-ancient", "reba-modelski-modern", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": [
+        {
+          "territoryId": "Q2277",
+          "territoryLabel": "Roman Empire",
+          "scope": "state",
+          "startYear": -26,
+          "endYear": 395,
+          "sourceIds": ["wikidata-q2277-r2534497255"],
+          "sourceProperty": "P36",
+          "statementId": "q2277$7188A5B8-5682-4561-B024-26D33391EFB8",
+          "qualifierStartTime": "-0027-00-00T00:00:00Z",
+          "qualifierEndTime": "+0395-00-00T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "alexandria",
+      "label": "Alexandria",
+      "labelSourceIds": ["wikidata-q87-r2523539011"],
+      "coordinates": {
+        "longitude": 29.8925,
+        "latitude": 31.1975,
+        "sourceIds": ["wikidata-q87-r2523539011"],
+        "sourceProperty": "P625",
+        "statementId": "q87$D59C4EBA-2977-4C73-B6C2-F680CA76AC98"
+      },
+      "validity": {
+        "startYear": -330,
+        "endYear": null,
+        "precision": "year",
+        "sourceIds": ["wikidata-q87-r2523539011"],
+        "sourceProperty": "P571",
+        "statementId": "Q87$E9CCE65A-82C6-4232-A411-E0D904992316",
+        "sourceStartTime": "-0331-00-00T00:00:00Z",
+        "sourceEndTime": null
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q87",
+          "sourceIds": ["wikidata-q87-r2523539011"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "pleiades",
+          "value": "727070",
+          "sourceIds": ["wikidata-q87-r2523539011"],
+          "sourceProperty": "P1584",
+          "statementId": "Q87$1fbbe442-4291-ea40-32cd-2288146acb0c"
+        },
+        {
+          "system": "geonames",
+          "value": "361058",
+          "sourceIds": ["wikidata-q87-r2523539011"],
+          "sourceProperty": "P1566",
+          "statementId": "Q87$F6AD1CF2-6F45-4374-9F7D-4BFF82D4957F"
+        },
+        {
+          "system": "chandler",
+          "value": "Alexandria",
+          "sourceIds": ["wikidata-q87-r2523539011", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Alexandria",
+          "sourceIds": ["wikidata-q87-r2523539011", "reba-modelski-ancient"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Alexandria",
+          "sourceIds": ["wikidata-q87-r2523539011", "reba-modelski-modern"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151349",
+          "sourceIds": ["wikidata-q87-r2523539011", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Alexandria_31.2_29.9",
+          "sourceIds": ["wikidata-q87-r2523539011", "reba-chandler", "reba-modelski-ancient", "reba-modelski-modern", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": []
+    },
+    {
+      "id": "antioch",
+      "label": "Antioch",
+      "labelSourceIds": ["wikidata-q200441-r2526481024"],
+      "coordinates": {
+        "longitude": 36.181666666667,
+        "latitude": 36.204722222222,
+        "sourceIds": ["wikidata-q200441-r2526481024"],
+        "sourceProperty": "P625",
+        "statementId": "q200441$E3716FF0-7BB6-4055-A6F9-299CC226EDAE"
+      },
+      "validity": {
+        "startYear": -299,
+        "endYear": 1268,
+        "precision": "month",
+        "sourceIds": ["wikidata-q200441-r2526481024"],
+        "sourceProperty": "P571/P576",
+        "statementId": "Q200441$BF4B3E30-3E0C-4C8D-B98B-E03A61E628E8;Q200441$2794babe-406b-d8c6-539c-a97d04f7f466",
+        "sourceStartTime": "-0300-05-01T00:00:00Z",
+        "sourceEndTime": "+1268-00-00T00:00:00Z"
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q200441",
+          "sourceIds": ["wikidata-q200441-r2526481024"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "pleiades",
+          "value": "658381",
+          "sourceIds": ["wikidata-q200441-r2526481024"],
+          "sourceProperty": "P1584",
+          "statementId": "Q200441$acd646f2-46c1-e8af-3582-c4315fb7f91e"
+        },
+        {
+          "system": "chandler",
+          "value": "Antioch",
+          "sourceIds": ["wikidata-q200441-r2526481024", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Antioch",
+          "sourceIds": ["wikidata-q200441-r2526481024", "reba-modelski-ancient"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Antioch_36.2_36.2",
+          "sourceIds": ["wikidata-q200441-r2526481024", "reba-chandler", "reba-modelski-ancient", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [
+        {
+          "value": "Antiochia",
+          "language": "und",
+          "startYear": -749,
+          "endYear": 640,
+          "sourceIds": ["pleiades-4.1"],
+          "sourceProperty": "names/antiochia",
+          "statementId": "658381#antiochia",
+          "sourceStartTime": "-750",
+          "sourceEndTime": "640"
+        }
+      ],
+      "capitalClaims": []
+    },
+    {
+      "id": "carthage",
+      "label": "Carthago",
+      "labelSourceIds": ["pleiades-4.1"],
+      "coordinates": {
+        "longitude": 10.323056,
+        "latitude": 36.853056,
+        "sourceIds": ["pleiades-4.1"],
+        "sourceProperty": "reprPoint",
+        "statementId": "314921"
+      },
+      "validity": {
+        "startYear": -749,
+        "endYear": 640,
+        "precision": "year",
+        "sourceIds": ["pleiades-4.1"],
+        "sourceProperty": "names/carthago",
+        "statementId": "314921#carthago",
+        "sourceStartTime": "-750",
+        "sourceEndTime": "640"
+      },
+      "identities": [
+        {
+          "system": "pleiades",
+          "value": "314921",
+          "sourceIds": ["pleiades-4.1"],
+          "sourceProperty": "id",
+          "statementId": "314921"
+        },
+        {
+          "system": "chandler",
+          "value": "Carthage",
+          "sourceIds": ["pleiades-4.1", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Carthage",
+          "sourceIds": ["pleiades-4.1", "reba-modelski-ancient"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Carthage_36.9_10.3",
+          "sourceIds": ["pleiades-4.1", "reba-chandler", "reba-modelski-ancient", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [
+        {
+          "value": "Carthago",
+          "language": "la",
+          "startYear": -749,
+          "endYear": 640,
+          "sourceIds": ["pleiades-4.1"],
+          "sourceProperty": "names/carthago",
+          "statementId": "314921#carthago",
+          "sourceStartTime": "-750",
+          "sourceEndTime": "640"
+        }
+      ],
+      "capitalClaims": []
+    },
+    {
+      "id": "constantinople",
+      "label": "Constantinople",
+      "labelSourceIds": ["wikidata-q16869-r2523392602"],
+      "coordinates": {
+        "longitude": 28.976018,
+        "latitude": 41.01224,
+        "sourceIds": ["wikidata-q16869-r2523392602"],
+        "sourceProperty": "P625",
+        "statementId": "Q16869$BDB41BCA-646C-42C6-85DE-47BDFD323D81"
+      },
+      "validity": {
+        "startYear": 330,
+        "endYear": 1922,
+        "precision": "year",
+        "sourceIds": ["wikidata-q16869-r2523392602"],
+        "sourceProperty": "P571/P576",
+        "statementId": "Q16869$7411444d-42e2-1b5e-4f7d-f28c292c246e;Q16869$2D6F4C7E-8182-4AAE-B2ED-1C0BB5460548",
+        "sourceStartTime": "+0330-00-00T00:00:00Z",
+        "sourceEndTime": "+1922-00-00T00:00:00Z"
+      },
+      "successorValidity": {
+        "label": "Istanbul",
+        "startYear": 1923,
+        "endYear": null,
+        "precision": "year",
+        "sourceIds": [
+          "wikidata-q16869-r2523392602",
+          "reba-chandler",
+          "reba-modelski-modern",
+          "reba-combine-method",
+          "natural-earth-populated-places"
+        ],
+        "sourceProperty": "reviewed exact Reba cityid and Natural Earth identity continuation",
+        "statementId": null,
+        "sourceStartTime": null,
+        "sourceEndTime": null,
+        "startBasis": "the reviewed historical Constantinople entity ends in 1922 and the exact pinned settlement identities continue as Istanbul",
+        "derivedFromSources": true
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q16869",
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "pleiades",
+          "value": "520998",
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1584",
+          "statementId": "Q16869$57120733-49a3-2a44-d19d-0b08b9110708"
+        },
+        {
+          "system": "chandler",
+          "value": "Istanbul",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "Constantinople",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-chandler"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "Byzantium",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-chandler"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Istanbul",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-modelski-ancient"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-ancient",
+          "value": "Constantinople",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-modelski-ancient"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Istanbul",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-modelski-modern"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Constantinople",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-modelski-modern"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151579",
+          "sourceIds": ["wikidata-q16869-r2523392602", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Istanbul_41_29",
+          "sourceIds": ["wikidata-q16869-r2523392602", "reba-chandler", "reba-modelski-ancient", "reba-modelski-modern", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": [
+        {
+          "territoryId": "Q2277",
+          "territoryLabel": "Roman Empire",
+          "scope": "state",
+          "startYear": 330,
+          "endYear": 395,
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1376",
+          "statementId": "Q16869$0ece5918-4229-9315-4aea-59fbe57448ab",
+          "qualifierStartTime": "+0330-00-00T00:00:00Z",
+          "qualifierEndTime": "+0395-00-00T00:00:00Z"
+        },
+        {
+          "territoryId": "Q12544",
+          "territoryLabel": "Byzantine Empire",
+          "scope": "state",
+          "startYear": 395,
+          "endYear": 1204,
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1376",
+          "statementId": "Q16869$63f822e0-4e84-182b-84e6-cace65986f11",
+          "qualifierStartTime": "+0395-00-00T00:00:00Z",
+          "qualifierEndTime": "+1204-00-00T00:00:00Z"
+        },
+        {
+          "territoryId": "Q178897",
+          "territoryLabel": "Latin Empire",
+          "scope": "state",
+          "startYear": 1204,
+          "endYear": 1261,
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1376",
+          "statementId": "Q16869$419E9820-6EE9-4E8D-AEC1-BF26D0F285CF",
+          "qualifierStartTime": "+1204-00-00T00:00:00Z",
+          "qualifierEndTime": "+1261-00-00T00:00:00Z"
+        },
+        {
+          "territoryId": "Q12544",
+          "territoryLabel": "Byzantine Empire",
+          "scope": "state",
+          "startYear": 1261,
+          "endYear": 1453,
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1376",
+          "statementId": "Q16869$e9016b9b-4ad7-8855-d455-8a08c25a0155",
+          "qualifierStartTime": "+1261-00-00T00:00:00Z",
+          "qualifierEndTime": "+1453-00-00T00:00:00Z"
+        },
+        {
+          "territoryId": "Q12560",
+          "territoryLabel": "Ottoman Empire",
+          "scope": "state",
+          "startYear": 1453,
+          "endYear": 1922,
+          "sourceIds": ["wikidata-q16869-r2523392602"],
+          "sourceProperty": "P1376",
+          "statementId": "Q16869$ef2ebb11-4083-23a4-3769-ad6dd821d5b7",
+          "qualifierStartTime": "+1453-00-00T00:00:00Z",
+          "qualifierEndTime": "+1922-00-00T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tenochtitlan",
+      "label": "Tenochtitlan",
+      "labelSourceIds": ["wikidata-q13695-r2518065234"],
+      "coordinates": {
+        "longitude": -99.13138889,
+        "latitude": 19.435,
+        "sourceIds": ["wikidata-q13695-r2518065234"],
+        "sourceProperty": "P625",
+        "statementId": "Q13695$B4711822-AC5C-4F79-95F7-ACC48F93ECD1"
+      },
+      "validity": {
+        "startYear": 1325,
+        "endYear": 1521,
+        "precision": "day",
+        "sourceIds": ["wikidata-q13695-r2518065234"],
+        "sourceProperty": "P571/P576",
+        "statementId": "Q13695$641BCBF4-DC5B-44E5-9972-A58F0EBDCA31;Q13695$BAF95B04-0F8C-4E6B-9CA3-702ECE75E041",
+        "sourceStartTime": "+1325-03-01T00:00:00Z",
+        "sourceEndTime": "+1521-08-13T00:00:00Z"
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q13695",
+          "sourceIds": ["wikidata-q13695-r2518065234"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "Mexico City",
+          "sourceIds": ["wikidata-q13695-r2518065234", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "Tenochtitlan",
+          "sourceIds": ["wikidata-q13695-r2518065234", "reba-chandler"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Mexico City",
+          "sourceIds": ["wikidata-q13695-r2518065234", "reba-modelski-modern"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Tenochtitlan",
+          "sourceIds": ["wikidata-q13695-r2518065234", "reba-modelski-modern"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151587",
+          "sourceIds": ["wikidata-q13695-r2518065234", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Mexico City_19.4_-99.1",
+          "sourceIds": ["wikidata-q13695-r2518065234", "reba-chandler", "reba-modelski-modern", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": []
+    },
+    {
+      "id": "sao-paulo",
+      "label": "São Paulo",
+      "labelSourceIds": ["wikidata-q174-r2534116807"],
+      "coordinates": {
+        "longitude": -46.633947222222,
+        "latitude": -23.550394444444,
+        "sourceIds": ["wikidata-q174-r2534116807"],
+        "sourceProperty": "P625",
+        "statementId": "Q174$F4C1A185-18B6-4CC2-9CDD-E05ACEEF7D65"
+      },
+      "validity": {
+        "startYear": 1554,
+        "endYear": null,
+        "precision": "day",
+        "sourceIds": ["wikidata-q174-r2534116807"],
+        "sourceProperty": "P571",
+        "statementId": "Q174$92fb9f6d-416b-b1fa-5dea-37c1af795406",
+        "sourceStartTime": "+1554-01-25T00:00:00Z",
+        "sourceEndTime": null
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q174",
+          "sourceIds": ["wikidata-q174-r2534116807"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "geonames",
+          "value": "6324358",
+          "sourceIds": ["wikidata-q174-r2534116807"],
+          "sourceProperty": "P1566",
+          "statementId": "Q174$09DA80A3-0C8B-4A91-A15F-E64CE3D8EC5A"
+        },
+        {
+          "system": "chandler",
+          "value": "Sao Paolo",
+          "sourceIds": ["wikidata-q174-r2534116807", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "São Paulo",
+          "sourceIds": ["wikidata-q174-r2534116807", "reba-chandler"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "Sao Paolo",
+          "sourceIds": ["wikidata-q174-r2534116807", "reba-modelski-modern"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "modelski-modern",
+          "value": "São Paulo",
+          "sourceIds": ["wikidata-q174-r2534116807", "reba-modelski-modern"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151621",
+          "sourceIds": ["wikidata-q174-r2534116807", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Sao Paolo_-23.5_-46.6",
+          "sourceIds": ["wikidata-q174-r2534116807", "reba-chandler", "reba-modelski-modern", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": []
+    },
+    {
+      "id": "oslo",
+      "label": "Oslo",
+      "labelSourceIds": ["wikidata-q585-r2532334624"],
+      "coordinates": {
+        "longitude": 10.738888888889,
+        "latitude": 59.913333333333,
+        "sourceIds": ["wikidata-q585-r2532334624"],
+        "sourceProperty": "P625",
+        "statementId": "q585$90910531-BAB0-4BE1-A854-C5D4BE332701"
+      },
+      "validity": {
+        "startYear": 1048,
+        "endYear": null,
+        "precision": "year",
+        "sourceIds": ["wikidata-q585-r2532334624"],
+        "sourceProperty": "P571",
+        "statementId": "Q585$8A08F179-6494-468D-AA31-873A8D29E15D",
+        "sourceStartTime": "+1048-00-00T00:00:00Z",
+        "sourceEndTime": null
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q585",
+          "sourceIds": ["wikidata-q585-r2532334624"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "geonames",
+          "value": "3143244",
+          "sourceIds": ["wikidata-q585-r2532334624"],
+          "sourceProperty": "P1566",
+          "statementId": "Q585$4e6e64e4-4ee0-0813-dac2-db98bc01afcb"
+        },
+        {
+          "system": "chandler",
+          "value": "Oslo",
+          "sourceIds": ["wikidata-q585-r2532334624", "reba-chandler"],
+          "sourceProperty": "City",
+          "statementId": null
+        },
+        {
+          "system": "chandler",
+          "value": "Christiania",
+          "sourceIds": ["wikidata-q585-r2532334624", "reba-chandler"],
+          "sourceProperty": "OtherName",
+          "statementId": null
+        },
+        {
+          "system": "natural-earth-populated-places",
+          "value": "1159151281",
+          "sourceIds": ["wikidata-q585-r2532334624", "natural-earth-populated-places"],
+          "sourceProperty": "NE_ID",
+          "statementId": null
+        },
+        {
+          "system": "reba-cityid",
+          "value": "Oslo_59.9_10.8",
+          "sourceIds": ["wikidata-q585-r2532334624", "reba-chandler", "reba-combine-method"],
+          "sourceProperty": "cityid",
+          "statementId": null
+        }
+      ],
+      "names": [],
+      "capitalClaims": [
+        {
+          "territoryId": "Q20",
+          "territoryLabel": "Norway",
+          "scope": "state",
+          "startYear": 1814,
+          "endYear": null,
+          "sourceIds": ["wikidata-q20-r2531910857", "oslo-municipality-capital-history"],
+          "sourceProperty": "P36",
+          "statementId": "q20$CB7CF181-7CB4-495D-883B-2AD6CFBD6872",
+          "qualifierStartTime": null,
+          "qualifierEndTime": null,
+          "startBasis": "city-of-oslo-historical-account",
+          "derivedFromSources": true
+        }
+      ]
+    },
+    {
+      "id": "drobak",
+      "label": "Drøbak",
+      "labelSourceIds": ["wikidata-q995477-r2524940336"],
+      "coordinates": {
+        "longitude": 10.633333333333,
+        "latitude": 59.666666666667,
+        "sourceIds": ["wikidata-q995477-r2524940336"],
+        "sourceProperty": "P625",
+        "statementId": "q995477$9EFB6237-AC0F-4310-BD6F-E33ABB9B2EED"
+      },
+      "validity": {
+        "startYear": 1842,
+        "endYear": null,
+        "precision": "year",
+        "sourceIds": ["ssb-drobak-1960", "snl-drobak-2026-08-24"],
+        "sourceProperty": "historical-town-status",
+        "statementId": null,
+        "sourceStartTime": "1842",
+        "sourceEndTime": null
+      },
+      "identities": [
+        {
+          "system": "wikidata",
+          "value": "Q995477",
+          "sourceIds": ["wikidata-q995477-r2524940336"],
+          "sourceProperty": null,
+          "statementId": null
+        },
+        {
+          "system": "geonames",
+          "value": "3158960",
+          "sourceIds": ["wikidata-q995477-r2524940336"],
+          "sourceProperty": "P1566",
+          "statementId": "Q995477$423E92C7-58D8-46E8-8530-74534AD04995"
+        }
+      ],
+      "names": [],
+      "capitalClaims": [
+        {
+          "territoryId": "Q63116857",
+          "territoryLabel": "former Drøbak municipality",
+          "scope": "municipality",
+          "startYear": 1842,
+          "endYear": 1961,
+          "sourceIds": ["wikidata-q995477-r2524940336", "ssb-drobak-1960", "snl-drobak-2026-08-24"],
+          "sourceProperty": "P1376",
+          "statementId": "Q995477$7dd02de2-49c6-a88a-fc5a-bc2ac60cf926",
+          "qualifierStartTime": null,
+          "qualifierEndTime": "+1961-12-31T00:00:00Z",
+          "startBasis": "town-municipality-established-1842",
+          "derivedFromSources": true
+        }
+      ]
+    }
+  ]
+}

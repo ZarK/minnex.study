@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+      <title xml:lang="lat">Germania</title>
+      <author>Cornelius Tacitus</author>
+        <editor>Henry Furneaux</editor> 
+        <sponsor>Perseus Project, Tufts University</sponsor>
+      	<principal>Gregory Crane</principal>
+      	<respStmt>
+      		<resp>Prepared under the supervision of</resp>
+      		<name>Bridget Almas</name>
+      		<name>Lisa Cerrato</name>
+      		<name>David Smith</name>
+      	</respStmt>
+        <respStmt>
+          <persName>Zach Himes</persName>
+          <orgName>Tufts University</orgName>
+          <resp>CTS and EpiDoc conversion</resp>
+        </respStmt>
+      	<funder n="org:Tufts">Tufts University</funder>
+      </titleStmt>
+     
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release" when="2001-03-12">2001-03-12</date>
+        <idno type="filename">phi1351.phi002.perseus-lat2.xml</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence>
+        </availability>
+      </publicationStmt>
+
+      <sourceDesc>
+	<biblStruct>	  
+	<monogr>
+	  <author>Cornelius Tacitus</author>
+	  <title xml:lang="lat">Opera Minora</title>
+	  <editor>Henry Furneaux</editor>
+	  <imprint>
+	    <publisher>Clarendon Press</publisher>
+	  <pubPlace>Oxford</pubPlace>
+	  <date>1899-1900</date></imprint>
+	  <biblScope unit="volume"/>
+	  <biblScope n="contents" xml:lang="lat">Germania, Vita Agricolae, Dialogus De Oratoribus.</biblScope>
+	  </monogr>
+	  <series>
+	    <title xml:lang="lat">Scriptorum Classicorum Bibliotheca Oxoniensis</title>
+	    <title type="alternative">Oxford Classical Texts</title>
+	  </series>
+	  <ref target="https://archive.org/details/operaminorarecog00taciuoft/page/8/mode/2up">Internet Archive</ref>
+	</biblStruct>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+	<refsDecl n="CTS">
+	  <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+	    <p>This pointer pattern extracts chapter and section.</p>
+	  </cRefPattern>
+	  <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+	    <p>This pointer pattern extracts chapter.</p>
+	  </cRefPattern>
+	</refsDecl>
+      
+      <refsDecl n="TEI.2">
+        <refState unit="chapter" delim="."/>
+        <refState unit="section" n="chunk"/>
+      </refsDecl>
+      
+      <refsDecl xml:id="CTS">
+        <citeStructure match="/TEI/text/body" use="@xml:base">
+          <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
+            <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n" n="chunk"/>
+          </citeStructure>
+        </citeStructure>
+      </refsDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+	<language ident="lat">Latin </language>
+      <language ident="grc">Greek </language>
+      </langUsage>
+    </profileDesc>
+    
+	<revisionDesc>
+	  <change who="Lisa Cerrato" when="2026-10-02">Header updates, fixed various incorrect section and chapter breaks, added xml base.</change>
+	  <change who="Gregory Crane" when="2026-10-02">Updated the header and text structure for current EpiDoc, CTS, HookTest, and MVP compatibility.</change>
+	  <change who="Charles Pletcher" when="2026-08-26">Add citeStructure refsDecl</change>
+	<change who="Zach Himes" when="2015-10-30">Converted to TEI/EpiDoc</change>
+	</revisionDesc>
+  </teiHeader>
+
+<text xml:lang="lat">
+<body xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2">
+<div type="edition" xml:lang="lat" n="urn:cts:latinLit:phi1351.phi002.perseus-lat2">
+
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2" n="1"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:1" n="1"> 
+<p rend="align(indent)">Germania omnis a Gallis Raetisque et Pannoniis Rheno et Danubio fluminibus, a Sarmatis Dacisque mutuo metu aut montibus separatur: cetera Oceanus ambit, latos sinus et insularum immensa spatia complectens, nuper cognitis quibusdam gentibus ac regibus, quos bellum aperuit. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:1" n="2"> 
+<p> Rhenus, Raeticarum Alpium inaccesso ac praecipiti vertice ortus, modico flexu in occidentem versus septentrionali Oceano miscetur. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:1" n="3"> 
+<p> Danubius molli et clementer edito montis Abnobae iugo effusus plures populos adit, donec in Ponticum mare sex meatibus erumpat; septimum os paludibus hauritur. </p></div></div> 
+
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2" n="2"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:2" n="1"> 
+<p rend="align(indent)">Ipsos Germanos indigenas crediderim minimeque aliarum gentium adventibus et hospitiis mixtos, quia nec terra olim sed classibus advehebantur qui mutare sedes quaerebant, et immensus ultra utque sic dixerim adversus Oceanus raris ab orbe nostro navibus aditur. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:2" n="2"> 
+<p> quis porro, praeter periculum horridi et ignoti maris, Asia aut Africa aut Italia relicta Germaniam peteret, informem terris, asperam caelo, tristem cultu aspectuque nisi si patria sit? </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:2" n="3">  
+<p rend="align(indent)">Celebrant carminibus antiquis, quod unum apud illos memoriae et annalium genus est, Tuistonem deum terra editum. ei filium Mannum originem gentis conditoresque Manno tres filios adsignant, e quorum nominibus proximi Oceano Ingaevones, medii Herminones, ceteri Istaevones vocentur. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:2" n="4"> 
+<p> quidam, ut in licentia vetustatis, plures deo ortos pluresque gentis appellationes, Marsos Gambrivios Suebos Vandilios adfirmant, eaque vera et antiqua nomina. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:2" n="5"> 
+<p> ceterum Germaniae vocabulum recens et nuper additum, quoniam qui primi Rhenum transgressi Gallos expulerint ac nunc Tungri, tunc Germani vocati sint: ita nationis nomen, non gentis, evaluisse paulatim, ut omnes primum a victore ob metum, mox et a se ipsis invento nomine Germani vocarentur. </p></div></div> 
+
+<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2" n="3"> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:3" n="1"> 
+<p rend="align(indent)">Fuisse et apud eos Herculem memorant, primumque omnium virorum fortium ituri in proelia canunt. sunt illis haec quoque carmina quorum relatu, quem baritum vocant, accendunt animos futuraeque pugnae fortunam ipso cantu augurantur; terrent enim trepidantve, prout sonuit acies, nec tam vocis ille quam virtutis concentus videtur. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:3" n="2"> 
+<p> adfectatur praecipue asperitas soni et fractum murmur, obiectis ad os scutis, quo plenior et gravior vox repercussu intumescat.</p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:3" n="3"> 
+<p>ceterum et Ulixen quidam opinantur longo illo et fabuloso errore in hunc Oceanum delatum adisse Germaniae terras, Asciburgiumque, quod in ripa Rheni situm hodieque incolitur, ab illo constitutum nominatumque; aram quin etiam Ulixi consecratam, adiecto Laertae patris nomine, eodem loco olim repertam, monumentaque et tumulos quosdam Graecis litteris inscriptos in confinio Germaniae Raetiaeque adhuc extare. </p></div> 
+<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi002.perseus-lat2:3" n="4"> 
+<p>quae neque confirmare argumentis neque refellere in animo est: ex ingenio suo quisque demat vel addat fidem. </p></div></div> 
+
+</div> </body></text>
+</TEI>

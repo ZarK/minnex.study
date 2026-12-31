@@ -1,0 +1,7091 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "xenophon-cyropaedia",
+ "editionId": "dakyns-gutenberg-cyropaedia",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": -600,
+  "endYear": -530
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 145,
+  "places": 63,
+  "events": 3,
+  "groups": 54,
+  "identified": 13,
+  "located": 40,
+  "relations": 145
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "b1",
+   "b5",
+   "b8"
+  ],
+  "reference": {
+   "names": 133,
+   "recurring": 47
+  },
+  "coverage": 0.9574,
+  "correctness": 0.9872,
+  "checkedEntries": 157
+ },
+ "people": [
+  {
+   "key": "cyrus",
+   "label": "Cyrus",
+   "matchNames": [
+    "younger Cyrus",
+    "Cyrus'",
+    "Cyrus",
+    "Thereupon Cyrus",
+    "O Cyrus"
+   ],
+   "units": [
+    "b1/2",
+    "b1/3",
+    "b1/4",
+    "b1/10",
+    "b1/11",
+    "b1/12",
+    "b1/13",
+    "b1/14",
+    "b1/16",
+    "b1/17",
+    "b1/19",
+    "b1/20",
+    "b1/21",
+    "b1/22",
+    "b1/23",
+    "b1/24",
+    "b1/25",
+    "b1/27",
+    "b1/30",
+    "b1/31",
+    "b1/32",
+    "b1/33",
+    "b1/35",
+    "b1/36",
+    "b1/37",
+    "b1/38",
+    "b1/40",
+    "b1/42",
+    "b1/44",
+    "b1/49",
+    "b1/51",
+    "b1/53",
+    "b1/55",
+    "b1/58",
+    "b1/71",
+    "b2/1",
+    "b2/2",
+    "b2/4",
+    "b2/6",
+    "b2/8",
+    "b2/10",
+    "b2/12",
+    "b2/14",
+    "b2/16",
+    "b2/17",
+    "b2/18",
+    "b2/19",
+    "b2/22",
+    "b2/23",
+    "b2/24",
+    "b2/25",
+    "b2/27",
+    "b2/28",
+    "b2/30",
+    "b2/31",
+    "b2/33",
+    "b2/37",
+    "b2/39",
+    "b2/40",
+    "b2/48",
+    "b2/51",
+    "b2/52",
+    "b2/54",
+    "b2/56",
+    "b2/57",
+    "b2/62",
+    "b2/64",
+    "b2/65",
+    "b2/67",
+    "b2/69",
+    "b2/70",
+    "b2/71",
+    "b2/72",
+    "b2/73",
+    "b2/74",
+    "b2/75",
+    "b2/76",
+    "b2/80",
+    "b2/81",
+    "b2/83",
+    "b2/84",
+    "b2/87",
+    "b2/88",
+    "b2/89",
+    "b2/90",
+    "b2/92",
+    "b2/93",
+    "b2/94",
+    "b2/95",
+    "b2/107",
+    "b2/118",
+    "b3/1",
+    "b3/2",
+    "b3/3",
+    "b3/4",
+    "b3/5",
+    "b3/6",
+    "b3/7",
+    "b3/9",
+    "b3/13",
+    "b3/15",
+    "b3/16",
+    "b3/17",
+    "b3/20",
+    "b3/21",
+    "b3/23",
+    "b3/24",
+    "b3/26",
+    "b3/28",
+    "b3/29",
+    "b3/30",
+    "b3/31",
+    "b3/32",
+    "b3/34",
+    "b3/36",
+    "b3/38",
+    "b3/40",
+    "b3/41",
+    "b3/42",
+    "b3/43",
+    "b3/44",
+    "b3/46",
+    "b3/48",
+    "b3/49",
+    "b3/50",
+    "b3/52",
+    "b3/54",
+    "b3/55",
+    "b3/56",
+    "b3/57",
+    "b3/58",
+    "b3/62",
+    "b3/63",
+    "b3/66",
+    "b3/67",
+    "b3/68",
+    "b3/69",
+    "b3/71",
+    "b3/72",
+    "b3/73",
+    "b3/75",
+    "b3/76",
+    "b3/77",
+    "b3/79",
+    "b3/82",
+    "b3/83",
+    "b3/84",
+    "b3/86",
+    "b3/89",
+    "b3/90",
+    "b3/93",
+    "b3/95",
+    "b3/97",
+    "b3/105",
+    "b3/109",
+    "b3/111",
+    "b3/117",
+    "b4/1",
+    "b4/3",
+    "b4/4",
+    "b4/7",
+    "b4/12",
+    "b4/14",
+    "b4/16",
+    "b4/18",
+    "b4/19",
+    "b4/20",
+    "b4/22",
+    "b4/23",
+    "b4/25",
+    "b4/26",
+    "b4/27",
+    "b4/28",
+    "b4/30",
+    "b4/31",
+    "b4/32",
+    "b4/36",
+    "b4/39",
+    "b4/40",
+    "b4/44",
+    "b4/45",
+    "b4/47",
+    "b4/50",
+    "b4/51",
+    "b4/52",
+    "b4/55",
+    "b4/58",
+    "b4/59",
+    "b4/60",
+    "b4/61",
+    "b4/63",
+    "b4/65",
+    "b4/66",
+    "b4/68",
+    "b4/70",
+    "b4/71",
+    "b4/72",
+    "b4/73",
+    "b4/74",
+    "b4/76",
+    "b4/78",
+    "b4/80",
+    "b4/82",
+    "b4/83",
+    "b4/84",
+    "b4/86",
+    "b4/90",
+    "b4/91",
+    "b4/92",
+    "b4/94",
+    "b4/95",
+    "b4/101",
+    "b4/106",
+    "b4/110",
+    "b4/115",
+    "b5/1",
+    "b5/2",
+    "b5/3",
+    "b5/4",
+    "b5/5",
+    "b5/6",
+    "b5/7",
+    "b5/11",
+    "b5/12",
+    "b5/14",
+    "b5/15",
+    "b5/16",
+    "b5/18",
+    "b5/20",
+    "b5/21",
+    "b5/23",
+    "b5/25",
+    "b5/26",
+    "b5/29",
+    "b5/30",
+    "b5/32",
+    "b5/33",
+    "b5/36",
+    "b5/37",
+    "b5/40",
+    "b5/43",
+    "b5/44",
+    "b5/46",
+    "b5/48",
+    "b5/49",
+    "b5/51",
+    "b5/52",
+    "b5/55",
+    "b5/56",
+    "b5/58",
+    "b5/64",
+    "b5/66",
+    "b5/67",
+    "b5/68",
+    "b5/69",
+    "b5/71",
+    "b5/72",
+    "b5/73",
+    "b5/75",
+    "b5/76",
+    "b5/77",
+    "b5/78",
+    "b5/80",
+    "b5/81",
+    "b5/82",
+    "b5/83",
+    "b5/84",
+    "b5/86",
+    "b5/88",
+    "b5/89",
+    "b5/90",
+    "b5/91",
+    "b5/96",
+    "b5/98",
+    "b5/99",
+    "b5/101",
+    "b5/103",
+    "b5/104",
+    "b5/105",
+    "b5/106",
+    "b5/107",
+    "b5/109",
+    "b5/110",
+    "b5/114",
+    "b5/115",
+    "b5/116",
+    "b5/117",
+    "b5/118",
+    "b5/120",
+    "b5/121",
+    "b5/122",
+    "b5/123",
+    "b5/126",
+    "b5/127",
+    "b5/132",
+    "b5/136",
+    "b5/137",
+    "b5/138",
+    "b5/139",
+    "b5/140",
+    "b5/143",
+    "b5/145",
+    "b5/146",
+    "b5/147",
+    "b5/150",
+    "b5/155",
+    "b5/157",
+    "b5/161",
+    "b5/167",
+    "b5/171",
+    "b5/173",
+    "b5/178",
+    "b5/189",
+    "b5/191",
+    "b6/1",
+    "b6/4",
+    "b6/5",
+    "b6/7",
+    "b6/10",
+    "b6/15",
+    "b6/18",
+    "b6/19",
+    "b6/22",
+    "b6/23",
+    "b6/24",
+    "b6/27",
+    "b6/28",
+    "b6/30",
+    "b6/31",
+    "b6/33",
+    "b6/34",
+    "b6/35",
+    "b6/38",
+    "b6/39",
+    "b6/40",
+    "b6/42",
+    "b6/43",
+    "b6/44",
+    "b6/45",
+    "b6/47",
+    "b6/48",
+    "b6/50",
+    "b6/51",
+    "b6/53",
+    "b6/54",
+    "b6/56",
+    "b6/57",
+    "b6/59",
+    "b6/61",
+    "b6/62",
+    "b6/63",
+    "b6/64",
+    "b6/65",
+    "b6/67",
+    "b6/68",
+    "b6/70",
+    "b6/71",
+    "b6/72",
+    "b6/73",
+    "b6/75",
+    "b6/77",
+    "b6/78",
+    "b6/79",
+    "b6/82",
+    "b6/86",
+    "b6/88",
+    "b6/91",
+    "b6/104",
+    "b6/108",
+    "b6/116",
+    "b6/120",
+    "b7/1",
+    "b7/2",
+    "b7/5",
+    "b7/6",
+    "b7/7",
+    "b7/8",
+    "b7/11",
+    "b7/12",
+    "b7/13",
+    "b7/15",
+    "b7/16",
+    "b7/20",
+    "b7/25",
+    "b7/28",
+    "b7/29",
+    "b7/30",
+    "b7/31",
+    "b7/32",
+    "b7/33",
+    "b7/34",
+    "b7/35",
+    "b7/38",
+    "b7/39",
+    "b7/40",
+    "b7/42",
+    "b7/44",
+    "b7/46",
+    "b7/47",
+    "b7/48",
+    "b7/49",
+    "b7/50",
+    "b7/51",
+    "b7/54",
+    "b7/57",
+    "b7/58",
+    "b7/59",
+    "b7/61",
+    "b7/63",
+    "b7/64",
+    "b7/66",
+    "b7/67",
+    "b7/69",
+    "b7/70",
+    "b7/72",
+    "b7/73",
+    "b7/74",
+    "b7/75",
+    "b7/76",
+    "b7/77",
+    "b7/80",
+    "b7/81",
+    "b7/83",
+    "b7/84",
+    "b7/88",
+    "b7/89",
+    "b7/90",
+    "b7/91",
+    "b7/94",
+    "b7/96",
+    "b7/97",
+    "b7/99",
+    "b7/100",
+    "b7/101",
+    "b7/102",
+    "b7/103",
+    "b7/104",
+    "b7/115",
+    "b7/120",
+    "b7/130",
+    "b7/133",
+    "b7/135",
+    "b7/139",
+    "b7/141",
+    "b7/143",
+    "b7/145",
+    "b7/148",
+    "b8/1",
+    "b8/2",
+    "b8/3",
+    "b8/4",
+    "b8/5",
+    "b8/6",
+    "b8/7",
+    "b8/11",
+    "b8/12",
+    "b8/13",
+    "b8/14",
+    "b8/15",
+    "b8/16",
+    "b8/17",
+    "b8/18",
+    "b8/19",
+    "b8/27",
+    "b8/29",
+    "b8/30",
+    "b8/31",
+    "b8/33",
+    "b8/35",
+    "b8/36",
+    "b8/38",
+    "b8/40",
+    "b8/49",
+    "b8/50",
+    "b8/52",
+    "b8/65",
+    "b8/68",
+    "b8/69",
+    "b8/70",
+    "b8/71",
+    "b8/74",
+    "b8/75",
+    "b8/76",
+    "b8/78",
+    "b8/82",
+    "b8/84",
+    "b8/85",
+    "b8/86",
+    "b8/93",
+    "b8/96",
+    "b8/98",
+    "b8/101",
+    "b8/102",
+    "b8/105",
+    "b8/107",
+    "b8/113",
+    "b8/117",
+    "b8/119",
+    "b8/120",
+    "b8/121",
+    "b8/123",
+    "b8/125",
+    "b8/128",
+    "b8/130",
+    "b8/132",
+    "b8/133",
+    "b8/134",
+    "b8/135",
+    "b8/137",
+    "b8/139",
+    "b8/141",
+    "b8/142",
+    "b8/143",
+    "b8/147",
+    "b8/148",
+    "b8/149",
+    "b8/150",
+    "b8/151",
+    "b8/152",
+    "b8/154",
+    "b8/156",
+    "b8/157",
+    "b8/158",
+    "b8/162",
+    "b8/163",
+    "b8/164",
+    "b8/165",
+    "b8/166",
+    "b8/167",
+    "b8/169",
+    "b8/173",
+    "b8/174",
+    "b8/178",
+    "b8/179",
+    "b8/196",
+    "b8/204",
+    "b8/206",
+    "b8/211",
+    "b8/214",
+    "b8/215",
+    "b8/223",
+    "b8/224",
+    "b8/226"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyaxares",
+   "label": "Cyaxares",
+   "matchNames": [
+    "Cyaxares"
+   ],
+   "units": [
+    "b1/17",
+    "b1/20",
+    "b1/27",
+    "b1/32",
+    "b1/33",
+    "b1/35",
+    "b1/69",
+    "b2/1",
+    "b2/2",
+    "b2/7",
+    "b2/9",
+    "b2/13",
+    "b2/15",
+    "b2/16",
+    "b2/17",
+    "b2/23",
+    "b2/30",
+    "b2/81",
+    "b2/82",
+    "b2/83",
+    "b2/84",
+    "b2/85",
+    "b2/87",
+    "b2/88",
+    "b2/89",
+    "b2/90",
+    "b2/91",
+    "b2/92",
+    "b2/93",
+    "b2/94",
+    "b2/118",
+    "b2/119",
+    "b3/26",
+    "b3/29",
+    "b3/57",
+    "b3/59",
+    "b3/63",
+    "b3/65",
+    "b3/69",
+    "b3/70",
+    "b3/72",
+    "b3/73",
+    "b3/75",
+    "b3/76",
+    "b3/82",
+    "b3/90",
+    "b3/91",
+    "b4/3",
+    "b4/4",
+    "b4/8",
+    "b4/9",
+    "b4/10",
+    "b4/13",
+    "b4/16",
+    "b4/18",
+    "b4/23",
+    "b4/60",
+    "b4/63",
+    "b4/65",
+    "b4/68",
+    "b4/69",
+    "b4/71",
+    "b4/72",
+    "b4/73",
+    "b4/81",
+    "b4/82",
+    "b4/92",
+    "b4/94",
+    "b4/115",
+    "b5/1",
+    "b5/19",
+    "b5/122",
+    "b5/123",
+    "b5/125",
+    "b5/128",
+    "b5/129",
+    "b5/131",
+    "b5/133",
+    "b5/134",
+    "b5/136",
+    "b5/137",
+    "b5/138",
+    "b5/142",
+    "b5/145",
+    "b5/146",
+    "b5/147",
+    "b5/187",
+    "b5/191",
+    "b6/1",
+    "b6/9",
+    "b6/16",
+    "b6/20",
+    "b6/21",
+    "b6/22",
+    "b6/48",
+    "b6/61",
+    "b7/100",
+    "b8/150",
+    "b8/153",
+    "b8/157"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q297855"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "xenophon",
+   "label": "Xenophon",
+   "matchNames": [
+    "Xenophon"
+   ],
+   "units": [
+    "b1/58",
+    "b1/61",
+    "b1/63",
+    "b1/65",
+    "b1/66",
+    "b1/79",
+    "b1/81",
+    "b2/101",
+    "b2/104",
+    "b2/107",
+    "b2/108",
+    "b2/109",
+    "b2/111",
+    "b2/115",
+    "b2/120",
+    "b3/103",
+    "b3/107",
+    "b3/108",
+    "b3/112",
+    "b3/116",
+    "b3/117",
+    "b4/102",
+    "b4/105",
+    "b4/110",
+    "b4/111",
+    "b4/115",
+    "b4/116",
+    "b4/117",
+    "b4/119",
+    "b4/124",
+    "b4/126",
+    "b5/153",
+    "b5/154",
+    "b5/156",
+    "b5/161",
+    "b5/164",
+    "b5/165",
+    "b5/169",
+    "b5/171",
+    "b5/183",
+    "b5/185",
+    "b5/188",
+    "b5/191",
+    "b6/99",
+    "b6/102",
+    "b6/108",
+    "b6/110",
+    "b6/111",
+    "b6/117",
+    "b6/120",
+    "b7/111",
+    "b7/112",
+    "b7/119",
+    "b7/124",
+    "b7/125",
+    "b7/126",
+    "b7/128",
+    "b7/131",
+    "b7/133",
+    "b7/137",
+    "b7/138",
+    "b7/141",
+    "b7/145",
+    "b7/148",
+    "b7/149",
+    "b8/182",
+    "b8/183",
+    "b8/186",
+    "b8/187",
+    "b8/188",
+    "b8/192",
+    "b8/194",
+    "b8/195",
+    "b8/196",
+    "b8/198",
+    "b8/199",
+    "b8/202",
+    "b8/203",
+    "b8/206",
+    "b8/207",
+    "b8/208",
+    "b8/209",
+    "b8/212",
+    "b8/213",
+    "b8/215",
+    "b8/216",
+    "b8/217",
+    "b8/218",
+    "b8/219",
+    "b8/220",
+    "b8/224",
+    "b8/225",
+    "b8/226",
+    "b8/233",
+    "b8/237"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gobryas",
+   "label": "Gobryas",
+   "matchNames": [
+    "Gobryas"
+   ],
+   "units": [
+    "b3/107",
+    "b4/84",
+    "b4/87",
+    "b4/91",
+    "b5/19",
+    "b5/29",
+    "b5/32",
+    "b5/33",
+    "b5/34",
+    "b5/35",
+    "b5/40",
+    "b5/44",
+    "b5/46",
+    "b5/47",
+    "b5/48",
+    "b5/50",
+    "b5/51",
+    "b5/53",
+    "b5/55",
+    "b5/56",
+    "b5/57",
+    "b5/58",
+    "b5/59",
+    "b5/60",
+    "b5/61",
+    "b5/62",
+    "b5/64",
+    "b5/66",
+    "b5/67",
+    "b5/69",
+    "b5/81",
+    "b5/117",
+    "b5/119",
+    "b5/120",
+    "b5/152",
+    "b6/1",
+    "b6/17",
+    "b6/21",
+    "b6/22",
+    "b7/54",
+    "b7/61",
+    "b7/87",
+    "b7/92",
+    "b7/93",
+    "b7/95",
+    "b7/96",
+    "b7/100",
+    "b8/68",
+    "b8/69",
+    "b8/70",
+    "b8/72",
+    "b8/93",
+    "b8/94",
+    "b8/95",
+    "b8/97",
+    "b8/102",
+    "b8/104",
+    "b8/106",
+    "b8/126",
+    "b8/132",
+    "b8/133"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q454695"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "gadatas",
+   "label": "Gadatas",
+   "matchNames": [
+    "Gadatas"
+   ],
+   "units": [
+    "b5/66",
+    "b5/69",
+    "b5/70",
+    "b5/73",
+    "b5/77",
+    "b5/78",
+    "b5/79",
+    "b5/85",
+    "b5/86",
+    "b5/87",
+    "b5/88",
+    "b5/89",
+    "b5/90",
+    "b5/92",
+    "b5/93",
+    "b5/95",
+    "b5/98",
+    "b5/102",
+    "b5/106",
+    "b5/109",
+    "b5/111",
+    "b5/112",
+    "b5/115",
+    "b5/116",
+    "b5/117",
+    "b5/121",
+    "b5/152",
+    "b5/178",
+    "b5/185",
+    "b6/1",
+    "b6/2",
+    "b6/4",
+    "b6/8",
+    "b6/21",
+    "b6/22",
+    "b7/54",
+    "b7/61",
+    "b7/92",
+    "b7/95",
+    "b7/96",
+    "b7/100",
+    "b7/138",
+    "b8/28",
+    "b8/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chrysantas",
+   "label": "Chrysantas",
+   "matchNames": [
+    "Chrysantas"
+   ],
+   "units": [
+    "b2/50",
+    "b2/53",
+    "b2/55",
+    "b2/70",
+    "b2/94",
+    "b2/95",
+    "b2/110",
+    "b2/111",
+    "b3/2",
+    "b3/84",
+    "b3/88",
+    "b4/2",
+    "b4/47",
+    "b5/81",
+    "b5/83",
+    "b6/56",
+    "b7/3",
+    "b7/6",
+    "b7/7",
+    "b7/29",
+    "b7/85",
+    "b7/88",
+    "b7/103",
+    "b8/1",
+    "b8/2",
+    "b8/28",
+    "b8/85",
+    "b8/90",
+    "b8/104",
+    "b8/108",
+    "b8/110",
+    "b8/112",
+    "b8/116",
+    "b8/118",
+    "b8/133",
+    "b8/134",
+    "b8/161",
+    "b8/182"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3509072"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "hystaspas",
+   "label": "Hystaspas",
+   "matchNames": [
+    "Hystaspas"
+   ],
+   "units": [
+    "b2/30",
+    "b2/43",
+    "b2/104",
+    "b4/40",
+    "b4/102",
+    "b5/160",
+    "b6/1",
+    "b6/2",
+    "b6/3",
+    "b6/4",
+    "b6/67",
+    "b6/68",
+    "b7/16",
+    "b7/17",
+    "b7/18",
+    "b7/20",
+    "b7/29",
+    "b7/73",
+    "b7/74",
+    "b8/13",
+    "b8/28",
+    "b8/74",
+    "b8/91",
+    "b8/102",
+    "b8/105",
+    "b8/119",
+    "b8/127",
+    "b8/133",
+    "b8/221"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tigranes",
+   "label": "Tigranes",
+   "matchNames": [
+    "Tigranes"
+   ],
+   "units": [
+    "b3/5",
+    "b3/6",
+    "b3/7",
+    "b3/8",
+    "b3/14",
+    "b3/16",
+    "b3/24",
+    "b3/25",
+    "b3/30",
+    "b3/31",
+    "b3/32",
+    "b3/34",
+    "b3/38",
+    "b3/41",
+    "b3/43",
+    "b3/59",
+    "b3/106",
+    "b3/107",
+    "b4/23",
+    "b4/27",
+    "b4/37",
+    "b4/59",
+    "b4/74",
+    "b5/22",
+    "b5/81",
+    "b6/22",
+    "b8/30",
+    "b8/68",
+    "b8/125"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "croesus",
+   "label": "Croesus",
+   "matchNames": [
+    "Croesus"
+   ],
+   "units": [
+    "b1/27",
+    "b3/72",
+    "b3/107",
+    "b4/4",
+    "b4/32",
+    "b6/50",
+    "b6/52",
+    "b6/64",
+    "b6/73",
+    "b7/5",
+    "b7/25",
+    "b7/32",
+    "b7/35",
+    "b7/38",
+    "b7/40",
+    "b7/41",
+    "b7/43",
+    "b7/44",
+    "b7/45",
+    "b7/47",
+    "b7/48",
+    "b7/49",
+    "b7/50",
+    "b7/75",
+    "b7/78",
+    "b7/129",
+    "b8/12",
+    "b8/13"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q184462"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "pheraulas",
+   "label": "Pheraulas",
+   "matchNames": [
+    "Pheraulas"
+   ],
+   "units": [
+    "b2/70",
+    "b2/72",
+    "b2/111",
+    "b8/17",
+    "b8/19",
+    "b8/21",
+    "b8/22",
+    "b8/23",
+    "b8/35",
+    "b8/41",
+    "b8/42",
+    "b8/44",
+    "b8/46",
+    "b8/49",
+    "b8/50",
+    "b8/51",
+    "b8/52",
+    "b8/55",
+    "b8/56",
+    "b8/58",
+    "b8/62",
+    "b8/64",
+    "b8/66",
+    "b8/67",
+    "b8/215",
+    "b8/216"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abradatas",
+   "label": "Abradatas",
+   "matchNames": [
+    "Abradatas"
+   ],
+   "units": [
+    "b5/4",
+    "b6/35",
+    "b6/38",
+    "b6/42",
+    "b6/77",
+    "b6/81",
+    "b6/82",
+    "b6/86",
+    "b6/87",
+    "b6/89",
+    "b6/90",
+    "b6/102",
+    "b6/120",
+    "b7/7",
+    "b7/8",
+    "b7/9",
+    "b7/10",
+    "b7/14",
+    "b7/15",
+    "b7/25",
+    "b7/52",
+    "b7/120"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pantheia",
+   "label": "Pantheia",
+   "matchNames": [
+    "Pantheia"
+   ],
+   "units": [
+    "b3/107",
+    "b6/29",
+    "b6/33",
+    "b6/35",
+    "b6/82",
+    "b6/86",
+    "b6/87",
+    "b6/88",
+    "b6/89",
+    "b6/90",
+    "b6/101",
+    "b6/102",
+    "b6/118",
+    "b7/55",
+    "b7/57",
+    "b7/62",
+    "b7/64",
+    "b7/65",
+    "b7/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "araspas",
+   "label": "Araspas",
+   "matchNames": [
+    "Araspas"
+   ],
+   "units": [
+    "b5/4",
+    "b5/151",
+    "b5/153",
+    "b5/154",
+    "b6/24",
+    "b6/25",
+    "b6/26",
+    "b6/28",
+    "b6/32",
+    "b6/33",
+    "b6/34",
+    "b6/68",
+    "b6/69",
+    "b6/70",
+    "b6/71",
+    "b6/73",
+    "b6/86",
+    "b6/100"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q16169176"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "astyages",
+   "label": "Astyages",
+   "matchNames": [
+    "Astyages"
+   ],
+   "units": [
+    "b1/4",
+    "b1/11",
+    "b1/12",
+    "b1/13",
+    "b1/14",
+    "b1/16",
+    "b1/17",
+    "b1/19",
+    "b1/20",
+    "b1/21",
+    "b1/22",
+    "b1/27",
+    "b3/5",
+    "b3/24",
+    "b3/54",
+    "b5/21"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q271527"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "zeus",
+   "label": "Zeus",
+   "matchNames": [
+    "Zeus"
+   ],
+   "units": [
+    "b1/30",
+    "b3/68",
+    "b3/93",
+    "b5/27",
+    "b5/96",
+    "b6/65",
+    "b6/88",
+    "b7/2",
+    "b7/8",
+    "b7/103",
+    "b8/26",
+    "b8/27",
+    "b8/30",
+    "b8/167",
+    "b8/168"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artabazus",
+   "label": "Artabazus",
+   "matchNames": [
+    "Artabazus"
+   ],
+   "units": [
+    "b6/15",
+    "b6/24",
+    "b6/94",
+    "b7/136",
+    "b8/30",
+    "b8/92",
+    "b8/125",
+    "b8/133",
+    "b8/138"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cambyses",
+   "label": "Cambyses",
+   "matchNames": [
+    "Cambyses"
+   ],
+   "units": [
+    "b1/4",
+    "b1/22",
+    "b1/27",
+    "b1/35",
+    "b1/37",
+    "b2/1",
+    "b8/155",
+    "b8/157",
+    "b8/170"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q182483"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "dakyns",
+   "label": "Dakyns",
+   "matchNames": [
+    "Mr. Dakyns",
+    "Dakyns"
+   ],
+   "units": [
+    "b1/58",
+    "b1/72",
+    "b2/106",
+    "b4/121",
+    "b5/183",
+    "b7/123",
+    "b7/138",
+    "b7/139",
+    "b8/237"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "socrates",
+   "label": "Socrates",
+   "matchNames": [
+    "Socrates"
+   ],
+   "units": [
+    "b2/105",
+    "b3/106",
+    "b4/102",
+    "b4/115",
+    "b5/150",
+    "b5/154",
+    "b5/155",
+    "b5/166",
+    "b8/233"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adousius",
+   "label": "Adousius",
+   "matchNames": [
+    "Adousius"
+   ],
+   "units": [
+    "b7/67",
+    "b7/68",
+    "b7/69",
+    "b7/72",
+    "b7/73",
+    "b7/74",
+    "b8/161"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aglaïtadas",
+   "label": "Aglaïtadas",
+   "matchNames": [
+    "Aglaïtadas"
+   ],
+   "units": [
+    "b2/36",
+    "b2/40",
+    "b2/42",
+    "b2/44",
+    "b2/45",
+    "b2/47",
+    "b2/104"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "j-p",
+   "label": "J. P",
+   "matchNames": [
+    "J. P"
+   ],
+   "units": [
+    "b2/101",
+    "b2/102",
+    "b2/103",
+    "b5/150",
+    "b5/167",
+    "b5/173",
+    "b6/114"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "agesilaus",
+   "label": "Agesilaus",
+   "matchNames": [
+    "Agesilaus"
+   ],
+   "units": [
+    "b1/58",
+    "b1/68",
+    "b6/106",
+    "b6/115",
+    "b8/223"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q124769793"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "artagersas",
+   "label": "Artagersas",
+   "matchNames": [
+    "Artagersas"
+   ],
+   "units": [
+    "b6/76",
+    "b7/23",
+    "b7/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mandane",
+   "label": "Mandane",
+   "matchNames": [
+    "Mandane"
+   ],
+   "units": [
+    "b1/4",
+    "b1/11",
+    "b1/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pharnouchus",
+   "label": "Pharnouchus",
+   "matchNames": [
+    "Pharnouchus"
+   ],
+   "units": [
+    "b6/76",
+    "b7/23",
+    "b8/161"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sacas",
+   "label": "Sacas",
+   "matchNames": [
+    "Sacas"
+   ],
+   "units": [
+    "b1/12",
+    "b1/13",
+    "b1/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "apollo",
+   "label": "Apollo",
+   "matchNames": [
+    "Apollo"
+   ],
+   "units": [
+    "b7/43",
+    "b7/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arsamas",
+   "label": "Arsamas",
+   "matchNames": [
+    "Arsamas"
+   ],
+   "units": [
+    "b7/3",
+    "b7/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artabazus-the-mede",
+   "label": "Artabazus the Mede",
+   "matchNames": [
+    "Artabazus the Mede"
+   ],
+   "units": [
+    "b7/99",
+    "b8/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chrysantas-the-persian",
+   "label": "Chrysantas the Persian",
+   "matchNames": [
+    "Chrysantas the Persian"
+   ],
+   "units": [
+    "b6/53",
+    "b7/101"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "comte",
+   "label": "Comte",
+   "matchNames": [
+    "Comte"
+   ],
+   "units": [
+    "b2/103",
+    "b4/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrus-the-persian",
+   "label": "Cyrus the Persian",
+   "matchNames": [
+    "Cyrus the Persian"
+   ],
+   "units": [
+    "b1/2",
+    "b7/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrus-the-younger",
+   "label": "Cyrus the Younger",
+   "matchNames": [
+    "Cyrus the Younger"
+   ],
+   "units": [
+    "b3/103",
+    "b4/110"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "daïpharnes",
+   "label": "Daïpharnes",
+   "matchNames": [
+    "Daïpharnes"
+   ],
+   "units": [
+    "b8/29",
+    "b8/213"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "datamas",
+   "label": "Datamas",
+   "matchNames": [
+    "Datamas"
+   ],
+   "units": [
+    "b5/81",
+    "b8/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hestia",
+   "label": "Hestia",
+   "matchNames": [
+    "Hestia"
+   ],
+   "units": [
+    "b1/30",
+    "b7/103"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hiero",
+   "label": "Hiero",
+   "matchNames": [
+    "Hiero"
+   ],
+   "units": [
+    "b7/139",
+    "b7/141"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "milton",
+   "label": "Milton",
+   "matchNames": [
+    "Milton"
+   ],
+   "units": [
+    "b3/118",
+    "b4/103"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "napier",
+   "label": "Napier",
+   "matchNames": [
+    "Napier"
+   ],
+   "units": [
+    "b4/96",
+    "b6/120"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruskin",
+   "label": "Ruskin",
+   "matchNames": [
+    "Ruskin"
+   ],
+   "units": [
+    "b2/109",
+    "b4/111"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "smith",
+   "label": "Smith",
+   "matchNames": [
+    "Smith"
+   ],
+   "units": [
+    "b2/101",
+    "b8/215"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-paul",
+   "label": "St. Paul",
+   "matchNames": [
+    "St. Paul"
+   ],
+   "units": [
+    "b4/100",
+    "b4/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "t-e-b",
+   "label": "T. E. B",
+   "matchNames": [
+    "T. E. B"
+   ],
+   "units": [
+    "b2/105",
+    "b2/106"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "walt-whitman",
+   "label": "Walt Whitman",
+   "matchNames": [
+    "Walt Whitman"
+   ],
+   "units": [
+    "b1/77",
+    "b8/213"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abradatas-of-susa",
+   "label": "Abradatas of Susa",
+   "matchNames": [
+    "Abradatas of Susa"
+   ],
+   "units": [
+    "b6/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abrocomas",
+   "label": "Abrocomas",
+   "matchNames": [
+    "Abrocomas"
+   ],
+   "units": [
+    "b6/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alcestis",
+   "label": "Alcestis",
+   "matchNames": [
+    "Alcestis"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alcibiades",
+   "label": "Alcibiades",
+   "matchNames": [
+    "Alcibiades"
+   ],
+   "units": [
+    "b1/78"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alfred-tennyson",
+   "label": "Alfred Tennyson",
+   "matchNames": [
+    "Alfred Tennyson"
+   ],
+   "units": [
+    "b5/183"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alkeunas",
+   "label": "Alkeunas",
+   "matchNames": [
+    "Alkeunas"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "andamyas-the-mede",
+   "label": "Andamyas the Mede",
+   "matchNames": [
+    "Andamyas the Mede"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antalcidas",
+   "label": "Antalcidas",
+   "matchNames": [
+    "Antalcidas"
+   ],
+   "units": [
+    "b7/128"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antheia",
+   "label": "Antheia",
+   "matchNames": [
+    "Antheia"
+   ],
+   "units": [
+    "b6/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antigone",
+   "label": "Antigone",
+   "matchNames": [
+    "Antigone"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aragdus-the-arabian",
+   "label": "Aragdus the Arabian",
+   "matchNames": [
+    "Aragdus the Arabian"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "archilles",
+   "label": "Archilles",
+   "matchNames": [
+    "Archilles"
+   ],
+   "units": [
+    "b7/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aribaius",
+   "label": "Aribaius",
+   "matchNames": [
+    "Aribaius"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ariobarzanes",
+   "label": "Ariobarzanes",
+   "matchNames": [
+    "Ariobarzanes"
+   ],
+   "units": [
+    "b8/175"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aristophanes",
+   "label": "Aristophanes",
+   "matchNames": [
+    "Aristophanes"
+   ],
+   "units": [
+    "b8/216"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artabatas",
+   "label": "Artabatas",
+   "matchNames": [
+    "Artabatas",
+    "Artacamas"
+   ],
+   "units": [
+    "b8/161"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artabatas-the-persian",
+   "label": "Artabatas the Persian",
+   "matchNames": [
+    "Artabatas the Persian"
+   ],
+   "units": [
+    "b8/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artabazas",
+   "label": "Artabazas",
+   "matchNames": [
+    "Artabazas"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artamas",
+   "label": "Artamas",
+   "matchNames": [
+    "Artamas"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artaozus",
+   "label": "Artaozus",
+   "matchNames": [
+    "Artaozus"
+   ],
+   "units": [
+    "b6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artaxerxes",
+   "label": "Artaxerxes",
+   "matchNames": [
+    "Artaxerxes"
+   ],
+   "units": [
+    "b8/177"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "artouchas",
+   "label": "Artouchas",
+   "matchNames": [
+    "Artouchas"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asiadatas",
+   "label": "Asiadatas",
+   "matchNames": [
+    "Asiadatas"
+   ],
+   "units": [
+    "b6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "autolycus",
+   "label": "Autolycus",
+   "matchNames": [
+    "Autolycus"
+   ],
+   "units": [
+    "b1/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "barzillai",
+   "label": "Barzillai",
+   "matchNames": [
+    "Barzillai"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bathsheba",
+   "label": "Bathsheba",
+   "matchNames": [
+    "Bathsheba"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "belshazzar",
+   "label": "Belshazzar",
+   "matchNames": [
+    "Belshazzar"
+   ],
+   "units": [
+    "b7/131"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bolingbroke",
+   "label": "Bolingbroke",
+   "matchNames": [
+    "Bolingbroke"
+   ],
+   "units": [
+    "b5/186"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brer-fox",
+   "label": "Brer Fox",
+   "matchNames": [
+    "Brer Fox"
+   ],
+   "units": [
+    "b7/125"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brer-rabbit",
+   "label": "Brer Rabbit",
+   "matchNames": [
+    "Brer Rabbit"
+   ],
+   "units": [
+    "b7/125"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buddha",
+   "label": "Buddha",
+   "matchNames": [
+    "Buddha"
+   ],
+   "units": [
+    "b7/135"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q9441"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "burke",
+   "label": "Burke",
+   "matchNames": [
+    "Burke"
+   ],
+   "units": [
+    "b7/132"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carlyle",
+   "label": "Carlyle",
+   "matchNames": [
+    "Carlyle"
+   ],
+   "units": [
+    "b4/111"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carouchas",
+   "label": "Carouchas",
+   "matchNames": [
+    "Carouchas"
+   ],
+   "units": [
+    "b6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chrysantas-of-the-peers",
+   "label": "Chrysantas of the Peers",
+   "matchNames": [
+    "Chrysantas of the Peers"
+   ],
+   "units": [
+    "b2/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cicero",
+   "label": "Cicero",
+   "matchNames": [
+    "Cicero"
+   ],
+   "units": [
+    "b5/183"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "croesus-the-lydian",
+   "label": "Croesus the Lydian",
+   "matchNames": [
+    "Croesus the Lydian"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ctesias",
+   "label": "Ctesias",
+   "matchNames": [
+    "Ctesias"
+   ],
+   "units": [
+    "b8/206"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrus-the-great",
+   "label": "Cyrus the Great",
+   "matchNames": [
+    "Cyrus the Great"
+   ],
+   "units": [
+    "b1/58"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q8423"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "daniel",
+   "label": "Daniel",
+   "matchNames": [
+    "Daniel"
+   ],
+   "units": [
+    "b7/131"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "daouchus",
+   "label": "Daouchus",
+   "matchNames": [
+    "Daouchus"
+   ],
+   "units": [
+    "b6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duke-of-wellington",
+   "label": "Duke of Wellington",
+   "matchNames": [
+    "Duke of Wellington"
+   ],
+   "units": [
+    "b4/96"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "embas",
+   "label": "Embas",
+   "matchNames": [
+    "Embas"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "epaminondas",
+   "label": "Epaminondas",
+   "matchNames": [
+    "Epaminondas"
+   ],
+   "units": [
+    "b2/103"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "euphratus",
+   "label": "Euphratus",
+   "matchNames": [
+    "Euphratus"
+   ],
+   "units": [
+    "b6/76"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fawcett",
+   "label": "Fawcett",
+   "matchNames": [
+    "Fawcett"
+   ],
+   "units": [
+    "b5/178"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gabaidus",
+   "label": "Gabaidus",
+   "matchNames": [
+    "Gabaidus"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gladstone",
+   "label": "Gladstone",
+   "matchNames": [
+    "Gladstone"
+   ],
+   "units": [
+    "b3/111"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gryllus",
+   "label": "Gryllus",
+   "matchNames": [
+    "Gryllus"
+   ],
+   "units": [
+    "b8/233"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "henry-sidgwick",
+   "label": "Henry Sidgwick",
+   "matchNames": [
+    "Henry Sidgwick"
+   ],
+   "units": [
+    "b4/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hera",
+   "label": "Hera",
+   "matchNames": [
+    "Hera"
+   ],
+   "units": [
+    "b8/91"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heracles",
+   "label": "Heracles",
+   "matchNames": [
+    "Heracles"
+   ],
+   "units": [
+    "b4/115"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hipparch",
+   "label": "Hipparch",
+   "matchNames": [
+    "Hipparch"
+   ],
+   "units": [
+    "b1/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "histiaeus",
+   "label": "Histiaeus",
+   "matchNames": [
+    "Histiaeus"
+   ],
+   "units": [
+    "b7/128"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q451426"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "homer",
+   "label": "Homer",
+   "matchNames": [
+    "Homer"
+   ],
+   "units": [
+    "b5/163"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hystaspas-the-persian",
+   "label": "Hystaspas the Persian",
+   "matchNames": [
+    "Hystaspas the Persian"
+   ],
+   "units": [
+    "b4/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ischomachus",
+   "label": "Ischomachus",
+   "matchNames": [
+    "Ischomachus"
+   ],
+   "units": [
+    "b3/107"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q19720491"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "jesus",
+   "label": "Jesus",
+   "matchNames": [
+    "Jesus"
+   ],
+   "units": [
+    "b8/213"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-gilpin",
+   "label": "John Gilpin",
+   "matchNames": [
+    "John Gilpin"
+   ],
+   "units": [
+    "b1/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-percival",
+   "label": "John Percival",
+   "matchNames": [
+    "John Percival"
+   ],
+   "units": [
+    "b2/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "judith",
+   "label": "Judith",
+   "matchNames": [
+    "Judith"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-frederick-cavendish",
+   "label": "Lord Frederick Cavendish",
+   "matchNames": [
+    "Lord Frederick Cavendish"
+   ],
+   "units": [
+    "b7/132"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "louis-napoleon",
+   "label": "Louis Napoleon",
+   "matchNames": [
+    "Louis Napoleon"
+   ],
+   "units": [
+    "b8/190"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lucifer",
+   "label": "Lucifer",
+   "matchNames": [
+    "Lucifer"
+   ],
+   "units": [
+    "b8/196"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lyly",
+   "label": "Lyly",
+   "matchNames": [
+    "Lyly"
+   ],
+   "units": [
+    "b5/153"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "madatas-the-persian",
+   "label": "Madatas the Persian",
+   "matchNames": [
+    "Madatas the Persian"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "magabazus",
+   "label": "Magabazus",
+   "matchNames": [
+    "Magabazus"
+   ],
+   "units": [
+    "b8/161"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mithras",
+   "label": "Mithras",
+   "matchNames": [
+    "Mithras"
+   ],
+   "units": [
+    "b7/100"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mithridates",
+   "label": "Mithridates",
+   "matchNames": [
+    "Mithridates"
+   ],
+   "units": [
+    "b8/175"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "patroklos",
+   "label": "Patroklos",
+   "matchNames": [
+    "Patroklos"
+   ],
+   "units": [
+    "b7/121"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perseus",
+   "label": "Perseus",
+   "matchNames": [
+    "Perseus"
+   ],
+   "units": [
+    "b1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "portia",
+   "label": "Portia",
+   "matchNames": [
+    "Portia"
+   ],
+   "units": [
+    "b3/105"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rambacas-the-mede",
+   "label": "Rambacas the Mede",
+   "matchNames": [
+    "Rambacas the Mede"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rathines",
+   "label": "Rathines",
+   "matchNames": [
+    "Rathines"
+   ],
+   "units": [
+    "b8/48"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reomithres",
+   "label": "Reomithres",
+   "matchNames": [
+    "Reomithres"
+   ],
+   "units": [
+    "b8/175"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-ii",
+   "label": "Richard II",
+   "matchNames": [
+    "Richard II"
+   ],
+   "units": [
+    "b5/186"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruth",
+   "label": "Ruth",
+   "matchNames": [
+    "Ruth"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-joan",
+   "label": "S. Joan",
+   "matchNames": [
+    "S. Joan"
+   ],
+   "units": [
+    "b8/231"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-t-irwin",
+   "label": "S. T. Irwin",
+   "matchNames": [
+    "S. T. Irwin"
+   ],
+   "units": [
+    "b8/217"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sabaris",
+   "label": "Sabaris",
+   "matchNames": [
+    "Sabaris"
+   ],
+   "units": [
+    "b3/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sambulas",
+   "label": "Sambulas",
+   "matchNames": [
+    "Sambulas"
+   ],
+   "units": [
+    "b2/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "schliemann",
+   "label": "Schliemann",
+   "matchNames": [
+    "Schliemann"
+   ],
+   "units": [
+    "b7/124"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shakespeare",
+   "label": "Shakespeare",
+   "matchNames": [
+    "Shakespeare"
+   ],
+   "units": [
+    "b5/153"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shylock",
+   "label": "Shylock",
+   "matchNames": [
+    "Shylock"
+   ],
+   "units": [
+    "b3/105"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "simonides",
+   "label": "Simonides",
+   "matchNames": [
+    "Simonides"
+   ],
+   "units": [
+    "b7/139"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q273003"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "socrates-lycurgus",
+   "label": "Socrates-Lycurgus",
+   "matchNames": [
+    "Socrates-Lycurgus"
+   ],
+   "units": [
+    "b1/79"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stevenson",
+   "label": "Stevenson",
+   "matchNames": [
+    "Stevenson"
+   ],
+   "units": [
+    "b5/183"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "susanna",
+   "label": "Susanna",
+   "matchNames": [
+    "Susanna"
+   ],
+   "units": [
+    "b5/152"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "t-e-brown",
+   "label": "T. E. Brown",
+   "matchNames": [
+    "T. E. Brown"
+   ],
+   "units": [
+    "b2/106"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tanaoxares",
+   "label": "Tanaoxares",
+   "matchNames": [
+    "Tanaoxares"
+   ],
+   "units": [
+    "b8/170"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thambradas",
+   "label": "Thambradas",
+   "matchNames": [
+    "Thambradas"
+   ],
+   "units": [
+    "b5/81"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "theophrastus",
+   "label": "Theophrastus",
+   "matchNames": [
+    "Theophrastus"
+   ],
+   "units": [
+    "b4/116"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "victor-hugo",
+   "label": "Victor Hugo",
+   "matchNames": [
+    "Victor Hugo"
+   ],
+   "units": [
+    "b1/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wolseley",
+   "label": "Wolseley",
+   "matchNames": [
+    "Wolseley"
+   ],
+   "units": [
+    "b4/96"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xenophon-2",
+   "label": "XENOPHON",
+   "matchNames": [
+    "XENOPHON"
+   ],
+   "units": [
+    "b5/183"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xenophon-ephesius",
+   "label": "Xenophon Ephesius",
+   "matchNames": [
+    "Xenophon Ephesius"
+   ],
+   "units": [
+    "b6/102"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xenophon-the-artist",
+   "label": "Xenophon the Artist",
+   "matchNames": [
+    "Xenophon the Artist"
+   ],
+   "units": [
+    "b4/95"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "xenophon-the-son-of-grylus",
+   "label": "Xenophon the son of Grylus",
+   "matchNames": [
+    "Xenophon the son of Grylus"
+   ],
+   "units": [
+    "b1/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zebedee",
+   "label": "Zebedee",
+   "matchNames": [
+    "Zebedee"
+   ],
+   "units": [
+    "b8/221"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "zeus-the-king",
+   "label": "Zeus the King",
+   "matchNames": [
+    "Zeus the King"
+   ],
+   "units": [
+    "b2/92"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "persia",
+   "label": "Persia",
+   "matchNames": [
+    "Persia"
+   ],
+   "units": [
+    "b1/11",
+    "b1/12",
+    "b1/13",
+    "b1/23",
+    "b1/25",
+    "b1/58",
+    "b2/13",
+    "b2/16",
+    "b2/17",
+    "b2/20",
+    "b2/32",
+    "b3/40",
+    "b3/55",
+    "b3/78",
+    "b4/2",
+    "b4/67",
+    "b4/71",
+    "b4/72",
+    "b5/4",
+    "b5/21",
+    "b5/132",
+    "b6/6",
+    "b6/106",
+    "b7/108",
+    "b7/128",
+    "b8/148",
+    "b8/154",
+    "b8/155",
+    "b8/156",
+    "b8/157",
+    "b8/165",
+    "b8/169",
+    "b8/175",
+    "b8/178",
+    "b8/225"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q83311"
+   },
+   "point": {
+    "lon": 53,
+    "lat": 33,
+    "featureId": "wikidata:Q83311",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "babylon",
+   "label": "Babylon",
+   "matchNames": [
+    "Babylon"
+   ],
+   "units": [
+    "b2/9",
+    "b5/31",
+    "b5/48",
+    "b5/50",
+    "b5/58",
+    "b5/81",
+    "b5/98",
+    "b5/103",
+    "b5/109",
+    "b5/117",
+    "b6/24",
+    "b6/50",
+    "b7/40",
+    "b7/81",
+    "b7/82",
+    "b7/90",
+    "b7/92",
+    "b7/100",
+    "b7/105",
+    "b8/148",
+    "b8/150",
+    "b8/157",
+    "b8/158",
+    "b8/162",
+    "b8/164",
+    "b8/236"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5684"
+   },
+   "point": {
+    "lon": 44.42111111111111,
+    "lat": 32.5425,
+    "featureId": "wikidata:Q5684",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "assyria",
+   "label": "Assyria",
+   "matchNames": [
+    "Assyria"
+   ],
+   "units": [
+    "b1/2",
+    "b1/18",
+    "b1/27",
+    "b2/9",
+    "b3/68",
+    "b3/72",
+    "b3/81",
+    "b4/75",
+    "b4/85",
+    "b4/89",
+    "b5/32",
+    "b5/66",
+    "b5/75",
+    "b5/77",
+    "b5/85",
+    "b5/86",
+    "b5/121",
+    "b6/20",
+    "b6/109"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q41137"
+   },
+   "point": {
+    "lon": 43.3,
+    "lat": 36,
+    "featureId": "wikidata:Q41137",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "media",
+   "label": "Media",
+   "matchNames": [
+    "Media"
+   ],
+   "units": [
+    "b1/13",
+    "b1/14",
+    "b1/18",
+    "b1/22",
+    "b1/25",
+    "b1/27",
+    "b1/29",
+    "b1/32",
+    "b1/77",
+    "b2/1",
+    "b2/16",
+    "b3/60",
+    "b4/23",
+    "b5/121",
+    "b6/61",
+    "b8/150",
+    "b8/151",
+    "b8/157",
+    "b8/225"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3853673"
+   },
+   "point": {
+    "lon": 47,
+    "lat": 37,
+    "featureId": "wikidata:Q3853673",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "armenia",
+   "label": "Armenia",
+   "matchNames": [
+    "Armenia"
+   ],
+   "units": [
+    "b2/88",
+    "b2/90",
+    "b3/3",
+    "b3/5",
+    "b3/6",
+    "b3/25",
+    "b3/27",
+    "b3/30",
+    "b3/36",
+    "b3/37",
+    "b3/50",
+    "b3/53",
+    "b3/55",
+    "b3/56",
+    "b3/59",
+    "b4/58"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "b1/2",
+    "b2/9",
+    "b4/19",
+    "b4/43",
+    "b4/67",
+    "b4/92",
+    "b5/6",
+    "b7/40",
+    "b8/156",
+    "b8/170",
+    "b8/173"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48"
+   },
+   "point": {
+    "lon": 87.33111111111111,
+    "lat": 43.681111111111115,
+    "featureId": "wikidata:Q48",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "sardis",
+   "label": "Sardis",
+   "matchNames": [
+    "Sardis"
+   ],
+   "units": [
+    "b7/35",
+    "b7/41",
+    "b7/67",
+    "b7/75",
+    "b7/100",
+    "b7/103",
+    "b8/140"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q232615"
+   },
+   "point": {
+    "lon": 28.040278,
+    "lat": 38.488333,
+    "featureId": "wikidata:Q232615",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "susa",
+   "label": "Susa",
+   "matchNames": [
+    "Susa"
+   ],
+   "units": [
+    "b4/92",
+    "b4/132",
+    "b5/4",
+    "b6/24",
+    "b6/68",
+    "b6/77",
+    "b8/164"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q180773"
+   },
+   "point": {
+    "lon": 48.25611111111111,
+    "lat": 32.18944444444445,
+    "featureId": "wikidata:Q180773",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "syria",
+   "label": "Syria",
+   "matchNames": [
+    "Syria"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b5/32",
+    "b6/50",
+    "b6/54",
+    "b6/109",
+    "b8/164"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cappadocia",
+   "label": "Cappadocia",
+   "matchNames": [
+    "Cappadocia"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b2/9",
+    "b4/32",
+    "b6/50",
+    "b8/161"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q217265"
+   },
+   "point": {
+    "lon": 34.839167,
+    "lat": 38.670556,
+    "featureId": "wikidata:Q217265",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cyprus",
+   "label": "Cyprus",
+   "matchNames": [
+    "Cyprus"
+   ],
+   "units": [
+    "b1/2",
+    "b6/50",
+    "b7/67",
+    "b8/162",
+    "b8/164",
+    "b8/173"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q644636"
+   },
+   "point": {
+    "lon": 33,
+    "lat": 35,
+    "featureId": "wikidata:Q644636",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lydia",
+   "label": "Lydia",
+   "matchNames": [
+    "Lydia"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b4/32",
+    "b6/24",
+    "b6/54",
+    "b8/161"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q620765"
+   },
+   "point": {
+    "lon": 30,
+    "lat": 40,
+    "featureId": "wikidata:Q620765",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "athens",
+   "label": "Athens",
+   "matchNames": [
+    "Athens"
+   ],
+   "units": [
+    "b1/81",
+    "b3/103",
+    "b3/106",
+    "b4/117",
+    "b8/184"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q844930"
+   },
+   "point": {
+    "lon": 23.72222222222222,
+    "lat": 37.97222222222222,
+    "featureId": "wikidata:Q844930",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "matchNames": [
+    "Egypt"
+   ],
+   "units": [
+    "b1/2",
+    "b6/115",
+    "b8/164",
+    "b8/173",
+    "b8/175"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arabia",
+   "label": "Arabia",
+   "matchNames": [
+    "Arabia"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b4/32",
+    "b8/161"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "matchNames": [
+    "India"
+   ],
+   "units": [
+    "b2/81",
+    "b3/54",
+    "b3/55",
+    "b6/43"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q668"
+   },
+   "point": {
+    "lon": 83,
+    "lat": 22.8,
+    "featureId": "wikidata:Q668",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "caria",
+   "label": "Caria",
+   "matchNames": [
+    "Caria"
+   ],
+   "units": [
+    "b1/2",
+    "b7/68",
+    "b8/161"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q193214"
+   },
+   "point": {
+    "lon": 28,
+    "lat": 37.5,
+    "featureId": "wikidata:Q193214",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greater-phrygia",
+   "label": "Greater Phrygia",
+   "matchNames": [
+    "Greater Phrygia"
+   ],
+   "units": [
+    "b2/9",
+    "b7/81",
+    "b8/161"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hellespont",
+   "label": "Hellespont",
+   "matchNames": [
+    "Hellespont"
+   ],
+   "units": [
+    "b2/9",
+    "b7/73",
+    "b8/161"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q6514"
+   },
+   "point": {
+    "lon": 26.4,
+    "lat": 40.2,
+    "featureId": "wikidata:Q6514",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pactolus",
+   "label": "Pactolus",
+   "matchNames": [
+    "Pactolus"
+   ],
+   "units": [
+    "b6/50",
+    "b7/53",
+    "b7/124"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q923929"
+   },
+   "point": {
+    "lon": 28.042772222222,
+    "lat": 38.523269444444,
+    "featureId": "wikidata:Q923929",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "phrygia",
+   "label": "Phrygia",
+   "matchNames": [
+    "Phrygia"
+   ],
+   "units": [
+    "b7/73",
+    "b7/74",
+    "b8/161"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q32579"
+   },
+   "point": {
+    "lon": 31,
+    "lat": 39,
+    "featureId": "wikidata:Q32579",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "babylonia",
+   "label": "Babylonia",
+   "matchNames": [
+    "Babylonia"
+   ],
+   "units": [
+    "b1/2",
+    "b1/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q47690"
+   },
+   "point": {
+    "lon": 44.5,
+    "lat": 32.5,
+    "featureId": "wikidata:Q47690",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cilicia",
+   "label": "Cilicia",
+   "matchNames": [
+    "Cilicia"
+   ],
+   "units": [
+    "b7/67",
+    "b8/162"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q620864"
+   },
+   "point": {
+    "lon": 35.12,
+    "lat": 36.985,
+    "featureId": "wikidata:Q620864",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "delphi",
+   "label": "Delphi",
+   "matchNames": [
+    "Delphi"
+   ],
+   "units": [
+    "b7/43",
+    "b7/44"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q75459"
+   },
+   "point": {
+    "lon": 22.5,
+    "lat": 38.483333333333,
+    "featureId": "wikidata:Q75459",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ethiopia",
+   "label": "Ethiopia",
+   "matchNames": [
+    "Ethiopia"
+   ],
+   "units": [
+    "b8/164",
+    "b8/173"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "euxine",
+   "label": "Euxine",
+   "matchNames": [
+    "Euxine"
+   ],
+   "units": [
+    "b8/164",
+    "b8/173"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q166"
+   },
+   "point": {
+    "lon": 34.26,
+    "lat": 43.41,
+    "featureId": "wikidata:Q166",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "matchNames": [
+    "Germany"
+   ],
+   "units": [
+    "b2/99",
+    "b5/190"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paphlagonia",
+   "label": "Paphlagonia",
+   "matchNames": [
+    "Paphlagonia"
+   ],
+   "units": [
+    "b6/50",
+    "b8/162"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q622032"
+   },
+   "point": {
+    "lon": 35,
+    "lat": 41.6,
+    "featureId": "wikidata:Q622032",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "phrygias",
+   "label": "Phrygias",
+   "matchNames": [
+    "Phrygias"
+   ],
+   "units": [
+    "b1/27",
+    "b6/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-sea",
+   "label": "Red Sea",
+   "matchNames": [
+    "Red Sea"
+   ],
+   "units": [
+    "b8/164",
+    "b8/173"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q23406"
+   },
+   "point": {
+    "lon": 38,
+    "lat": 22,
+    "featureId": "wikidata:Q23406",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "thymbrara",
+   "label": "Thymbrara",
+   "matchNames": [
+    "Thymbrara"
+   ],
+   "units": [
+    "b6/50",
+    "b7/33"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11951797"
+   },
+   "point": {
+    "lon": 28.24842,
+    "lat": 38.51734,
+    "featureId": "wikidata:Q11951797",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "aeolia",
+   "label": "Aeolia",
+   "matchNames": [
+    "Aeolia"
+   ],
+   "units": [
+    "b8/161"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armenian-land",
+   "label": "Armenian land",
+   "matchNames": [
+    "Armenian land"
+   ],
+   "units": [
+    "b2/93"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asia-minor",
+   "label": "Asia Minor",
+   "matchNames": [
+    "Asia Minor"
+   ],
+   "units": [
+    "b1/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q51614"
+   },
+   "point": {
+    "lon": 35,
+    "lat": 39,
+    "featureId": "wikidata:Q51614",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "austria",
+   "label": "Austria",
+   "matchNames": [
+    "Austria"
+   ],
+   "units": [
+    "b5/190"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bactria",
+   "label": "Bactria",
+   "matchNames": [
+    "Bactria"
+   ],
+   "units": [
+    "b5/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q132646"
+   },
+   "point": {
+    "lon": 66.898889,
+    "lat": 36.758056,
+    "featureId": "wikidata:Q132646",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "caystrian-plain",
+   "label": "Caystrian plain",
+   "matchNames": [
+    "Caystrian plain"
+   ],
+   "units": [
+    "b2/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chaldaea",
+   "label": "Chaldaea",
+   "matchNames": [
+    "Chaldaea"
+   ],
+   "units": [
+    "b3/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chaldaean-hills",
+   "label": "Chaldaean hills",
+   "matchNames": [
+    "Chaldaean hills"
+   ],
+   "units": [
+    "b3/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "coronea",
+   "label": "Coronea",
+   "matchNames": [
+    "Coronea"
+   ],
+   "units": [
+    "b4/117"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q593295"
+   },
+   "point": {
+    "lon": 22.956902777777778,
+    "lat": 38.39261388888889,
+    "featureId": "wikidata:Q593295",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "ecbatana",
+   "label": "Ecbatana",
+   "matchNames": [
+    "Ecbatana"
+   ],
+   "units": [
+    "b8/164"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q696193"
+   },
+   "point": {
+    "lon": 48.516247,
+    "lat": 34.8065,
+    "featureId": "wikidata:Q696193",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "eleusis",
+   "label": "Eleusis",
+   "matchNames": [
+    "Eleusis"
+   ],
+   "units": [
+    "b8/209"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "greece",
+   "label": "Greece",
+   "matchNames": [
+    "Greece"
+   ],
+   "units": [
+    "b1/58"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11772"
+   },
+   "point": {
+    "lon": 23,
+    "lat": 38.5,
+    "featureId": "wikidata:Q11772",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hellas",
+   "label": "Hellas",
+   "matchNames": [
+    "Hellas"
+   ],
+   "units": [
+    "b1/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q11772"
+   },
+   "point": {
+    "lon": 23,
+    "lat": 38.5,
+    "featureId": "wikidata:Q11772",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hellespontine-phrygia",
+   "label": "Hellespontine Phrygia",
+   "matchNames": [
+    "Hellespontine Phrygia"
+   ],
+   "units": [
+    "b4/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3273852"
+   },
+   "point": {
+    "lon": 28.0717,
+    "lat": 40.1289,
+    "featureId": "wikidata:Q3273852",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "italy",
+   "label": "Italy",
+   "matchNames": [
+    "Italy"
+   ],
+   "units": [
+    "b7/142"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kyllene",
+   "label": "Kyllene",
+   "matchNames": [
+    "Kyllene"
+   ],
+   "units": [
+    "b7/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q17625221"
+   },
+   "point": {
+    "lon": 26.83198,
+    "lat": 38.745271,
+    "featureId": "wikidata:Q17625221",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kyme",
+   "label": "Kyme",
+   "matchNames": [
+    "Kyme"
+   ],
+   "units": [
+    "b7/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lacedaemon",
+   "label": "Lacedaemon",
+   "matchNames": [
+    "Lacedaemon"
+   ],
+   "units": [
+    "b6/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5690"
+   },
+   "point": {
+    "lon": 22.423611111111,
+    "lat": 37.081944444444,
+    "featureId": "wikidata:Q5690",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "larissa",
+   "label": "Larissa",
+   "matchNames": [
+    "Larissa"
+   ],
+   "units": [
+    "b7/32"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lycaonia",
+   "label": "Lycaonia",
+   "matchNames": [
+    "Lycaonia"
+   ],
+   "units": [
+    "b6/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q622598"
+   },
+   "point": {
+    "lon": 33,
+    "lat": 38,
+    "featureId": "wikidata:Q622598",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "olympia",
+   "label": "Olympia",
+   "matchNames": [
+    "Olympia"
+   ],
+   "units": [
+    "b1/81"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q38888"
+   },
+   "point": {
+    "lon": 21.63,
+    "lat": 37.638333333333335,
+    "featureId": "wikidata:Q38888",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "peloponnese",
+   "label": "Peloponnese",
+   "matchNames": [
+    "Peloponnese"
+   ],
+   "units": [
+    "b1/81"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q78967"
+   },
+   "point": {
+    "lon": 22.3,
+    "lat": 37.4,
+    "featureId": "wikidata:Q78967",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "phoenicia",
+   "label": "Phoenicia",
+   "matchNames": [
+    "Phoenicia"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q41642"
+   },
+   "point": {
+    "lon": 35.65,
+    "lat": 34.116667,
+    "featureId": "wikidata:Q41642",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "phoenix-park",
+   "label": "Phoenix Park",
+   "matchNames": [
+    "Phoenix Park"
+   ],
+   "units": [
+    "b7/132"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "b8/200"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "scillus",
+   "label": "Scillus",
+   "matchNames": [
+    "Scillus"
+   ],
+   "units": [
+    "b1/81"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q733291"
+   },
+   "point": {
+    "lon": 21.68333333,
+    "lat": 37.6,
+    "featureId": "wikidata:Q733291",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "soudan",
+   "label": "Soudan",
+   "matchNames": [
+    "Soudan"
+   ],
+   "units": [
+    "b7/116"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sparta",
+   "label": "Sparta",
+   "matchNames": [
+    "Sparta"
+   ],
+   "units": [
+    "b3/103"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5690"
+   },
+   "point": {
+    "lon": 22.423611111111,
+    "lat": 37.081944444444,
+    "featureId": "wikidata:Q5690",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "susia",
+   "label": "Susia",
+   "matchNames": [
+    "Susia"
+   ],
+   "units": [
+    "b8/161"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "syrian-land",
+   "label": "Syrian land",
+   "matchNames": [
+    "Syrian land"
+   ],
+   "units": [
+    "b8/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-two-phrygias",
+   "label": "the two Phrygias",
+   "matchNames": [
+    "the two Phrygias"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "anabasis",
+   "label": "Anabasis",
+   "matchNames": [
+    "Anabasis"
+   ],
+   "units": [
+    "b1/58",
+    "b3/108",
+    "b6/117",
+    "b8/206",
+    "b8/237"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cunaxa",
+   "label": "Cunaxa",
+   "matchNames": [
+    "Cunaxa"
+   ],
+   "units": [
+    "b6/117"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "panathenaic",
+   "label": "Panathenaic",
+   "matchNames": [
+    "Panathenaic"
+   ],
+   "units": [
+    "b8/209"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "persians",
+   "label": "Persians",
+   "matchNames": [
+    "Persians"
+   ],
+   "units": [
+    "b1/4",
+    "b1/6",
+    "b1/8",
+    "b1/10",
+    "b1/11",
+    "b1/13",
+    "b1/27",
+    "b1/59",
+    "b2/2",
+    "b2/16",
+    "b2/22",
+    "b2/71",
+    "b2/94",
+    "b3/2",
+    "b3/5",
+    "b3/38",
+    "b3/42",
+    "b3/52",
+    "b3/93",
+    "b3/97",
+    "b4/4",
+    "b4/10",
+    "b4/11",
+    "b4/19",
+    "b4/22",
+    "b4/23",
+    "b4/26",
+    "b4/28",
+    "b4/30",
+    "b4/31",
+    "b4/46",
+    "b4/58",
+    "b4/59",
+    "b4/66",
+    "b4/67",
+    "b4/69",
+    "b4/71",
+    "b4/73",
+    "b4/74",
+    "b4/78",
+    "b4/82",
+    "b4/83",
+    "b4/92",
+    "b4/113",
+    "b5/28",
+    "b5/29",
+    "b5/35",
+    "b5/51",
+    "b5/94",
+    "b5/123",
+    "b5/139",
+    "b5/145",
+    "b6/20",
+    "b6/79",
+    "b7/5",
+    "b7/9",
+    "b7/25",
+    "b7/27",
+    "b7/28",
+    "b7/35",
+    "b7/69",
+    "b7/80",
+    "b7/89",
+    "b7/96",
+    "b7/105",
+    "b7/144",
+    "b8/2",
+    "b8/5",
+    "b8/17",
+    "b8/26",
+    "b8/27",
+    "b8/30",
+    "b8/155",
+    "b8/156",
+    "b8/157",
+    "b8/162",
+    "b8/165",
+    "b8/167",
+    "b8/170",
+    "b8/175",
+    "b8/179",
+    "b8/180",
+    "b8/235",
+    "b8/237"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "medes",
+   "label": "Medes",
+   "matchNames": [
+    "Medes"
+   ],
+   "units": [
+    "b1/2",
+    "b1/4",
+    "b1/11",
+    "b1/12",
+    "b1/13",
+    "b1/18",
+    "b1/21",
+    "b1/27",
+    "b2/84",
+    "b3/5",
+    "b3/38",
+    "b3/39",
+    "b3/55",
+    "b4/4",
+    "b4/10",
+    "b4/11",
+    "b4/18",
+    "b4/19",
+    "b4/22",
+    "b4/23",
+    "b4/28",
+    "b4/30",
+    "b4/32",
+    "b4/37",
+    "b4/43",
+    "b4/44",
+    "b4/58",
+    "b4/59",
+    "b4/60",
+    "b4/61",
+    "b4/65",
+    "b4/68",
+    "b4/69",
+    "b4/74",
+    "b4/76",
+    "b4/82",
+    "b4/92",
+    "b4/106",
+    "b5/2",
+    "b5/18",
+    "b5/19",
+    "b5/21",
+    "b5/23",
+    "b5/24",
+    "b5/52",
+    "b5/94",
+    "b5/123",
+    "b5/128",
+    "b5/137",
+    "b5/139",
+    "b5/145",
+    "b5/187",
+    "b6/24",
+    "b7/100",
+    "b8/30",
+    "b8/140",
+    "b8/170"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hyrcanians",
+   "label": "Hyrcanians",
+   "matchNames": [
+    "Hyrcanians"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b4/19",
+    "b4/22",
+    "b4/23",
+    "b4/25",
+    "b4/27",
+    "b4/28",
+    "b4/29",
+    "b4/30",
+    "b4/31",
+    "b4/32",
+    "b4/37",
+    "b4/44",
+    "b4/52",
+    "b4/58",
+    "b4/64",
+    "b4/74",
+    "b4/76",
+    "b4/82",
+    "b4/92",
+    "b4/106",
+    "b5/19",
+    "b5/52",
+    "b5/66",
+    "b5/75",
+    "b5/81",
+    "b5/94",
+    "b5/123",
+    "b6/1",
+    "b6/11",
+    "b7/100",
+    "b8/28",
+    "b8/140"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "assyrians",
+   "label": "Assyrians",
+   "matchNames": [
+    "Assyrians",
+    "Meanwhile the Assyrians"
+   ],
+   "units": [
+    "b1/19",
+    "b1/21",
+    "b2/84",
+    "b3/71",
+    "b3/79",
+    "b3/84",
+    "b3/97",
+    "b4/4",
+    "b4/19",
+    "b4/25",
+    "b4/32",
+    "b4/66",
+    "b4/70",
+    "b4/83",
+    "b5/41",
+    "b5/44",
+    "b5/48",
+    "b5/58",
+    "b5/75",
+    "b5/76",
+    "b5/79",
+    "b5/88",
+    "b5/98",
+    "b5/104",
+    "b6/50",
+    "b6/109",
+    "b7/5",
+    "b7/6",
+    "b7/83"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "armenians",
+   "label": "Armenians",
+   "matchNames": [
+    "Armenians"
+   ],
+   "units": [
+    "b2/11",
+    "b2/94",
+    "b2/96",
+    "b3/5",
+    "b3/31",
+    "b3/39",
+    "b3/42",
+    "b3/43",
+    "b3/44",
+    "b3/49",
+    "b3/52",
+    "b3/57",
+    "b5/94",
+    "b5/123",
+    "b8/28",
+    "b8/170"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egyptians",
+   "label": "Egyptians",
+   "matchNames": [
+    "Egyptians"
+   ],
+   "units": [
+    "b6/50",
+    "b6/71",
+    "b6/72",
+    "b6/73",
+    "b6/81",
+    "b6/92",
+    "b6/115",
+    "b6/120",
+    "b7/25",
+    "b7/26",
+    "b7/27",
+    "b7/29",
+    "b7/30",
+    "b7/32",
+    "b7/34",
+    "b7/115"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peers",
+   "label": "Peers",
+   "matchNames": [
+    "Peers"
+   ],
+   "units": [
+    "b1/27",
+    "b2/2",
+    "b2/16",
+    "b2/17",
+    "b2/18",
+    "b2/57",
+    "b3/78",
+    "b3/84",
+    "b3/97",
+    "b4/66",
+    "b4/67",
+    "b4/83",
+    "b5/98",
+    "b7/106",
+    "b7/108",
+    "b8/155"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-chaldaeans",
+   "label": "the Chaldaeans",
+   "matchNames": [
+    "the Chaldaeans"
+   ],
+   "units": [
+    "b3/29",
+    "b3/38",
+    "b3/40",
+    "b3/41",
+    "b3/43",
+    "b3/45",
+    "b3/46",
+    "b3/48",
+    "b3/49",
+    "b3/50",
+    "b3/52",
+    "b3/53",
+    "b3/54",
+    "b3/55",
+    "b7/36",
+    "b7/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cadousians",
+   "label": "Cadousians",
+   "matchNames": [
+    "Cadousians"
+   ],
+   "units": [
+    "b5/43",
+    "b5/74",
+    "b5/75",
+    "b5/81",
+    "b5/84",
+    "b5/94",
+    "b5/98",
+    "b5/100",
+    "b6/1",
+    "b7/100",
+    "b8/28",
+    "b8/170",
+    "b8/218"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sakians",
+   "label": "Sakians",
+   "matchNames": [
+    "Sakians"
+   ],
+   "units": [
+    "b1/2",
+    "b5/43",
+    "b5/66",
+    "b5/74",
+    "b5/75",
+    "b5/81",
+    "b5/94",
+    "b6/1",
+    "b7/100",
+    "b8/28",
+    "b8/218"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b2/82",
+    "b2/83",
+    "b2/84",
+    "b2/87",
+    "b6/47",
+    "b6/50",
+    "b8/218"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carians",
+   "label": "Carians",
+   "matchNames": [
+    "Carians"
+   ],
+   "units": [
+    "b1/27",
+    "b2/9",
+    "b7/67",
+    "b7/69",
+    "b7/70",
+    "b7/72",
+    "b7/126",
+    "b8/161"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hellenes",
+   "label": "Hellenes",
+   "matchNames": [
+    "Hellenes"
+   ],
+   "units": [
+    "b1/2",
+    "b2/9",
+    "b4/102",
+    "b4/120",
+    "b7/74",
+    "b8/179",
+    "b8/200"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arabians",
+   "label": "Arabians",
+   "matchNames": [
+    "Arabians"
+   ],
+   "units": [
+    "b4/32",
+    "b4/83",
+    "b6/24",
+    "b6/50",
+    "b7/81",
+    "b7/89"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asiatics",
+   "label": "Asiatics",
+   "matchNames": [
+    "Asiatics"
+   ],
+   "units": [
+    "b6/24",
+    "b7/74",
+    "b8/2",
+    "b8/174",
+    "b8/175"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chaldaeans",
+   "label": "Chaldaeans",
+   "matchNames": [
+    "Chaldaeans"
+   ],
+   "units": [
+    "b3/39",
+    "b3/49",
+    "b3/54",
+    "b3/57",
+    "b7/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cilicians",
+   "label": "Cilicians",
+   "matchNames": [
+    "Cilicians"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b2/9",
+    "b6/50",
+    "b7/67"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lydians",
+   "label": "Lydians",
+   "matchNames": [
+    "Lydians"
+   ],
+   "units": [
+    "b4/25",
+    "b7/35",
+    "b7/41",
+    "b7/80",
+    "b7/89"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "peers-of-persia",
+   "label": "Peers of Persia",
+   "matchNames": [
+    "Peers of Persia"
+   ],
+   "units": [
+    "b2/1",
+    "b2/71",
+    "b3/76",
+    "b3/93"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persian-empire",
+   "label": "Persian empire",
+   "matchNames": [
+    "Persian empire"
+   ],
+   "units": [
+    "b1/58",
+    "b5/191",
+    "b8/9",
+    "b8/162"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phrygians",
+   "label": "Phrygians",
+   "matchNames": [
+    "Phrygians"
+   ],
+   "units": [
+    "b2/9",
+    "b7/73",
+    "b7/81",
+    "b7/89"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "syrians",
+   "label": "Syrians",
+   "matchNames": [
+    "Syrians"
+   ],
+   "units": [
+    "b4/83",
+    "b6/24",
+    "b6/52",
+    "b6/109"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "babylonians",
+   "label": "Babylonians",
+   "matchNames": [
+    "Babylonians"
+   ],
+   "units": [
+    "b7/89",
+    "b7/96",
+    "b7/105"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "magians",
+   "label": "Magians",
+   "matchNames": [
+    "Magians"
+   ],
+   "units": [
+    "b4/66",
+    "b8/5",
+    "b8/191"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paphlagonians",
+   "label": "Paphlagonians",
+   "matchNames": [
+    "Paphlagonians"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27",
+    "b2/9"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bactrians",
+   "label": "Bactrians",
+   "matchNames": [
+    "Bactrians"
+   ],
+   "units": [
+    "b1/2",
+    "b1/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cappadocians",
+   "label": "Cappadocians",
+   "matchNames": [
+    "Cappadocians"
+   ],
+   "units": [
+    "b7/81",
+    "b7/89"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "persian-priests",
+   "label": "Persian Priests",
+   "matchNames": [
+    "Persian Priests"
+   ],
+   "units": [
+    "b4/66",
+    "b4/92"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spartans",
+   "label": "Spartans",
+   "matchNames": [
+    "Spartans"
+   ],
+   "units": [
+    "b3/115",
+    "b6/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thracians",
+   "label": "Thracians",
+   "matchNames": [
+    "Thracians"
+   ],
+   "units": [
+    "b1/2",
+    "b6/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aeolians",
+   "label": "Aeolians",
+   "matchNames": [
+    "Aeolians"
+   ],
+   "units": [
+    "b6/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "americans",
+   "label": "Americans",
+   "matchNames": [
+    "Americans"
+   ],
+   "units": [
+    "b4/120"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "austrians",
+   "label": "Austrians",
+   "matchNames": [
+    "Austrians"
+   ],
+   "units": [
+    "b7/142"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cadousian-army",
+   "label": "Cadousian army",
+   "matchNames": [
+    "Cadousian army"
+   ],
+   "units": [
+    "b5/99"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christians",
+   "label": "Christians",
+   "matchNames": [
+    "Christians"
+   ],
+   "units": [
+    "b4/102"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "council-of-elders",
+   "label": "Council of Elders",
+   "matchNames": [
+    "Council of Elders"
+   ],
+   "units": [
+    "b1/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "council-of-persia",
+   "label": "Council of Persia",
+   "matchNames": [
+    "Council of Persia"
+   ],
+   "units": [
+    "b1/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cyrenaeans",
+   "label": "Cyrenaeans",
+   "matchNames": [
+    "Cyrenaeans"
+   ],
+   "units": [
+    "b6/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dorians",
+   "label": "Dorians",
+   "matchNames": [
+    "Dorians"
+   ],
+   "units": [
+    "b1/59"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gibeonites",
+   "label": "Gibeonites",
+   "matchNames": [
+    "Gibeonites"
+   ],
+   "units": [
+    "b5/172"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "heroes-of-media",
+   "label": "Heroes of Media",
+   "matchNames": [
+    "Heroes of Media"
+   ],
+   "units": [
+    "b3/68"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "illyrians",
+   "label": "Illyrians",
+   "matchNames": [
+    "Illyrians"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ionians",
+   "label": "Ionians",
+   "matchNames": [
+    "Ionians"
+   ],
+   "units": [
+    "b6/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lacedaemonians",
+   "label": "Lacedaemonians",
+   "matchNames": [
+    "Lacedaemonians"
+   ],
+   "units": [
+    "b4/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "magadidians",
+   "label": "Magadidians",
+   "matchNames": [
+    "Magadidians"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "medians",
+   "label": "Medians",
+   "matchNames": [
+    "Medians"
+   ],
+   "units": [
+    "b6/104"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "men-of-assyria",
+   "label": "Men of Assyria",
+   "matchNames": [
+    "Men of Assyria"
+   ],
+   "units": [
+    "b3/80"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "perseidae",
+   "label": "Perseidae",
+   "matchNames": [
+    "Perseidae"
+   ],
+   "units": [
+    "b1/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phoenicians",
+   "label": "Phoenicians",
+   "matchNames": [
+    "Phoenicians"
+   ],
+   "units": [
+    "b6/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "positivists",
+   "label": "Positivists",
+   "matchNames": [
+    "Positivists"
+   ],
+   "units": [
+    "b4/102"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "prussian-army",
+   "label": "Prussian army",
+   "matchNames": [
+    "Prussian army"
+   ],
+   "units": [
+    "b3/119"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scythians",
+   "label": "Scythians",
+   "matchNames": [
+    "Scythians"
+   ],
+   "units": [
+    "b1/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skirites",
+   "label": "Skirites",
+   "matchNames": [
+    "Skirites"
+   ],
+   "units": [
+    "b4/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thebans",
+   "label": "Thebans",
+   "matchNames": [
+    "Thebans"
+   ],
+   "units": [
+    "b5/165"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Persian",
+   "kind": "other"
+  },
+  {
+   "label": "Assyrian",
+   "kind": "other"
+  },
+  {
+   "label": "Median",
+   "kind": "other"
+  },
+  {
+   "label": "Hyrcanian",
+   "kind": "other"
+  },
+  {
+   "label": "Armenian",
+   "kind": "other"
+  },
+  {
+   "label": "Mede",
+   "kind": "other"
+  },
+  {
+   "label": "Sakian",
+   "kind": "other"
+  },
+  {
+   "label": "Acharnian",
+   "kind": "other"
+  },
+  {
+   "label": "Bactrian",
+   "kind": "other"
+  },
+  {
+   "label": "Carian",
+   "kind": "other"
+  },
+  {
+   "label": "Cilician",
+   "kind": "other"
+  },
+  {
+   "label": "Clifton",
+   "kind": "other"
+  },
+  {
+   "label": "Crypteia",
+   "kind": "other"
+  },
+  {
+   "label": "Cypriotes",
+   "kind": "other"
+  },
+  {
+   "label": "Cyropaedia",
+   "kind": "other"
+  },
+  {
+   "label": "Dorian",
+   "kind": "other"
+  },
+  {
+   "label": "Greek",
+   "kind": "other"
+  },
+  {
+   "label": "Hellene",
+   "kind": "other"
+  },
+  {
+   "label": "Hellenic",
+   "kind": "other"
+  },
+  {
+   "label": "Lycurgan",
+   "kind": "other"
+  },
+  {
+   "label": "Lydian",
+   "kind": "other"
+  },
+  {
+   "label": "pax Romana",
+   "kind": "other"
+  },
+  {
+   "label": "Persian priests",
+   "kind": "no name"
+  },
+  {
+   "label": "Persian state",
+   "kind": "no name"
+  },
+  {
+   "label": "Scilluntine",
+   "kind": "other"
+  },
+  {
+   "label": "Spartan",
+   "kind": "other"
+  },
+  {
+   "label": "the Mede",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "the Sakian",
+   "kind": "other"
+  },
+  {
+   "label": "Trojan",
+   "kind": "other"
+  },
+  {
+   "label": "Grylus",
+   "kind": "printed only inside a longer name"
+  }
+ ],
+ "relations": [
+  {
+   "person": "cyrus-the-persian",
+   "place": "asia",
+   "unit": "b1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "syria",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "assyria",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "arabia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "cappadocia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 5,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "the-two-phrygias",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 6,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "phrygia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 7,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "phrygias",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 8,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "lydia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 9,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "caria",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 10,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "phoenicia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 11,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "babylonia",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 12,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "cyprus",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 13,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-persian",
+   "place": "egypt",
+   "unit": "b1/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 14,
+   "confidence": "medium"
+  },
+  {
+   "person": "astyages",
+   "place": "persia",
+   "unit": "b1/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b1/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mandane",
+   "place": "persia",
+   "unit": "b1/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b1/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b1/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b1/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "assyria",
+   "unit": "b1/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "astyages",
+   "place": "media",
+   "unit": "b1/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cambyses",
+   "place": "media",
+   "unit": "b1/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b1/22",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b1/23",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b1/25",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "astyages",
+   "place": "media",
+   "unit": "b1/27",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "media",
+   "unit": "b1/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "agesilaus",
+   "place": "greece",
+   "unit": "b1/58",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "agesilaus",
+   "place": "persia",
+   "unit": "b1/58",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "asia-minor",
+   "unit": "b1/58",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylonia",
+   "unit": "b1/58",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-great",
+   "place": "persia",
+   "unit": "b1/58",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "athens",
+   "unit": "b1/81",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "scillus",
+   "unit": "b1/81",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "peloponnese",
+   "unit": "b1/81",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "olympia",
+   "unit": "b1/81",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "cambyses",
+   "place": "persia",
+   "unit": "b2/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "media",
+   "unit": "b2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b2/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b2/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aribaius",
+   "place": "cappadocia",
+   "unit": "b2/9",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "artamas",
+   "place": "greater-phrygia",
+   "unit": "b2/9",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gabaidus",
+   "place": "caystrian-plain",
+   "unit": "b2/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gabaidus",
+   "place": "hellespont",
+   "unit": "b2/9",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gabaidus",
+   "place": "phrygia",
+   "unit": "b2/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b2/20",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chrysantas",
+   "place": "persia",
+   "unit": "b2/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chrysantas-of-the-peers",
+   "place": "persia",
+   "unit": "b2/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "armenia",
+   "unit": "b2/90",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "armenian-land",
+   "unit": "b2/93",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tigranes",
+   "place": "armenia",
+   "unit": "b3/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tigranes",
+   "place": "armenia",
+   "unit": "b3/27",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "armenia",
+   "unit": "b3/37",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tigranes",
+   "place": "armenia",
+   "unit": "b3/37",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b3/40",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "armenia",
+   "unit": "b3/59",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tigranes",
+   "place": "armenia",
+   "unit": "b3/59",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b3/60",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "persia",
+   "unit": "b3/76",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b3/76",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "assyria",
+   "unit": "b3/81",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b3/93",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus-the-younger",
+   "place": "sparta",
+   "unit": "b3/103",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "athens",
+   "unit": "b3/103",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "sparta",
+   "unit": "b3/103",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "chrysantas",
+   "place": "persia",
+   "unit": "b4/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b4/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b4/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tigranes",
+   "place": "media",
+   "unit": "b4/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "lydia",
+   "unit": "b4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "hellespontine-phrygia",
+   "unit": "b4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "phrygia",
+   "unit": "b4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "asia",
+   "unit": "b4/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b4/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gobryas",
+   "place": "assyria",
+   "unit": "b4/85",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "coronea",
+   "unit": "b4/117",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "abradatas",
+   "place": "bactria",
+   "unit": "b5/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "abradatas",
+   "place": "susa",
+   "unit": "b5/4",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "araspas",
+   "place": "persia",
+   "unit": "b5/4",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "araspas",
+   "place": "susa",
+   "unit": "b5/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b5/4",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "susa",
+   "unit": "b5/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b5/21",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gadatas",
+   "place": "assyria",
+   "unit": "b5/66",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "assyria",
+   "unit": "b5/85",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b5/117",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "assyria",
+   "unit": "b5/121",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b5/121",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "lydia",
+   "unit": "b6/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "abradatas",
+   "place": "susa",
+   "unit": "b6/48",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "media",
+   "unit": "b6/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b6/61",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "abradatas",
+   "place": "susa",
+   "unit": "b6/77",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "agesilaus",
+   "place": "egypt",
+   "unit": "b6/115",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "thymbrara",
+   "unit": "b7/33",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "sardis",
+   "unit": "b7/35",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b7/35",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "sardis",
+   "unit": "b7/41",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b7/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adousius",
+   "place": "caria",
+   "unit": "b7/68",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adousius",
+   "place": "phrygia",
+   "unit": "b7/73",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hystaspas",
+   "place": "hellespont",
+   "unit": "b7/73",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hystaspas",
+   "place": "phrygia",
+   "unit": "b7/73",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hystaspas",
+   "place": "phrygia",
+   "unit": "b7/74",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "croesus",
+   "place": "sardis",
+   "unit": "b7/75",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b7/75",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b7/81",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "greater-phrygia",
+   "unit": "b7/81",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "phrygia",
+   "unit": "b7/81",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b7/82",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b7/90",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "artabazus",
+   "place": "sardis",
+   "unit": "b7/100",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "artabazus",
+   "place": "babylon",
+   "unit": "b7/100",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b7/100",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b7/100",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b7/103",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "xenophon",
+   "place": "persia",
+   "unit": "b7/128",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "sardis",
+   "unit": "b8/140",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b8/148",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyaxares",
+   "place": "media",
+   "unit": "b8/150",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b8/150",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b8/154",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b8/155",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cambyses",
+   "place": "persia",
+   "unit": "b8/156",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "media",
+   "unit": "b8/157",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b8/158",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "adousius",
+   "place": "caria",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "artabatas",
+   "place": "cappadocia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "artabatas",
+   "place": "greater-phrygia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chrysantas",
+   "place": "lydia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "chrysantas",
+   "place": "susia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "magabazus",
+   "place": "arabia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pheraulas",
+   "place": "aeolia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pheraulas",
+   "place": "hellespont",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pheraulas",
+   "place": "phrygia",
+   "unit": "b8/161",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "babylon",
+   "unit": "b8/164",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "susa",
+   "unit": "b8/164",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "ecbatana",
+   "unit": "b8/164",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b8/165",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b8/169",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "asia",
+   "unit": "b8/170",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "asia",
+   "unit": "b8/173",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "reomithres",
+   "place": "egypt",
+   "unit": "b8/175",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cyrus",
+   "place": "persia",
+   "unit": "b8/178",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+#!/usr/bin/env node
+/**
+ * Stages a self-contained, symlink-free Node.js runtime (`node_modules/` + runtime `package.json`)
+ * for Minnex Study's packaged `server/study-server.mjs` and `bin/minnex-study.mjs`.
+ *
+ * Only the server's runtime packages and their transitive dependencies are included — no frontend
+ * build tools, React, Vite, MapLibre, or devDependencies.
+ *
+ * Usage:
+ *   node scripts/desktop/stage-server-runtime.mjs [--out <dir>] [--full-bundle] [--json]
+ */
+import {
+  copyFileSync,
+  existsSync,
+  lstatSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  realpathSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url))
+export const DEFAULT_REPO_ROOT = path.resolve(SCRIPT_DIR, '..', '..')
+export const DEFAULT_RUNTIME_OUT = path.join(DEFAULT_REPO_ROOT, 'desktop', 'build', 'server-runtime')
+
+/** Direct external runtime packages imported by `server/` and `bin/` (excluding dev-only `vite`). */
+export const SERVER_DIRECT_PACKAGES = Object.freeze([
+  '@tjalve/minnex-packs',
+  '@tjalve/minnex-storage',
+  '@tjalve/minnex-surfaces',
+  '@maplibre/vt-pbf',
+  'geojson-vt',
+  'zod',
+  '@modelcontextprotocol/sdk',
+])
+
+/** Required packages verified present at top-level of staged `node_modules/`. */
+export const REQUIRED_STAGED_PACKAGES = Object.freeze([
+  ...SERVER_DIRECT_PACKAGES,
+  '@tjalve/minnex-node-client',
+])
+
+function isExcludedReviewedSource(relativePosixPath) {
+  return (
+    relativePosixPath.endsWith('.names.tei.xml')
+    || relativePosixPath.endsWith('.places.lpf.json')
+    || relativePosixPath === 'decisions.jsonl'
+    || relativePosixPath.endsWith('/decisions.jsonl')
+  )
+}
+
+function findPackageDir(fromDir, packageName) {
+  let current = path.resolve(fromDir)
+  while (true) {
+    const candidate = path.join(current, 'node_modules', ...packageName.split('/'), 'package.json')
+    if (existsSync(candidate)) {
+      return path.dirname(realpathSync(candidate))
+    }
+    const parent = path.dirname(current)
+    if (parent === current) return null
+    current = parent
+  }
+}
+
+function collectRuntimeGraph(repoRoot, rootPackages) {
+  const nodes = new Map() // realDir -> { name, version, realDir, deps: Map<string, string>, rootDirect: boolean, refs: number }
+  const byName = new Map() // name -> Set<realDir>
+
+  function visit(fromDir, packageName, { optional = false, rootDirect = false } = {}) {
+    const realDir = findPackageDir(fromDir, packageName)
+    if (!realDir) {
+      if (optional) return null
+      throw new Error(`Could not resolve server runtime package "${packageName}" from ${fromDir}. Run \`pnpm install\` first.`)
+    }
+    let node = nodes.get(realDir)
+    if (!node) {
+      const pkg = JSON.parse(readFileSync(path.join(realDir, 'package.json'), 'utf8'))
+      if (typeof pkg.name !== 'string' || pkg.name.length === 0) {
+        throw new Error(`Resolved package at ${realDir} has no valid name in package.json.`)
+      }
+      node = {
+        name: pkg.name,
+        version: String(pkg.version ?? '0.0.0'),
+        realDir,
+        deps: new Map(),
+        rootDirect,
+        refs: 0,
+      }
+      nodes.set(realDir, node)
+      if (!byName.has(pkg.name)) byName.set(pkg.name, new Set())
+      byName.get(pkg.name).add(realDir)
+
+      for (const depName of Object.keys(pkg.dependencies ?? {})) {
+        const childDir = visit(realDir, depName, { optional: false })
+        if (childDir) node.deps.set(depName, childDir)
+      }
+      for (const depName of Object.keys(pkg.optionalDependencies ?? {})) {
+        const childDir = visit(realDir, depName, { optional: true })
+        if (childDir) node.deps.set(depName, childDir)
+      }
+    }
+    if (rootDirect) node.rootDirect = true
+    node.refs += 1
+    return realDir
+  }
+
+  for (const pkgName of rootPackages) {
+    visit(repoRoot, pkgName, { optional: false, rootDirect: true })
+  }
+  return { nodes, byName }
+}
+
+function copyPackageTree(sourceDir, targetDir) {
+  mkdirSync(targetDir, { recursive: true })
+  const entries = readdirSync(sourceDir, { withFileTypes: true })
+  for (const entry of entries) {
+    if (entry.name === 'node_modules') continue
+    if (entry.name.endsWith('.map')) continue
+    const srcPath = path.join(sourceDir, entry.name)
+    const dstPath = path.join(targetDir, entry.name)
+    const stat = lstatSync(srcPath)
+    if (stat.isSymbolicLink()) {
+      const real = realpathSync(srcPath)
+      const realStat = lstatSync(real)
+      if (realStat.isDirectory()) {
+        copyPackageTree(real, dstPath)
+      } else if (realStat.isFile()) {
+        copyFileSync(real, dstPath)
+      }
+    } else if (stat.isDirectory()) {
+      copyPackageTree(srcPath, dstPath)
+    } else if (stat.isFile()) {
+      copyFileSync(srcPath, dstPath)
+    }
+  }
+}
+
+function assertNoSymlinks(rootDir) {
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir)) {
+      const full = path.join(dir, entry)
+      const stat = lstatSync(full)
+      if (stat.isSymbolicLink()) {
+        throw new Error(`Staged runtime contains unexpected symlink: ${full}`)
+      }
+      if (stat.isDirectory()) walk(full)
+    }
+  }
+  walk(rootDir)
+}
+
+function copyDirectoryFiltered(sourceDir, targetDir, filterFn = null, baseRelative = '') {
+  mkdirSync(targetDir, { recursive: true })
+  for (const entry of readdirSync(sourceDir)) {
+    const srcPath = path.join(sourceDir, entry)
+    const relPosix = baseRelative ? `${baseRelative}/${entry}` : entry
+    if (filterFn && !filterFn(relPosix)) continue
+    const stat = lstatSync(srcPath)
+    if (stat.isSymbolicLink()) {
+      throw new Error(`Refusing symlink while staging bundle: ${srcPath}`)
+    }
+    const dstPath = path.join(targetDir, entry)
+    if (stat.isDirectory()) {
+      copyDirectoryFiltered(srcPath, dstPath, filterFn, relPosix)
+    } else if (stat.isFile()) {
+      copyFileSync(srcPath, dstPath)
+    }
+  }
+}
+
+/**
+ * Stages `node_modules/` and runtime `package.json` into `outDir`.
+ */
+export function stageServerRuntime({
+  repoRoot = DEFAULT_REPO_ROOT,
+  outDir = DEFAULT_RUNTIME_OUT,
+  rootPackages = SERVER_DIRECT_PACKAGES,
+} = {}) {
+  const resolvedRepo = path.resolve(repoRoot)
+  const resolvedOut = path.resolve(outDir)
+  const nodeModulesDir = path.join(resolvedOut, 'node_modules')
+
+  const { nodes, byName } = collectRuntimeGraph(resolvedRepo, rootPackages)
+
+  // Pick one hoisted copy per package name (root direct deps win, then highest reference count).
+  const hoisted = new Map() // name -> realDir
+  for (const [name, candidateDirs] of byName.entries()) {
+    const sorted = [...candidateDirs]
+      .map((dir) => nodes.get(dir))
+      .sort((a, b) => {
+        if (a.rootDirect !== b.rootDirect) return a.rootDirect ? -1 : 1
+        if (a.refs !== b.refs) return b.refs - a.refs
+        return b.version.localeCompare(a.version)
+      })
+    hoisted.set(name, sorted[0].realDir)
+  }
+
+  rmSync(nodeModulesDir, { recursive: true, force: true })
+  mkdirSync(nodeModulesDir, { recursive: true })
+
+  const placements = [] // { node, destDir }
+  for (const [name, realDir] of [...hoisted.entries()].sort(([a], [b]) => a.localeCompare(b))) {
+    const destDir = path.join(nodeModulesDir, ...name.split('/'))
+    copyPackageTree(realDir, destDir)
+    placements.push({ node: nodes.get(realDir), destDir })
+  }
+
+  // Place conflicting transitive versions nested inside the dependent's own node_modules/.
+  const nestedCount = { count: 0 }
+  const seenPlacement = new Set(placements.map((p) => `${p.destDir}::${p.node.realDir}`))
+  const queue = [...placements]
+  while (queue.length > 0) {
+    const { node, destDir } = queue.shift()
+    for (const [depName, childRealDir] of node.deps.entries()) {
+      if (hoisted.get(depName) === childRealDir) continue
+      const nestedDest = path.join(destDir, 'node_modules', ...depName.split('/'))
+      const key = `${nestedDest}::${childRealDir}`
+      if (seenPlacement.has(key)) continue
+      seenPlacement.add(key)
+      copyPackageTree(childRealDir, nestedDest)
+      nestedCount.count += 1
+      queue.push({ node: nodes.get(childRealDir), destDir: nestedDest })
+    }
+  }
+
+  // Write clean runtime package.json for server/study-server.mjs (`new URL('../package.json', import.meta.url)`).
+  const rootManifest = JSON.parse(readFileSync(path.join(resolvedRepo, 'package.json'), 'utf8'))
+  const runtimeManifest = {
+    name: rootManifest.name,
+    version: rootManifest.version,
+    private: true,
+    type: rootManifest.type ?? 'module',
+    license: rootManifest.license,
+    engines: rootManifest.engines,
+  }
+  writeFileSync(path.join(resolvedOut, 'package.json'), `${JSON.stringify(runtimeManifest, null, 2)}\n`, 'utf8')
+  const noticesSrc = path.join(resolvedRepo, 'THIRD-PARTY-NOTICES.md')
+  if (existsSync(noticesSrc)) {
+    copyFileSync(noticesSrc, path.join(resolvedOut, 'THIRD-PARTY-NOTICES.md'))
+  }
+
+  assertNoSymlinks(nodeModulesDir)
+  for (const required of REQUIRED_STAGED_PACKAGES) {
+    const check = path.join(nodeModulesDir, ...required.split('/'), 'package.json')
+    if (!existsSync(check)) {
+      throw new Error(`Staged server runtime is missing required package ${required} (${check}).`)
+    }
+  }
+
+  return {
+    outDir: resolvedOut,
+    nodeModulesDir,
+    packageJsonPath: path.join(resolvedOut, 'package.json'),
+    hoistedPackages: hoisted.size,
+    nestedPackages: nestedCount.count,
+    totalUniquePackages: nodes.size,
+    requiredPackages: [...REQUIRED_STAGED_PACKAGES],
+  }
+}
+
+/**
+ * Stages a complete standalone resources bundle (server + bin + runtime node_modules + package.json +
+ * THIRD-PARTY-NOTICES.md + optional dist + filtered reviewed-sources) into `outDir` for isolated verification.
+ */
+export function stageIsolatedServerBundle({
+  repoRoot = DEFAULT_REPO_ROOT,
+  outDir,
+  includeDist = true,
+  includeReviewedSources = true,
+} = {}) {
+  if (!outDir) throw new Error('stageIsolatedServerBundle requires outDir.')
+  const resolvedRepo = path.resolve(repoRoot)
+  const resolvedOut = path.resolve(outDir)
+  mkdirSync(resolvedOut, { recursive: true })
+
+  const runtime = stageServerRuntime({ repoRoot: resolvedRepo, outDir: resolvedOut })
+  copyDirectoryFiltered(path.join(resolvedRepo, 'server'), path.join(resolvedOut, 'server'))
+  copyDirectoryFiltered(path.join(resolvedRepo, 'bin'), path.join(resolvedOut, 'bin'))
+
+  const noticesSrc = path.join(resolvedRepo, 'THIRD-PARTY-NOTICES.md')
+  if (existsSync(noticesSrc)) {
+    copyFileSync(noticesSrc, path.join(resolvedOut, 'THIRD-PARTY-NOTICES.md'))
+  }
+
+  const distSrc = path.join(resolvedRepo, 'dist')
+  if (includeDist && existsSync(distSrc)) {
+    copyDirectoryFiltered(
+      distSrc,
+      path.join(resolvedOut, 'dist'),
+      (rel) => rel !== 'library' && !rel.startsWith('library/'),
+    )
+  }
+
+  const reviewedSrc = path.join(resolvedRepo, 'reviewed-sources')
+  if (includeReviewedSources && existsSync(reviewedSrc)) {
+    copyDirectoryFiltered(
+      reviewedSrc,
+      path.join(resolvedOut, 'reviewed-sources'),
+      (rel) => !isExcludedReviewedSource(rel),
+    )
+  }
+
+  return {
+    ...runtime,
+    serverEntry: path.join(resolvedOut, 'server', 'study-server.mjs'),
+    reviewedSourcesDir: path.join(resolvedOut, 'reviewed-sources'),
+  }
+}
+
+function parseCliArgs(argv) {
+  const options = { outDir: DEFAULT_RUNTIME_OUT, fullBundle: false, json: false }
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i]
+    if (arg === '--out') {
+      const next = argv[i + 1]
+      if (!next || next.startsWith('--')) throw new Error('Missing value for --out.')
+      options.outDir = next
+      i += 1
+    } else if (arg === '--full-bundle') {
+      options.fullBundle = true
+    } else if (arg === '--json') {
+      options.json = true
+    } else {
+      throw new Error(`Unknown option: ${arg}`)
+    }
+  }
+  return options
+}
+
+const isEntrypoint = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+if (isEntrypoint) {
+  try {
+    const options = parseCliArgs(process.argv.slice(2))
+    const result = options.fullBundle
+      ? stageIsolatedServerBundle({ outDir: options.outDir })
+      : stageServerRuntime({ outDir: options.outDir })
+    if (options.json) {
+      process.stdout.write(`${JSON.stringify(result, null, 2)}\n`)
+    } else {
+      console.log(
+        `Staged Minnex Study server runtime (${result.hoistedPackages} hoisted, ${result.nestedPackages} nested) -> ${result.outDir}`,
+      )
+    }
+  } catch (error) {
+    console.error(error instanceof Error ? error.message : String(error))
+    process.exit(1)
+  }
+}

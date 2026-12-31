@@ -1,0 +1,239 @@
+{
+  "format": "minnex.work-names/4",
+  "worldId": "aethelgard",
+  "workId": "chronicle-of-iron",
+  "editionId": "nordic-press-eng",
+  "paratextExcluded": true,
+  "builder": {
+    "id": "minnex-work-names",
+    "version": 4
+  },
+  "model": {
+    "id": "curated-gazetteer",
+    "via": "Author-verified world gazetteer"
+  },
+  "builtAt": "2026-12-30",
+  "setting": {
+    "startTick": 1,
+    "endTick": 412
+  },
+  "data": [
+    {
+      "id": "aethelgard-gazetteer",
+      "version": "1.0.0",
+      "rights": "CC-BY-SA-4.0",
+      "attribution": "Aethelgard World Atlas contributors (CC BY-SA 4.0).",
+      "url": "https://packs.nordichistoricalpress.example/worlds/aethelgard"
+    },
+    {
+      "id": "wikidata",
+      "version": "2026-12-15",
+      "rights": "CC0-1.0",
+      "attribution": "Wikidata contributors.",
+      "url": "https://www.wikidata.org/"
+    }
+  ],
+  "counts": {
+    "people": 3,
+    "places": 2,
+    "events": 1,
+    "groups": 1,
+    "identified": 3,
+    "located": 2,
+    "relations": 2
+  },
+  "quality": {
+    "method": "curated",
+    "chapters": [
+      "b1/c1",
+      "b2/c4",
+      "b3/c6"
+    ],
+    "reference": {
+      "names": 7,
+      "recurring": 7
+    },
+    "coverage": 1,
+    "correctness": 1,
+    "checkedEntries": 7
+  },
+  "people": [
+    {
+      "key": "aldric-i",
+      "label": "Aldric I",
+      "kind": "person",
+      "matchNames": [
+        "Aldric",
+        "King Aldric"
+      ],
+      "units": [
+        "b1/c1/3",
+        "b1/c2/14"
+      ],
+      "identity": {
+        "id": "world:aethelgard:person:aldric-i",
+        "label": "Aldric I of the Iron Coast",
+        "referenceUrl": "https://packs.nordichistoricalpress.example/wiki/Aldric_I"
+      },
+      "confidence": "high",
+      "rule": "matched to Aethelgard lineage registry"
+    },
+    {
+      "key": "soren-harbormaster",
+      "label": "Soren",
+      "kind": "person",
+      "matchNames": [
+        "Soren",
+        "Harbormaster Soren"
+      ],
+      "units": [
+        "b3/c6/8"
+      ],
+      "identity": {
+        "id": "work:chronicle-of-iron:person:soren-harbormaster"
+      },
+      "confidence": "high",
+      "rule": "work-scoped character key"
+    },
+    {
+      "key": "augustus-allusion",
+      "label": "Augustus",
+      "kind": "person",
+      "matchNames": [
+        "Augustus"
+      ],
+      "units": [
+        "b2/c4/19"
+      ],
+      "identity": {
+        "id": "wikidata:Q1405",
+        "qid": "Q1405",
+        "label": "Augustus"
+      },
+      "confidence": "high",
+      "rule": "historical allusion matched to Wikidata"
+    }
+  ],
+  "places": [
+    {
+      "key": "ravenhold",
+      "label": "Ravenhold",
+      "kind": "place",
+      "matchNames": [
+        "Ravenhold",
+        "Ravenhold Citadel"
+      ],
+      "units": [
+        "b1/c1/3",
+        "b3/c6/8"
+      ],
+      "identity": {
+        "id": "world:aethelgard:place:ravenhold"
+      },
+      "point": {
+        "x": 1145,
+        "y": 812,
+        "worldId": "aethelgard",
+        "surfaceId": "iron-coast",
+        "featureId": "settlement:ravenhold",
+        "source": "aethelgard-gazetteer"
+      },
+      "spatialRole": "site",
+      "approximate": false,
+      "confidence": "high",
+      "rule": "matched to surface gazetteer"
+    },
+    {
+      "key": "rome-reference",
+      "label": "Rome",
+      "kind": "place",
+      "matchNames": [
+        "Rome"
+      ],
+      "units": [
+        "b2/c4/19"
+      ],
+      "identity": {
+        "id": "wikidata:Q220",
+        "qid": "Q220"
+      },
+      "point": {
+        "lon": 12.4964,
+        "lat": 41.9028,
+        "worldId": "earth",
+        "surfaceId": "earth-globe",
+        "featureId": "wikidata:Q220",
+        "source": "wikidata"
+      },
+      "spatialRole": "site",
+      "approximate": false,
+      "confidence": "high",
+      "rule": "Earth reference place matched to Wikidata"
+    }
+  ],
+  "events": [
+    {
+      "key": "siege-of-ravenhold",
+      "label": "Siege of Ravenhold",
+      "kind": "event",
+      "matchNames": [
+        "Siege of Ravenhold"
+      ],
+      "units": [
+        "b3/c6/8"
+      ],
+      "identity": {
+        "id": "world:aethelgard:event:siege-of-ravenhold"
+      },
+      "confidence": "high",
+      "rule": "named historical event in chronicle"
+    }
+  ],
+  "groups": [
+    {
+      "key": "iron-guild",
+      "label": "Iron Guild",
+      "kind": "group",
+      "matchNames": [
+        "Iron Guild"
+      ],
+      "units": [
+        "b1/c2/14"
+      ],
+      "identity": {
+        "id": "world:aethelgard:group:iron-guild"
+      },
+      "confidence": "high",
+      "rule": "named chartered merchant guild"
+    }
+  ],
+  "relations": [
+    {
+      "person": "aldric-i",
+      "place": "ravenhold",
+      "unit": "b1/c1/3",
+      "role": "located-at",
+      "frame": "current",
+      "seq": 1,
+      "sentence": 0,
+      "confidence": "high"
+    },
+    {
+      "person": "soren-harbormaster",
+      "place": "ravenhold",
+      "unit": "b3/c6/8",
+      "role": "arrived-at",
+      "frame": "current",
+      "seq": 2,
+      "sentence": 1,
+      "confidence": "high"
+    }
+  ],
+  "removed": [
+    {
+      "label": "Northmen",
+      "kind": "demonym",
+      "reason": "generic regional demonym"
+    }
+  ]
+}

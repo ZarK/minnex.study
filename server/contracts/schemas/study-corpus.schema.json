@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minnex.app/schemas/study/study-corpus.v1.schema.json",
+  "title": "Minnex Study Corpus Manifest (minnex.study-corpus/1)",
+  "description": "Self-describing work manifest (corpus.json) that registers a book, chronicle, or text edition into Minnex Study Reading, Search, Notes, and Atlas.",
+  "type": "object",
+  "required": ["format", "worldId", "workId", "title", "author", "editions"],
+  "properties": {
+    "format": { "const": "minnex.study-corpus/1" },
+    "worldId": { "$ref": "#/$defs/slug" },
+    "workId": { "$ref": "#/$defs/slug" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "originalTitle": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "author": {
+      "oneOf": [
+        { "type": "string", "minLength": 1, "maxLength": 200 },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1, "maxLength": 200 }
+        }
+      ]
+    },
+    "language": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "religions-and-scriptures",
+        "classical",
+        "myths-and-sagas",
+        "historical-novels",
+        "histories-and-chronicles",
+        "travels-and-expeditions",
+        "other-books"
+      ]
+    },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "firstPublished": { "type": "integer" },
+    "setting": {
+      "type": "object",
+      "properties": {
+        "startTick": { "type": "integer" },
+        "endTick": { "type": "integer" },
+        "startYear": { "type": "integer" },
+        "endYear": { "type": "integer" },
+        "surfaceId": { "$ref": "#/$defs/slug" },
+        "region": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "label": { "type": "string", "minLength": 1, "maxLength": 200 }
+      },
+      "additionalProperties": false
+    },
+    "editions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/edition" }
+    },
+    "namesAsset": {
+      "oneOf": [
+        { "type": "string", "minLength": 1, "maxLength": 260 },
+        {
+          "type": "object",
+          "required": ["path"],
+          "properties": {
+            "path": { "type": "string", "minLength": 1, "maxLength": 260 },
+            "format": { "type": "string", "enum": ["minnex.work-names/3", "minnex.work-names/4"] },
+            "sha256": { "$ref": "#/$defs/sha256" },
+            "bytes": { "type": "integer", "minimum": 1 }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "trustTier": { "type": "string", "enum": ["official", "publisher", "local"] },
+    "license": { "$ref": "#/$defs/license" }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "license": {
+      "type": "object",
+      "required": ["spdx", "commercial", "limits", "attribution", "acceptance"],
+      "properties": {
+        "spdx": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "file": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "commercial": { "type": "string", "enum": ["allowed", "restricted", "unknown"] },
+        "limits": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 300 }
+        },
+        "attribution": { "type": ["string", "null"], "maxLength": 1000 },
+        "acceptance": { "type": "string", "enum": ["required", "none"] }
+      },
+      "if": {
+        "properties": { "acceptance": { "const": "required" } },
+        "required": ["acceptance"]
+      },
+      "then": { "required": ["file"] },
+      "additionalProperties": false
+    },
+    "edition": {
+      "type": "object",
+      "required": ["editionId", "label", "language", "format", "entryAsset"],
+      "properties": {
+        "editionId": { "$ref": "#/$defs/slug" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "language": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$" },
+        "translator": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "format": {
+          "type": "string",
+          "enum": [
+            "chaptered-json",
+            "epub",
+            "gutenberg-text",
+            "gutenberg-html",
+            "standard-ebooks",
+            "markdown",
+            "html",
+            "tei-xml",
+            "usfm",
+            "wikisource-pages",
+            "wikisource-mainspace",
+            "runeberg",
+            "plain-text"
+          ]
+        },
+        "entryAsset": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "path"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "path": { "type": "string", "minLength": 1, "maxLength": 260 },
+              "bytes": { "type": "integer", "minimum": 1 },
+              "sha256": { "$ref": "#/$defs/sha256" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "chapters": { "type": "integer", "minimum": 1 },
+        "units": { "type": "integer", "minimum": 1 },
+        "words": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

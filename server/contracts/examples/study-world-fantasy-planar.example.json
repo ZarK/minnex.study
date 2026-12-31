@@ -1,0 +1,262 @@
+{
+  "format": "minnex.study-world/1",
+  "worldId": "aethelgard",
+  "version": "1.0.0",
+  "title": "Aethelgard",
+  "summary": "A planar fantasy continent spanning the Age of Fog and the Iron Reckoning, with engraved coastal craft, heightmap hillshading, and a multi-level citadel interior.",
+  "defaultSurfaceId": "iron-coast",
+  "entityNamespace": "world:aethelgard",
+  "trustTier": "publisher",
+  "license": {
+    "spdx": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial": "allowed",
+    "limits": [],
+    "attribution": "Aethelgard World Atlas (CC BY-SA 4.0).",
+    "acceptance": "none"
+  },
+  "calendar": {
+    "id": "iron-reckoning",
+    "label": "Iron Reckoning",
+    "unitLabel": "year",
+    "epochTick": 0,
+    "minTick": -1500,
+    "maxTick": 900,
+    "defaultTick": 412,
+    "eras": [
+      {
+        "id": "before-founding",
+        "label": "Before the Iron Crown",
+        "shortLabel": "BIC",
+        "direction": "down",
+        "startTick": null,
+        "endTick": 0,
+        "displayOrigin": 1
+      },
+      {
+        "id": "iron-reckoning",
+        "label": "Iron Reckoning",
+        "shortLabel": "IR",
+        "direction": "up",
+        "startTick": 1,
+        "endTick": null,
+        "displayOrigin": 1
+      }
+    ],
+    "scrubberMilestones": [
+      {
+        "tick": -420,
+        "label": "Fall of Old Skarn",
+        "description": "Sea-kings abandon the northern fjords after the Long Frost.",
+        "surfaceId": "iron-coast"
+      },
+      {
+        "tick": 1,
+        "label": "Coronation of Aldric I",
+        "description": "Unification of the seven ironholds under one crown.",
+        "surfaceId": "iron-coast"
+      },
+      {
+        "tick": 412,
+        "label": "Siege of Ravenhold",
+        "description": "The eastern fleet blockades Ravenhold harbor.",
+        "surfaceId": "ravenhold-citadel"
+      }
+    ]
+  },
+  "surfaces": [
+    {
+      "surfaceId": "iron-coast",
+      "parentSurfaceId": null,
+      "title": "Continent of the Iron Coast",
+      "summary": "Planar continental projection measuring 4,000 km across from the Westersea to the Ash Steppes.",
+      "kind": "continent",
+      "spatial": {
+        "crs": "planar-bounds",
+        "bounds": [0, 0, 2000, 1400],
+        "unitScaleKm": 2,
+        "origin": "bottom-left",
+        "defaultCenter": [1020, 720],
+        "defaultZoom": 2,
+        "minZoom": 0,
+        "maxZoom": 8
+      },
+      "semanticLayers": {
+        "polities": {
+          "label": "Kingdoms and holds",
+          "description": "Dated realm borders across the Iron Reckoning.",
+          "sourceAsset": "layers/polities.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true,
+          "defaultOpacity": 0.52,
+          "defaultBlend": "multiply"
+        },
+        "settlements": {
+          "label": "Strongholds and ports",
+          "sourceAsset": "layers/settlements.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true,
+          "defaultOpacity": 1,
+          "defaultBlend": "tint"
+        },
+        "sites": {
+          "label": "Ruins and shrines",
+          "sourceAsset": "layers/sites.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true,
+          "defaultOpacity": 1,
+          "defaultBlend": "tint"
+        },
+        "detail-network": {
+          "label": "Kingsroads and rivers",
+          "sourceAsset": "layers/routes-rivers.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true,
+          "defaultOpacity": 0.85,
+          "defaultBlend": "tint"
+        },
+        "environment": {
+          "label": "Biomes and timberlines",
+          "sourceAsset": "layers/biomes.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": false,
+          "defaultOpacity": 0.45,
+          "defaultBlend": "soft-light"
+        },
+        "relief": {
+          "label": "Mountain hillshading",
+          "sourceAsset": "terrain/iron-coast-heightmap.png",
+          "sourceFormat": "heightmap-png",
+          "timeBehavior": "all-times",
+          "defaultVisible": true,
+          "defaultOpacity": 0.65,
+          "elevationEncoding": "grayscale-heightmap",
+          "elevationRangeMeters": [-1200, 5400]
+        },
+        "craft": {
+          "label": "Engraved parchment details",
+          "sourceFormat": "procedural",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        }
+      },
+      "craft": {
+        "waterLines": true,
+        "coastalRipples": true,
+        "periodShips": true,
+        "decals": true,
+        "graticule": false,
+        "compassRose": true,
+        "engravedMapArt": false
+      },
+      "stylePresets": [
+        {
+          "id": "parchment-chronicle",
+          "label": "Parchment chronicle",
+          "groundHex": "#f4ecd8",
+          "waterHex": "#d8e3e6",
+          "inkHex": "#2d241c",
+          "accentHex": "#8a3b2b",
+          "reliefOn": true
+        }
+      ],
+      "portals": [
+        {
+          "portalId": "enter-ravenhold-citadel",
+          "label": "Enter Ravenhold Citadel",
+          "fromPosition": [1145, 812],
+          "targetSurfaceId": "ravenhold-citadel",
+          "targetPosition": [120, 95],
+          "targetLevelId": "courtyard",
+          "targetZoom": 3,
+          "kind": "interior-entry"
+        }
+      ]
+    },
+    {
+      "surfaceId": "ravenhold-citadel",
+      "parentSurfaceId": "iron-coast",
+      "title": "Ravenhold Citadel",
+      "summary": "Three-level coastal fortress guarding the mouth of the Skarnfjord.",
+      "kind": "structure",
+      "levels": [
+        {
+          "levelId": "undercroft",
+          "label": "Vaults and sea-gate",
+          "elevationOrder": -1,
+          "floorplanAsset": "structures/ravenhold/undercroft.geojson"
+        },
+        {
+          "levelId": "courtyard",
+          "label": "Outer bailey and great hall",
+          "elevationOrder": 0,
+          "default": true,
+          "floorplanAsset": "structures/ravenhold/courtyard.geojson"
+        },
+        {
+          "levelId": "battlements",
+          "label": "Keep battlements and beacon",
+          "elevationOrder": 1,
+          "floorplanAsset": "structures/ravenhold/battlements.geojson"
+        }
+      ],
+      "spatial": {
+        "crs": "planar-bounds",
+        "bounds": [0, 0, 240, 180],
+        "unitScaleKm": 0.001,
+        "origin": "bottom-left",
+        "defaultCenter": [120, 90],
+        "defaultZoom": 2,
+        "minZoom": 0,
+        "maxZoom": 6
+      },
+      "semanticLayers": {
+        "detail-network": {
+          "label": "Walls, stairs, and passages",
+          "sourceAsset": "structures/ravenhold/architecture.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        },
+        "sites": {
+          "label": "Chambers and landmarks",
+          "sourceAsset": "structures/ravenhold/chambers.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        },
+        "reference-frame": {
+          "label": "Survey scale grid",
+          "sourceFormat": "procedural",
+          "timeBehavior": "reference",
+          "defaultVisible": true
+        }
+      },
+      "craft": {
+        "waterLines": false,
+        "coastalRipples": false,
+        "periodShips": false,
+        "decals": false,
+        "graticule": false,
+        "compassRose": true
+      },
+      "portals": [
+        {
+          "portalId": "exit-to-iron-coast",
+          "label": "Return to Iron Coast",
+          "fromPosition": [120, 12],
+          "fromLevelId": "courtyard",
+          "targetSurfaceId": "iron-coast",
+          "targetPosition": [1145, 812],
+          "targetZoom": 5,
+          "kind": "region-zoom"
+        }
+      ]
+    }
+  ]
+}

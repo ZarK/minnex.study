@@ -1,0 +1,4227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Slave of the Huns</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="239"/>
+        <measure unit="place" quantity="62"/>
+        <measure unit="event" quantity="0"/>
+        <measure unit="group" quantity="11"/>
+        <measure unit="identified" quantity="9"/>
+        <measure unit="located" quantity="15"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Minnex Study</publisher>
+        <idno type="workId">a-lathatatlan-ember</idno>
+        <idno type="editionId">hungarian-gutenberg-a-lathatatlan-ember</idno>
+        <idno type="release">names-2026-12-31</idno>
+        <idno type="URI">https://github.com/minnexapp/study-packs/releases/download/names-2026-12-31/a-lathatatlan-ember.names.tei.xml</idno>
+        <date when="2026-12-31"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Prepared by Minnex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Slave of the Huns</title>
+          <title type="alt">A láthatatlan ember</title>
+          <author>Géza Gárdonyi</author>
+          <edition>eBook #57477 as HTML, read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">hungarian-gutenberg-a-lathatatlan-ember</idno>
+          <ref target="https://www.gutenberg.org/ebooks/57477">https://www.gutenberg.org/ebooks/57477</ref>
+          <note type="attribution">A láthatatlan ember by Géza Gárdonyi, with an introduction by Aladár Schöpflin; electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://www.gutenberg.org/files/57477/57477-h/57477-h.htm">https://www.gutenberg.org/files/57477/57477-h/57477-h.htm</ref><idno type="sha256">f986489f1e5a39035a32f4d412572fb4a65e9118201ae614fca75d112dfaa542</idno><measure unit="byte" quantity="626473"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-31</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="minnex-work-names" version="3">
+          <label>Minnex names builder, format minnex.work-names/3</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Direct OpenAI-compatible HTTP.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="gardonyi-geza"/> <ref cRef="c35"/> <ref cRef="c71"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="0.9821"/><measure type="checkedEntries" quantity="56"/><measure type="referenceNames" quantity="56"/><measure type="referenceRecurring" quantity="29"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Minnex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="hu">The names are printed in the language of the edition (hu).</language></langUsage>
+      <settingDesc>
+        <setting><date from="0448" to="0453">448 to 453</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="atilla">
+        <persName type="main" xml:lang="hu">Atilla</persName>
+        <persName type="printed" xml:lang="hu">Atillához</persName>
+        <persName type="printed" xml:lang="hu">Atillának</persName>
+        <persName type="printed" xml:lang="hu">Atillánál</persName>
+        <persName type="printed" xml:lang="hu">Atilláról</persName>
+        <persName type="printed" xml:lang="hu">Atillától</persName>
+        <persName type="printed" xml:lang="hu">Atillával</persName>
+        <persName type="printed" xml:lang="hu">Atillára</persName>
+        <persName type="printed" xml:lang="hu">Atilláé</persName>
+        <persName type="printed" xml:lang="hu">Atillát</persName>
+        <persName type="printed" xml:lang="hu">Atilla</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q36724</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/112"/>
+          <ptr cRef="c1/115"/>
+          <ptr cRef="c1/118"/>
+          <ptr cRef="c1/120"/>
+          <ptr cRef="c1/121"/>
+          <ptr cRef="c1/124"/>
+          <ptr cRef="c1/126"/>
+          <ptr cRef="c1/127"/>
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c2/3"/>
+          <ptr cRef="c2/28"/>
+          <ptr cRef="c2/58"/>
+          <ptr cRef="c2/63"/>
+          <ptr cRef="c2/72"/>
+          <ptr cRef="c2/81"/>
+          <ptr cRef="c2/82"/>
+          <ptr cRef="c2/85"/>
+          <ptr cRef="c2/86"/>
+          <ptr cRef="c2/87"/>
+          <ptr cRef="c2/91"/>
+          <ptr cRef="c2/94"/>
+          <ptr cRef="c2/97"/>
+          <ptr cRef="c2/99"/>
+          <ptr cRef="c2/103"/>
+          <ptr cRef="c2/105"/>
+          <ptr cRef="c2/109"/>
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c3/14"/>
+          <ptr cRef="c3/24"/>
+          <ptr cRef="c3/25"/>
+          <ptr cRef="c3/27"/>
+          <ptr cRef="c3/36"/>
+          <ptr cRef="c3/38"/>
+          <ptr cRef="c3/42"/>
+          <ptr cRef="c3/46"/>
+          <ptr cRef="c3/50"/>
+          <ptr cRef="c3/53"/>
+          <ptr cRef="c3/61"/>
+          <ptr cRef="c3/64"/>
+          <ptr cRef="c3/65"/>
+          <ptr cRef="c4/17"/>
+          <ptr cRef="c8/16"/>
+          <ptr cRef="c8/17"/>
+          <ptr cRef="c8/19"/>
+          <ptr cRef="c8/31"/>
+          <ptr cRef="c8/46"/>
+          <ptr cRef="c8/51"/>
+          <ptr cRef="c8/63"/>
+          <ptr cRef="c8/67"/>
+          <ptr cRef="c9/7"/>
+          <ptr cRef="c9/16"/>
+          <ptr cRef="c9/24"/>
+          <ptr cRef="c9/27"/>
+          <ptr cRef="c9/30"/>
+          <ptr cRef="c9/32"/>
+          <ptr cRef="c9/34"/>
+          <ptr cRef="c9/36"/>
+          <ptr cRef="c9/37"/>
+          <ptr cRef="c9/38"/>
+          <ptr cRef="c9/39"/>
+          <ptr cRef="c9/42"/>
+          <ptr cRef="c10/10"/>
+          <ptr cRef="c11/43"/>
+          <ptr cRef="c11/45"/>
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c12/74"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/43"/>
+          <ptr cRef="c14/88"/>
+          <ptr cRef="c14/103"/>
+          <ptr cRef="c15/4"/>
+          <ptr cRef="c15/10"/>
+          <ptr cRef="c15/15"/>
+          <ptr cRef="c15/16"/>
+          <ptr cRef="c15/21"/>
+          <ptr cRef="c15/22"/>
+          <ptr cRef="c15/75"/>
+          <ptr cRef="c15/77"/>
+          <ptr cRef="c17/4"/>
+          <ptr cRef="c17/11"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c21/2"/>
+          <ptr cRef="c21/17"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/14"/>
+          <ptr cRef="c22/18"/>
+          <ptr cRef="c22/37"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c22/43"/>
+          <ptr cRef="c22/45"/>
+          <ptr cRef="c22/47"/>
+          <ptr cRef="c22/49"/>
+          <ptr cRef="c22/50"/>
+          <ptr cRef="c22/51"/>
+          <ptr cRef="c22/53"/>
+          <ptr cRef="c22/54"/>
+          <ptr cRef="c22/55"/>
+          <ptr cRef="c22/57"/>
+          <ptr cRef="c22/59"/>
+          <ptr cRef="c22/61"/>
+          <ptr cRef="c22/63"/>
+          <ptr cRef="c22/69"/>
+          <ptr cRef="c22/71"/>
+          <ptr cRef="c22/75"/>
+          <ptr cRef="c22/80"/>
+          <ptr cRef="c22/85"/>
+          <ptr cRef="c22/86"/>
+          <ptr cRef="c22/94"/>
+          <ptr cRef="c22/96"/>
+          <ptr cRef="c22/97"/>
+          <ptr cRef="c22/103"/>
+          <ptr cRef="c22/104"/>
+          <ptr cRef="c22/105"/>
+          <ptr cRef="c22/109"/>
+          <ptr cRef="c22/114"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c28/3"/>
+          <ptr cRef="c28/67"/>
+          <ptr cRef="c28/68"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c29/12"/>
+          <ptr cRef="c30/34"/>
+          <ptr cRef="c30/40"/>
+          <ptr cRef="c32/21"/>
+          <ptr cRef="c32/42"/>
+          <ptr cRef="c33/2"/>
+          <ptr cRef="c33/40"/>
+          <ptr cRef="c34/2"/>
+          <ptr cRef="c34/3"/>
+          <ptr cRef="c34/7"/>
+          <ptr cRef="c34/12"/>
+          <ptr cRef="c35/1"/>
+          <ptr cRef="c35/3"/>
+          <ptr cRef="c35/4"/>
+          <ptr cRef="c35/5"/>
+          <ptr cRef="c35/9"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/17"/>
+          <ptr cRef="c35/20"/>
+          <ptr cRef="c35/24"/>
+          <ptr cRef="c35/33"/>
+          <ptr cRef="c35/34"/>
+          <ptr cRef="c35/37"/>
+          <ptr cRef="c35/41"/>
+          <ptr cRef="c35/42"/>
+          <ptr cRef="c35/44"/>
+          <ptr cRef="c35/46"/>
+          <ptr cRef="c35/54"/>
+          <ptr cRef="c35/55"/>
+          <ptr cRef="c35/62"/>
+          <ptr cRef="c35/63"/>
+          <ptr cRef="c35/66"/>
+          <ptr cRef="c36/3"/>
+          <ptr cRef="c36/9"/>
+          <ptr cRef="c36/10"/>
+          <ptr cRef="c36/15"/>
+          <ptr cRef="c36/17"/>
+          <ptr cRef="c36/18"/>
+          <ptr cRef="c36/20"/>
+          <ptr cRef="c36/42"/>
+          <ptr cRef="c36/45"/>
+          <ptr cRef="c36/60"/>
+          <ptr cRef="c37/1"/>
+          <ptr cRef="c37/32"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c38/2"/>
+          <ptr cRef="c38/3"/>
+          <ptr cRef="c38/6"/>
+          <ptr cRef="c38/12"/>
+          <ptr cRef="c38/15"/>
+          <ptr cRef="c38/19"/>
+          <ptr cRef="c38/31"/>
+          <ptr cRef="c38/32"/>
+          <ptr cRef="c38/35"/>
+          <ptr cRef="c38/38"/>
+          <ptr cRef="c38/45"/>
+          <ptr cRef="c38/47"/>
+          <ptr cRef="c38/50"/>
+          <ptr cRef="c38/57"/>
+          <ptr cRef="c38/58"/>
+          <ptr cRef="c38/59"/>
+          <ptr cRef="c38/90"/>
+          <ptr cRef="c39/1"/>
+          <ptr cRef="c39/3"/>
+          <ptr cRef="c39/12"/>
+          <ptr cRef="c39/13"/>
+          <ptr cRef="c39/14"/>
+          <ptr cRef="c39/15"/>
+          <ptr cRef="c39/18"/>
+          <ptr cRef="c39/20"/>
+          <ptr cRef="c40/2"/>
+          <ptr cRef="c40/3"/>
+          <ptr cRef="c40/5"/>
+          <ptr cRef="c40/8"/>
+          <ptr cRef="c40/11"/>
+          <ptr cRef="c40/20"/>
+          <ptr cRef="c40/22"/>
+          <ptr cRef="c40/26"/>
+          <ptr cRef="c41/1"/>
+          <ptr cRef="c41/10"/>
+          <ptr cRef="c41/13"/>
+          <ptr cRef="c41/14"/>
+          <ptr cRef="c41/17"/>
+          <ptr cRef="c41/35"/>
+          <ptr cRef="c41/39"/>
+          <ptr cRef="c41/41"/>
+          <ptr cRef="c41/42"/>
+          <ptr cRef="c41/44"/>
+          <ptr cRef="c41/46"/>
+          <ptr cRef="c41/47"/>
+          <ptr cRef="c41/48"/>
+          <ptr cRef="c41/50"/>
+          <ptr cRef="c41/52"/>
+          <ptr cRef="c41/54"/>
+          <ptr cRef="c42/2"/>
+          <ptr cRef="c42/6"/>
+          <ptr cRef="c42/7"/>
+          <ptr cRef="c42/9"/>
+          <ptr cRef="c42/11"/>
+          <ptr cRef="c42/12"/>
+          <ptr cRef="c42/14"/>
+          <ptr cRef="c42/16"/>
+          <ptr cRef="c42/18"/>
+          <ptr cRef="c42/25"/>
+          <ptr cRef="c42/27"/>
+          <ptr cRef="c42/28"/>
+          <ptr cRef="c42/31"/>
+          <ptr cRef="c42/32"/>
+          <ptr cRef="c42/37"/>
+          <ptr cRef="c43/1"/>
+          <ptr cRef="c43/3"/>
+          <ptr cRef="c43/5"/>
+          <ptr cRef="c43/6"/>
+          <ptr cRef="c43/32"/>
+          <ptr cRef="c43/34"/>
+          <ptr cRef="c44/1"/>
+          <ptr cRef="c44/8"/>
+          <ptr cRef="c44/31"/>
+          <ptr cRef="c44/32"/>
+          <ptr cRef="c45/1"/>
+          <ptr cRef="c45/2"/>
+          <ptr cRef="c45/11"/>
+          <ptr cRef="c45/14"/>
+          <ptr cRef="c45/17"/>
+          <ptr cRef="c45/18"/>
+          <ptr cRef="c45/19"/>
+          <ptr cRef="c45/21"/>
+          <ptr cRef="c46/6"/>
+          <ptr cRef="c46/10"/>
+          <ptr cRef="c46/38"/>
+          <ptr cRef="c46/39"/>
+          <ptr cRef="c46/57"/>
+          <ptr cRef="c46/62"/>
+          <ptr cRef="c46/65"/>
+          <ptr cRef="c46/70"/>
+          <ptr cRef="c46/79"/>
+          <ptr cRef="c46/81"/>
+          <ptr cRef="c46/86"/>
+          <ptr cRef="c46/89"/>
+          <ptr cRef="c46/95"/>
+          <ptr cRef="c47/4"/>
+          <ptr cRef="c47/5"/>
+          <ptr cRef="c48/6"/>
+          <ptr cRef="c48/7"/>
+          <ptr cRef="c48/8"/>
+          <ptr cRef="c48/9"/>
+          <ptr cRef="c49/5"/>
+          <ptr cRef="c49/12"/>
+          <ptr cRef="c49/13"/>
+          <ptr cRef="c49/14"/>
+          <ptr cRef="c49/19"/>
+          <ptr cRef="c49/22"/>
+          <ptr cRef="c49/32"/>
+          <ptr cRef="c49/34"/>
+          <ptr cRef="c49/44"/>
+          <ptr cRef="c49/46"/>
+          <ptr cRef="c49/47"/>
+          <ptr cRef="c49/54"/>
+          <ptr cRef="c49/81"/>
+          <ptr cRef="c49/84"/>
+          <ptr cRef="c49/88"/>
+          <ptr cRef="c49/90"/>
+          <ptr cRef="c49/119"/>
+          <ptr cRef="c50/8"/>
+          <ptr cRef="c50/35"/>
+          <ptr cRef="c52/34"/>
+          <ptr cRef="c52/46"/>
+          <ptr cRef="c52/68"/>
+          <ptr cRef="c55/5"/>
+          <ptr cRef="c56/23"/>
+          <ptr cRef="c56/28"/>
+          <ptr cRef="c56/31"/>
+          <ptr cRef="c57/29"/>
+          <ptr cRef="c57/30"/>
+          <ptr cRef="c57/33"/>
+          <ptr cRef="c57/37"/>
+          <ptr cRef="c57/38"/>
+          <ptr cRef="c57/43"/>
+          <ptr cRef="c57/52"/>
+          <ptr cRef="c58/25"/>
+          <ptr cRef="c58/26"/>
+          <ptr cRef="c59/29"/>
+          <ptr cRef="c59/31"/>
+          <ptr cRef="c60/1"/>
+          <ptr cRef="c60/5"/>
+          <ptr cRef="c60/13"/>
+          <ptr cRef="c60/18"/>
+          <ptr cRef="c61/6"/>
+          <ptr cRef="c61/20"/>
+          <ptr cRef="c61/23"/>
+          <ptr cRef="c61/29"/>
+          <ptr cRef="c61/39"/>
+          <ptr cRef="c61/64"/>
+          <ptr cRef="c61/70"/>
+          <ptr cRef="c61/71"/>
+          <ptr cRef="c61/72"/>
+          <ptr cRef="c61/75"/>
+          <ptr cRef="c61/76"/>
+          <ptr cRef="c61/77"/>
+          <ptr cRef="c62/1"/>
+          <ptr cRef="c62/2"/>
+          <ptr cRef="c62/4"/>
+          <ptr cRef="c62/5"/>
+          <ptr cRef="c62/7"/>
+          <ptr cRef="c62/9"/>
+          <ptr cRef="c62/12"/>
+          <ptr cRef="c62/18"/>
+          <ptr cRef="c62/23"/>
+          <ptr cRef="c62/24"/>
+          <ptr cRef="c62/28"/>
+          <ptr cRef="c63/3"/>
+          <ptr cRef="c63/4"/>
+          <ptr cRef="c63/6"/>
+          <ptr cRef="c63/8"/>
+          <ptr cRef="c63/14"/>
+          <ptr cRef="c64/2"/>
+          <ptr cRef="c64/3"/>
+          <ptr cRef="c64/4"/>
+          <ptr cRef="c64/5"/>
+          <ptr cRef="c64/6"/>
+          <ptr cRef="c64/9"/>
+          <ptr cRef="c64/15"/>
+          <ptr cRef="c64/17"/>
+          <ptr cRef="c64/29"/>
+          <ptr cRef="c64/45"/>
+          <ptr cRef="c64/50"/>
+          <ptr cRef="c64/58"/>
+          <ptr cRef="c64/73"/>
+          <ptr cRef="c64/75"/>
+          <ptr cRef="c64/77"/>
+          <ptr cRef="c64/86"/>
+          <ptr cRef="c64/98"/>
+          <ptr cRef="c64/104"/>
+          <ptr cRef="c64/107"/>
+          <ptr cRef="c70/1"/>
+          <ptr cRef="c70/2"/>
+          <ptr cRef="c70/4"/>
+          <ptr cRef="c70/6"/>
+          <ptr cRef="c70/9"/>
+          <ptr cRef="c70/19"/>
+          <ptr cRef="c70/76"/>
+          <ptr cRef="c70/85"/>
+          <ptr cRef="c70/91"/>
+          <ptr cRef="c70/94"/>
+          <ptr cRef="c70/96"/>
+          <ptr cRef="c70/98"/>
+          <ptr cRef="c70/99"/>
+          <ptr cRef="c70/102"/>
+          <ptr cRef="c70/108"/>
+          <ptr cRef="c70/109"/>
+          <ptr cRef="c70/112"/>
+          <ptr cRef="c70/123"/>
+          <ptr cRef="c70/126"/>
+          <ptr cRef="c70/130"/>
+          <ptr cRef="c70/140"/>
+          <ptr cRef="c71/2"/>
+          <ptr cRef="c71/4"/>
+          <ptr cRef="c71/6"/>
+          <ptr cRef="c71/7"/>
+          <ptr cRef="c71/31"/>
+        </listRef>
+      </person>
+      <person xml:id="emőke">
+        <persName type="main" xml:lang="hu">Emőke</persName>
+        <persName type="printed" xml:lang="hu">Emőkéhez</persName>
+        <persName type="printed" xml:lang="hu">Emőkének</persName>
+        <persName type="printed" xml:lang="hu">Emőkével</persName>
+        <persName type="printed" xml:lang="hu">Emőkére</persName>
+        <persName type="printed" xml:lang="hu">Emőkéé</persName>
+        <persName type="printed" xml:lang="hu">Emőkén</persName>
+        <persName type="printed" xml:lang="hu">Emőkét</persName>
+        <persName type="printed" xml:lang="hu">Emőke</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/7"/>
+          <ptr cRef="gardonyi-geza/8"/>
+          <ptr cRef="c2/53"/>
+          <ptr cRef="c2/126"/>
+          <ptr cRef="c2/138"/>
+          <ptr cRef="c4/43"/>
+          <ptr cRef="c4/51"/>
+          <ptr cRef="c5/17"/>
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c7/10"/>
+          <ptr cRef="c7/22"/>
+          <ptr cRef="c7/24"/>
+          <ptr cRef="c8/3"/>
+          <ptr cRef="c8/5"/>
+          <ptr cRef="c8/6"/>
+          <ptr cRef="c8/81"/>
+          <ptr cRef="c9/17"/>
+          <ptr cRef="c9/25"/>
+          <ptr cRef="c9/36"/>
+          <ptr cRef="c9/44"/>
+          <ptr cRef="c9/46"/>
+          <ptr cRef="c9/53"/>
+          <ptr cRef="c10/21"/>
+          <ptr cRef="c11/5"/>
+          <ptr cRef="c11/54"/>
+          <ptr cRef="c12/14"/>
+          <ptr cRef="c12/16"/>
+          <ptr cRef="c12/20"/>
+          <ptr cRef="c12/27"/>
+          <ptr cRef="c12/37"/>
+          <ptr cRef="c12/49"/>
+          <ptr cRef="c12/55"/>
+          <ptr cRef="c12/59"/>
+          <ptr cRef="c12/72"/>
+          <ptr cRef="c13/15"/>
+          <ptr cRef="c13/16"/>
+          <ptr cRef="c13/17"/>
+          <ptr cRef="c14/3"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c14/16"/>
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/23"/>
+          <ptr cRef="c14/36"/>
+          <ptr cRef="c14/37"/>
+          <ptr cRef="c14/38"/>
+          <ptr cRef="c14/40"/>
+          <ptr cRef="c14/42"/>
+          <ptr cRef="c14/49"/>
+          <ptr cRef="c14/52"/>
+          <ptr cRef="c14/53"/>
+          <ptr cRef="c14/54"/>
+          <ptr cRef="c14/60"/>
+          <ptr cRef="c14/67"/>
+          <ptr cRef="c14/91"/>
+          <ptr cRef="c14/100"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c15/2"/>
+          <ptr cRef="c15/49"/>
+          <ptr cRef="c19/7"/>
+          <ptr cRef="c20/2"/>
+          <ptr cRef="c20/4"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/7"/>
+          <ptr cRef="c24/14"/>
+          <ptr cRef="c24/17"/>
+          <ptr cRef="c24/43"/>
+          <ptr cRef="c26/4"/>
+          <ptr cRef="c28/6"/>
+          <ptr cRef="c28/37"/>
+          <ptr cRef="c28/40"/>
+          <ptr cRef="c28/46"/>
+          <ptr cRef="c28/55"/>
+          <ptr cRef="c28/57"/>
+          <ptr cRef="c28/69"/>
+          <ptr cRef="c29/13"/>
+          <ptr cRef="c30/44"/>
+          <ptr cRef="c31/21"/>
+          <ptr cRef="c31/27"/>
+          <ptr cRef="c31/47"/>
+          <ptr cRef="c31/77"/>
+          <ptr cRef="c32/27"/>
+          <ptr cRef="c32/32"/>
+          <ptr cRef="c32/42"/>
+          <ptr cRef="c34/13"/>
+          <ptr cRef="c34/14"/>
+          <ptr cRef="c35/68"/>
+          <ptr cRef="c35/69"/>
+          <ptr cRef="c36/52"/>
+          <ptr cRef="c37/7"/>
+          <ptr cRef="c37/10"/>
+          <ptr cRef="c37/20"/>
+          <ptr cRef="c38/70"/>
+          <ptr cRef="c38/92"/>
+          <ptr cRef="c38/102"/>
+          <ptr cRef="c42/50"/>
+          <ptr cRef="c42/51"/>
+          <ptr cRef="c48/1"/>
+          <ptr cRef="c54/41"/>
+          <ptr cRef="c54/44"/>
+          <ptr cRef="c55/3"/>
+          <ptr cRef="c56/29"/>
+          <ptr cRef="c56/53"/>
+          <ptr cRef="c57/4"/>
+          <ptr cRef="c57/5"/>
+          <ptr cRef="c57/7"/>
+          <ptr cRef="c57/14"/>
+          <ptr cRef="c57/15"/>
+          <ptr cRef="c57/19"/>
+          <ptr cRef="c57/29"/>
+          <ptr cRef="c57/31"/>
+          <ptr cRef="c57/37"/>
+          <ptr cRef="c57/67"/>
+          <ptr cRef="c57/68"/>
+          <ptr cRef="c57/75"/>
+          <ptr cRef="c58/5"/>
+          <ptr cRef="c58/12"/>
+          <ptr cRef="c59/1"/>
+          <ptr cRef="c59/18"/>
+          <ptr cRef="c59/22"/>
+          <ptr cRef="c59/24"/>
+          <ptr cRef="c59/32"/>
+          <ptr cRef="c60/22"/>
+          <ptr cRef="c60/23"/>
+          <ptr cRef="c61/37"/>
+          <ptr cRef="c61/42"/>
+          <ptr cRef="c61/54"/>
+          <ptr cRef="c61/56"/>
+          <ptr cRef="c61/77"/>
+          <ptr cRef="c61/80"/>
+          <ptr cRef="c61/82"/>
+          <ptr cRef="c62/16"/>
+          <ptr cRef="c62/20"/>
+          <ptr cRef="c62/23"/>
+          <ptr cRef="c62/24"/>
+          <ptr cRef="c63/11"/>
+          <ptr cRef="c63/12"/>
+          <ptr cRef="c63/13"/>
+          <ptr cRef="c63/15"/>
+          <ptr cRef="c63/20"/>
+          <ptr cRef="c63/26"/>
+          <ptr cRef="c63/35"/>
+          <ptr cRef="c64/42"/>
+          <ptr cRef="c70/13"/>
+          <ptr cRef="c70/36"/>
+          <ptr cRef="c70/47"/>
+          <ptr cRef="c70/51"/>
+          <ptr cRef="c70/73"/>
+          <ptr cRef="c70/74"/>
+          <ptr cRef="c70/115"/>
+          <ptr cRef="c70/134"/>
+          <ptr cRef="c70/154"/>
+          <ptr cRef="c71/31"/>
+        </listRef>
+      </person>
+      <person xml:id="csáth">
+        <persName type="main" xml:lang="hu">Csáth</persName>
+        <persName type="printed" xml:lang="hu">Csáth-tal</persName>
+        <persName type="printed" xml:lang="hu">Csáthnak</persName>
+        <persName type="printed" xml:lang="hu">Csáthtal</persName>
+        <persName type="printed" xml:lang="hu">Csáthtól</persName>
+        <persName type="printed" xml:lang="hu">Csáthot</persName>
+        <persName type="printed" xml:lang="hu">Csáth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/28"/>
+          <ptr cRef="c2/79"/>
+          <ptr cRef="c2/83"/>
+          <ptr cRef="c2/84"/>
+          <ptr cRef="c2/87"/>
+          <ptr cRef="c2/107"/>
+          <ptr cRef="c2/109"/>
+          <ptr cRef="c2/110"/>
+          <ptr cRef="c3/1"/>
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c3/3"/>
+          <ptr cRef="c3/17"/>
+          <ptr cRef="c3/27"/>
+          <ptr cRef="c3/29"/>
+          <ptr cRef="c3/67"/>
+          <ptr cRef="c8/76"/>
+          <ptr cRef="c9/42"/>
+          <ptr cRef="c9/43"/>
+          <ptr cRef="c15/22"/>
+          <ptr cRef="c15/43"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c21/24"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/83"/>
+          <ptr cRef="c22/86"/>
+          <ptr cRef="c22/87"/>
+          <ptr cRef="c22/93"/>
+          <ptr cRef="c23/1"/>
+          <ptr cRef="c23/6"/>
+          <ptr cRef="c23/8"/>
+          <ptr cRef="c23/11"/>
+          <ptr cRef="c23/24"/>
+          <ptr cRef="c23/29"/>
+          <ptr cRef="c23/49"/>
+          <ptr cRef="c24/9"/>
+          <ptr cRef="c24/15"/>
+          <ptr cRef="c24/37"/>
+          <ptr cRef="c24/41"/>
+          <ptr cRef="c24/44"/>
+          <ptr cRef="c24/45"/>
+          <ptr cRef="c25/1"/>
+          <ptr cRef="c25/7"/>
+          <ptr cRef="c25/21"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c27/16"/>
+          <ptr cRef="c28/5"/>
+          <ptr cRef="c28/28"/>
+          <ptr cRef="c28/45"/>
+          <ptr cRef="c28/47"/>
+          <ptr cRef="c28/50"/>
+          <ptr cRef="c28/52"/>
+          <ptr cRef="c28/56"/>
+          <ptr cRef="c28/57"/>
+          <ptr cRef="c30/2"/>
+          <ptr cRef="c30/44"/>
+          <ptr cRef="c30/45"/>
+          <ptr cRef="c30/47"/>
+          <ptr cRef="c30/56"/>
+          <ptr cRef="c32/23"/>
+          <ptr cRef="c32/25"/>
+          <ptr cRef="c32/30"/>
+          <ptr cRef="c32/33"/>
+          <ptr cRef="c32/36"/>
+          <ptr cRef="c32/42"/>
+          <ptr cRef="c34/8"/>
+          <ptr cRef="c34/11"/>
+          <ptr cRef="c34/12"/>
+          <ptr cRef="c35/1"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/36"/>
+          <ptr cRef="c35/58"/>
+          <ptr cRef="c35/65"/>
+          <ptr cRef="c35/69"/>
+          <ptr cRef="c36/2"/>
+          <ptr cRef="c36/52"/>
+          <ptr cRef="c37/8"/>
+          <ptr cRef="c37/20"/>
+          <ptr cRef="c37/24"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c38/33"/>
+          <ptr cRef="c38/35"/>
+          <ptr cRef="c38/37"/>
+          <ptr cRef="c38/41"/>
+          <ptr cRef="c38/79"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c39/3"/>
+          <ptr cRef="c47/2"/>
+          <ptr cRef="c47/6"/>
+          <ptr cRef="c47/9"/>
+          <ptr cRef="c47/11"/>
+          <ptr cRef="c47/25"/>
+          <ptr cRef="c49/59"/>
+          <ptr cRef="c49/60"/>
+          <ptr cRef="c49/71"/>
+          <ptr cRef="c49/72"/>
+          <ptr cRef="c49/78"/>
+          <ptr cRef="c49/79"/>
+          <ptr cRef="c49/90"/>
+          <ptr cRef="c49/91"/>
+          <ptr cRef="c52/67"/>
+          <ptr cRef="c55/3"/>
+          <ptr cRef="c56/25"/>
+          <ptr cRef="c59/3"/>
+          <ptr cRef="c59/11"/>
+          <ptr cRef="c59/13"/>
+          <ptr cRef="c60/9"/>
+          <ptr cRef="c60/15"/>
+          <ptr cRef="c60/16"/>
+          <ptr cRef="c60/19"/>
+          <ptr cRef="c61/39"/>
+          <ptr cRef="c63/2"/>
+          <ptr cRef="c63/11"/>
+          <ptr cRef="c64/10"/>
+          <ptr cRef="c64/18"/>
+          <ptr cRef="c64/106"/>
+        </listRef>
+      </person>
+      <person xml:id="vigilász">
+        <persName type="main" xml:lang="hu">Vigilász</persName>
+        <persName type="printed" xml:lang="hu">Vigilászra</persName>
+        <persName type="printed" xml:lang="hu">Vigiliász</persName>
+        <persName type="printed" xml:lang="hu">Vigilász</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/117"/>
+          <ptr cRef="c1/119"/>
+          <ptr cRef="c1/120"/>
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c2/4"/>
+          <ptr cRef="c2/9"/>
+          <ptr cRef="c2/76"/>
+          <ptr cRef="c2/90"/>
+          <ptr cRef="c3/13"/>
+          <ptr cRef="c3/34"/>
+          <ptr cRef="c3/39"/>
+          <ptr cRef="c3/41"/>
+          <ptr cRef="c3/42"/>
+          <ptr cRef="c3/45"/>
+          <ptr cRef="c3/46"/>
+          <ptr cRef="c3/53"/>
+          <ptr cRef="c3/56"/>
+          <ptr cRef="c3/58"/>
+          <ptr cRef="c3/61"/>
+          <ptr cRef="c3/62"/>
+          <ptr cRef="c17/11"/>
+          <ptr cRef="c17/36"/>
+          <ptr cRef="c18/2"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c18/30"/>
+          <ptr cRef="c18/42"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c21/12"/>
+          <ptr cRef="c21/20"/>
+          <ptr cRef="c21/21"/>
+          <ptr cRef="c21/25"/>
+          <ptr cRef="c21/29"/>
+          <ptr cRef="c22/7"/>
+          <ptr cRef="c22/14"/>
+          <ptr cRef="c22/16"/>
+          <ptr cRef="c22/24"/>
+          <ptr cRef="c22/30"/>
+          <ptr cRef="c22/33"/>
+          <ptr cRef="c22/37"/>
+          <ptr cRef="c22/39"/>
+          <ptr cRef="c22/41"/>
+          <ptr cRef="c22/45"/>
+          <ptr cRef="c22/48"/>
+          <ptr cRef="c22/52"/>
+          <ptr cRef="c22/56"/>
+          <ptr cRef="c22/58"/>
+          <ptr cRef="c22/61"/>
+          <ptr cRef="c22/65"/>
+          <ptr cRef="c22/68"/>
+          <ptr cRef="c22/70"/>
+          <ptr cRef="c22/71"/>
+          <ptr cRef="c22/73"/>
+          <ptr cRef="c22/83"/>
+          <ptr cRef="c22/96"/>
+          <ptr cRef="c22/97"/>
+          <ptr cRef="c22/98"/>
+          <ptr cRef="c22/107"/>
+          <ptr cRef="c22/111"/>
+          <ptr cRef="c23/1"/>
+        </listRef>
+      </person>
+      <person xml:id="zéta">
+        <persName type="main" xml:lang="hu">Zéta</persName>
+        <persName type="printed" xml:lang="hu">Zétának</persName>
+        <persName type="printed" xml:lang="hu">Zétát</persName>
+        <persName type="printed" xml:lang="hu">Zéta</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/7"/>
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/1"/>
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/6"/>
+          <ptr cRef="c1/68"/>
+          <ptr cRef="c1/80"/>
+          <ptr cRef="c1/90"/>
+          <ptr cRef="c5/3"/>
+          <ptr cRef="c5/38"/>
+          <ptr cRef="c6/18"/>
+          <ptr cRef="c7/32"/>
+          <ptr cRef="c7/56"/>
+          <ptr cRef="c11/58"/>
+          <ptr cRef="c11/61"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c14/103"/>
+          <ptr cRef="c17/18"/>
+          <ptr cRef="c17/28"/>
+          <ptr cRef="c23/16"/>
+          <ptr cRef="c25/10"/>
+          <ptr cRef="c30/38"/>
+          <ptr cRef="c33/21"/>
+          <ptr cRef="c37/13"/>
+          <ptr cRef="c49/103"/>
+          <ptr cRef="c50/33"/>
+          <ptr cRef="c53/32"/>
+          <ptr cRef="c56/35"/>
+          <ptr cRef="c56/38"/>
+          <ptr cRef="c56/48"/>
+          <ptr cRef="c56/50"/>
+          <ptr cRef="c56/52"/>
+          <ptr cRef="c56/59"/>
+          <ptr cRef="c57/9"/>
+          <ptr cRef="c57/11"/>
+          <ptr cRef="c57/76"/>
+          <ptr cRef="c58/23"/>
+          <ptr cRef="c59/5"/>
+          <ptr cRef="c59/7"/>
+          <ptr cRef="c61/31"/>
+          <ptr cRef="c61/32"/>
+          <ptr cRef="c61/85"/>
+          <ptr cRef="c63/21"/>
+          <ptr cRef="c70/22"/>
+          <ptr cRef="c70/31"/>
+          <ptr cRef="c70/41"/>
+          <ptr cRef="c71/33"/>
+          <ptr cRef="c71/44"/>
+        </listRef>
+      </person>
+      <person xml:id="dsidsia">
+        <persName type="main" xml:lang="hu">Dsidsia</persName>
+        <persName type="printed" xml:lang="hu">Dsidsiához</persName>
+        <persName type="printed" xml:lang="hu">Dsidsiának</persName>
+        <persName type="printed" xml:lang="hu">Dsidsia</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/8"/>
+          <ptr cRef="c13/5"/>
+          <ptr cRef="c15/53"/>
+          <ptr cRef="c15/55"/>
+          <ptr cRef="c24/7"/>
+          <ptr cRef="c29/5"/>
+          <ptr cRef="c31/3"/>
+          <ptr cRef="c31/10"/>
+          <ptr cRef="c31/48"/>
+          <ptr cRef="c31/51"/>
+          <ptr cRef="c31/76"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c37/27"/>
+          <ptr cRef="c38/68"/>
+          <ptr cRef="c56/41"/>
+          <ptr cRef="c56/64"/>
+          <ptr cRef="c56/65"/>
+          <ptr cRef="c56/67"/>
+          <ptr cRef="c56/68"/>
+          <ptr cRef="c58/7"/>
+          <ptr cRef="c58/9"/>
+          <ptr cRef="c58/29"/>
+          <ptr cRef="c58/30"/>
+          <ptr cRef="c58/45"/>
+          <ptr cRef="c59/4"/>
+          <ptr cRef="c59/33"/>
+          <ptr cRef="c61/43"/>
+          <ptr cRef="c61/46"/>
+          <ptr cRef="c61/80"/>
+          <ptr cRef="c61/81"/>
+          <ptr cRef="c61/83"/>
+          <ptr cRef="c63/19"/>
+          <ptr cRef="c63/26"/>
+          <ptr cRef="c63/29"/>
+          <ptr cRef="c64/27"/>
+          <ptr cRef="c64/31"/>
+          <ptr cRef="c64/36"/>
+          <ptr cRef="c70/10"/>
+          <ptr cRef="c71/34"/>
+          <ptr cRef="c71/38"/>
+          <ptr cRef="c71/43"/>
+          <ptr cRef="c71/46"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkosz">
+        <persName type="main" xml:lang="hu">Priszkosz</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz rhetornak</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz rhetor</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/5"/>
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/6"/>
+          <ptr cRef="c1/66"/>
+          <ptr cRef="c1/92"/>
+          <ptr cRef="c1/98"/>
+          <ptr cRef="c1/113"/>
+          <ptr cRef="c2/14"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c6/4"/>
+          <ptr cRef="c11/20"/>
+          <ptr cRef="c11/22"/>
+          <ptr cRef="c11/26"/>
+          <ptr cRef="c11/31"/>
+          <ptr cRef="c12/7"/>
+          <ptr cRef="c12/26"/>
+          <ptr cRef="c12/39"/>
+          <ptr cRef="c13/42"/>
+          <ptr cRef="c13/54"/>
+          <ptr cRef="c15/11"/>
+          <ptr cRef="c17/12"/>
+          <ptr cRef="c17/20"/>
+          <ptr cRef="c17/24"/>
+          <ptr cRef="c22/74"/>
+          <ptr cRef="c24/13"/>
+          <ptr cRef="c26/15"/>
+          <ptr cRef="c30/3"/>
+          <ptr cRef="c30/30"/>
+          <ptr cRef="c30/45"/>
+          <ptr cRef="c30/46"/>
+          <ptr cRef="c32/34"/>
+          <ptr cRef="c33/26"/>
+          <ptr cRef="c35/11"/>
+        </listRef>
+      </person>
+      <person xml:id="maksziminosz">
+        <persName type="main" xml:lang="hu">Maksziminosz</persName>
+        <persName type="printed" xml:lang="hu">Maksziminosznak</persName>
+        <persName type="printed" xml:lang="hu">Maksziminosztól</persName>
+        <persName type="printed" xml:lang="hu">Maksziminoszt</persName>
+        <persName type="printed" xml:lang="hu">Maksziminosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/11"/>
+          <ptr cRef="c1/14"/>
+          <ptr cRef="c1/62"/>
+          <ptr cRef="c1/117"/>
+          <ptr cRef="c1/130"/>
+          <ptr cRef="c2/7"/>
+          <ptr cRef="c2/81"/>
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c3/30"/>
+          <ptr cRef="c3/32"/>
+          <ptr cRef="c3/39"/>
+          <ptr cRef="c3/55"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c4/47"/>
+          <ptr cRef="c5/7"/>
+          <ptr cRef="c9/52"/>
+          <ptr cRef="c11/34"/>
+          <ptr cRef="c11/36"/>
+          <ptr cRef="c11/39"/>
+          <ptr cRef="c11/42"/>
+          <ptr cRef="c11/48"/>
+          <ptr cRef="c13/42"/>
+          <ptr cRef="c13/45"/>
+          <ptr cRef="c13/51"/>
+          <ptr cRef="c13/54"/>
+          <ptr cRef="c15/22"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c22/71"/>
+          <ptr cRef="c22/74"/>
+          <ptr cRef="c22/75"/>
+        </listRef>
+      </person>
+      <person xml:id="edekon">
+        <persName type="main" xml:lang="hu">Edekon</persName>
+        <persName type="printed" xml:lang="hu">Edekon kapitányt</persName>
+        <persName type="printed" xml:lang="hu">Edekonnál</persName>
+        <persName type="printed" xml:lang="hu">Edekon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/123"/>
+          <ptr cRef="c2/79"/>
+          <ptr cRef="c3/27"/>
+          <ptr cRef="c3/43"/>
+          <ptr cRef="c3/57"/>
+          <ptr cRef="c3/58"/>
+          <ptr cRef="c15/23"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c22/38"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c22/43"/>
+          <ptr cRef="c22/46"/>
+          <ptr cRef="c22/62"/>
+          <ptr cRef="c22/63"/>
+          <ptr cRef="c22/67"/>
+          <ptr cRef="c22/71"/>
+          <ptr cRef="c22/72"/>
+          <ptr cRef="c34/8"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/65"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c64/50"/>
+          <ptr cRef="c64/59"/>
+          <ptr cRef="c64/62"/>
+          <ptr cRef="c64/64"/>
+          <ptr cRef="c64/71"/>
+        </listRef>
+      </person>
+      <person xml:id="eszlász">
+        <persName type="main" xml:lang="hu">Eszlász</persName>
+        <persName type="printed" xml:lang="hu">Eszlász</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/61"/>
+          <ptr cRef="c18/4"/>
+          <ptr cRef="c18/8"/>
+          <ptr cRef="c18/10"/>
+          <ptr cRef="c18/17"/>
+          <ptr cRef="c18/18"/>
+          <ptr cRef="c18/23"/>
+          <ptr cRef="c18/43"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c21/2"/>
+          <ptr cRef="c21/3"/>
+          <ptr cRef="c21/9"/>
+          <ptr cRef="c21/14"/>
+          <ptr cRef="c21/18"/>
+          <ptr cRef="c21/22"/>
+          <ptr cRef="c21/27"/>
+          <ptr cRef="c21/34"/>
+          <ptr cRef="c21/37"/>
+          <ptr cRef="c21/38"/>
+          <ptr cRef="c22/6"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c22/84"/>
+          <ptr cRef="c22/106"/>
+          <ptr cRef="c22/111"/>
+          <ptr cRef="c23/2"/>
+          <ptr cRef="c35/53"/>
+        </listRef>
+      </person>
+      <person xml:id="krizafiosz">
+        <persName type="main" xml:lang="hu">Krizafiosz</persName>
+        <persName type="printed" xml:lang="hu">Krizafiosznak</persName>
+        <persName type="printed" xml:lang="hu">Krizafioszt</persName>
+        <persName type="printed" xml:lang="hu">Krizafiosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/117"/>
+          <ptr cRef="c1/125"/>
+          <ptr cRef="c1/129"/>
+          <ptr cRef="c22/36"/>
+          <ptr cRef="c22/40"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c22/46"/>
+          <ptr cRef="c22/49"/>
+          <ptr cRef="c22/53"/>
+          <ptr cRef="c22/57"/>
+          <ptr cRef="c22/61"/>
+          <ptr cRef="c22/66"/>
+          <ptr cRef="c22/71"/>
+          <ptr cRef="c22/114"/>
+          <ptr cRef="c34/4"/>
+          <ptr cRef="c34/6"/>
+          <ptr cRef="c35/63"/>
+        </listRef>
+      </person>
+      <person xml:id="csege">
+        <persName type="main" xml:lang="hu">Csege</persName>
+        <persName type="printed" xml:lang="hu">Csegével</persName>
+        <persName type="printed" xml:lang="hu">Csege</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/48"/>
+          <ptr cRef="c38/16"/>
+          <ptr cRef="c38/19"/>
+          <ptr cRef="c38/26"/>
+          <ptr cRef="c38/29"/>
+          <ptr cRef="c38/34"/>
+          <ptr cRef="c38/42"/>
+          <ptr cRef="c38/62"/>
+          <ptr cRef="c38/94"/>
+          <ptr cRef="c38/101"/>
+          <ptr cRef="c42/38"/>
+          <ptr cRef="c42/41"/>
+          <ptr cRef="c42/43"/>
+          <ptr cRef="c42/50"/>
+          <ptr cRef="c42/56"/>
+          <ptr cRef="c44/9"/>
+        </listRef>
+      </person>
+      <person xml:id="iddár">
+        <persName type="main" xml:lang="hu">Iddár</persName>
+        <persName type="printed" xml:lang="hu">Iddár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/8"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/8"/>
+          <ptr cRef="c46/12"/>
+          <ptr cRef="c46/16"/>
+          <ptr cRef="c46/19"/>
+          <ptr cRef="c46/21"/>
+          <ptr cRef="c46/26"/>
+          <ptr cRef="c46/32"/>
+          <ptr cRef="c46/35"/>
+          <ptr cRef="c46/44"/>
+          <ptr cRef="c46/56"/>
+          <ptr cRef="c46/75"/>
+          <ptr cRef="c70/87"/>
+          <ptr cRef="c70/90"/>
+          <ptr cRef="c70/93"/>
+        </listRef>
+      </person>
+      <person xml:id="aéciusz">
+        <persName type="main" xml:lang="hu">Aéciusz</persName>
+        <persName type="printed" xml:lang="hu">Aéciusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/105"/>
+          <ptr cRef="c30/34"/>
+          <ptr cRef="c38/30"/>
+          <ptr cRef="c38/35"/>
+          <ptr cRef="c38/44"/>
+          <ptr cRef="c38/48"/>
+          <ptr cRef="c40/21"/>
+          <ptr cRef="c41/16"/>
+          <ptr cRef="c41/30"/>
+          <ptr cRef="c43/1"/>
+          <ptr cRef="c43/4"/>
+          <ptr cRef="c44/4"/>
+          <ptr cRef="c49/43"/>
+          <ptr cRef="c57/56"/>
+          <ptr cRef="c57/57"/>
+        </listRef>
+      </person>
+      <person xml:id="káma">
+        <persName type="main" xml:lang="hu">Káma</persName>
+        <persName type="printed" xml:lang="hu">Vak Káma</persName>
+        <persName type="printed" xml:lang="hu">Kámától</persName>
+        <persName type="printed" xml:lang="hu">Káma</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/55"/>
+          <ptr cRef="c8/56"/>
+          <ptr cRef="c33/7"/>
+          <ptr cRef="c37/32"/>
+          <ptr cRef="c46/33"/>
+          <ptr cRef="c46/37"/>
+          <ptr cRef="c46/44"/>
+          <ptr cRef="c46/46"/>
+          <ptr cRef="c46/49"/>
+          <ptr cRef="c46/53"/>
+          <ptr cRef="c46/63"/>
+          <ptr cRef="c49/19"/>
+          <ptr cRef="c70/2"/>
+          <ptr cRef="c70/5"/>
+          <ptr cRef="c70/76"/>
+        </listRef>
+      </person>
+      <person xml:id="bial">
+        <persName type="main" xml:lang="hu">Bial</persName>
+        <persName type="printed" xml:lang="hu">Bialra</persName>
+        <persName type="printed" xml:lang="hu">Bial</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/9"/>
+          <ptr cRef="c32/16"/>
+          <ptr cRef="c32/24"/>
+          <ptr cRef="c32/40"/>
+          <ptr cRef="c33/1"/>
+          <ptr cRef="c33/13"/>
+          <ptr cRef="c33/19"/>
+          <ptr cRef="c33/34"/>
+          <ptr cRef="c33/37"/>
+          <ptr cRef="c33/39"/>
+          <ptr cRef="c33/68"/>
+          <ptr cRef="c43/7"/>
+          <ptr cRef="c46/87"/>
+          <ptr cRef="c52/62"/>
+        </listRef>
+      </person>
+      <person xml:id="zobogány">
+        <persName type="main" xml:lang="hu">Zobogány</persName>
+        <persName type="printed" xml:lang="hu">Zobogány</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/9"/>
+          <ptr cRef="c33/19"/>
+          <ptr cRef="c33/25"/>
+          <ptr cRef="c33/30"/>
+          <ptr cRef="c33/31"/>
+          <ptr cRef="c33/33"/>
+          <ptr cRef="c33/39"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/7"/>
+          <ptr cRef="c46/11"/>
+          <ptr cRef="c46/14"/>
+          <ptr cRef="c46/22"/>
+          <ptr cRef="c46/26"/>
+          <ptr cRef="c46/60"/>
+        </listRef>
+      </person>
+      <person xml:id="rába-asszony">
+        <persName type="main" xml:lang="hu">Rába asszony</persName>
+        <persName type="printed" xml:lang="hu">Rába asszony</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/17"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c27/27"/>
+          <ptr cRef="c27/29"/>
+          <ptr cRef="c31/6"/>
+          <ptr cRef="c31/7"/>
+          <ptr cRef="c31/17"/>
+          <ptr cRef="c56/62"/>
+          <ptr cRef="c56/74"/>
+          <ptr cRef="c58/1"/>
+          <ptr cRef="c58/2"/>
+          <ptr cRef="c58/3"/>
+          <ptr cRef="c64/44"/>
+        </listRef>
+      </person>
+      <person xml:id="rusztikiosz">
+        <persName type="main" xml:lang="hu">Rusztikiosz</persName>
+        <persName type="printed" xml:lang="hu">Rusztikiosznak</persName>
+        <persName type="printed" xml:lang="hu">Rusztikioszt</persName>
+        <persName type="printed" xml:lang="hu">Rusztikiosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c2/4"/>
+          <ptr cRef="c2/24"/>
+          <ptr cRef="c2/26"/>
+          <ptr cRef="c2/104"/>
+          <ptr cRef="c2/105"/>
+          <ptr cRef="c2/106"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c8/30"/>
+          <ptr cRef="c8/79"/>
+          <ptr cRef="c12/75"/>
+          <ptr cRef="c12/78"/>
+          <ptr cRef="c22/89"/>
+        </listRef>
+      </person>
+      <person xml:id="csaba">
+        <persName type="main" xml:lang="hu">Csaba</persName>
+        <persName type="printed" xml:lang="hu">Csabát</persName>
+        <persName type="printed" xml:lang="hu">Csaba</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c9/15"/>
+          <ptr cRef="c9/24"/>
+          <ptr cRef="c12/6"/>
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/35"/>
+          <ptr cRef="c70/82"/>
+          <ptr cRef="c70/84"/>
+          <ptr cRef="c70/146"/>
+          <ptr cRef="c70/147"/>
+          <ptr cRef="c71/17"/>
+        </listRef>
+      </person>
+      <person xml:id="gárdonyi">
+        <persName type="main" xml:lang="hu">Gárdonyi</persName>
+        <persName type="printed" xml:lang="hu">Gárdonyi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/2"/>
+          <ptr cRef="gardonyi-geza/3"/>
+          <ptr cRef="gardonyi-geza/4"/>
+          <ptr cRef="gardonyi-geza/5"/>
+          <ptr cRef="gardonyi-geza/7"/>
+          <ptr cRef="gardonyi-geza/8"/>
+          <ptr cRef="gardonyi-geza/9"/>
+          <ptr cRef="gardonyi-geza/10"/>
+          <ptr cRef="gardonyi-geza/11"/>
+          <ptr cRef="gardonyi-geza/12"/>
+          <ptr cRef="gardonyi-geza/14"/>
+        </listRef>
+      </person>
+      <person xml:id="rika">
+        <persName type="main" xml:lang="hu">Rika</persName>
+        <persName type="printed" xml:lang="hu">Rika asszony</persName>
+        <persName type="printed" xml:lang="hu">Rika</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c12/5"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c24/14"/>
+          <ptr cRef="c56/52"/>
+          <ptr cRef="c57/27"/>
+          <ptr cRef="c57/40"/>
+          <ptr cRef="c57/50"/>
+          <ptr cRef="c62/3"/>
+          <ptr cRef="c62/24"/>
+          <ptr cRef="c70/81"/>
+        </listRef>
+      </person>
+      <person xml:id="edekon-úr">
+        <persName type="main" xml:lang="hu">Edekon úr</persName>
+        <persName type="printed" xml:lang="hu">Edekon úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/36"/>
+          <ptr cRef="c22/40"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c22/46"/>
+          <ptr cRef="c22/49"/>
+          <ptr cRef="c22/53"/>
+          <ptr cRef="c22/57"/>
+          <ptr cRef="c22/61"/>
+          <ptr cRef="c22/66"/>
+          <ptr cRef="c22/74"/>
+        </listRef>
+      </person>
+      <person xml:id="rika-királyné">
+        <persName type="main" xml:lang="hu">Rika királyné</persName>
+        <persName type="printed" xml:lang="hu">Rika királyné</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/24"/>
+          <ptr cRef="c12/6"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c15/4"/>
+          <ptr cRef="c15/9"/>
+          <ptr cRef="c15/76"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c26/7"/>
+          <ptr cRef="c57/33"/>
+          <ptr cRef="c70/45"/>
+        </listRef>
+      </person>
+      <person xml:id="szabad-görög">
+        <persName type="main" xml:lang="hu">Szabad-Görög</persName>
+        <persName type="printed" xml:lang="hu">Szabad-Görögnél</persName>
+        <persName type="printed" xml:lang="hu">Szabad-Görög</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/16"/>
+          <ptr cRef="c12/75"/>
+          <ptr cRef="c12/80"/>
+          <ptr cRef="c15/23"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c17/9"/>
+          <ptr cRef="c37/11"/>
+          <ptr cRef="c64/48"/>
+          <ptr cRef="c64/51"/>
+          <ptr cRef="c64/54"/>
+        </listRef>
+      </person>
+      <person xml:id="deél">
+        <persName type="main" xml:lang="hu">Deél</persName>
+        <persName type="printed" xml:lang="hu">Deéllel</persName>
+        <persName type="printed" xml:lang="hu">Deél</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/28"/>
+          <ptr cRef="c2/46"/>
+          <ptr cRef="c2/60"/>
+          <ptr cRef="c2/62"/>
+          <ptr cRef="c2/67"/>
+          <ptr cRef="c2/84"/>
+          <ptr cRef="c3/16"/>
+          <ptr cRef="c3/67"/>
+          <ptr cRef="c7/7"/>
+        </listRef>
+      </person>
+      <person xml:id="aladár">
+        <persName type="main" xml:lang="hu">Aladár</persName>
+        <persName type="printed" xml:lang="hu">Aladár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/53"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/36"/>
+          <ptr cRef="c35/53"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/57"/>
+          <ptr cRef="c49/57"/>
+          <ptr cRef="c70/82"/>
+        </listRef>
+      </person>
+      <person xml:id="berki">
+        <persName type="main" xml:lang="hu">Berki</persName>
+        <persName type="printed" xml:lang="hu">Berki</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/15"/>
+          <ptr cRef="c15/22"/>
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c35/53"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c49/26"/>
+          <ptr cRef="c49/56"/>
+          <ptr cRef="c64/48"/>
+        </listRef>
+      </person>
+      <person xml:id="kamocsa">
+        <persName type="main" xml:lang="hu">Kamocsa</persName>
+        <persName type="printed" xml:lang="hu">Kamocsának</persName>
+        <persName type="printed" xml:lang="hu">Kamocsa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/13"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c42/15"/>
+          <ptr cRef="c42/16"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+          <ptr cRef="c64/56"/>
+        </listRef>
+      </person>
+      <person xml:id="konstantinosz">
+        <persName type="main" xml:lang="hu">Konstantinosz</persName>
+        <persName type="printed" xml:lang="hu">Konstantinoszból</persName>
+        <persName type="printed" xml:lang="hu">Konstantinosznak</persName>
+        <persName type="printed" xml:lang="hu">Konstantinoszba</persName>
+        <persName type="printed" xml:lang="hu">Konstantinosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/36"/>
+          <ptr cRef="c23/39"/>
+          <ptr cRef="c30/27"/>
+          <ptr cRef="c30/33"/>
+          <ptr cRef="c30/34"/>
+          <ptr cRef="c34/6"/>
+          <ptr cRef="c61/75"/>
+          <ptr cRef="c64/44"/>
+        </listRef>
+      </person>
+      <person xml:id="ména-ságh">
+        <persName type="main" xml:lang="hu">Ména-Ságh</persName>
+        <persName type="printed" xml:lang="hu">Ména-Sághnál</persName>
+        <persName type="printed" xml:lang="hu">Ména-Ságh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/3"/>
+          <ptr cRef="c38/4"/>
+          <ptr cRef="c38/13"/>
+          <ptr cRef="c38/21"/>
+          <ptr cRef="c38/28"/>
+          <ptr cRef="c60/18"/>
+          <ptr cRef="c70/30"/>
+          <ptr cRef="c70/35"/>
+        </listRef>
+      </person>
+      <person xml:id="ruszti">
+        <persName type="main" xml:lang="hu">Ruszti</persName>
+        <persName type="printed" xml:lang="hu">Ruszti</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/89"/>
+          <ptr cRef="c22/90"/>
+          <ptr cRef="c22/93"/>
+          <ptr cRef="c38/40"/>
+          <ptr cRef="c38/43"/>
+          <ptr cRef="c38/45"/>
+          <ptr cRef="c38/49"/>
+          <ptr cRef="c61/75"/>
+        </listRef>
+      </person>
+      <person xml:id="upor">
+        <persName type="main" xml:lang="hu">Upor</persName>
+        <persName type="printed" xml:lang="hu">Uporhoz</persName>
+        <persName type="printed" xml:lang="hu">Upor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c42/31"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+          <ptr cRef="c64/48"/>
+        </listRef>
+      </person>
+      <person xml:id="uzura">
+        <persName type="main" xml:lang="hu">Uzura</persName>
+        <persName type="printed" xml:lang="hu">Uzura</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/19"/>
+          <ptr cRef="c27/24"/>
+          <ptr cRef="c31/18"/>
+          <ptr cRef="c56/33"/>
+          <ptr cRef="c56/34"/>
+          <ptr cRef="c56/74"/>
+          <ptr cRef="c64/21"/>
+          <ptr cRef="c64/23"/>
+        </listRef>
+      </person>
+      <person xml:id="csáthné">
+        <persName type="main" xml:lang="hu">Csáthné</persName>
+        <persName type="printed" xml:lang="hu">Csáthné</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/10"/>
+          <ptr cRef="c15/47"/>
+          <ptr cRef="c32/22"/>
+          <ptr cRef="c56/53"/>
+          <ptr cRef="c59/31"/>
+          <ptr cRef="c61/43"/>
+          <ptr cRef="c63/11"/>
+        </listRef>
+      </person>
+      <person xml:id="kászon">
+        <persName type="main" xml:lang="hu">Kászon</persName>
+        <persName type="printed" xml:lang="hu">Kászon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c37/1"/>
+          <ptr cRef="c49/1"/>
+          <ptr cRef="c64/48"/>
+          <ptr cRef="c64/56"/>
+          <ptr cRef="c64/107"/>
+        </listRef>
+      </person>
+      <person xml:id="kopi">
+        <persName type="main" xml:lang="hu">Kopi</persName>
+        <persName type="printed" xml:lang="hu">Kopi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/6"/>
+          <ptr cRef="c27/7"/>
+          <ptr cRef="c27/25"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c27/31"/>
+          <ptr cRef="c31/34"/>
+          <ptr cRef="c31/36"/>
+        </listRef>
+      </person>
+      <person xml:id="oresztesz">
+        <persName type="main" xml:lang="hu">Oresztesz</persName>
+        <persName type="printed" xml:lang="hu">Oresztesznél</persName>
+        <persName type="printed" xml:lang="hu">Oresztesz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/27"/>
+          <ptr cRef="c15/23"/>
+          <ptr cRef="c22/106"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c45/10"/>
+          <ptr cRef="c61/76"/>
+          <ptr cRef="c64/48"/>
+        </listRef>
+      </person>
+      <person xml:id="vacsar">
+        <persName type="main" xml:lang="hu">Vacsar</persName>
+        <persName type="printed" xml:lang="hu">Vacsar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/12"/>
+          <ptr cRef="c49/84"/>
+          <ptr cRef="c64/57"/>
+        </listRef>
+      </person>
+      <person xml:id="ardarik-király">
+        <persName type="main" xml:lang="hu">Ardarik király</persName>
+        <persName type="printed" xml:lang="hu">Ardarik király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/57"/>
+          <ptr cRef="c62/3"/>
+          <ptr cRef="c64/48"/>
+          <ptr cRef="c70/106"/>
+        </listRef>
+      </person>
+      <person xml:id="barcza">
+        <persName type="main" xml:lang="hu">Barcza</persName>
+        <persName type="printed" xml:lang="hu">Barczának</persName>
+        <persName type="printed" xml:lang="hu">Barcza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/41"/>
+          <ptr cRef="c64/48"/>
+          <ptr cRef="c64/80"/>
+          <ptr cRef="c64/85"/>
+          <ptr cRef="c64/92"/>
+        </listRef>
+      </person>
+      <person xml:id="mácsa">
+        <persName type="main" xml:lang="hu">Mácsa</persName>
+        <persName type="printed" xml:lang="hu">Mácsa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c49/56"/>
+          <ptr cRef="c64/48"/>
+          <ptr cRef="c64/76"/>
+        </listRef>
+      </person>
+      <person xml:id="nigró">
+        <persName type="main" xml:lang="hu">Nigró</persName>
+        <persName type="printed" xml:lang="hu">Nigró</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/47"/>
+          <ptr cRef="c4/56"/>
+          <ptr cRef="c5/7"/>
+          <ptr cRef="c5/10"/>
+          <ptr cRef="c14/5"/>
+          <ptr cRef="c14/99"/>
+        </listRef>
+      </person>
+      <person xml:id="urkon">
+        <persName type="main" xml:lang="hu">Urkon</persName>
+        <persName type="printed" xml:lang="hu">Urkonnak</persName>
+        <persName type="printed" xml:lang="hu">Urkon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/55"/>
+          <ptr cRef="c22/102"/>
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c42/25"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+        </listRef>
+      </person>
+      <person xml:id="vigilászt">
+        <persName type="main" xml:lang="hu">Vigilászt</persName>
+        <persName type="printed" xml:lang="hu">Vigilászt</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/81"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c18/21"/>
+          <ptr cRef="c21/15"/>
+          <ptr cRef="c21/24"/>
+          <ptr cRef="c22/71"/>
+        </listRef>
+      </person>
+      <person xml:id="aladár-úrfival">
+        <persName type="main" xml:lang="hu">Aladár úrfival</persName>
+        <persName type="printed" xml:lang="hu">Aladár úrfival</persName>
+        <persName type="printed" xml:lang="hu">Aladár úrfi</persName>
+        <persName type="printed" xml:lang="hu">Aladárnak</persName>
+        <persName type="printed" xml:lang="hu">Aladárral</persName>
+        <persName type="printed" xml:lang="hu">Aladárt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/14"/>
+          <ptr cRef="c38/92"/>
+          <ptr cRef="c38/96"/>
+          <ptr cRef="c70/85"/>
+          <ptr cRef="c70/145"/>
+        </listRef>
+      </person>
+      <person xml:id="bálán">
+        <persName type="main" xml:lang="hu">Bálán</persName>
+        <persName type="printed" xml:lang="hu">Bálán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c39/17"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+        </listRef>
+      </person>
+      <person xml:id="barakony">
+        <persName type="main" xml:lang="hu">Barakony</persName>
+        <persName type="printed" xml:lang="hu">Barakonyhoz</persName>
+        <persName type="printed" xml:lang="hu">Barakony</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/15"/>
+          <ptr cRef="c35/53"/>
+          <ptr cRef="c56/43"/>
+          <ptr cRef="c59/13"/>
+        </listRef>
+      </person>
+      <person xml:id="csokona">
+        <persName type="main" xml:lang="hu">Csokona</persName>
+        <persName type="printed" xml:lang="hu">Csokonától</persName>
+        <persName type="printed" xml:lang="hu">Csokona</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/24"/>
+          <ptr cRef="c23/44"/>
+          <ptr cRef="c28/42"/>
+          <ptr cRef="c28/43"/>
+          <ptr cRef="c29/3"/>
+        </listRef>
+      </person>
+      <person xml:id="dorog">
+        <persName type="main" xml:lang="hu">Dorog</persName>
+        <persName type="printed" xml:lang="hu">Dorog</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c35/41"/>
+          <ptr cRef="c49/56"/>
+          <ptr cRef="c63/2"/>
+          <ptr cRef="c64/48"/>
+        </listRef>
+      </person>
+      <person xml:id="ildikó">
+        <persName type="main" xml:lang="hu">Ildikó</persName>
+        <persName type="printed" xml:lang="hu">Ildikó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c57/25"/>
+          <ptr cRef="c57/75"/>
+          <ptr cRef="c62/28"/>
+          <ptr cRef="c63/1"/>
+          <ptr cRef="c64/75"/>
+        </listRef>
+      </person>
+      <person xml:id="ildikót">
+        <persName type="main" xml:lang="hu">Ildikót</persName>
+        <persName type="printed" xml:lang="hu">Ildikóra</persName>
+        <persName type="printed" xml:lang="hu">Ildikót</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c57/35"/>
+          <ptr cRef="c57/36"/>
+          <ptr cRef="c57/80"/>
+          <ptr cRef="c62/24"/>
+          <ptr cRef="c64/81"/>
+        </listRef>
+      </person>
+      <person xml:id="jer">
+        <persName type="main" xml:lang="hu">Jer</persName>
+        <persName type="printed" xml:lang="hu">Jer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/13"/>
+          <ptr cRef="c42/13"/>
+          <ptr cRef="c51/57"/>
+          <ptr cRef="c57/11"/>
+          <ptr cRef="c70/12"/>
+        </listRef>
+      </person>
+      <person xml:id="karacs">
+        <persName type="main" xml:lang="hu">Karacs</persName>
+        <persName type="printed" xml:lang="hu">Karacs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/20"/>
+          <ptr cRef="c37/2"/>
+          <ptr cRef="c47/20"/>
+          <ptr cRef="c47/22"/>
+          <ptr cRef="c49/60"/>
+        </listRef>
+      </person>
+      <person xml:id="lúpusz">
+        <persName type="main" xml:lang="hu">Lúpusz</persName>
+        <persName type="printed" xml:lang="hu">Lúpusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c45/2"/>
+          <ptr cRef="c45/7"/>
+          <ptr cRef="c52/65"/>
+          <ptr cRef="c53/46"/>
+          <ptr cRef="c54/3"/>
+        </listRef>
+      </person>
+      <person xml:id="maksziminosz-úr">
+        <persName type="main" xml:lang="hu">Maksziminosz úr</persName>
+        <persName type="printed" xml:lang="hu">Maksziminosz úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/12"/>
+          <ptr cRef="c1/57"/>
+          <ptr cRef="c2/90"/>
+          <ptr cRef="c9/48"/>
+          <ptr cRef="c30/15"/>
+        </listRef>
+      </person>
+      <person xml:id="orgovány">
+        <persName type="main" xml:lang="hu">Orgovány</persName>
+        <persName type="printed" xml:lang="hu">Orgovány</persName>
+        <persName type="printed" xml:lang="hu">Orgován</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/5"/>
+          <ptr cRef="c49/56"/>
+          <ptr cRef="c49/78"/>
+          <ptr cRef="c63/2"/>
+          <ptr cRef="c64/48"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkosznak">
+        <persName type="main" xml:lang="hu">Priszkosznak</persName>
+        <persName type="printed" xml:lang="hu">Priszkosznak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/30"/>
+          <ptr cRef="c22/12"/>
+          <ptr cRef="c22/87"/>
+          <ptr cRef="c31/61"/>
+          <ptr cRef="c32/37"/>
+        </listRef>
+      </person>
+      <person xml:id="theodoziusz">
+        <persName type="main" xml:lang="hu">Theodoziusz</persName>
+        <persName type="printed" xml:lang="hu">Theodoziusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/124"/>
+          <ptr cRef="c2/103"/>
+          <ptr cRef="c22/109"/>
+          <ptr cRef="c25/17"/>
+          <ptr cRef="c34/1"/>
+        </listRef>
+      </person>
+      <person xml:id="turzó">
+        <persName type="main" xml:lang="hu">Turzó</persName>
+        <persName type="printed" xml:lang="hu">Turzó uram</persName>
+        <persName type="printed" xml:lang="hu">Turzó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/14"/>
+          <ptr cRef="c61/17"/>
+          <ptr cRef="c61/22"/>
+          <ptr cRef="c61/32"/>
+          <ptr cRef="c61/35"/>
+        </listRef>
+      </person>
+      <person xml:id="aladár-királyfi">
+        <persName type="main" xml:lang="hu">Aladár királyfi</persName>
+        <persName type="printed" xml:lang="hu">Aladár királyfi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/38"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c28/69"/>
+          <ptr cRef="c64/100"/>
+        </listRef>
+      </person>
+      <person xml:id="ardarik">
+        <persName type="main" xml:lang="hu">Ardarik</persName>
+        <persName type="printed" xml:lang="hu">Ardarikot</persName>
+        <persName type="printed" xml:lang="hu">Ardarik</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/45"/>
+          <ptr cRef="c39/7"/>
+          <ptr cRef="c43/3"/>
+          <ptr cRef="c44/32"/>
+        </listRef>
+      </person>
+      <person xml:id="attila">
+        <persName type="main" xml:lang="hu">Attila</persName>
+        <persName type="printed" xml:lang="hu">Attila</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q36724</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/8"/>
+          <ptr cRef="c3/58"/>
+          <ptr cRef="c22/88"/>
+          <ptr cRef="c49/27"/>
+        </listRef>
+      </person>
+      <person xml:id="cerkó">
+        <persName type="main" xml:lang="hu">Cerkó</persName>
+        <persName type="printed" xml:lang="hu">Cerkón</persName>
+        <persName type="printed" xml:lang="hu">Cerkó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/41"/>
+          <ptr cRef="c13/48"/>
+          <ptr cRef="c35/55"/>
+          <ptr cRef="c39/2"/>
+        </listRef>
+      </person>
+      <person xml:id="écska">
+        <persName type="main" xml:lang="hu">Écska</persName>
+        <persName type="printed" xml:lang="hu">Écska királyné</persName>
+        <persName type="printed" xml:lang="hu">Écska</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/64"/>
+          <ptr cRef="c38/90"/>
+          <ptr cRef="c57/25"/>
+          <ptr cRef="c57/64"/>
+        </listRef>
+      </person>
+      <person xml:id="honoria">
+        <persName type="main" xml:lang="hu">Honoria</persName>
+        <persName type="printed" xml:lang="hu">Honoria</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q232271</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/26"/>
+          <ptr cRef="c35/63"/>
+          <ptr cRef="c36/5"/>
+          <ptr cRef="c36/19"/>
+        </listRef>
+      </person>
+      <person xml:id="ladó">
+        <persName type="main" xml:lang="hu">Ladó</persName>
+        <persName type="printed" xml:lang="hu">Ladó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c37/2"/>
+          <ptr cRef="c47/25"/>
+          <ptr cRef="c49/60"/>
+          <ptr cRef="c64/26"/>
+        </listRef>
+      </person>
+      <person xml:id="madarász">
+        <persName type="main" xml:lang="hu">Madarász</persName>
+        <persName type="printed" xml:lang="hu">Madarász</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+        </listRef>
+      </person>
+      <person xml:id="vigilásznak">
+        <persName type="main" xml:lang="hu">Vigilásznak</persName>
+        <persName type="printed" xml:lang="hu">Vigilásznak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/5"/>
+          <ptr cRef="c2/99"/>
+          <ptr cRef="c22/60"/>
+          <ptr cRef="c22/75"/>
+        </listRef>
+      </person>
+      <person xml:id="badaló">
+        <persName type="main" xml:lang="hu">Badaló</persName>
+        <persName type="printed" xml:lang="hu">Badaló</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/104"/>
+          <ptr cRef="c49/110"/>
+          <ptr cRef="c49/111"/>
+        </listRef>
+      </person>
+      <person xml:id="balambér">
+        <persName type="main" xml:lang="hu">Balambér</persName>
+        <persName type="printed" xml:lang="hu">Balambér</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/3"/>
+          <ptr cRef="c36/43"/>
+          <ptr cRef="c46/54"/>
+        </listRef>
+      </person>
+      <person xml:id="betegh">
+        <persName type="main" xml:lang="hu">Betegh</persName>
+        <persName type="printed" xml:lang="hu">Betegh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/1"/>
+          <ptr cRef="c46/1"/>
+          <ptr cRef="c49/57"/>
+        </listRef>
+      </person>
+      <person xml:id="bogár">
+        <persName type="main" xml:lang="hu">Bogár</persName>
+        <persName type="printed" xml:lang="hu">Bogár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/42"/>
+          <ptr cRef="c33/10"/>
+          <ptr cRef="c46/7"/>
+        </listRef>
+      </person>
+      <person xml:id="bucsa">
+        <persName type="main" xml:lang="hu">Bucsa</persName>
+        <persName type="printed" xml:lang="hu">Bucsára</persName>
+        <persName type="printed" xml:lang="hu">Bucsa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/12"/>
+          <ptr cRef="c46/2"/>
+          <ptr cRef="c52/62"/>
+        </listRef>
+      </person>
+      <person xml:id="dsidsiát">
+        <persName type="main" xml:lang="hu">Dsidsiát</persName>
+        <persName type="printed" xml:lang="hu">Dsidsiát</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/62"/>
+          <ptr cRef="c63/27"/>
+          <ptr cRef="c64/18"/>
+        </listRef>
+      </person>
+      <person xml:id="eszlásznak">
+        <persName type="main" xml:lang="hu">Eszlásznak</persName>
+        <persName type="printed" xml:lang="hu">Eszlásznak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c21/8"/>
+          <ptr cRef="c21/32"/>
+          <ptr cRef="c34/2"/>
+        </listRef>
+      </person>
+      <person xml:id="eszlászt">
+        <persName type="main" xml:lang="hu">Eszlászt</persName>
+        <persName type="printed" xml:lang="hu">Eszlászt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/16"/>
+          <ptr cRef="c18/42"/>
+          <ptr cRef="c64/10"/>
+        </listRef>
+      </person>
+      <person xml:id="gyöngyi">
+        <persName type="main" xml:lang="hu">Gyöngyi</persName>
+        <persName type="printed" xml:lang="hu">Gyöngyit</persName>
+        <persName type="printed" xml:lang="hu">Gyöngyi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/64"/>
+          <ptr cRef="c64/18"/>
+          <ptr cRef="c64/26"/>
+        </listRef>
+      </person>
+      <person xml:id="hargita">
+        <persName type="main" xml:lang="hu">Hargita</persName>
+        <persName type="printed" xml:lang="hu">Hargitához</persName>
+        <persName type="printed" xml:lang="hu">Hargita</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c38/61"/>
+          <ptr cRef="c46/1"/>
+        </listRef>
+      </person>
+      <person xml:id="jézus">
+        <persName type="main" xml:lang="hu">Jézus</persName>
+        <persName type="printed" xml:lang="hu">Jézus</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/91"/>
+          <ptr cRef="c33/29"/>
+          <ptr cRef="c54/24"/>
+        </listRef>
+      </person>
+      <person xml:id="jókai">
+        <persName type="main" xml:lang="hu">Jókai</persName>
+        <persName type="printed" xml:lang="hu">Jókainál</persName>
+        <persName type="printed" xml:lang="hu">Jókaitól</persName>
+        <persName type="printed" xml:lang="hu">Jókai</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/3"/>
+          <ptr cRef="gardonyi-geza/7"/>
+          <ptr cRef="gardonyi-geza/12"/>
+        </listRef>
+      </person>
+      <person xml:id="maksziminoszszal">
+        <persName type="main" xml:lang="hu">Maksziminoszszal</persName>
+        <persName type="printed" xml:lang="hu">Maksziminoszszal</persName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/104"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/20"/>
+        </listRef>
+      </person>
+      <person xml:id="mikszáth">
+        <persName type="main" xml:lang="hu">Mikszáth</persName>
+        <persName type="printed" xml:lang="hu">Mikszáthnál</persName>
+        <persName type="printed" xml:lang="hu">Mikszáthtól</persName>
+        <persName type="printed" xml:lang="hu">Mikszáth</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/3"/>
+          <ptr cRef="gardonyi-geza/7"/>
+          <ptr cRef="gardonyi-geza/12"/>
+        </listRef>
+      </person>
+      <person xml:id="plátó">
+        <persName type="main" xml:lang="hu">Plátó</persName>
+        <persName type="printed" xml:lang="hu">Plátót</persName>
+        <persName type="printed" xml:lang="hu">Plátó</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q859</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/73"/>
+          <ptr cRef="c24/40"/>
+          <ptr cRef="c31/19"/>
+        </listRef>
+      </person>
+      <person xml:id="rusztikioszszal">
+        <persName type="main" xml:lang="hu">Rusztikioszszal</persName>
+        <persName type="printed" xml:lang="hu">Rusztikioszszal</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/6"/>
+          <ptr cRef="c11/5"/>
+          <ptr cRef="c12/8"/>
+        </listRef>
+      </person>
+      <person xml:id="szangibán">
+        <persName type="main" xml:lang="hu">Szangibán</persName>
+        <persName type="printed" xml:lang="hu">Szangibán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/6"/>
+          <ptr cRef="c41/14"/>
+          <ptr cRef="c44/4"/>
+        </listRef>
+      </person>
+      <person xml:id="theodorik">
+        <persName type="main" xml:lang="hu">Theodorik</persName>
+        <persName type="printed" xml:lang="hu">Theodorik</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/3"/>
+          <ptr cRef="c41/7"/>
+          <ptr cRef="c52/50"/>
+        </listRef>
+      </person>
+      <person xml:id="valentiniánusz">
+        <persName type="main" xml:lang="hu">Valentiniánusz</persName>
+        <persName type="printed" xml:lang="hu">Valentiniánusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/16"/>
+          <ptr cRef="c8/18"/>
+          <ptr cRef="c36/4"/>
+        </listRef>
+      </person>
+      <person xml:id="vitos">
+        <persName type="main" xml:lang="hu">Vitos</persName>
+        <persName type="printed" xml:lang="hu">Vitos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/16"/>
+          <ptr cRef="c46/7"/>
+          <ptr cRef="c46/27"/>
+        </listRef>
+      </person>
+      <person xml:id="ádám">
+        <persName type="main" xml:lang="hu">Ádám</persName>
+        <persName type="printed" xml:lang="hu">Ádám</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/3"/>
+          <ptr cRef="c15/23"/>
+        </listRef>
+      </person>
+      <person xml:id="aécziusz">
+        <persName type="main" xml:lang="hu">Aécziusz</persName>
+        <persName type="printed" xml:lang="hu">Aécziusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/34"/>
+          <ptr cRef="c46/71"/>
+        </listRef>
+      </person>
+      <person xml:id="arisztotelesz">
+        <persName type="main" xml:lang="hu">Arisztotelesz</persName>
+        <persName type="printed" xml:lang="hu">Arisztoteleszt</persName>
+        <persName type="printed" xml:lang="hu">Arisztotelesz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/73"/>
+          <ptr cRef="c24/40"/>
+        </listRef>
+      </person>
+      <person xml:id="attilla">
+        <persName type="main" xml:lang="hu">Attilla</persName>
+        <persName type="printed" xml:lang="hu">Attilla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/8"/>
+          <ptr cRef="c63/1"/>
+        </listRef>
+      </person>
+      <person xml:id="buda">
+        <persName type="main" xml:lang="hu">Buda</persName>
+        <persName type="printed" xml:lang="hu">Buda</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c46/54"/>
+          <ptr cRef="c64/104"/>
+        </listRef>
+      </person>
+      <person xml:id="csegének">
+        <persName type="main" xml:lang="hu">Csegének</persName>
+        <persName type="printed" xml:lang="hu">Csegének</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/22"/>
+          <ptr cRef="c39/23"/>
+        </listRef>
+      </person>
+      <person xml:id="czobor">
+        <persName type="main" xml:lang="hu">Czobor</persName>
+        <persName type="printed" xml:lang="hu">Czobor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c53/6"/>
+          <ptr cRef="c53/7"/>
+        </listRef>
+      </person>
+      <person xml:id="damonogh">
+        <persName type="main" xml:lang="hu">Damonogh</persName>
+        <persName type="printed" xml:lang="hu">Damonogh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/15"/>
+          <ptr cRef="c46/7"/>
+        </listRef>
+      </person>
+      <person xml:id="elemér">
+        <persName type="main" xml:lang="hu">Elemér</persName>
+        <persName type="printed" xml:lang="hu">Elemér</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/43"/>
+          <ptr cRef="c39/2"/>
+        </listRef>
+      </person>
+      <person xml:id="ellák">
+        <persName type="main" xml:lang="hu">Ellák</persName>
+        <persName type="printed" xml:lang="hu">Ellák</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q518067</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c46/57"/>
+        </listRef>
+      </person>
+      <person xml:id="eudoksziusz">
+        <persName type="main" xml:lang="hu">Eudoksziusz</persName>
+        <persName type="printed" xml:lang="hu">Eudoksziusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/2"/>
+          <ptr cRef="c42/35"/>
+        </listRef>
+      </person>
+      <person xml:id="gondikár">
+        <persName type="main" xml:lang="hu">Gondikár</persName>
+        <persName type="printed" xml:lang="hu">Gondikár király</persName>
+        <persName type="printed" xml:lang="hu">Gondikár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c40/25"/>
+          <ptr cRef="c40/29"/>
+        </listRef>
+      </person>
+      <person xml:id="györhe">
+        <persName type="main" xml:lang="hu">Györhe</persName>
+        <persName type="printed" xml:lang="hu">Györhe</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c46/2"/>
+          <ptr cRef="c46/7"/>
+        </listRef>
+      </person>
+      <person xml:id="györhe-táltos">
+        <persName type="main" xml:lang="hu">Györhe táltos</persName>
+        <persName type="printed" xml:lang="hu">Györhe táltos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/11"/>
+          <ptr cRef="c70/76"/>
+        </listRef>
+      </person>
+      <person xml:id="igar">
+        <persName type="main" xml:lang="hu">Igar</persName>
+        <persName type="printed" xml:lang="hu">Igar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c57/43"/>
+          <ptr cRef="c57/45"/>
+        </listRef>
+      </person>
+      <person xml:id="kaza">
+        <persName type="main" xml:lang="hu">Kaza</persName>
+        <persName type="printed" xml:lang="hu">Kaza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/9"/>
+          <ptr cRef="c35/13"/>
+        </listRef>
+      </person>
+      <person xml:id="mácsát">
+        <persName type="main" xml:lang="hu">Mácsát</persName>
+        <persName type="printed" xml:lang="hu">Mácsát</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/2"/>
+          <ptr cRef="c64/10"/>
+        </listRef>
+      </person>
+      <person xml:id="marcziánusz">
+        <persName type="main" xml:lang="hu">Marcziánusz</persName>
+        <persName type="printed" xml:lang="hu">Marcziánusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c63/8"/>
+          <ptr cRef="c64/4"/>
+        </listRef>
+      </person>
+      <person xml:id="nono">
+        <persName type="main" xml:lang="hu">Nono</persName>
+        <persName type="printed" xml:lang="hu">Nono</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/55"/>
+          <ptr cRef="c38/9"/>
+        </listRef>
+      </person>
+      <person xml:id="oresztes">
+        <persName type="main" xml:lang="hu">Oresztes</persName>
+        <persName type="printed" xml:lang="hu">Oresztes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/79"/>
+          <ptr cRef="c2/87"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkosz-rétor">
+        <persName type="main" xml:lang="hu">Priszkosz rétor</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz rétor</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q311731</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/64"/>
+          <ptr cRef="c30/43"/>
+        </listRef>
+      </person>
+      <person xml:id="pulcheria">
+        <persName type="main" xml:lang="hu">Pulcheria</persName>
+        <persName type="printed" xml:lang="hu">Pulcheria</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q231919</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/1"/>
+          <ptr cRef="c34/2"/>
+        </listRef>
+      </person>
+      <person xml:id="rába">
+        <persName type="main" xml:lang="hu">Rába</persName>
+        <persName type="printed" xml:lang="hu">Rábát</persName>
+        <persName type="printed" xml:lang="hu">Rába</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/25"/>
+          <ptr cRef="c64/24"/>
+        </listRef>
+      </person>
+      <person xml:id="sármánd">
+        <persName type="main" xml:lang="hu">Sármánd</persName>
+        <persName type="printed" xml:lang="hu">Sármánd</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/14"/>
+          <ptr cRef="c46/2"/>
+        </listRef>
+      </person>
+      <person xml:id="sólyom">
+        <persName type="main" xml:lang="hu">Sólyom</persName>
+        <persName type="printed" xml:lang="hu">Sólyom</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/86"/>
+          <ptr cRef="c12/94"/>
+        </listRef>
+      </person>
+      <person xml:id="szabolcs">
+        <persName type="main" xml:lang="hu">Szabolcs</persName>
+        <persName type="printed" xml:lang="hu">Szabolcsot</persName>
+        <persName type="printed" xml:lang="hu">Szabolcs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/40"/>
+          <ptr cRef="c71/24"/>
+        </listRef>
+      </person>
+      <person xml:id="szilvánusz">
+        <persName type="main" xml:lang="hu">Szilvánusz</persName>
+        <persName type="printed" xml:lang="hu">Szilvánusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/16"/>
+          <ptr cRef="c8/18"/>
+        </listRef>
+      </person>
+      <person xml:id="teofil">
+        <persName type="main" xml:lang="hu">Teofil</persName>
+        <persName type="printed" xml:lang="hu">Teofil</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/14"/>
+          <ptr cRef="c1/96"/>
+        </listRef>
+      </person>
+      <person xml:id="todomér">
+        <persName type="main" xml:lang="hu">Todomér</persName>
+        <persName type="printed" xml:lang="hu">Todomér</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/43"/>
+          <ptr cRef="c62/24"/>
+        </listRef>
+      </person>
+      <person xml:id="turzó-főbecsüs">
+        <persName type="main" xml:lang="hu">Turzó főbecsüs</persName>
+        <persName type="printed" xml:lang="hu">Turzó főbecsüs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/10"/>
+          <ptr cRef="c61/26"/>
+        </listRef>
+      </person>
+      <person xml:id="uzora">
+        <persName type="main" xml:lang="hu">Uzora</persName>
+        <persName type="printed" xml:lang="hu">Uzurára</persName>
+        <persName type="printed" xml:lang="hu">Uzora</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/71"/>
+          <ptr cRef="c56/72"/>
+        </listRef>
+      </person>
+      <person xml:id="zéta-bácsi">
+        <persName type="main" xml:lang="hu">Zéta bácsi</persName>
+        <persName type="printed" xml:lang="hu">Zéta bácsi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/54"/>
+          <ptr cRef="c29/6"/>
+        </listRef>
+      </person>
+      <person xml:id="zsögöd">
+        <persName type="main" xml:lang="hu">Zsögöd</persName>
+        <persName type="printed" xml:lang="hu">Zsögöd</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+          <ptr cRef="c49/57"/>
+        </listRef>
+      </person>
+      <person xml:id="ábel">
+        <persName type="main" xml:lang="hu">Ábel</persName>
+        <persName type="printed" xml:lang="hu">Ábel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/6"/>
+        </listRef>
+      </person>
+      <person xml:id="ádám-úr">
+        <persName type="main" xml:lang="hu">Ádám úr</persName>
+        <persName type="printed" xml:lang="hu">Ádám úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/9"/>
+        </listRef>
+      </person>
+      <person xml:id="áéciusz">
+        <persName type="main" xml:lang="hu">Áéciusz</persName>
+        <persName type="printed" xml:lang="hu">Áéciusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/5"/>
+        </listRef>
+      </person>
+      <person xml:id="aéciusznak">
+        <persName type="main" xml:lang="hu">Aéciusznak</persName>
+        <persName type="printed" xml:lang="hu">Aéciusznak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/55"/>
+        </listRef>
+      </person>
+      <person xml:id="akrán">
+        <persName type="main" xml:lang="hu">Akrán</persName>
+        <persName type="printed" xml:lang="hu">Akrán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="almád">
+        <persName type="main" xml:lang="hu">Almád</persName>
+        <persName type="printed" xml:lang="hu">Almád</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c71/11"/>
+        </listRef>
+      </person>
+      <person xml:id="álmod">
+        <persName type="main" xml:lang="hu">Álmod</persName>
+        <persName type="printed" xml:lang="hu">Álmod</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c71/19"/>
+        </listRef>
+      </person>
+      <person xml:id="anatoliusz-úr">
+        <persName type="main" xml:lang="hu">Anatoliusz úr</persName>
+        <persName type="printed" xml:lang="hu">Anatoliusz úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/14"/>
+        </listRef>
+      </person>
+      <person xml:id="annuska">
+        <persName type="main" xml:lang="hu">Annuska</persName>
+        <persName type="printed" xml:lang="hu">Annuska</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/11"/>
+        </listRef>
+      </person>
+      <person xml:id="áresz">
+        <persName type="main" xml:lang="hu">Áresz</persName>
+        <persName type="printed" xml:lang="hu">Áresz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/71"/>
+        </listRef>
+      </person>
+      <person xml:id="baczon">
+        <persName type="main" xml:lang="hu">Baczon</persName>
+        <persName type="printed" xml:lang="hu">Baczon</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c37/2"/>
+        </listRef>
+      </person>
+      <person xml:id="balassa-testőrt">
+        <persName type="main" xml:lang="hu">Balassa testőrt</persName>
+        <persName type="printed" xml:lang="hu">Balassa testőrt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/135"/>
+        </listRef>
+      </person>
+      <person xml:id="balkánt">
+        <persName type="main" xml:lang="hu">Balkánt</persName>
+        <persName type="printed" xml:lang="hu">Balkánt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/4"/>
+        </listRef>
+      </person>
+      <person xml:id="berki-oresztesz">
+        <persName type="main" xml:lang="hu">Berki Oresztesz</persName>
+        <persName type="printed" xml:lang="hu">Berki Oresztesz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/8"/>
+        </listRef>
+      </person>
+      <person xml:id="botár">
+        <persName type="main" xml:lang="hu">Botár</persName>
+        <persName type="printed" xml:lang="hu">Botár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c42/33"/>
+        </listRef>
+      </person>
+      <person xml:id="buda-király">
+        <persName type="main" xml:lang="hu">Buda király</persName>
+        <persName type="printed" xml:lang="hu">Buda király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/17"/>
+        </listRef>
+      </person>
+      <person xml:id="constantinus">
+        <persName type="main" xml:lang="hu">Constantinus</persName>
+        <persName type="printed" xml:lang="hu">Constantinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/7"/>
+        </listRef>
+      </person>
+      <person xml:id="csenge">
+        <persName type="main" xml:lang="hu">Csenge</persName>
+        <persName type="printed" xml:lang="hu">Csenge</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/3"/>
+        </listRef>
+      </person>
+      <person xml:id="csomortán">
+        <persName type="main" xml:lang="hu">Csomortán</persName>
+        <persName type="printed" xml:lang="hu">Csomortán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+        </listRef>
+      </person>
+      <person xml:id="czerkó">
+        <persName type="main" xml:lang="hu">Czerkó</persName>
+        <persName type="printed" xml:lang="hu">Czerkó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/10"/>
+        </listRef>
+      </person>
+      <person xml:id="damó">
+        <persName type="main" xml:lang="hu">Damó</persName>
+        <persName type="printed" xml:lang="hu">Damó</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+        </listRef>
+      </person>
+      <person xml:id="dédes">
+        <persName type="main" xml:lang="hu">Dédes</persName>
+        <persName type="printed" xml:lang="hu">Dédes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c59/20"/>
+        </listRef>
+      </person>
+      <person xml:id="dengezicset">
+        <persName type="main" xml:lang="hu">Dengezicset</persName>
+        <persName type="printed" xml:lang="hu">Dengezicset</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/85"/>
+        </listRef>
+      </person>
+      <person xml:id="ejszárn">
+        <persName type="main" xml:lang="hu">Ejszárn</persName>
+        <persName type="printed" xml:lang="hu">Ejszárn</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="ellákot">
+        <persName type="main" xml:lang="hu">Ellákot</persName>
+        <persName type="printed" xml:lang="hu">Ellákot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/85"/>
+        </listRef>
+      </person>
+      <person xml:id="epiktetosz">
+        <persName type="main" xml:lang="hu">Epiktetosz</persName>
+        <persName type="printed" xml:lang="hu">Epiktetosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/40"/>
+        </listRef>
+      </person>
+      <person xml:id="esztár">
+        <persName type="main" xml:lang="hu">Esztár</persName>
+        <persName type="printed" xml:lang="hu">Esztár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c52/70"/>
+        </listRef>
+      </person>
+      <person xml:id="eszter">
+        <persName type="main" xml:lang="hu">Eszter</persName>
+        <persName type="printed" xml:lang="hu">Eszter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/6"/>
+        </listRef>
+      </person>
+      <person xml:id="éva">
+        <persName type="main" xml:lang="hu">Éva</persName>
+        <persName type="printed" xml:lang="hu">Éva</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/3"/>
+        </listRef>
+      </person>
+      <person xml:id="ézsau">
+        <persName type="main" xml:lang="hu">Ézsau</persName>
+        <persName type="printed" xml:lang="hu">Ézsau</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/58"/>
+        </listRef>
+      </person>
+      <person xml:id="filleinsz">
+        <persName type="main" xml:lang="hu">Filleinsz</persName>
+        <persName type="printed" xml:lang="hu">Filleinsz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="fiszkia">
+        <persName type="main" xml:lang="hu">Fiszkia</persName>
+        <persName type="printed" xml:lang="hu">Fiszkia</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="gád-pap">
+        <persName type="main" xml:lang="hu">Gád pap</persName>
+        <persName type="printed" xml:lang="hu">Gád pap</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c54/30"/>
+        </listRef>
+      </person>
+      <person xml:id="gárdonyi-géza">
+        <persName type="main" xml:lang="hu">Gárdonyi Géza</persName>
+        <persName type="printed" xml:lang="hu">Gárdonyi Géza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/2"/>
+        </listRef>
+      </person>
+      <person xml:id="genzerik">
+        <persName type="main" xml:lang="hu">Genzerik</persName>
+        <persName type="printed" xml:lang="hu">Genzerik</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/12"/>
+        </listRef>
+      </person>
+      <person xml:id="gilta">
+        <persName type="main" xml:lang="hu">Gilta</persName>
+        <persName type="printed" xml:lang="hu">Gilta</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="gondibó-burgund-király">
+        <persName type="main" xml:lang="hu">Gondibó burgund király</persName>
+        <persName type="printed" xml:lang="hu">Gondibó burgund király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/43"/>
+        </listRef>
+      </person>
+      <person xml:id="gonosznak">
+        <persName type="main" xml:lang="hu">Gonosznak</persName>
+        <persName type="printed" xml:lang="hu">Gonosznak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c33/13"/>
+        </listRef>
+      </person>
+      <person xml:id="göre-gábor-biró-úr">
+        <persName type="main" xml:lang="hu">Göre Gábor biró úr</persName>
+        <persName type="printed" xml:lang="hu">Göre Gábor biró úr</persName>
+        <persName type="printed" xml:lang="hu">Göre</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/3"/>
+        </listRef>
+      </person>
+      <person xml:id="hardót">
+        <persName type="main" xml:lang="hu">Hardót</persName>
+        <persName type="printed" xml:lang="hu">Hardót</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/2"/>
+        </listRef>
+      </person>
+      <person xml:id="hargitát">
+        <persName type="main" xml:lang="hu">Hargitát</persName>
+        <persName type="printed" xml:lang="hu">Hargitát</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c39/20"/>
+        </listRef>
+      </person>
+      <person xml:id="herodotoszt">
+        <persName type="main" xml:lang="hu">Herodotoszt</persName>
+        <persName type="printed" xml:lang="hu">Herodotoszt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/73"/>
+        </listRef>
+      </person>
+      <person xml:id="homeroszból">
+        <persName type="main" xml:lang="hu">Homeroszból</persName>
+        <persName type="printed" xml:lang="hu">Homeroszból</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/70"/>
+        </listRef>
+      </person>
+      <person xml:id="idamér">
+        <persName type="main" xml:lang="hu">Idamér</persName>
+        <persName type="printed" xml:lang="hu">Idamér</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/43"/>
+        </listRef>
+      </person>
+      <person xml:id="iddár-pap">
+        <persName type="main" xml:lang="hu">Iddár pap</persName>
+        <persName type="printed" xml:lang="hu">Iddár pap</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c46/84"/>
+        </listRef>
+      </person>
+      <person xml:id="irnákot">
+        <persName type="main" xml:lang="hu">Irnákot</persName>
+        <persName type="printed" xml:lang="hu">Irnákot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/85"/>
+        </listRef>
+      </person>
+      <person xml:id="jónapot-szarvas">
+        <persName type="main" xml:lang="hu">Jónapot Szarvas</persName>
+        <persName type="printed" xml:lang="hu">Jónapot Szarvas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/39"/>
+        </listRef>
+      </person>
+      <person xml:id="julius-cæsar">
+        <persName type="main" xml:lang="hu">Julius Cæsar</persName>
+        <persName type="printed" xml:lang="hu">Julius Cæsar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/31"/>
+        </listRef>
+      </person>
+      <person xml:id="juliusz-cézár">
+        <persName type="main" xml:lang="hu">Juliusz Cézár</persName>
+        <persName type="printed" xml:lang="hu">Juliusz Cézár</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/51"/>
+        </listRef>
+      </person>
+      <person xml:id="juliuszom">
+        <persName type="main" xml:lang="hu">Juliuszom</persName>
+        <persName type="printed" xml:lang="hu">Juliuszom</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c51/47"/>
+        </listRef>
+      </person>
+      <person xml:id="jupiter">
+        <persName type="main" xml:lang="hu">Jupiter</persName>
+        <persName type="printed" xml:lang="hu">Jupiter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/55"/>
+        </listRef>
+      </person>
+      <person xml:id="káin">
+        <persName type="main" xml:lang="hu">Káin</persName>
+        <persName type="printed" xml:lang="hu">Káin</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/31"/>
+        </listRef>
+      </person>
+      <person xml:id="keszit">
+        <persName type="main" xml:lang="hu">Keszit</persName>
+        <persName type="printed" xml:lang="hu">Keszit</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/2"/>
+        </listRef>
+      </person>
+      <person xml:id="kontsagh">
+        <persName type="main" xml:lang="hu">Kontsagh</persName>
+        <persName type="printed" xml:lang="hu">Kontsagh</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+        </listRef>
+      </person>
+      <person xml:id="kovács">
+        <persName type="main" xml:lang="hu">Kovács</persName>
+        <persName type="printed" xml:lang="hu">Kovács</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/13"/>
+        </listRef>
+      </person>
+      <person xml:id="krizafiosz-úr">
+        <persName type="main" xml:lang="hu">Krizafiosz úr</persName>
+        <persName type="printed" xml:lang="hu">Krizafiosz úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/20"/>
+        </listRef>
+      </person>
+      <person xml:id="ladán">
+        <persName type="main" xml:lang="hu">Ladán</persName>
+        <persName type="printed" xml:lang="hu">Ladán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c31/18"/>
+        </listRef>
+      </person>
+      <person xml:id="ladónak">
+        <persName type="main" xml:lang="hu">Ladónak</persName>
+        <persName type="printed" xml:lang="hu">Ladónak</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/72"/>
+        </listRef>
+      </person>
+      <person xml:id="mácsába">
+        <persName type="main" xml:lang="hu">Mácsába</persName>
+        <persName type="printed" xml:lang="hu">Mácsába</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c71/12"/>
+        </listRef>
+      </person>
+      <person xml:id="marcialosz">
+        <persName type="main" xml:lang="hu">Marcialosz</persName>
+        <persName type="printed" xml:lang="hu">Marcialosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/71"/>
+        </listRef>
+      </person>
+      <person xml:id="marcziánus">
+        <persName type="main" xml:lang="hu">Marcziánus</persName>
+        <persName type="printed" xml:lang="hu">Marcziánus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c63/4"/>
+        </listRef>
+      </person>
+      <person xml:id="mária">
+        <persName type="main" xml:lang="hu">Mária</persName>
+        <persName type="printed" xml:lang="hu">Mária</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c54/24"/>
+        </listRef>
+      </person>
+      <person xml:id="meroveusz">
+        <persName type="main" xml:lang="hu">Meroveusz</persName>
+        <persName type="printed" xml:lang="hu">Meroveusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/31"/>
+        </listRef>
+      </person>
+      <person xml:id="meroveusz-frank-király">
+        <persName type="main" xml:lang="hu">Meroveusz frank király</persName>
+        <persName type="printed" xml:lang="hu">Meroveusz frank király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/43"/>
+        </listRef>
+      </person>
+      <person xml:id="milit">
+        <persName type="main" xml:lang="hu">Milit</persName>
+        <persName type="printed" xml:lang="hu">Milit</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="nagy-heródes">
+        <persName type="main" xml:lang="hu">Nagy Heródes</persName>
+        <persName type="printed" xml:lang="hu">Nagy Heródes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/91"/>
+        </listRef>
+      </person>
+      <person xml:id="nagy-konstantinosz">
+        <persName type="main" xml:lang="hu">Nagy Konstantinosz</persName>
+        <persName type="printed" xml:lang="hu">Nagy Konstantinosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/46"/>
+        </listRef>
+      </person>
+      <person xml:id="nagy-theodoziosz">
+        <persName type="main" xml:lang="hu">Nagy Theodoziosz</persName>
+        <persName type="printed" xml:lang="hu">Nagy Theodoziosz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/46"/>
+        </listRef>
+      </person>
+      <person xml:id="nagy-theodoziusz">
+        <persName type="main" xml:lang="hu">Nagy Theodoziusz</persName>
+        <persName type="printed" xml:lang="hu">Nagy Theodoziusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/40"/>
+        </listRef>
+      </person>
+      <person xml:id="nagyfülü-szabolcs">
+        <persName type="main" xml:lang="hu">Nagyfülü-Szabolcs</persName>
+        <persName type="printed" xml:lang="hu">Nagyfülü-Szabolcs</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c37/2"/>
+        </listRef>
+      </person>
+      <person xml:id="nikilsz">
+        <persName type="main" xml:lang="hu">Nikilsz</persName>
+        <persName type="printed" xml:lang="hu">Nikilsz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="nómusz">
+        <persName type="main" xml:lang="hu">Nómusz</persName>
+        <persName type="printed" xml:lang="hu">Nómusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/1"/>
+        </listRef>
+      </person>
+      <person xml:id="nómusz-úr">
+        <persName type="main" xml:lang="hu">Nómusz úr</persName>
+        <persName type="printed" xml:lang="hu">Nómusz úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/14"/>
+        </listRef>
+      </person>
+      <person xml:id="nuta">
+        <persName type="main" xml:lang="hu">Nuta</persName>
+        <persName type="printed" xml:lang="hu">Nuta</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="odaát">
+        <persName type="main" xml:lang="hu">Odaát</persName>
+        <persName type="printed" xml:lang="hu">Odaát</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c45/4"/>
+        </listRef>
+      </person>
+      <person xml:id="ovidiusz">
+        <persName type="main" xml:lang="hu">Ovidiusz</persName>
+        <persName type="printed" xml:lang="hu">Ovidiusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c54/12"/>
+        </listRef>
+      </person>
+      <person xml:id="plutarchost">
+        <persName type="main" xml:lang="hu">Plutarchost</persName>
+        <persName type="printed" xml:lang="hu">Plutarchost</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/73"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkosz-úr">
+        <persName type="main" xml:lang="hu">Priszkosz úr</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz úr</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/17"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkosz-úrhoz">
+        <persName type="main" xml:lang="hu">Priszkosz úrhoz</persName>
+        <persName type="printed" xml:lang="hu">Priszkosz úrhoz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/72"/>
+        </listRef>
+      </person>
+      <person xml:id="priszkoszszal">
+        <persName type="main" xml:lang="hu">Priszkoszszal</persName>
+        <persName type="printed" xml:lang="hu">Priszkoszszal</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c12/8"/>
+        </listRef>
+      </person>
+      <person xml:id="promótusz">
+        <persName type="main" xml:lang="hu">Promótusz</persName>
+        <persName type="printed" xml:lang="hu">Promótusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/15"/>
+        </listRef>
+      </person>
+      <person xml:id="pulcheria-császárné">
+        <persName type="main" xml:lang="hu">Pulcheria császárné</persName>
+        <persName type="printed" xml:lang="hu">Pulcheria császárné</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/11"/>
+        </listRef>
+      </person>
+      <person xml:id="rába-néni">
+        <persName type="main" xml:lang="hu">Rába néni</persName>
+        <persName type="printed" xml:lang="hu">Rába néni</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/24"/>
+        </listRef>
+      </person>
+      <person xml:id="ravasz">
+        <persName type="main" xml:lang="hu">Ravasz</persName>
+        <persName type="printed" xml:lang="hu">Ravasz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/62"/>
+        </listRef>
+      </person>
+      <person xml:id="reiksz">
+        <persName type="main" xml:lang="hu">Reiksz</persName>
+        <persName type="printed" xml:lang="hu">Reiksz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="rika-királyasszony">
+        <persName type="main" xml:lang="hu">Rika királyasszony</persName>
+        <persName type="printed" xml:lang="hu">Rika királyasszony</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/98"/>
+        </listRef>
+      </person>
+      <person xml:id="rof-király">
+        <persName type="main" xml:lang="hu">Rof király</persName>
+        <persName type="printed" xml:lang="hu">Rof király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c62/12"/>
+        </listRef>
+      </person>
+      <person xml:id="románusz">
+        <persName type="main" xml:lang="hu">Románusz</persName>
+        <persName type="printed" xml:lang="hu">Románusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/15"/>
+        </listRef>
+      </person>
+      <person xml:id="romulusz">
+        <persName type="main" xml:lang="hu">Romulusz</persName>
+        <persName type="printed" xml:lang="hu">Romulusz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/15"/>
+        </listRef>
+      </person>
+      <person xml:id="rózsa">
+        <persName type="main" xml:lang="hu">Rózsa</persName>
+        <persName type="printed" xml:lang="hu">Rózsa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/66"/>
+        </listRef>
+      </person>
+      <person xml:id="rusztit">
+        <persName type="main" xml:lang="hu">Rusztit</persName>
+        <persName type="printed" xml:lang="hu">Rusztit</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/63"/>
+        </listRef>
+      </person>
+      <person xml:id="salló">
+        <persName type="main" xml:lang="hu">Salló</persName>
+        <persName type="printed" xml:lang="hu">Salló</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/12"/>
+        </listRef>
+      </person>
+      <person xml:id="senki-pál">
+        <persName type="main" xml:lang="hu">Senki Pál</persName>
+        <persName type="printed" xml:lang="hu">Senki Pál</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/4"/>
+        </listRef>
+      </person>
+      <person xml:id="sukoró">
+        <persName type="main" xml:lang="hu">Sukoró</persName>
+        <persName type="printed" xml:lang="hu">Sukoró</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c53/6"/>
+        </listRef>
+      </person>
+      <person xml:id="szabad-göröggel">
+        <persName type="main" xml:lang="hu">Szabad-Göröggel</persName>
+        <persName type="printed" xml:lang="hu">Szabad-Göröggel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c32/29"/>
+        </listRef>
+      </person>
+      <person xml:id="szangibán-király">
+        <persName type="main" xml:lang="hu">Szangibán király</persName>
+        <persName type="printed" xml:lang="hu">Szangibán király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/43"/>
+        </listRef>
+      </person>
+      <person xml:id="szarvas">
+        <persName type="main" xml:lang="hu">Szarvas</persName>
+        <persName type="printed" xml:lang="hu">Szarvas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/40"/>
+        </listRef>
+      </person>
+      <person xml:id="szavil">
+        <persName type="main" xml:lang="hu">Szavil</persName>
+        <persName type="printed" xml:lang="hu">Szavil</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="székért">
+        <persName type="main" xml:lang="hu">Székért</persName>
+        <persName type="printed" xml:lang="hu">Székért</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/32"/>
+        </listRef>
+      </person>
+      <person xml:id="szeleukusz-nikátor">
+        <persName type="main" xml:lang="hu">Szeleukusz Nikátor</persName>
+        <persName type="printed" xml:lang="hu">Szeleukusz Nikátor</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/91"/>
+        </listRef>
+      </person>
+      <person xml:id="szent-pál">
+        <persName type="main" xml:lang="hu">Szent Pál</persName>
+        <persName type="printed" xml:lang="hu">Szent Pál</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c54/24"/>
+        </listRef>
+      </person>
+      <person xml:id="szittya-uram">
+        <persName type="main" xml:lang="hu">Szittya uram</persName>
+        <persName type="printed" xml:lang="hu">Szittya uram</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/62"/>
+        </listRef>
+      </person>
+      <person xml:id="szkura">
+        <persName type="main" xml:lang="hu">Szkura</persName>
+        <persName type="printed" xml:lang="hu">Szkura</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c44/30"/>
+        </listRef>
+      </person>
+      <person xml:id="szodorót">
+        <persName type="main" xml:lang="hu">Szodorót</persName>
+        <persName type="printed" xml:lang="hu">Szodorót</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c52/60"/>
+        </listRef>
+      </person>
+      <person xml:id="szokratesz">
+        <persName type="main" xml:lang="hu">Szokratesz</persName>
+        <persName type="printed" xml:lang="hu">Szokratesz</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/40"/>
+        </listRef>
+      </person>
+      <person xml:id="szvetonioszt">
+        <persName type="main" xml:lang="hu">Szvetonioszt</persName>
+        <persName type="printed" xml:lang="hu">Szvetonioszt</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/73"/>
+        </listRef>
+      </person>
+      <person xml:id="tardos">
+        <persName type="main" xml:lang="hu">Tardos</persName>
+        <persName type="printed" xml:lang="hu">Tardos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c53/6"/>
+        </listRef>
+      </person>
+      <person xml:id="teodorik-király">
+        <persName type="main" xml:lang="hu">Teodorik király</persName>
+        <persName type="printed" xml:lang="hu">Teodorik király</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/43"/>
+        </listRef>
+      </person>
+      <person xml:id="teodoziusznál">
+        <persName type="main" xml:lang="hu">Teodoziusznál</persName>
+        <persName type="printed" xml:lang="hu">Teodoziusznál</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c38/58"/>
+        </listRef>
+      </person>
+      <person xml:id="theofil">
+        <persName type="main" xml:lang="hu">Theofil</persName>
+        <persName type="printed" xml:lang="hu">Theofil</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/18"/>
+        </listRef>
+      </person>
+      <person xml:id="thorismund">
+        <persName type="main" xml:lang="hu">Thorismund</persName>
+        <persName type="printed" xml:lang="hu">Thorismund</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q313079</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/49"/>
+        </listRef>
+      </person>
+      <person xml:id="uczczu">
+        <persName type="main" xml:lang="hu">Uczczu</persName>
+        <persName type="printed" xml:lang="hu">Uczczu</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/9"/>
+        </listRef>
+      </person>
+      <person xml:id="urkont">
+        <persName type="main" xml:lang="hu">Urkont</persName>
+        <persName type="printed" xml:lang="hu">Urkont</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/10"/>
+        </listRef>
+      </person>
+      <person xml:id="valentinián">
+        <persName type="main" xml:lang="hu">Valentinián</persName>
+        <persName type="printed" xml:lang="hu">Valentinián</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/26"/>
+        </listRef>
+      </person>
+      <person xml:id="vigilász-fiát">
+        <persName type="main" xml:lang="hu">Vigilász fiát</persName>
+        <persName type="printed" xml:lang="hu">Vigilász fiát</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/1"/>
+        </listRef>
+      </person>
+      <person xml:id="xerxes">
+        <persName type="main" xml:lang="hu">Xerxes</persName>
+        <persName type="printed" xml:lang="hu">Xerxes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c49/16"/>
+        </listRef>
+      </person>
+      <person xml:id="zsadán">
+        <persName type="main" xml:lang="hu">Zsadán</persName>
+        <persName type="printed" xml:lang="hu">Zsadán</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/20"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="konstantinápoly">
+        <placeName type="main" xml:lang="hu">Konstantinápoly</placeName>
+        <placeName type="printed" xml:lang="hu">Konstantinápolyban</placeName>
+        <placeName type="printed" xml:lang="hu">Konstantinápolyba</placeName>
+        <placeName type="printed" xml:lang="hu">Konstantinápoly</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q16869" cert="medium"><geo>41.01224 28.976018</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q16869</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="eloszo-a-mely-utoszonak-is-olvashato/1"/>
+          <ptr cRef="c1/3"/>
+          <ptr cRef="c2/120"/>
+          <ptr cRef="c3/61"/>
+          <ptr cRef="c11/39"/>
+          <ptr cRef="c14/42"/>
+          <ptr cRef="c18/19"/>
+          <ptr cRef="c20/9"/>
+          <ptr cRef="c22/74"/>
+          <ptr cRef="c22/106"/>
+          <ptr cRef="c23/46"/>
+          <ptr cRef="c30/24"/>
+          <ptr cRef="c32/45"/>
+          <ptr cRef="c34/7"/>
+          <ptr cRef="c35/28"/>
+          <ptr cRef="c38/54"/>
+          <ptr cRef="c48/1"/>
+          <ptr cRef="c63/3"/>
+          <ptr cRef="c63/14"/>
+          <ptr cRef="c64/5"/>
+        </listRef>
+      </place>
+      <place xml:id="tisza">
+        <placeName type="main" xml:lang="hu">Tisza</placeName>
+        <placeName type="printed" xml:lang="hu">Tiszának</placeName>
+        <placeName type="printed" xml:lang="hu">Tisza</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q134350" cert="medium">
+          <geo>48.0747 24.2444</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q134350</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/23"/>
+          <ptr cRef="c20/2"/>
+          <ptr cRef="c36/58"/>
+          <ptr cRef="c38/59"/>
+          <ptr cRef="c38/60"/>
+          <ptr cRef="c46/42"/>
+          <ptr cRef="c49/51"/>
+          <ptr cRef="c57/79"/>
+          <ptr cRef="c70/6"/>
+          <ptr cRef="c70/7"/>
+          <ptr cRef="c70/31"/>
+          <ptr cRef="c70/86"/>
+          <ptr cRef="c70/107"/>
+          <ptr cRef="c70/121"/>
+          <ptr cRef="c70/124"/>
+          <ptr cRef="c70/127"/>
+          <ptr cRef="c71/23"/>
+          <ptr cRef="c71/31"/>
+          <ptr cRef="c71/41"/>
+        </listRef>
+      </place>
+      <place xml:id="róma">
+        <placeName type="main" xml:lang="hu">Róma</placeName>
+        <placeName type="printed" xml:lang="hu">Rómában</placeName>
+        <placeName type="printed" xml:lang="hu">Rómából</placeName>
+        <placeName type="printed" xml:lang="hu">Rómának</placeName>
+        <placeName type="printed" xml:lang="hu">Rómába</placeName>
+        <placeName type="printed" xml:lang="hu">Róma</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q18287233" cert="medium"><geo>41.89222222222222 12.485277777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q18287233</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/63"/>
+          <ptr cRef="c36/17"/>
+          <ptr cRef="c38/6"/>
+          <ptr cRef="c38/47"/>
+          <ptr cRef="c38/52"/>
+          <ptr cRef="c38/53"/>
+          <ptr cRef="c41/5"/>
+          <ptr cRef="c57/44"/>
+          <ptr cRef="c57/45"/>
+          <ptr cRef="c57/61"/>
+        </listRef>
+      </place>
+      <place xml:id="duna">
+        <placeName type="main" xml:lang="hu">Duna</placeName>
+        <placeName type="printed" xml:lang="hu">Duna</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1653" cert="medium">
+          <geo>45.221944444444446 29.743333333333332</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1653</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+          <ptr cRef="c17/10"/>
+          <ptr cRef="c31/33"/>
+          <ptr cRef="c38/1"/>
+          <ptr cRef="c38/2"/>
+          <ptr cRef="c49/80"/>
+          <ptr cRef="c56/1"/>
+          <ptr cRef="c56/3"/>
+          <ptr cRef="c57/30"/>
+        </listRef>
+      </place>
+      <place xml:id="európa">
+        <placeName type="main" xml:lang="hu">Európa</placeName>
+        <placeName type="printed" xml:lang="hu">Európát</placeName>
+        <placeName type="printed" xml:lang="hu">Európa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46" cert="medium">
+          <geo>48.690959 9.14062</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/126"/>
+          <ptr cRef="c36/43"/>
+          <ptr cRef="c38/23"/>
+          <ptr cRef="c61/51"/>
+        </listRef>
+      </place>
+      <place xml:id="galliában">
+        <placeName type="main" xml:lang="hu">Galliában</placeName>
+        <placeName type="printed" xml:lang="hu">Galliában</placeName>
+        <placeName type="printed" xml:lang="hu">Galliába</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/43"/>
+          <ptr cRef="c38/47"/>
+          <ptr cRef="c39/19"/>
+          <ptr cRef="c41/16"/>
+        </listRef>
+      </place>
+      <place xml:id="orleán">
+        <placeName type="main" xml:lang="hu">Orleán</placeName>
+        <placeName type="printed" xml:lang="hu">Orleánnak</placeName>
+        <placeName type="printed" xml:lang="hu">Orleánnál</placeName>
+        <placeName type="printed" xml:lang="hu">Orleánt</placeName>
+        <placeName type="printed" xml:lang="hu">Orleán</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/14"/>
+          <ptr cRef="c41/15"/>
+          <ptr cRef="c41/18"/>
+          <ptr cRef="c42/34"/>
+        </listRef>
+      </place>
+      <place xml:id="afrika">
+        <placeName type="main" xml:lang="hu">Afrika</placeName>
+        <placeName type="printed" xml:lang="hu">Afrikában</placeName>
+        <placeName type="printed" xml:lang="hu">Afrikából</placeName>
+        <placeName type="printed" xml:lang="hu">Afrika</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15" cert="medium">
+          <geo>21.09375 7.1881</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/12"/>
+          <ptr cRef="c36/16"/>
+          <ptr cRef="c48/8"/>
+        </listRef>
+      </place>
+      <place xml:id="hunniában">
+        <placeName type="main" xml:lang="hu">Hunniában</placeName>
+        <placeName type="printed" xml:lang="hu">Hunniában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/7"/>
+          <ptr cRef="c12/10"/>
+          <ptr cRef="c22/77"/>
+        </listRef>
+      </place>
+      <place xml:id="iszter">
+        <placeName type="main" xml:lang="hu">Iszter</placeName>
+        <placeName type="printed" xml:lang="hu">Iszter</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c18/15"/>
+        </listRef>
+      </place>
+      <place xml:id="rajna">
+        <placeName type="main" xml:lang="hu">Rajna</placeName>
+        <placeName type="printed" xml:lang="hu">Rajna</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q584" cert="medium">
+          <geo>51.980833333333 4.0930555555556</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q584</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c40/8"/>
+          <ptr cRef="c40/17"/>
+          <ptr cRef="c63/1"/>
+        </listRef>
+      </place>
+      <place xml:id="alpesek">
+        <placeName type="main" xml:lang="hu">Alpesek</placeName>
+        <placeName type="printed" xml:lang="hu">Alpesek</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/5"/>
+          <ptr cRef="c47/25"/>
+        </listRef>
+      </place>
+      <place xml:id="atilla-palotája">
+        <placeName type="main" xml:lang="hu">Atilla palotája</placeName>
+        <placeName type="printed" xml:lang="hu">Atilla palotája</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/98"/>
+          <ptr cRef="c64/12"/>
+        </listRef>
+      </place>
+      <place xml:id="atilla-városába">
+        <placeName type="main" xml:lang="hu">Atilla városába</placeName>
+        <placeName type="printed" xml:lang="hu">Atilla városába</placeName>
+        <placeName type="printed" xml:lang="hu">Atilla városát</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c21/1"/>
+        </listRef>
+      </place>
+      <place xml:id="ázsia">
+        <placeName type="main" xml:lang="hu">Ázsia</placeName>
+        <placeName type="printed" xml:lang="hu">Ázsiából</placeName>
+        <placeName type="printed" xml:lang="hu">Ázsia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q48" cert="medium">
+          <geo>43.681111111111115 87.33111111111111</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q48</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/126"/>
+          <ptr cRef="c36/32"/>
+        </listRef>
+      </place>
+      <place xml:id="itália">
+        <placeName type="main" xml:lang="hu">Itália</placeName>
+        <placeName type="printed" xml:lang="hu">Itáliába</placeName>
+        <placeName type="printed" xml:lang="hu">Itália</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3155864" cert="medium">
+          <geo>43 12</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3155864</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/23"/>
+          <ptr cRef="c57/59"/>
+        </listRef>
+      </place>
+      <place xml:id="katalaunum">
+        <placeName type="main" xml:lang="hu">Katalaunum</placeName>
+        <placeName type="printed" xml:lang="hu">Katalaunum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/9"/>
+          <ptr cRef="c43/5"/>
+        </listRef>
+      </place>
+      <place xml:id="ravennába">
+        <placeName type="main" xml:lang="hu">Ravennába</placeName>
+        <placeName type="printed" xml:lang="hu">Ravennába</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/30"/>
+          <ptr cRef="c36/1"/>
+        </listRef>
+      </place>
+      <place xml:id="troa">
+        <placeName type="main" xml:lang="hu">Troa</placeName>
+        <placeName type="printed" xml:lang="hu">Troának</placeName>
+        <placeName type="printed" xml:lang="hu">Troa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c42/2"/>
+          <ptr cRef="c45/2"/>
+        </listRef>
+      </place>
+      <place xml:id="adria">
+        <placeName type="main" xml:lang="hu">Adria</placeName>
+        <placeName type="printed" xml:lang="hu">Adria</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q13924" cert="medium">
+          <geo>42.775833 15.426111</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q13924</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c63/3"/>
+        </listRef>
+      </place>
+      <place xml:id="afrikába">
+        <placeName type="main" xml:lang="hu">Afrikába</placeName>
+        <placeName type="printed" xml:lang="hu">Afrikába</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/40"/>
+        </listRef>
+      </place>
+      <place xml:id="akvileját">
+        <placeName type="main" xml:lang="hu">Akvileját</placeName>
+        <placeName type="printed" xml:lang="hu">Akvileját</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c57/59"/>
+        </listRef>
+      </place>
+      <place xml:id="alduna">
+        <placeName type="main" xml:lang="hu">Alduna</placeName>
+        <placeName type="printed" xml:lang="hu">Alduna</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/2"/>
+        </listRef>
+      </place>
+      <place xml:id="alsó-dunához">
+        <placeName type="main" xml:lang="hu">Alsó-Dunához</placeName>
+        <placeName type="printed" xml:lang="hu">Alsó-Dunához</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c63/3"/>
+        </listRef>
+      </place>
+      <place xml:id="antiókia">
+        <placeName type="main" xml:lang="hu">Antiókia</placeName>
+        <placeName type="printed" xml:lang="hu">Antiókia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/91"/>
+        </listRef>
+      </place>
+      <place xml:id="atilla-városában">
+        <placeName type="main" xml:lang="hu">Atilla városában</placeName>
+        <placeName type="printed" xml:lang="hu">Atilla városában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/11"/>
+        </listRef>
+      </place>
+      <place xml:id="attila-tábora">
+        <placeName type="main" xml:lang="hu">Attila tábora</placeName>
+        <placeName type="printed" xml:lang="hu">Attila tábora</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c53/37"/>
+        </listRef>
+      </place>
+      <place xml:id="auguszta-városa">
+        <placeName type="main" xml:lang="hu">Auguszta városa</placeName>
+        <placeName type="printed" xml:lang="hu">Auguszta városa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c40/1"/>
+        </listRef>
+      </place>
+      <place xml:id="balatonhoz">
+        <placeName type="main" xml:lang="hu">Balatonhoz</placeName>
+        <placeName type="printed" xml:lang="hu">Balatonhoz</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/1"/>
+        </listRef>
+      </place>
+      <place xml:id="bizáncz">
+        <placeName type="main" xml:lang="hu">Bizáncz</placeName>
+        <placeName type="printed" xml:lang="hu">Bizáncz</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/36"/>
+        </listRef>
+      </place>
+      <place xml:id="budapest">
+        <placeName type="main" xml:lang="hu">Budapest</placeName>
+        <placeName type="printed" xml:lang="hu">Budapestre</placeName>
+        <placeName type="printed" xml:lang="hu">Budapest</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/2"/>
+        </listRef>
+      </place>
+      <place xml:id="csáthék-házához">
+        <placeName type="main" xml:lang="hu">Csáthék házához</placeName>
+        <placeName type="printed" xml:lang="hu">Csáthék házához</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/3"/>
+        </listRef>
+      </place>
+      <place xml:id="csáthék-házát">
+        <placeName type="main" xml:lang="hu">Csáthék házát</placeName>
+        <placeName type="printed" xml:lang="hu">Csáthék házát</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/36"/>
+        </listRef>
+      </place>
+      <place xml:id="egerben">
+        <placeName type="main" xml:lang="hu">Egerben</placeName>
+        <placeName type="printed" xml:lang="hu">Egerben</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="gardonyi-geza/2"/>
+        </listRef>
+      </place>
+      <place xml:id="egyptomot">
+        <placeName type="main" xml:lang="hu">Egyptomot</placeName>
+        <placeName type="printed" xml:lang="hu">Egyptomot</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/51"/>
+        </listRef>
+      </place>
+      <place xml:id="európán">
+        <placeName type="main" xml:lang="hu">Európán</placeName>
+        <placeName type="printed" xml:lang="hu">Európán</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/16"/>
+        </listRef>
+      </place>
+      <place xml:id="hunország">
+        <placeName type="main" xml:lang="hu">Hunország</placeName>
+        <placeName type="printed" xml:lang="hu">Hunország</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c56/27"/>
+        </listRef>
+      </place>
+      <place xml:id="iberia">
+        <placeName type="main" xml:lang="hu">Iberia</placeName>
+        <placeName type="printed" xml:lang="hu">Iberia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q12837" cert="medium">
+          <geo>40.24 -4.2391666666667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q12837</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/16"/>
+        </listRef>
+      </place>
+      <place xml:id="illiriában">
+        <placeName type="main" xml:lang="hu">Illiriában</placeName>
+        <placeName type="printed" xml:lang="hu">Illiriában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+        </listRef>
+      </place>
+      <place xml:id="iszter-folyót">
+        <placeName type="main" xml:lang="hu">Iszter-folyót</placeName>
+        <placeName type="printed" xml:lang="hu">Iszter-folyót</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/10"/>
+        </listRef>
+      </place>
+      <place xml:id="kárpát">
+        <placeName type="main" xml:lang="hu">Kárpát</placeName>
+        <placeName type="printed" xml:lang="hu">Kárpát</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/16"/>
+        </listRef>
+      </place>
+      <place xml:id="karthágót">
+        <placeName type="main" xml:lang="hu">Karthágót</placeName>
+        <placeName type="printed" xml:lang="hu">Karthágót</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/16"/>
+        </listRef>
+      </place>
+      <place xml:id="kazához">
+        <placeName type="main" xml:lang="hu">Kazához</placeName>
+        <placeName type="printed" xml:lang="hu">Kazához</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c35/57"/>
+        </listRef>
+      </place>
+      <place xml:id="loár">
+        <placeName type="main" xml:lang="hu">Loár</placeName>
+        <placeName type="printed" xml:lang="hu">Loár</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/53"/>
+        </listRef>
+      </place>
+      <place xml:id="maros">
+        <placeName type="main" xml:lang="hu">Maros</placeName>
+        <placeName type="printed" xml:lang="hu">Maros</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q207493" cert="medium">
+          <geo>46.6213 25.7159</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q207493</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/86"/>
+        </listRef>
+      </place>
+      <place xml:id="márvány-tenger">
+        <placeName type="main" xml:lang="hu">Márvány-tenger</placeName>
+        <placeName type="printed" xml:lang="hu">Márvány-tenger</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q35367" cert="medium">
+          <geo>40.75 28</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q35367</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c34/2"/>
+        </listRef>
+      </place>
+      <place xml:id="márványpalota">
+        <placeName type="main" xml:lang="hu">Márványpalota</placeName>
+        <placeName type="printed" xml:lang="hu">Márványpalota</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c64/5"/>
+        </listRef>
+      </place>
+      <place xml:id="naiszoszban">
+        <placeName type="main" xml:lang="hu">Naiszoszban</placeName>
+        <placeName type="printed" xml:lang="hu">Naiszoszban</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+        </listRef>
+      </place>
+      <place xml:id="nisszában">
+        <placeName type="main" xml:lang="hu">Nisszában</placeName>
+        <placeName type="printed" xml:lang="hu">Nisszában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+        </listRef>
+      </place>
+      <place xml:id="ob">
+        <placeName type="main" xml:lang="hu">Ob</placeName>
+        <placeName type="printed" xml:lang="hu">Ob</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c43/3"/>
+        </listRef>
+      </place>
+      <place xml:id="pannonia">
+        <placeName type="main" xml:lang="hu">Pannonia</placeName>
+        <placeName type="printed" xml:lang="hu">Pannonia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q28914708" cert="medium">
+          <geo>44.9 19.02</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q28914708</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/15"/>
+        </listRef>
+      </place>
+      <place xml:id="pannóniában">
+        <placeName type="main" xml:lang="hu">Pannóniában</placeName>
+        <placeName type="printed" xml:lang="hu">Pannóniában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c57/30"/>
+        </listRef>
+      </place>
+      <place xml:id="párisba">
+        <placeName type="main" xml:lang="hu">Párisba</placeName>
+        <placeName type="printed" xml:lang="hu">Párisba</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c55/18"/>
+        </listRef>
+      </place>
+      <place xml:id="párizs">
+        <placeName type="main" xml:lang="hu">Párizs</placeName>
+        <placeName type="printed" xml:lang="hu">Párizs</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q90" cert="medium"><geo>48.85666666666667 2.352222222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q90</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c41/14"/>
+        </listRef>
+      </place>
+      <place xml:id="szerbia">
+        <placeName type="main" xml:lang="hu">Szerbia</placeName>
+        <placeName type="printed" xml:lang="hu">Szerbia</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/118"/>
+        </listRef>
+      </place>
+      <place xml:id="szirmium">
+        <placeName type="main" xml:lang="hu">Szirmium</placeName>
+        <placeName type="printed" xml:lang="hu">Szirmium</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/16"/>
+        </listRef>
+      </place>
+      <place xml:id="szirmiumba">
+        <placeName type="main" xml:lang="hu">Szirmiumba</placeName>
+        <placeName type="printed" xml:lang="hu">Szirmiumba</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/70"/>
+        </listRef>
+      </place>
+      <place xml:id="tisza-rónáira">
+        <placeName type="main" xml:lang="hu">Tisza rónáira</placeName>
+        <placeName type="printed" xml:lang="hu">Tisza rónáira</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c46/42"/>
+        </listRef>
+      </place>
+      <place xml:id="tisza-síkságán">
+        <placeName type="main" xml:lang="hu">Tisza síkságán</placeName>
+        <placeName type="printed" xml:lang="hu">Tisza síkságán</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c61/72"/>
+        </listRef>
+      </place>
+      <place xml:id="trákiában">
+        <placeName type="main" xml:lang="hu">Trákiában</placeName>
+        <placeName type="printed" xml:lang="hu">Trákiában</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </place>
+      <place xml:id="vezle-patak">
+        <placeName type="main" xml:lang="hu">Vezle-patak</placeName>
+        <placeName type="printed" xml:lang="hu">Vezle-patak</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c43/1"/>
+        </listRef>
+      </place>
+      <place xml:id="volgától">
+        <placeName type="main" xml:lang="hu">Volgától</placeName>
+        <placeName type="printed" xml:lang="hu">Volgától</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/43"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listOrg>
+      <org xml:id="csáthék">
+        <orgName type="main" xml:lang="hu">Csáthék</orgName>
+        <orgName type="printed" xml:lang="hu">Csáthék</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/11"/>
+          <ptr cRef="c7/2"/>
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c7/16"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c9/39"/>
+          <ptr cRef="c11/6"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c13/2"/>
+          <ptr cRef="c15/40"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c64/17"/>
+        </listRef>
+      </org>
+      <org xml:id="hunok">
+        <orgName type="main" xml:lang="hu">Hunok</orgName>
+        <orgName type="printed" xml:lang="hu">Hunok</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c46/54"/>
+          <ptr cRef="c49/83"/>
+        </listRef>
+      </org>
+      <org xml:id="nekárparti-frankok">
+        <orgName type="main" xml:lang="hu">Nekárparti frankok</orgName>
+        <orgName type="printed" xml:lang="hu">Nekárparti frankok</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/13"/>
+          <ptr cRef="c39/2"/>
+        </listRef>
+      </org>
+      <org xml:id="gepidák">
+        <orgName type="main" xml:lang="hu">Gepidák</orgName>
+        <orgName type="printed" xml:lang="hu">Gepidák</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c70/114"/>
+        </listRef>
+      </org>
+      <org xml:id="katalaunok">
+        <orgName type="main" xml:lang="hu">Katalaunok</orgName>
+        <orgName type="printed" xml:lang="hu">Katalaunok</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c53/43"/>
+        </listRef>
+      </org>
+      <org xml:id="kosék">
+        <orgName type="main" xml:lang="hu">Kosék</orgName>
+        <orgName type="printed" xml:lang="hu">Kosék</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/34"/>
+        </listRef>
+      </org>
+      <org xml:id="magyar">
+        <orgName type="main" xml:lang="hu">Magyar</orgName>
+        <orgName type="printed" xml:lang="hu">Magyar</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/52"/>
+        </listRef>
+      </org>
+      <org xml:id="nekárfrankok">
+        <orgName type="main" xml:lang="hu">Nekárfrankok</orgName>
+        <orgName type="printed" xml:lang="hu">Nekárfrankok</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c45/10"/>
+        </listRef>
+      </org>
+      <org xml:id="nyilasék">
+        <orgName type="main" xml:lang="hu">Nyilasék</orgName>
+        <orgName type="printed" xml:lang="hu">Nyilasék</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/34"/>
+        </listRef>
+      </org>
+      <org xml:id="patkóék">
+        <orgName type="main" xml:lang="hu">Patkóék</orgName>
+        <orgName type="printed" xml:lang="hu">Patkóék</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/34"/>
+        </listRef>
+      </org>
+      <org xml:id="vandalok">
+        <orgName type="main" xml:lang="hu">Vandalok</orgName>
+        <orgName type="printed" xml:lang="hu">Vandalok</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c36/12"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

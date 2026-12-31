@@ -1,0 +1,44 @@
+World settlements reviewed claims
+
+Reviewed: 2026-08-24
+
+The JSON snapshot in this directory contains a small set of identity, date,
+coordinate, and capital claims needed to join the published settlement files.
+It is not a general gazetteer.
+
+Each Wikidata-derived claim names the exact entity revision and statement ID.
+Wikidata data is available under CC0 1.0:
+https://www.wikidata.org/wiki/Wikidata:Licensing
+
+The Tenochtitlan anchor uses Wikidata Q13695 revision 2518065234 for its
+published coordinates and 1 March 1325–13 August 1521 date span. Its exact
+Reba cityid joins the Chandler and Modelski modern rows whose published City
+and OtherName fields are Mexico City and Tenochtitlan. The 1450 map therefore
+shows the dated settlement while identifying the 1500 population as the
+nearest published observation, not as a 1450 estimate:
+https://www.wikidata.org/w/index.php?title=Q13695&oldid=2518065234
+
+The reviewed claims also use these source-specific bounds:
+
+- Pleiades 4.1, Carthago (314921). The pinned place and name records supply
+  the ancient settlement identity and the published 750 BCE–640 CE name range:
+  https://pleiades.stoa.org/places/314921
+
+- Pleiades 4.1, Antiochia (658381). The pinned name record supplies the
+  published 750 BCE–640 CE name range:
+  https://pleiades.stoa.org/places/658381/antiochia
+
+- City of Oslo, historical account of Christiania and Oslo. The account states
+  that Christiania became Norway's capital in 1814:
+  https://www.oslo.kommune.no/get-file/1126997/8c65647552c21eca527d549c074eb5fed6d673eed3d24ee92be9ca5f02f31d82
+
+- Statistics Norway, 1960 census municipality booklet for Drøbak. The
+  booklet records the merger into Frogn from 1 January 1962:
+  https://www.ssb.no/historisk-statistikk/folketellinger/folketellingen-1960/Kommunehefter/_/attachment/inline/9d517435-6a17-4893-8137-d0a599f698c9%3Ae793a39b0877f7fe3961cec3d49d3c494ed0021c/kh_1960_0203.pdf
+
+- Store norske leksikon, Drøbak. The article records town privileges in 1842:
+  https://snl.no/Dr%C3%B8bak
+
+No source text is redistributed. The snapshot stores short factual fields and
+source links. Drøbak's capital claim is municipal only and ends in 1961. The
+snapshot does not classify Drøbak as a national capital.

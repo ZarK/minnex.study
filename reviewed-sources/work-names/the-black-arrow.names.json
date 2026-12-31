@@ -1,0 +1,6471 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "the-black-arrow",
+ "editionId": "standard-ebooks-the-black-arrow",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": 1460,
+  "endYear": 1471
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 127,
+  "places": 32,
+  "events": 1,
+  "groups": 14,
+  "identified": 3,
+  "located": 8,
+  "relations": 180
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "prologue",
+   "b3/c4",
+   "b5/c7"
+  ],
+  "reference": {
+   "names": 65,
+   "recurring": 42
+  },
+  "coverage": 0.9523,
+  "correctness": 0.9857,
+  "checkedEntries": 70
+ },
+ "people": [
+  {
+   "key": "dick",
+   "label": "Dick",
+   "matchNames": [
+    "Crookback Dick",
+    "Master Shelton",
+    "Dick Shelton",
+    "Mrs. Shelton",
+    "Ric. Shelton",
+    "Master Dick",
+    "Shelton",
+    "Dick"
+   ],
+   "notNames": [
+    "Duckworth and Shelton"
+   ],
+   "units": [
+    "prologue/4",
+    "prologue/6",
+    "prologue/8",
+    "prologue/10",
+    "prologue/14",
+    "prologue/19",
+    "prologue/22",
+    "prologue/39",
+    "prologue/51",
+    "prologue/52",
+    "prologue/54",
+    "prologue/55",
+    "prologue/59",
+    "prologue/60",
+    "prologue/66",
+    "prologue/67",
+    "prologue/71",
+    "prologue/79",
+    "prologue/82",
+    "prologue/93",
+    "prologue/95",
+    "prologue/96",
+    "prologue/98",
+    "prologue/103",
+    "prologue/117",
+    "prologue/118",
+    "prologue/119",
+    "prologue/120",
+    "prologue/122",
+    "prologue/123",
+    "prologue/124",
+    "prologue/125",
+    "b1/c1/29",
+    "b1/c1/35",
+    "b1/c1/37",
+    "b1/c1/44",
+    "b1/c1/46",
+    "b1/c1/49",
+    "b1/c1/50",
+    "b1/c1/51",
+    "b1/c1/52",
+    "b1/c1/53",
+    "b1/c1/55",
+    "b1/c1/56",
+    "b1/c1/57",
+    "b1/c1/59",
+    "b1/c1/61",
+    "b1/c1/62",
+    "b1/c2/1",
+    "b1/c2/3",
+    "b1/c2/5",
+    "b1/c2/7",
+    "b1/c2/12",
+    "b1/c2/13",
+    "b1/c2/14",
+    "b1/c2/16",
+    "b1/c2/17",
+    "b1/c2/18",
+    "b1/c2/20",
+    "b1/c2/22",
+    "b1/c2/24",
+    "b1/c2/26",
+    "b1/c2/28",
+    "b1/c2/30",
+    "b1/c2/32",
+    "b1/c2/34",
+    "b1/c2/36",
+    "b1/c2/38",
+    "b1/c2/40",
+    "b1/c2/42",
+    "b1/c2/44",
+    "b1/c2/46",
+    "b1/c2/48",
+    "b1/c2/49",
+    "b1/c2/50",
+    "b1/c2/52",
+    "b1/c2/54",
+    "b1/c2/55",
+    "b1/c2/56",
+    "b1/c2/57",
+    "b1/c3/4",
+    "b1/c3/5",
+    "b1/c3/6",
+    "b1/c3/8",
+    "b1/c3/12",
+    "b1/c3/14",
+    "b1/c3/15",
+    "b1/c3/16",
+    "b1/c3/19",
+    "b1/c3/20",
+    "b1/c3/21",
+    "b1/c3/23",
+    "b1/c3/25",
+    "b1/c3/29",
+    "b1/c3/30",
+    "b1/c3/32",
+    "b1/c3/33",
+    "b1/c3/34",
+    "b1/c3/35",
+    "b1/c3/37",
+    "b1/c3/38",
+    "b1/c3/39",
+    "b1/c3/42",
+    "b1/c3/43",
+    "b1/c3/45",
+    "b1/c3/49",
+    "b1/c3/50",
+    "b1/c3/52",
+    "b1/c3/53",
+    "b1/c3/54",
+    "b1/c3/55",
+    "b1/c3/57",
+    "b1/c3/59",
+    "b1/c3/61",
+    "b1/c3/63",
+    "b1/c3/65",
+    "b1/c3/66",
+    "b1/c3/67",
+    "b1/c3/69",
+    "b1/c3/70",
+    "b1/c3/71",
+    "b1/c4/1",
+    "b1/c4/2",
+    "b1/c4/3",
+    "b1/c4/6",
+    "b1/c4/8",
+    "b1/c4/12",
+    "b1/c4/15",
+    "b1/c4/16",
+    "b1/c4/21",
+    "b1/c4/50",
+    "b1/c5/1",
+    "b1/c5/3",
+    "b1/c5/5",
+    "b1/c5/7",
+    "b1/c5/8",
+    "b1/c5/10",
+    "b1/c5/13",
+    "b1/c5/16",
+    "b1/c5/17",
+    "b1/c5/18",
+    "b1/c5/19",
+    "b1/c5/21",
+    "b1/c5/23",
+    "b1/c5/24",
+    "b1/c5/27",
+    "b1/c5/29",
+    "b1/c5/31",
+    "b1/c5/33",
+    "b1/c5/34",
+    "b1/c5/36",
+    "b1/c5/38",
+    "b1/c5/40",
+    "b1/c5/41",
+    "b1/c5/44",
+    "b1/c5/46",
+    "b1/c5/47",
+    "b1/c5/49",
+    "b1/c5/53",
+    "b1/c5/56",
+    "b1/c5/58",
+    "b1/c5/60",
+    "b1/c5/64",
+    "b1/c5/65",
+    "b1/c5/66",
+    "b1/c5/68",
+    "b1/c6/2",
+    "b1/c6/3",
+    "b1/c6/4",
+    "b1/c6/8",
+    "b1/c6/9",
+    "b1/c6/11",
+    "b1/c6/14",
+    "b1/c6/17",
+    "b1/c6/19",
+    "b1/c6/21",
+    "b1/c6/23",
+    "b1/c6/24",
+    "b1/c6/26",
+    "b1/c6/28",
+    "b1/c6/31",
+    "b1/c6/34",
+    "b1/c6/35",
+    "b1/c6/36",
+    "b1/c6/37",
+    "b1/c6/38",
+    "b1/c6/39",
+    "b1/c6/40",
+    "b1/c6/41",
+    "b1/c6/45",
+    "b1/c6/48",
+    "b1/c6/50",
+    "b1/c6/52",
+    "b1/c6/53",
+    "b1/c7/2",
+    "b1/c7/4",
+    "b1/c7/6",
+    "b1/c7/9",
+    "b1/c7/11",
+    "b1/c7/14",
+    "b1/c7/16",
+    "b1/c7/18",
+    "b1/c7/23",
+    "b1/c7/24",
+    "b1/c7/26",
+    "b1/c7/27",
+    "b1/c7/29",
+    "b1/c7/30",
+    "b1/c7/31",
+    "b1/c7/35",
+    "b1/c7/36",
+    "b1/c7/37",
+    "b1/c7/39",
+    "b1/c7/41",
+    "b1/c7/45",
+    "b1/c7/48",
+    "b1/c7/51",
+    "b1/c7/52",
+    "b1/c7/53",
+    "b1/c7/54",
+    "b1/c7/55",
+    "b1/c7/57",
+    "b1/c7/59",
+    "b1/c7/60",
+    "b1/c7/62",
+    "b1/c7/65",
+    "b1/c7/75",
+    "b1/c7/78",
+    "b1/c7/79",
+    "b1/c7/80",
+    "b2/c1/2",
+    "b2/c1/3",
+    "b2/c1/6",
+    "b2/c1/7",
+    "b2/c1/8",
+    "b2/c1/11",
+    "b2/c1/13",
+    "b2/c1/14",
+    "b2/c1/27",
+    "b2/c1/30",
+    "b2/c1/31",
+    "b2/c1/35",
+    "b2/c1/38",
+    "b2/c1/40",
+    "b2/c1/41",
+    "b2/c1/42",
+    "b2/c1/44",
+    "b2/c1/45",
+    "b2/c1/46",
+    "b2/c1/48",
+    "b2/c1/51",
+    "b2/c1/53",
+    "b2/c1/55",
+    "b2/c1/59",
+    "b2/c1/61",
+    "b2/c1/62",
+    "b2/c1/63",
+    "b2/c1/67",
+    "b2/c1/68",
+    "b2/c1/71",
+    "b2/c1/72",
+    "b2/c1/73",
+    "b2/c1/75",
+    "b2/c2/1",
+    "b2/c2/2",
+    "b2/c2/3",
+    "b2/c2/4",
+    "b2/c2/5",
+    "b2/c2/6",
+    "b2/c2/7",
+    "b2/c2/9",
+    "b2/c2/11",
+    "b2/c2/13",
+    "b2/c2/15",
+    "b2/c2/18",
+    "b2/c2/19",
+    "b2/c2/20",
+    "b2/c2/21",
+    "b2/c2/22",
+    "b2/c2/23",
+    "b2/c2/30",
+    "b2/c2/33",
+    "b2/c2/34",
+    "b2/c2/48",
+    "b2/c2/50",
+    "b2/c2/52",
+    "b2/c2/54",
+    "b2/c2/56",
+    "b2/c2/60",
+    "b2/c2/65",
+    "b2/c2/67",
+    "b2/c2/69",
+    "b2/c3/5",
+    "b2/c3/6",
+    "b2/c3/12",
+    "b2/c3/13",
+    "b2/c3/14",
+    "b2/c3/15",
+    "b2/c3/16",
+    "b2/c3/17",
+    "b2/c3/18",
+    "b2/c3/19",
+    "b2/c3/22",
+    "b2/c3/23",
+    "b2/c3/29",
+    "b2/c3/32",
+    "b2/c3/34",
+    "b2/c3/35",
+    "b2/c3/37",
+    "b2/c3/41",
+    "b2/c3/43",
+    "b2/c3/44",
+    "b2/c3/45",
+    "b2/c3/47",
+    "b2/c3/51",
+    "b2/c3/52",
+    "b2/c3/56",
+    "b2/c3/57",
+    "b2/c3/58",
+    "b2/c3/60",
+    "b2/c3/61",
+    "b2/c3/62",
+    "b2/c3/63",
+    "b2/c3/68",
+    "b2/c3/70",
+    "b2/c3/71",
+    "b2/c3/72",
+    "b2/c3/73",
+    "b2/c4/1",
+    "b2/c4/2",
+    "b2/c4/3",
+    "b2/c4/4",
+    "b2/c4/7",
+    "b2/c4/9",
+    "b2/c4/11",
+    "b2/c4/14",
+    "b2/c4/15",
+    "b2/c4/16",
+    "b2/c4/17",
+    "b2/c4/18",
+    "b2/c4/20",
+    "b2/c4/21",
+    "b2/c4/22",
+    "b2/c4/24",
+    "b2/c4/26",
+    "b2/c4/27",
+    "b2/c4/28",
+    "b2/c4/29",
+    "b2/c4/30",
+    "b2/c4/33",
+    "b2/c4/36",
+    "b2/c5/1",
+    "b2/c5/2",
+    "b2/c5/3",
+    "b2/c5/4",
+    "b2/c5/6",
+    "b2/c5/7",
+    "b2/c5/11",
+    "b2/c5/14",
+    "b2/c5/15",
+    "b2/c5/19",
+    "b2/c5/23",
+    "b2/c5/24",
+    "b2/c5/25",
+    "b2/c5/26",
+    "b2/c5/31",
+    "b2/c5/34",
+    "b2/c5/38",
+    "b2/c5/40",
+    "b2/c5/49",
+    "b2/c5/54",
+    "b2/c5/56",
+    "b2/c5/57",
+    "b2/c5/58",
+    "b2/c5/59",
+    "b2/c5/61",
+    "b2/c5/67",
+    "b3/c1/7",
+    "b3/c1/8",
+    "b3/c1/10",
+    "b3/c1/11",
+    "b3/c1/15",
+    "b3/c1/16",
+    "b3/c1/19",
+    "b3/c1/20",
+    "b3/c1/29",
+    "b3/c1/32",
+    "b3/c1/35",
+    "b3/c1/37",
+    "b3/c1/38",
+    "b3/c1/40",
+    "b3/c1/42",
+    "b3/c1/48",
+    "b3/c1/49",
+    "b3/c1/50",
+    "b3/c1/52",
+    "b3/c1/56",
+    "b3/c1/57",
+    "b3/c1/59",
+    "b3/c1/61",
+    "b3/c2/2",
+    "b3/c2/3",
+    "b3/c2/4",
+    "b3/c2/5",
+    "b3/c2/6",
+    "b3/c2/7",
+    "b3/c2/8",
+    "b3/c2/10",
+    "b3/c2/15",
+    "b3/c2/18",
+    "b3/c2/19",
+    "b3/c2/20",
+    "b3/c2/21",
+    "b3/c2/22",
+    "b3/c2/23",
+    "b3/c2/26",
+    "b3/c2/28",
+    "b3/c2/30",
+    "b3/c2/33",
+    "b3/c2/35",
+    "b3/c2/37",
+    "b3/c2/39",
+    "b3/c2/42",
+    "b3/c2/44",
+    "b3/c2/47",
+    "b3/c3/2",
+    "b3/c3/3",
+    "b3/c3/4",
+    "b3/c3/7",
+    "b3/c3/9",
+    "b3/c3/11",
+    "b3/c3/13",
+    "b3/c3/15",
+    "b3/c3/18",
+    "b3/c3/19",
+    "b3/c3/20",
+    "b3/c3/22",
+    "b3/c3/24",
+    "b3/c4/1",
+    "b3/c4/4",
+    "b3/c4/6",
+    "b3/c4/8",
+    "b3/c4/9",
+    "b3/c4/23",
+    "b3/c4/24",
+    "b3/c4/27",
+    "b3/c4/29",
+    "b3/c4/31",
+    "b3/c4/33",
+    "b3/c4/37",
+    "b3/c4/39",
+    "b3/c4/41",
+    "b3/c4/43",
+    "b3/c5/3",
+    "b3/c5/6",
+    "b3/c5/15",
+    "b3/c5/22",
+    "b3/c5/25",
+    "b3/c5/26",
+    "b3/c5/27",
+    "b3/c5/29",
+    "b3/c5/30",
+    "b3/c5/31",
+    "b3/c5/33",
+    "b3/c6/2",
+    "b3/c6/3",
+    "b3/c6/4",
+    "b3/c6/8",
+    "b3/c6/10",
+    "b3/c6/11",
+    "b3/c6/12",
+    "b3/c6/14",
+    "b3/c6/18",
+    "b3/c6/20",
+    "b3/c6/23",
+    "b3/c6/25",
+    "b3/c6/26",
+    "b3/c6/27",
+    "b3/c6/32",
+    "b3/c6/33",
+    "b3/c6/36",
+    "b3/c6/42",
+    "b4/c1/1",
+    "b4/c1/2",
+    "b4/c1/6",
+    "b4/c1/11",
+    "b4/c1/12",
+    "b4/c1/13",
+    "b4/c1/15",
+    "b4/c1/16",
+    "b4/c1/17",
+    "b4/c1/18",
+    "b4/c1/20",
+    "b4/c1/24",
+    "b4/c1/28",
+    "b4/c1/29",
+    "b4/c1/31",
+    "b4/c1/32",
+    "b4/c1/35",
+    "b4/c1/37",
+    "b4/c1/38",
+    "b4/c1/42",
+    "b4/c1/48",
+    "b4/c1/51",
+    "b4/c1/52",
+    "b4/c2/7",
+    "b4/c2/8",
+    "b4/c2/10",
+    "b4/c2/12",
+    "b4/c2/13",
+    "b4/c2/16",
+    "b4/c2/17",
+    "b4/c2/20",
+    "b4/c2/23",
+    "b4/c2/25",
+    "b4/c2/27",
+    "b4/c2/33",
+    "b4/c2/34",
+    "b4/c2/36",
+    "b4/c2/38",
+    "b4/c2/39",
+    "b4/c2/41",
+    "b4/c2/42",
+    "b4/c2/48",
+    "b4/c2/49",
+    "b4/c2/50",
+    "b4/c2/54",
+    "b4/c2/55",
+    "b4/c2/56",
+    "b4/c2/57",
+    "b4/c2/60",
+    "b4/c2/62",
+    "b4/c2/63",
+    "b4/c2/65",
+    "b4/c2/66",
+    "b4/c3/1",
+    "b4/c3/2",
+    "b4/c3/3",
+    "b4/c3/7",
+    "b4/c3/10",
+    "b4/c3/11",
+    "b4/c3/13",
+    "b4/c3/33",
+    "b4/c3/36",
+    "b4/c3/38",
+    "b4/c3/39",
+    "b4/c3/41",
+    "b4/c3/43",
+    "b4/c3/45",
+    "b4/c3/46",
+    "b4/c3/47",
+    "b4/c3/48",
+    "b4/c3/51",
+    "b4/c3/52",
+    "b4/c3/56",
+    "b4/c3/57",
+    "b4/c3/61",
+    "b4/c4/5",
+    "b4/c4/7",
+    "b4/c4/8",
+    "b4/c4/11",
+    "b4/c4/13",
+    "b4/c4/14",
+    "b4/c4/17",
+    "b4/c4/19",
+    "b4/c4/20",
+    "b4/c4/21",
+    "b4/c4/23",
+    "b4/c4/25",
+    "b4/c4/26",
+    "b4/c4/29",
+    "b4/c4/33",
+    "b4/c4/35",
+    "b4/c4/39",
+    "b4/c4/40",
+    "b4/c4/44",
+    "b4/c4/47",
+    "b4/c4/50",
+    "b4/c4/51",
+    "b4/c4/52",
+    "b4/c4/54",
+    "b4/c4/55",
+    "b4/c4/56",
+    "b4/c4/65",
+    "b4/c4/66",
+    "b4/c5/2",
+    "b4/c5/4",
+    "b4/c5/6",
+    "b4/c5/8",
+    "b4/c5/9",
+    "b4/c5/12",
+    "b4/c5/15",
+    "b4/c5/17",
+    "b4/c5/20",
+    "b4/c5/22",
+    "b4/c5/24",
+    "b4/c5/27",
+    "b4/c5/28",
+    "b4/c5/29",
+    "b4/c5/30",
+    "b4/c5/31",
+    "b4/c5/32",
+    "b4/c5/33",
+    "b4/c6/1",
+    "b4/c6/4",
+    "b4/c6/12",
+    "b4/c6/16",
+    "b4/c6/18",
+    "b4/c6/19",
+    "b4/c6/20",
+    "b4/c6/24",
+    "b4/c6/27",
+    "b4/c6/28",
+    "b4/c6/32",
+    "b4/c6/34",
+    "b4/c6/44",
+    "b4/c6/46",
+    "b4/c6/48",
+    "b4/c6/50",
+    "b4/c6/51",
+    "b4/c6/52",
+    "b4/c6/54",
+    "b4/c6/56",
+    "b4/c6/59",
+    "b4/c6/60",
+    "b4/c6/61",
+    "b4/c6/63",
+    "b4/c6/64",
+    "b4/c6/65",
+    "b4/c6/66",
+    "b4/c6/71",
+    "b4/c6/73",
+    "b5/c1/1",
+    "b5/c1/3",
+    "b5/c1/4",
+    "b5/c1/5",
+    "b5/c1/8",
+    "b5/c1/10",
+    "b5/c1/12",
+    "b5/c1/13",
+    "b5/c1/15",
+    "b5/c1/17",
+    "b5/c1/19",
+    "b5/c1/22",
+    "b5/c1/35",
+    "b5/c1/38",
+    "b5/c1/39",
+    "b5/c1/40",
+    "b5/c1/42",
+    "b5/c1/45",
+    "b5/c1/47",
+    "b5/c1/48",
+    "b5/c1/54",
+    "b5/c1/56",
+    "b5/c1/58",
+    "b5/c2/3",
+    "b5/c2/6",
+    "b5/c2/8",
+    "b5/c2/12",
+    "b5/c2/14",
+    "b5/c2/16",
+    "b5/c2/17",
+    "b5/c2/20",
+    "b5/c2/22",
+    "b5/c2/23",
+    "b5/c2/25",
+    "b5/c2/26",
+    "b5/c2/30",
+    "b5/c2/31",
+    "b5/c2/34",
+    "b5/c2/35",
+    "b5/c2/42",
+    "b5/c3/1",
+    "b5/c3/5",
+    "b5/c3/8",
+    "b5/c3/16",
+    "b5/c3/18",
+    "b5/c3/19",
+    "b5/c3/20",
+    "b5/c3/21",
+    "b5/c3/22",
+    "b5/c3/23",
+    "b5/c3/25",
+    "b5/c3/26",
+    "b5/c3/27",
+    "b5/c4/1",
+    "b5/c4/3",
+    "b5/c4/5",
+    "b5/c4/6",
+    "b5/c4/7",
+    "b5/c4/12",
+    "b5/c4/14",
+    "b5/c4/18",
+    "b5/c4/20",
+    "b5/c4/22",
+    "b5/c4/23",
+    "b5/c4/26",
+    "b5/c4/28",
+    "b5/c4/29",
+    "b5/c4/32",
+    "b5/c4/33",
+    "b5/c4/34",
+    "b5/c4/36",
+    "b5/c4/38",
+    "b5/c4/42",
+    "b5/c4/43",
+    "b5/c4/47",
+    "b5/c4/50",
+    "b5/c4/53",
+    "b5/c4/54",
+    "b5/c4/55",
+    "b5/c4/56",
+    "b5/c4/57",
+    "b5/c4/59",
+    "b5/c4/61",
+    "b5/c4/64",
+    "b5/c4/66",
+    "b5/c4/68",
+    "b5/c4/71",
+    "b5/c4/74",
+    "b5/c4/75",
+    "b5/c4/77",
+    "b5/c4/81",
+    "b5/c4/83",
+    "b5/c4/85",
+    "b5/c4/90",
+    "b5/c5/2",
+    "b5/c5/3",
+    "b5/c5/5",
+    "b5/c5/7",
+    "b5/c5/9",
+    "b5/c5/11",
+    "b5/c5/12",
+    "b5/c5/13",
+    "b5/c5/14",
+    "b5/c5/17",
+    "b5/c5/19",
+    "b5/c5/21",
+    "b5/c5/23",
+    "b5/c5/25",
+    "b5/c5/27",
+    "b5/c5/30",
+    "b5/c5/32",
+    "b5/c5/33",
+    "b5/c5/37",
+    "b5/c5/39",
+    "b5/c5/41",
+    "b5/c5/47",
+    "b5/c5/52",
+    "b5/c5/56",
+    "b5/c5/62",
+    "b5/c5/64",
+    "b5/c5/65",
+    "b5/c6/1",
+    "b5/c6/2",
+    "b5/c6/3",
+    "b5/c6/4",
+    "b5/c6/5",
+    "b5/c6/7",
+    "b5/c6/9",
+    "b5/c6/11",
+    "b5/c6/12",
+    "b5/c6/15",
+    "b5/c6/17",
+    "b5/c6/18",
+    "b5/c6/19",
+    "b5/c6/20",
+    "b5/c6/21",
+    "b5/c6/22",
+    "b5/c6/25",
+    "b5/c6/26",
+    "b5/c6/27",
+    "b5/c6/30",
+    "b5/c6/31",
+    "b5/c6/32",
+    "b5/c6/35",
+    "b5/c6/37",
+    "b5/c6/41",
+    "b5/c6/42",
+    "b5/c6/43",
+    "b5/c6/45",
+    "b5/c6/47",
+    "b5/c6/48",
+    "b5/c6/49",
+    "b5/c6/53",
+    "b5/c6/54",
+    "b5/c6/56",
+    "b5/c6/62",
+    "b5/c6/63",
+    "b5/c6/64",
+    "b5/c6/70",
+    "b5/c6/72",
+    "b5/c7/1",
+    "b5/c7/6",
+    "b5/c7/11",
+    "b5/c7/13",
+    "b5/c7/19",
+    "b5/c7/21",
+    "b5/c7/23",
+    "b5/c7/25",
+    "b5/c7/27",
+    "b5/c7/28",
+    "b5/c7/30",
+    "b5/c8/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-daniel",
+   "label": "Sir Daniel",
+   "matchNames": [
+    "Sir Daniel Brackley",
+    "Sir Daniel",
+    "Daniel"
+   ],
+   "units": [
+    "prologue/3",
+    "prologue/4",
+    "prologue/9",
+    "prologue/10",
+    "prologue/11",
+    "prologue/12",
+    "prologue/13",
+    "prologue/16",
+    "prologue/17",
+    "prologue/44",
+    "prologue/46",
+    "prologue/47",
+    "prologue/63",
+    "prologue/82",
+    "prologue/83",
+    "prologue/86",
+    "prologue/89",
+    "prologue/90",
+    "prologue/108",
+    "prologue/118",
+    "prologue/119",
+    "prologue/124",
+    "b1/c1/1",
+    "b1/c1/2",
+    "b1/c1/3",
+    "b1/c1/5",
+    "b1/c1/9",
+    "b1/c1/15",
+    "b1/c1/17",
+    "b1/c1/21",
+    "b1/c1/22",
+    "b1/c1/24",
+    "b1/c1/26",
+    "b1/c1/29",
+    "b1/c1/34",
+    "b1/c1/38",
+    "b1/c1/40",
+    "b1/c1/41",
+    "b1/c1/45",
+    "b1/c1/52",
+    "b1/c1/54",
+    "b1/c1/55",
+    "b1/c1/56",
+    "b1/c1/62",
+    "b1/c1/63",
+    "b1/c1/65",
+    "b1/c1/69",
+    "b1/c1/72",
+    "b1/c1/74",
+    "b1/c2/22",
+    "b1/c2/39",
+    "b1/c2/51",
+    "b1/c3/18",
+    "b1/c3/25",
+    "b1/c3/26",
+    "b1/c3/30",
+    "b1/c3/57",
+    "b1/c4/15",
+    "b1/c4/37",
+    "b1/c4/40",
+    "b1/c4/53",
+    "b1/c5/12",
+    "b1/c5/14",
+    "b1/c5/17",
+    "b1/c5/48",
+    "b1/c5/50",
+    "b1/c6/14",
+    "b1/c7/50",
+    "b1/c7/51",
+    "b1/c7/52",
+    "b1/c7/54",
+    "b1/c7/55",
+    "b1/c7/56",
+    "b1/c7/59",
+    "b1/c7/63",
+    "b1/c7/72",
+    "b1/c7/76",
+    "b1/c7/80",
+    "b1/c7/81",
+    "b2/c1/3",
+    "b2/c1/4",
+    "b2/c1/5",
+    "b2/c1/15",
+    "b2/c1/20",
+    "b2/c1/23",
+    "b2/c1/26",
+    "b2/c1/27",
+    "b2/c1/28",
+    "b2/c1/47",
+    "b2/c1/48",
+    "b2/c1/63",
+    "b2/c1/72",
+    "b2/c1/75",
+    "b2/c2/1",
+    "b2/c2/2",
+    "b2/c2/4",
+    "b2/c2/5",
+    "b2/c2/7",
+    "b2/c2/10",
+    "b2/c2/11",
+    "b2/c2/14",
+    "b2/c2/17",
+    "b2/c2/20",
+    "b2/c2/23",
+    "b2/c2/27",
+    "b2/c2/28",
+    "b2/c2/32",
+    "b2/c2/37",
+    "b2/c2/40",
+    "b2/c2/44",
+    "b2/c3/2",
+    "b2/c3/3",
+    "b2/c3/34",
+    "b2/c3/40",
+    "b2/c3/59",
+    "b2/c3/62",
+    "b2/c3/69",
+    "b2/c4/16",
+    "b2/c4/17",
+    "b2/c4/19",
+    "b2/c4/21",
+    "b2/c4/30",
+    "b2/c4/32",
+    "b2/c5/13",
+    "b2/c5/18",
+    "b2/c5/26",
+    "b2/c5/27",
+    "b2/c5/53",
+    "b2/c5/59",
+    "b2/c5/61",
+    "b2/c5/62",
+    "b2/c5/65",
+    "b3/c1/2",
+    "b3/c1/10",
+    "b3/c1/17",
+    "b3/c1/18",
+    "b3/c1/21",
+    "b3/c1/23",
+    "b3/c1/25",
+    "b3/c1/27",
+    "b3/c1/29",
+    "b3/c1/34",
+    "b3/c1/50",
+    "b3/c1/52",
+    "b3/c2/5",
+    "b3/c2/8",
+    "b3/c2/13",
+    "b3/c2/36",
+    "b3/c2/37",
+    "b3/c2/38",
+    "b3/c2/40",
+    "b3/c2/44",
+    "b3/c3/16",
+    "b3/c3/19",
+    "b3/c3/20",
+    "b3/c4/3",
+    "b3/c4/35",
+    "b4/c1/17",
+    "b4/c1/18",
+    "b4/c1/25",
+    "b4/c1/37",
+    "b4/c1/39",
+    "b4/c1/42",
+    "b4/c2/1",
+    "b4/c2/2",
+    "b4/c2/4",
+    "b4/c2/55",
+    "b4/c3/15",
+    "b4/c3/18",
+    "b4/c3/19",
+    "b4/c3/21",
+    "b4/c3/22",
+    "b4/c3/27",
+    "b4/c4/11",
+    "b4/c4/33",
+    "b4/c4/37",
+    "b4/c4/40",
+    "b4/c4/42",
+    "b4/c4/45",
+    "b4/c4/51",
+    "b4/c4/54",
+    "b4/c4/57",
+    "b4/c4/60",
+    "b4/c4/64",
+    "b4/c5/21",
+    "b4/c5/22",
+    "b4/c5/24",
+    "b4/c5/32",
+    "b4/c6/2",
+    "b4/c6/20",
+    "b5/c2/20",
+    "b5/c4/5",
+    "b5/c4/7",
+    "b5/c4/14",
+    "b5/c4/40",
+    "b5/c4/55",
+    "b5/c4/72",
+    "b5/c4/76",
+    "b5/c5/1",
+    "b5/c5/2",
+    "b5/c5/4",
+    "b5/c5/11",
+    "b5/c5/26",
+    "b5/c6/2",
+    "b5/c6/12",
+    "b5/c6/27",
+    "b5/c6/52",
+    "b5/c6/55",
+    "b5/c7/6",
+    "b5/c7/8",
+    "b5/c7/13",
+    "b5/c7/14",
+    "b5/c7/16",
+    "b5/c7/18",
+    "b5/c7/22",
+    "b5/c7/30",
+    "b5/c7/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "matcham",
+   "label": "Matcham",
+   "matchNames": [
+    "Matcham"
+   ],
+   "units": [
+    "b1/c2/27",
+    "b1/c2/35",
+    "b1/c2/37",
+    "b1/c2/39",
+    "b1/c2/41",
+    "b1/c2/43",
+    "b1/c2/53",
+    "b1/c3/7",
+    "b1/c3/9",
+    "b1/c3/12",
+    "b1/c3/14",
+    "b1/c3/33",
+    "b1/c3/42",
+    "b1/c3/48",
+    "b1/c3/52",
+    "b1/c3/54",
+    "b1/c3/56",
+    "b1/c3/58",
+    "b1/c3/64",
+    "b1/c3/68",
+    "b1/c3/69",
+    "b1/c4/1",
+    "b1/c4/2",
+    "b1/c4/9",
+    "b1/c4/11",
+    "b1/c4/16",
+    "b1/c4/21",
+    "b1/c4/50",
+    "b1/c5/1",
+    "b1/c5/2",
+    "b1/c5/4",
+    "b1/c5/6",
+    "b1/c5/9",
+    "b1/c5/12",
+    "b1/c5/14",
+    "b1/c5/16",
+    "b1/c5/18",
+    "b1/c5/20",
+    "b1/c5/23",
+    "b1/c5/26",
+    "b1/c5/28",
+    "b1/c5/30",
+    "b1/c5/33",
+    "b1/c5/40",
+    "b1/c5/41",
+    "b1/c5/43",
+    "b1/c5/45",
+    "b1/c5/47",
+    "b1/c5/56",
+    "b1/c5/58",
+    "b1/c5/63",
+    "b1/c6/4",
+    "b1/c6/8",
+    "b1/c6/9",
+    "b1/c6/15",
+    "b1/c6/18",
+    "b1/c6/20",
+    "b1/c6/23",
+    "b1/c6/28",
+    "b1/c6/30",
+    "b1/c6/31",
+    "b1/c6/33",
+    "b1/c6/35",
+    "b1/c6/36",
+    "b1/c6/38",
+    "b1/c6/41",
+    "b1/c6/43",
+    "b1/c6/49",
+    "b1/c6/52",
+    "b1/c6/54",
+    "b1/c7/5",
+    "b1/c7/7",
+    "b1/c7/10",
+    "b1/c7/12",
+    "b1/c7/17",
+    "b1/c7/19",
+    "b1/c7/22",
+    "b1/c7/25",
+    "b1/c7/27",
+    "b1/c7/30",
+    "b1/c7/36",
+    "b1/c7/38",
+    "b1/c7/42",
+    "b1/c7/44",
+    "b1/c7/47",
+    "b1/c7/48",
+    "b1/c7/50",
+    "b1/c7/52",
+    "b1/c7/57",
+    "b1/c7/69",
+    "b1/c7/70",
+    "b1/c7/72",
+    "b1/c7/76",
+    "b1/c7/78",
+    "b1/c7/80",
+    "b2/c1/62",
+    "b2/c1/63",
+    "b2/c2/61",
+    "b2/c3/5",
+    "b2/c3/13",
+    "b2/c3/16",
+    "b2/c3/21",
+    "b2/c3/26",
+    "b2/c3/28",
+    "b2/c3/36",
+    "b2/c3/38",
+    "b2/c3/42",
+    "b2/c3/44",
+    "b4/c2/28",
+    "b4/c2/30",
+    "b4/c2/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lawless",
+   "label": "Lawless",
+   "matchNames": [
+    "Lawless"
+   ],
+   "units": [
+    "b1/c4/31",
+    "b1/c4/38",
+    "b1/c4/40",
+    "b1/c4/41",
+    "b2/c5/34",
+    "b2/c5/37",
+    "b2/c5/40",
+    "b2/c5/41",
+    "b2/c5/44",
+    "b2/c5/45",
+    "b2/c5/46",
+    "b2/c5/49",
+    "b2/c5/50",
+    "b2/c5/53",
+    "b2/c5/54",
+    "b3/c1/12",
+    "b3/c2/33",
+    "b3/c2/34",
+    "b3/c4/5",
+    "b3/c4/6",
+    "b3/c4/8",
+    "b3/c4/9",
+    "b3/c4/10",
+    "b3/c4/11",
+    "b3/c4/14",
+    "b3/c4/16",
+    "b3/c4/18",
+    "b3/c4/19",
+    "b3/c4/21",
+    "b3/c4/38",
+    "b3/c4/46",
+    "b3/c4/48",
+    "b3/c4/49",
+    "b3/c5/7",
+    "b3/c5/8",
+    "b3/c5/9",
+    "b3/c5/11",
+    "b3/c5/15",
+    "b3/c5/16",
+    "b3/c5/17",
+    "b3/c5/20",
+    "b3/c5/21",
+    "b3/c5/23",
+    "b3/c5/25",
+    "b3/c5/26",
+    "b3/c5/30",
+    "b3/c6/22",
+    "b3/c6/24",
+    "b3/c6/30",
+    "b4/c1/3",
+    "b4/c1/4",
+    "b4/c1/7",
+    "b4/c1/8",
+    "b4/c1/9",
+    "b4/c1/10",
+    "b4/c1/11",
+    "b4/c1/13",
+    "b4/c1/17",
+    "b4/c1/18",
+    "b4/c1/21",
+    "b4/c1/24",
+    "b4/c1/26",
+    "b4/c1/29",
+    "b4/c1/31",
+    "b4/c1/33",
+    "b4/c1/41",
+    "b4/c1/48",
+    "b4/c1/51",
+    "b4/c2/60",
+    "b4/c2/61",
+    "b4/c2/62",
+    "b4/c2/65",
+    "b4/c3/1",
+    "b4/c3/7",
+    "b4/c3/12",
+    "b4/c4/14",
+    "b4/c4/16",
+    "b4/c4/18",
+    "b4/c4/22",
+    "b4/c4/24",
+    "b4/c4/25",
+    "b4/c4/26",
+    "b4/c4/27",
+    "b4/c4/39",
+    "b4/c4/44",
+    "b4/c4/51",
+    "b4/c4/54",
+    "b4/c4/65",
+    "b4/c5/2",
+    "b4/c5/5",
+    "b4/c5/7",
+    "b4/c5/28",
+    "b4/c6/1",
+    "b4/c6/5",
+    "b4/c6/12",
+    "b4/c6/16",
+    "b4/c6/18",
+    "b4/c6/47",
+    "b5/c1/1",
+    "b5/c8/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joanna",
+   "label": "Joanna",
+   "matchNames": [
+    "Joanna"
+   ],
+   "units": [
+    "b1/c1/68",
+    "b2/c3/34",
+    "b2/c3/35",
+    "b2/c3/37",
+    "b2/c3/40",
+    "b2/c3/43",
+    "b2/c3/48",
+    "b2/c3/67",
+    "b2/c4/1",
+    "b2/c4/5",
+    "b2/c4/10",
+    "b2/c4/13",
+    "b2/c4/17",
+    "b2/c4/21",
+    "b2/c5/18",
+    "b3/c2/8",
+    "b3/c4/2",
+    "b3/c5/1",
+    "b3/c6/18",
+    "b3/c6/19",
+    "b4/c2/33",
+    "b4/c2/39",
+    "b4/c2/45",
+    "b4/c2/46",
+    "b4/c2/50",
+    "b4/c2/61",
+    "b4/c3/30",
+    "b4/c3/38",
+    "b4/c3/45",
+    "b4/c4/61",
+    "b4/c4/63",
+    "b4/c4/66",
+    "b5/c4/3",
+    "b5/c4/6",
+    "b5/c4/7",
+    "b5/c4/81",
+    "b5/c5/3",
+    "b5/c5/28",
+    "b5/c5/32",
+    "b5/c5/45",
+    "b5/c5/63",
+    "b5/c5/65",
+    "b5/c6/1",
+    "b5/c6/13",
+    "b5/c6/20",
+    "b5/c6/29",
+    "b5/c6/30",
+    "b5/c6/32",
+    "b5/c6/39",
+    "b5/c6/41",
+    "b5/c6/43",
+    "b5/c6/44",
+    "b5/c6/45",
+    "b5/c6/48",
+    "b5/c6/49",
+    "b5/c8/5",
+    "b5/c8/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bennet",
+   "label": "Bennet",
+   "matchNames": [
+    "Maister Bennet Hatch",
+    "Bennet Hatch",
+    "Bennet"
+   ],
+   "units": [
+    "prologue/4",
+    "prologue/16",
+    "prologue/19",
+    "prologue/20",
+    "prologue/22",
+    "prologue/27",
+    "prologue/33",
+    "prologue/34",
+    "prologue/35",
+    "prologue/37",
+    "prologue/42",
+    "prologue/47",
+    "prologue/49",
+    "prologue/55",
+    "prologue/56",
+    "prologue/59",
+    "prologue/62",
+    "prologue/65",
+    "prologue/78",
+    "prologue/80",
+    "prologue/82",
+    "prologue/83",
+    "prologue/84",
+    "prologue/88",
+    "prologue/91",
+    "prologue/93",
+    "prologue/95",
+    "prologue/98",
+    "prologue/106",
+    "prologue/113",
+    "prologue/114",
+    "prologue/116",
+    "prologue/118",
+    "prologue/119",
+    "prologue/120",
+    "prologue/122",
+    "b1/c1/35",
+    "b1/c4/15",
+    "b2/c1/23",
+    "b2/c1/29",
+    "b2/c1/71",
+    "b2/c1/74",
+    "b2/c3/4",
+    "b2/c4/25",
+    "b2/c4/26",
+    "b2/c4/28",
+    "b2/c4/29",
+    "b2/c4/34",
+    "b5/c6/12",
+    "b5/c6/15",
+    "b5/c6/16",
+    "b5/c6/18",
+    "b5/c6/19",
+    "b5/c6/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hatch",
+   "label": "Hatch",
+   "matchNames": [
+    "Hatch"
+   ],
+   "units": [
+    "prologue/22",
+    "prologue/24",
+    "prologue/26",
+    "prologue/27",
+    "prologue/29",
+    "prologue/44",
+    "prologue/46",
+    "prologue/48",
+    "prologue/50",
+    "prologue/51",
+    "prologue/52",
+    "prologue/53",
+    "prologue/57",
+    "prologue/60",
+    "prologue/63",
+    "prologue/69",
+    "prologue/71",
+    "prologue/72",
+    "prologue/74",
+    "prologue/77",
+    "prologue/81",
+    "prologue/86",
+    "prologue/87",
+    "prologue/88",
+    "prologue/92",
+    "prologue/97",
+    "prologue/115",
+    "prologue/118",
+    "prologue/121",
+    "b1/c7/60",
+    "b1/c7/81",
+    "b2/c1/3",
+    "b2/c1/6",
+    "b2/c1/7",
+    "b2/c1/10",
+    "b2/c1/22",
+    "b2/c1/27",
+    "b2/c1/30",
+    "b2/c1/31",
+    "b2/c1/73",
+    "b2/c2/60",
+    "b2/c3/2",
+    "b2/c3/3",
+    "b2/c4/27",
+    "b2/c4/31",
+    "b2/c4/35",
+    "b5/c6/17",
+    "b5/c6/20",
+    "b5/c6/24",
+    "b5/c7/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-oliver",
+   "label": "Sir Oliver",
+   "matchNames": [
+    "Sir Oliver"
+   ],
+   "units": [
+    "prologue/4",
+    "prologue/9",
+    "prologue/24",
+    "prologue/29",
+    "prologue/50",
+    "prologue/67",
+    "prologue/75",
+    "prologue/79",
+    "prologue/83",
+    "prologue/84",
+    "prologue/87",
+    "prologue/99",
+    "prologue/102",
+    "prologue/112",
+    "prologue/115",
+    "prologue/118",
+    "prologue/123",
+    "prologue/124",
+    "b1/c1/1",
+    "b1/c1/36",
+    "b2/c1/10",
+    "b2/c1/30",
+    "b2/c1/50",
+    "b2/c1/54",
+    "b2/c1/57",
+    "b2/c1/63",
+    "b2/c2/1",
+    "b2/c2/4",
+    "b2/c2/10",
+    "b2/c2/21",
+    "b2/c2/24",
+    "b2/c2/26",
+    "b2/c2/30",
+    "b2/c2/36",
+    "b2/c2/46",
+    "b2/c2/48",
+    "b2/c2/50",
+    "b2/c2/51",
+    "b2/c3/5",
+    "b2/c4/2",
+    "b4/c3/50",
+    "b4/c3/56",
+    "b4/c3/57",
+    "b4/c3/58",
+    "b4/c3/62",
+    "b4/c4/3",
+    "b4/c4/16",
+    "b4/c4/40",
+    "b4/c4/51",
+    "b5/c4/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-foxham",
+   "label": "Lord Foxham",
+   "matchNames": [
+    "Lord Foxham",
+    "Foxham"
+   ],
+   "units": [
+    "b2/c4/17",
+    "b3/c3/14",
+    "b3/c3/16",
+    "b3/c3/18",
+    "b3/c3/19",
+    "b3/c3/23",
+    "b3/c4/2",
+    "b3/c4/8",
+    "b3/c4/23",
+    "b3/c4/33",
+    "b3/c4/36",
+    "b3/c4/38",
+    "b3/c4/45",
+    "b3/c5/1",
+    "b3/c5/4",
+    "b3/c5/5",
+    "b3/c5/33",
+    "b3/c6/2",
+    "b3/c6/9",
+    "b3/c6/32",
+    "b3/c6/41",
+    "b4/c1/1",
+    "b4/c1/17",
+    "b4/c6/23",
+    "b5/c1/1",
+    "b5/c1/38",
+    "b5/c1/41",
+    "b5/c1/46",
+    "b5/c1/48",
+    "b5/c6/34",
+    "b5/c6/52",
+    "b5/c6/53",
+    "b5/c6/54",
+    "b5/c6/63",
+    "b5/c6/65",
+    "b5/c6/67",
+    "b5/c6/68",
+    "b5/c6/69",
+    "b5/c6/72",
+    "b5/c7/1",
+    "b5/c7/3",
+    "b5/c8/1",
+    "b5/c8/2",
+    "b5/c8/8",
+    "b5/c8/11",
+    "b5/c8/13",
+    "b5/c8/19",
+    "b5/c8/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard",
+   "label": "Richard",
+   "matchNames": [
+    "Richard"
+   ],
+   "units": [
+    "prologue/12",
+    "prologue/62",
+    "b1/c1/36",
+    "b1/c1/37",
+    "b1/c2/27",
+    "b1/c4/49",
+    "b2/c1/52",
+    "b2/c1/58",
+    "b3/c4/35",
+    "b3/c4/38",
+    "b3/c4/47",
+    "b4/c1/34",
+    "b4/c1/53",
+    "b4/c2/60",
+    "b4/c3/59",
+    "b4/c4/4",
+    "b5/c1/7",
+    "b5/c1/52",
+    "b5/c2/13",
+    "b5/c2/38",
+    "b5/c3/11",
+    "b5/c3/24",
+    "b5/c4/11",
+    "b5/c4/40",
+    "b5/c4/63",
+    "b5/c4/67",
+    "b5/c4/87",
+    "b5/c5/43",
+    "b5/c5/58",
+    "b5/c6/52",
+    "b5/c6/55",
+    "b5/c6/62",
+    "b5/c7/15",
+    "b5/c7/17",
+    "b5/c7/32",
+    "b5/c7/34",
+    "b5/c8/14",
+    "b5/c8/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jack",
+   "label": "Jack",
+   "matchNames": [
+    "Jack"
+   ],
+   "units": [
+    "b1/c3/45",
+    "b1/c3/51",
+    "b1/c3/53",
+    "b1/c3/57",
+    "b1/c3/59",
+    "b1/c3/61",
+    "b1/c3/63",
+    "b1/c3/65",
+    "b1/c4/6",
+    "b1/c5/3",
+    "b1/c5/8",
+    "b1/c5/11",
+    "b1/c5/15",
+    "b1/c5/17",
+    "b1/c5/42",
+    "b1/c5/49",
+    "b1/c5/68",
+    "b1/c7/6",
+    "b1/c7/11",
+    "b1/c7/31",
+    "b1/c7/59",
+    "b1/c7/78",
+    "b2/c3/23",
+    "b2/c3/37",
+    "b2/c3/46",
+    "b2/c3/50",
+    "b2/c3/65",
+    "b2/c4/14",
+    "b2/c4/22",
+    "b2/c5/60",
+    "b2/c5/61",
+    "b3/c1/44",
+    "b3/c4/28",
+    "b3/c4/29",
+    "b4/c6/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gloucester",
+   "label": "Gloucester",
+   "matchNames": [
+    "the Duke of Gloucester",
+    "Richard of Gloucester",
+    "Gloucester"
+   ],
+   "notNames": [
+    "Lord Duke of Gloucester",
+    "Duke of Gloucester",
+    "Lord of Gloucester"
+   ],
+   "units": [
+    "b3/c6/13",
+    "b5/c1/37",
+    "b5/c1/44",
+    "b5/c1/50",
+    "b5/c1/53",
+    "b5/c1/54",
+    "b5/c1/56",
+    "b5/c2/5",
+    "b5/c2/8",
+    "b5/c2/11",
+    "b5/c2/22",
+    "b5/c2/34",
+    "b5/c2/36",
+    "b5/c4/2",
+    "b5/c4/36",
+    "b5/c4/41",
+    "b5/c4/48",
+    "b5/c4/51",
+    "b5/c4/55",
+    "b5/c6/53",
+    "b5/c6/54",
+    "b5/c6/57",
+    "b5/c6/60",
+    "b5/c6/68",
+    "b5/c8/8",
+    "b5/c8/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "appleyard",
+   "label": "Appleyard",
+   "matchNames": [
+    "Appleyard"
+   ],
+   "units": [
+    "prologue/17",
+    "prologue/28",
+    "prologue/30",
+    "prologue/34",
+    "prologue/39",
+    "prologue/40",
+    "prologue/43",
+    "prologue/45",
+    "prologue/47",
+    "prologue/51",
+    "prologue/58",
+    "prologue/69",
+    "prologue/70",
+    "prologue/73",
+    "prologue/74",
+    "prologue/83",
+    "prologue/88",
+    "b1/c2/34",
+    "b1/c4/42",
+    "b1/c4/51",
+    "b1/c5/48",
+    "b2/c1/7",
+    "b2/c1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "selden",
+   "label": "Selden",
+   "matchNames": [
+    "Selden"
+   ],
+   "units": [
+    "b1/c1/7",
+    "b1/c1/19",
+    "b1/c1/21",
+    "b1/c1/37",
+    "b1/c1/42",
+    "b1/c1/64",
+    "b1/c1/74",
+    "b1/c1/75",
+    "b1/c5/48",
+    "b1/c5/50",
+    "b1/c5/53",
+    "b1/c5/54",
+    "b1/c5/56",
+    "b1/c5/57",
+    "b1/c5/58",
+    "b1/c5/62",
+    "b1/c7/60",
+    "b1/c7/62",
+    "b1/c7/64",
+    "b2/c1/5",
+    "b2/c1/6",
+    "b2/c1/7",
+    "b2/c1/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tom",
+   "label": "Tom",
+   "matchNames": [
+    "Tom"
+   ],
+   "units": [
+    "prologue/82",
+    "b3/c4/17",
+    "b3/c4/44",
+    "b4/c6/15",
+    "b4/c6/18",
+    "b4/c6/19",
+    "b4/c6/22",
+    "b4/c6/25",
+    "b4/c6/26",
+    "b4/c6/31",
+    "b4/c6/35",
+    "b4/c6/37",
+    "b4/c6/39",
+    "b4/c6/41",
+    "b4/c6/42",
+    "b4/c6/54",
+    "b4/c6/60",
+    "b4/c6/64",
+    "b4/c6/66",
+    "b5/c4/60",
+    "b5/c8/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arblaster",
+   "label": "Arblaster",
+   "matchNames": [
+    "Arblaster"
+   ],
+   "notNames": [
+    "Arblaster’s Gascony"
+   ],
+   "units": [
+    "b3/c4/13",
+    "b4/c6/11",
+    "b4/c6/13",
+    "b4/c6/19",
+    "b4/c6/21",
+    "b4/c6/26",
+    "b4/c6/36",
+    "b4/c6/37",
+    "b4/c6/41",
+    "b4/c6/46",
+    "b4/c6/47",
+    "b4/c6/48",
+    "b4/c6/49",
+    "b4/c6/54",
+    "b4/c6/60",
+    "b4/c6/64",
+    "b5/c4/57",
+    "b5/c4/60",
+    "b5/c4/61",
+    "b5/c5/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greensheve",
+   "label": "Greensheve",
+   "matchNames": [
+    "Greensheve"
+   ],
+   "units": [
+    "b2/c5/36",
+    "b2/c5/39",
+    "b2/c5/40",
+    "b3/c1/12",
+    "b3/c1/38",
+    "b3/c1/47",
+    "b3/c1/51",
+    "b3/c1/54",
+    "b3/c1/56",
+    "b3/c1/57",
+    "b3/c1/60",
+    "b3/c2/3",
+    "b3/c2/5",
+    "b3/c2/7",
+    "b3/c2/11",
+    "b3/c5/33",
+    "b3/c6/27",
+    "b3/c6/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alicia",
+   "label": "Alicia",
+   "matchNames": [
+    "Alicia"
+   ],
+   "units": [
+    "b5/c5/40",
+    "b5/c5/53",
+    "b5/c5/54",
+    "b5/c6/5",
+    "b5/c6/6",
+    "b5/c6/11",
+    "b5/c6/39",
+    "b5/c6/40",
+    "b5/c6/42",
+    "b5/c6/46",
+    "b5/c6/48",
+    "b5/c6/50",
+    "b5/c8/9",
+    "b5/c8/15",
+    "b5/c8/18",
+    "b5/c8/20",
+    "b5/c8/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-shoreby",
+   "label": "Lord Shoreby",
+   "matchNames": [
+    "Lord Shoreby"
+   ],
+   "units": [
+    "b3/c1/2",
+    "b3/c1/29",
+    "b3/c2/8",
+    "b3/c3/20",
+    "b4/c2/2",
+    "b4/c2/36",
+    "b4/c2/56",
+    "b4/c3/3",
+    "b4/c3/18",
+    "b4/c3/20",
+    "b4/c3/23",
+    "b4/c3/24",
+    "b4/c3/27",
+    "b4/c4/10",
+    "b4/c4/30",
+    "b4/c4/31",
+    "b5/c4/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-richard",
+   "label": "Sir Richard",
+   "matchNames": [
+    "Sir Richard"
+   ],
+   "units": [
+    "b5/c2/24",
+    "b5/c2/39",
+    "b5/c2/41",
+    "b5/c3/7",
+    "b5/c3/10",
+    "b5/c4/37",
+    "b5/c4/41",
+    "b5/c4/49",
+    "b5/c4/65",
+    "b5/c5/6",
+    "b5/c5/8",
+    "b5/c5/54",
+    "b5/c6/69",
+    "b5/c8/5",
+    "b5/c8/6",
+    "b5/c8/7",
+    "b5/c8/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ellis",
+   "label": "Ellis",
+   "matchNames": [
+    "Ellis"
+   ],
+   "units": [
+    "b1/c4/42",
+    "b1/c4/44",
+    "b1/c4/46",
+    "b1/c4/50",
+    "b1/c4/54",
+    "b1/c5/12",
+    "b2/c5/36",
+    "b2/c5/54",
+    "b2/c5/55",
+    "b2/c5/56",
+    "b2/c5/57",
+    "b2/c5/59",
+    "b4/c1/17",
+    "b4/c4/18",
+    "b4/c4/19",
+    "b5/c7/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-shelton",
+   "label": "Richard Shelton",
+   "matchNames": [
+    "Richard Shelton"
+   ],
+   "units": [
+    "b1/c1/33",
+    "b1/c2/56",
+    "b1/c5/12",
+    "b2/c2/49",
+    "b2/c2/57",
+    "b3/c1/1",
+    "b3/c2/13",
+    "b3/c4/2",
+    "b4/c3/29",
+    "b4/c4/41",
+    "b4/c4/60",
+    "b5/c1/57",
+    "b5/c2/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ellis-duckworth",
+   "label": "Ellis Duckworth",
+   "matchNames": [
+    "Ellis Duckworth"
+   ],
+   "units": [
+    "prologue/81",
+    "b1/c4/51",
+    "b1/c5/40",
+    "b1/c5/65",
+    "b2/c5/53",
+    "b3/c6/12",
+    "b4/c4/20",
+    "b4/c4/34",
+    "b4/c5/5",
+    "b5/c7/31",
+    "b5/c7/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugh",
+   "label": "Hugh",
+   "matchNames": [
+    "Hugh"
+   ],
+   "units": [
+    "b1/c3/15",
+    "b1/c3/20",
+    "b1/c3/21",
+    "b1/c3/22",
+    "b1/c3/27",
+    "b1/c3/30",
+    "b1/c3/31",
+    "b1/c3/32",
+    "b1/c3/34",
+    "b1/c3/36",
+    "b1/c3/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-risingham",
+   "label": "Lord Risingham",
+   "matchNames": [
+    "Lord Risingham"
+   ],
+   "notNames": [
+    "Lord Risingham’s niece"
+   ],
+   "units": [
+    "b4/c2/2",
+    "b4/c4/65",
+    "b4/c5/13",
+    "b4/c6/1",
+    "b4/c6/20",
+    "b5/c1/52",
+    "b5/c2/39",
+    "b5/c3/25",
+    "b5/c4/43",
+    "b5/c5/26",
+    "b5/c5/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-amend-all",
+   "label": "John Amend-All",
+   "matchNames": [
+    "John Amend-All"
+   ],
+   "units": [
+    "prologue/67",
+    "prologue/80",
+    "b1/c4/30",
+    "b1/c4/32",
+    "b1/c5/67",
+    "b2/c1/3",
+    "b2/c1/21",
+    "b2/c2/50",
+    "b2/c3/4",
+    "b2/c5/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "will",
+   "label": "Will",
+   "matchNames": [
+    "Will"
+   ],
+   "units": [
+    "b1/c1/63",
+    "b2/c2/15",
+    "b2/c5/58",
+    "b3/c3/5",
+    "b3/c3/17",
+    "b3/c6/9",
+    "b4/c1/6",
+    "b4/c1/32",
+    "b4/c6/41",
+    "b5/c5/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "carter",
+   "label": "Carter",
+   "matchNames": [
+    "Carter"
+   ],
+   "units": [
+    "b2/c1/12",
+    "b2/c1/30",
+    "b2/c1/32",
+    "b2/c1/33",
+    "b2/c1/39",
+    "b2/c1/41",
+    "b2/c1/43",
+    "b2/c1/52",
+    "b2/c1/72"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "catesby",
+   "label": "Catesby",
+   "matchNames": [
+    "Catesby"
+   ],
+   "units": [
+    "b5/c2/41",
+    "b5/c4/37",
+    "b5/c4/41",
+    "b5/c4/55",
+    "b5/c4/64",
+    "b5/c4/67",
+    "b5/c4/69",
+    "b5/c6/61",
+    "b5/c6/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "clipsby",
+   "label": "Clipsby",
+   "matchNames": [
+    "Clipsby"
+   ],
+   "units": [
+    "prologue/12",
+    "prologue/13",
+    "prologue/15",
+    "prologue/17",
+    "prologue/19",
+    "prologue/99",
+    "prologue/100",
+    "b1/c1/39",
+    "b1/c1/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joan",
+   "label": "Joan",
+   "matchNames": [
+    "Joan"
+   ],
+   "units": [
+    "b2/c5/1",
+    "b3/c3/25",
+    "b4/c2/9",
+    "b4/c2/41",
+    "b4/c2/53",
+    "b4/c3/37",
+    "b5/c7/1",
+    "b5/c7/3",
+    "b5/c8/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-richard",
+   "label": "Master Richard",
+   "matchNames": [
+    "Master Richard"
+   ],
+   "units": [
+    "prologue/11",
+    "prologue/70",
+    "prologue/102",
+    "b1/c2/15",
+    "b1/c2/35",
+    "b1/c2/41",
+    "b2/c2/12",
+    "b4/c1/5",
+    "b4/c5/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pirret",
+   "label": "Pirret",
+   "matchNames": [
+    "Pirret"
+   ],
+   "units": [
+    "b4/c6/45",
+    "b4/c6/47",
+    "b4/c6/48",
+    "b4/c6/49",
+    "b4/c6/55",
+    "b4/c6/57",
+    "b4/c6/62",
+    "b4/c6/64",
+    "b4/c6/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "capper",
+   "label": "Capper",
+   "matchNames": [
+    "Capper"
+   ],
+   "units": [
+    "b3/c1/12",
+    "b3/c1/13",
+    "b3/c1/16",
+    "b3/c1/36",
+    "b3/c1/37",
+    "b3/c1/54",
+    "b3/c1/56",
+    "b3/c2/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "condall",
+   "label": "Condall",
+   "matchNames": [
+    "Condall"
+   ],
+   "units": [
+    "b1/c1/10",
+    "b1/c1/14",
+    "b1/c1/15",
+    "b1/c1/16",
+    "b1/c1/17",
+    "b1/c1/18",
+    "b1/c1/19",
+    "b1/c1/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duckworth",
+   "label": "Duckworth",
+   "matchNames": [
+    "Duckworth"
+   ],
+   "notNames": [
+    "Duckworth and Shelton"
+   ],
+   "units": [
+    "b1/c1/50",
+    "b1/c7/67",
+    "b2/c5/49",
+    "b2/c5/56",
+    "b2/c5/61",
+    "b3/c2/13",
+    "b3/c4/1",
+    "b4/c4/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-matcham",
+   "label": "Master Matcham",
+   "matchNames": [
+    "Master Matcham"
+   ],
+   "units": [
+    "b1/c2/22",
+    "b1/c2/31",
+    "b1/c3/8",
+    "b1/c3/15",
+    "b1/c3/20",
+    "b1/c6/25",
+    "b1/c7/53",
+    "b2/c1/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hamley",
+   "label": "Hamley",
+   "matchNames": [
+    "Hamley"
+   ],
+   "units": [
+    "b2/c4/17",
+    "b2/c4/19",
+    "b2/c4/20",
+    "b3/c3/19",
+    "b3/c6/9",
+    "b5/c8/13",
+    "b5/c8/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joanna-sedley",
+   "label": "Joanna Sedley",
+   "matchNames": [
+    "Joanna Sedley"
+   ],
+   "units": [
+    "b2/c3/46",
+    "b3/c1/27",
+    "b3/c1/44",
+    "b4/c2/29",
+    "b4/c2/38",
+    "b5/c5/64",
+    "b5/c6/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "earl-risingham",
+   "label": "Earl Risingham",
+   "matchNames": [
+    "Earl Risingham"
+   ],
+   "units": [
+    "b1/c6/14",
+    "b3/c1/2",
+    "b4/c4/63",
+    "b4/c5/1",
+    "b4/c5/9",
+    "b5/c2/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-john",
+   "label": "Master John",
+   "matchNames": [
+    "Master John"
+   ],
+   "units": [
+    "b1/c1/29",
+    "b1/c1/30",
+    "b1/c1/60",
+    "b1/c1/71",
+    "b1/c5/46",
+    "b1/c6/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rutter",
+   "label": "Rutter",
+   "matchNames": [
+    "Rutter"
+   ],
+   "units": [
+    "b4/c3/40",
+    "b4/c3/41",
+    "b4/c3/47",
+    "b4/c4/2",
+    "b4/c4/54",
+    "b4/c5/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "throgmorton",
+   "label": "Throgmorton",
+   "matchNames": [
+    "Throgmorton"
+   ],
+   "units": [
+    "b2/c1/24",
+    "b2/c1/25",
+    "b2/c3/2",
+    "b2/c4/34",
+    "b2/c5/26",
+    "b4/c1/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dickon",
+   "label": "Dickon",
+   "matchNames": [
+    "Dickon"
+   ],
+   "units": [
+    "b1/c7/49",
+    "b3/c4/21",
+    "b5/c7/8",
+    "b5/c7/20",
+    "b5/c7/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hawksley",
+   "label": "Hawksley",
+   "matchNames": [
+    "Hawksley"
+   ],
+   "units": [
+    "b3/c2/41",
+    "b3/c2/44",
+    "b3/c5/5",
+    "b3/c6/27",
+    "b3/c6/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugh-ferryman",
+   "label": "Hugh Ferryman",
+   "matchNames": [
+    "Hugh Ferryman"
+   ],
+   "units": [
+    "b1/c3/6",
+    "b1/c3/14",
+    "b1/c3/38",
+    "b1/c3/44",
+    "b1/c3/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lady-brackley",
+   "label": "Lady Brackley",
+   "matchNames": [
+    "Lady Brackley"
+   ],
+   "units": [
+    "b2/c1/64",
+    "b4/c2/9",
+    "b4/c2/13",
+    "b4/c2/19",
+    "b5/c6/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lord-wensleydale",
+   "label": "Lord Wensleydale",
+   "matchNames": [
+    "Lord Wensleydale"
+   ],
+   "units": [
+    "b2/c5/26",
+    "b4/c1/37",
+    "b4/c3/3",
+    "b4/c5/24",
+    "b4/c5/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crookback",
+   "label": "Crookback",
+   "matchNames": [
+    "Crookback"
+   ],
+   "units": [
+    "b5/c1/48",
+    "b5/c3/10",
+    "b5/c3/25",
+    "b5/c6/53"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harry-shelton",
+   "label": "Harry Shelton",
+   "matchNames": [
+    "Harry Shelton"
+   ],
+   "units": [
+    "b1/c4/51",
+    "b1/c5/12",
+    "b2/c1/35",
+    "b3/c3/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "harry-the-fift",
+   "label": "Harry the Fift",
+   "matchNames": [
+    "Harry the Fift"
+   ],
+   "units": [
+    "prologue/20",
+    "prologue/32",
+    "prologue/37",
+    "prologue/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john",
+   "label": "John",
+   "matchNames": [
+    "John"
+   ],
+   "notNames": [
+    "St. John"
+   ],
+   "units": [
+    "b1/c1/68",
+    "b1/c3/37",
+    "b2/c5/51",
+    "b3/c2/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-matcham",
+   "label": "John Matcham",
+   "matchNames": [
+    "John Matcham"
+   ],
+   "units": [
+    "b1/c2/19",
+    "b1/c2/56",
+    "b4/c2/38",
+    "b5/c6/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mary",
+   "label": "Mary",
+   "matchNames": [
+    "Mary"
+   ],
+   "notNames": [
+    "St. Mary of Shoreby",
+    "St. Mary"
+   ],
+   "units": [
+    "prologue/58",
+    "b1/c7/22",
+    "b4/c6/15",
+    "b5/c6/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-pirret",
+   "label": "Master Pirret",
+   "matchNames": [
+    "Master Pirret"
+   ],
+   "units": [
+    "b4/c6/37",
+    "b4/c6/40",
+    "b4/c6/43",
+    "b4/c6/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tyndal",
+   "label": "Tyndal",
+   "matchNames": [
+    "Tyndal"
+   ],
+   "units": [
+    "b1/c1/13",
+    "b1/c1/15",
+    "b1/c1/17",
+    "b1/c1/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alicia-risingham",
+   "label": "Alicia Risingham",
+   "matchNames": [
+    "Mistress Alicia Risingham",
+    "Alicia Risingham"
+   ],
+   "units": [
+    "b5/c6/3",
+    "b5/c8/1",
+    "b5/c8/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dame-hatch",
+   "label": "Dame Hatch",
+   "matchNames": [
+    "Dame Hatch"
+   ],
+   "units": [
+    "b2/c3/53",
+    "b3/c1/44",
+    "b4/c2/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joan-sedley",
+   "label": "Joan Sedley",
+   "matchNames": [
+    "Joan Sedley"
+   ],
+   "units": [
+    "b1/c2/39",
+    "b2/c5/66",
+    "b3/c3/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-capper",
+   "label": "John Capper",
+   "matchNames": [
+    "John Capper"
+   ],
+   "units": [
+    "b3/c1/12",
+    "b3/c1/56",
+    "b4/c1/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nick",
+   "label": "Nick",
+   "matchNames": [
+    "Nick"
+   ],
+   "units": [
+    "prologue/32",
+    "prologue/33",
+    "prologue/70"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "simon-malmesbury",
+   "label": "Simon Malmesbury",
+   "matchNames": [
+    "Simon Malmesbury"
+   ],
+   "units": [
+    "prologue/80",
+    "b1/c4/15",
+    "b1/c4/51"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-harry-shelton",
+   "label": "Sir Harry Shelton",
+   "matchNames": [
+    "Sir Harry Shelton"
+   ],
+   "units": [
+    "prologue/107",
+    "prologue/117",
+    "b1/c5/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skipper-arblaster",
+   "label": "Skipper Arblaster",
+   "matchNames": [
+    "Skipper Arblaster"
+   ],
+   "units": [
+    "b3/c4/16",
+    "b3/c4/20",
+    "b3/c4/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "st-george",
+   "label": "St. George",
+   "matchNames": [
+    "St. George"
+   ],
+   "units": [
+    "prologue/47",
+    "b1/c5/11",
+    "b4/c3/26"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q48438"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "will-lawless",
+   "label": "Will Lawless",
+   "matchNames": [
+    "Will Lawless"
+   ],
+   "units": [
+    "b1/c4/42",
+    "b2/c5/43",
+    "b4/c4/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gossip-arblaster",
+   "label": "Gossip Arblaster",
+   "matchNames": [
+    "Gossip Arblaster"
+   ],
+   "units": [
+    "b3/c4/15",
+    "b4/c6/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-fenne",
+   "label": "John Fenne",
+   "matchNames": [
+    "John Fenne"
+   ],
+   "units": [
+    "b1/c3/18",
+    "b1/c3/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-a-fenne",
+   "label": "John-a-Fenne",
+   "matchNames": [
+    "John-a-Fenne"
+   ],
+   "units": [
+    "b1/c3/18",
+    "b1/c3/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jon-amend-all",
+   "label": "Jon Amend-All",
+   "matchNames": [
+    "Jon Amend-All"
+   ],
+   "units": [
+    "prologue/66",
+    "prologue/110"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-harry-the-sixt",
+   "label": "King Harry the Sixt",
+   "matchNames": [
+    "King Harry the Sixt",
+    "King Harry"
+   ],
+   "units": [
+    "prologue/9",
+    "prologue/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lady-shelton",
+   "label": "Lady Shelton",
+   "matchNames": [
+    "Lady Shelton"
+   ],
+   "units": [
+    "b1/c1/29",
+    "b5/c6/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "man-tom",
+   "label": "Man Tom",
+   "matchNames": [
+    "Man Tom"
+   ],
+   "units": [
+    "b3/c4/17",
+    "b3/c4/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-bennet",
+   "label": "Master Bennet",
+   "matchNames": [
+    "Master Bennet"
+   ],
+   "units": [
+    "prologue/43",
+    "prologue/114"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-ellis",
+   "label": "Master Ellis",
+   "matchNames": [
+    "Master Ellis"
+   ],
+   "units": [
+    "b1/c4/39",
+    "b1/c4/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mistress-risingham",
+   "label": "Mistress Risingham",
+   "matchNames": [
+    "Mistress Risingham"
+   ],
+   "units": [
+    "b5/c4/83",
+    "b5/c5/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-oliver-oates",
+   "label": "Sir Oliver Oates",
+   "matchNames": [
+    "Sir Oliver Oates",
+    "Oliver"
+   ],
+   "units": [
+    "prologue/3",
+    "prologue/107"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-richard-shelton",
+   "label": "Sir Richard Shelton",
+   "matchNames": [
+    "Sir Richard Shelton"
+   ],
+   "units": [
+    "b5/c4/22",
+    "b5/c4/37"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "virgin-mary",
+   "label": "Virgin Mary",
+   "matchNames": [
+    "Virgin Mary"
+   ],
+   "units": [
+    "b3/c4/26",
+    "b4/c6/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "walsingham",
+   "label": "Walsingham",
+   "matchNames": [
+    "Walsingham"
+   ],
+   "units": [
+    "b1/c1/3",
+    "b1/c1/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adam-a-more",
+   "label": "Adam-a-More",
+   "matchNames": [
+    "Adam-a-More"
+   ],
+   "units": [
+    "b1/c1/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "apulyaird",
+   "label": "Apulyaird",
+   "matchNames": [
+    "Apulyaird"
+   ],
+   "units": [
+    "prologue/105"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brother-capper",
+   "label": "Brother Capper",
+   "matchNames": [
+    "Brother Capper"
+   ],
+   "units": [
+    "b4/c1/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brother-honestus",
+   "label": "Brother Honestus",
+   "matchNames": [
+    "Brother Honestus"
+   ],
+   "units": [
+    "b5/c8/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brother-martin",
+   "label": "Brother Martin",
+   "matchNames": [
+    "Brother Martin"
+   ],
+   "units": [
+    "b4/c1/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crookback-dick-o-gloucester",
+   "label": "Crookback Dick o’ Gloucester",
+   "matchNames": [
+    "Crookback Dick o’ Gloucester"
+   ],
+   "units": [
+    "b5/c3/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crooked-dick",
+   "label": "Crooked Dick",
+   "matchNames": [
+    "Crooked Dick"
+   ],
+   "units": [
+    "b5/c4/70"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cuckow",
+   "label": "Cuckow",
+   "matchNames": [
+    "Cuckow"
+   ],
+   "units": [
+    "b3/c5/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "daniel-brackley",
+   "label": "Daniel Brackley",
+   "matchNames": [
+    "Daniel Brackley"
+   ],
+   "units": [
+    "b3/c1/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dickie-shelton",
+   "label": "Dickie Shelton",
+   "matchNames": [
+    "Dickie Shelton"
+   ],
+   "units": [
+    "b1/c1/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dicky-bowyer",
+   "label": "Dicky Bowyer",
+   "matchNames": [
+    "Dicky Bowyer"
+   ],
+   "units": [
+    "b2/c1/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dutton",
+   "label": "Dutton",
+   "matchNames": [
+    "Dutton"
+   ],
+   "units": [
+    "b5/c2/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fat-friar-john",
+   "label": "Fat Friar John",
+   "matchNames": [
+    "Fat Friar John"
+   ],
+   "units": [
+    "b4/c2/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gamelyn",
+   "label": "Gamelyn",
+   "matchNames": [
+    "Gamelyn"
+   ],
+   "units": [
+    "b1/c4/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goffe",
+   "label": "Goffe",
+   "matchNames": [
+    "Goffe"
+   ],
+   "units": [
+    "prologue/115"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goody-hatch",
+   "label": "Goody Hatch",
+   "matchNames": [
+    "Goody Hatch"
+   ],
+   "units": [
+    "b2/c1/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "humphrey",
+   "label": "Humphrey",
+   "matchNames": [
+    "Humphrey"
+   ],
+   "units": [
+    "b2/c1/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jack-matcham",
+   "label": "Jack Matcham",
+   "matchNames": [
+    "Jack Matcham"
+   ],
+   "units": [
+    "b1/c7/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joan-of-arc",
+   "label": "Joan of Arc",
+   "matchNames": [
+    "Joan of Arc"
+   ],
+   "units": [
+    "b1/c2/34"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7226"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "john-abbot",
+   "label": "John Abbot",
+   "matchNames": [
+    "John Abbot"
+   ],
+   "units": [
+    "b1/c4/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-carter",
+   "label": "John Carter",
+   "matchNames": [
+    "John Carter"
+   ],
+   "units": [
+    "b2/c1/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "john-shipman",
+   "label": "John Shipman",
+   "matchNames": [
+    "John Shipman"
+   ],
+   "units": [
+    "b3/c5/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jon-amend-all-2",
+   "label": "Jon Amend-all",
+   "matchNames": [
+    "Jon Amend-all"
+   ],
+   "units": [
+    "b4/c3/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kit",
+   "label": "Kit",
+   "matchNames": [
+    "Kit"
+   ],
+   "units": [
+    "b3/c2/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lady-shoreby",
+   "label": "Lady Shoreby",
+   "matchNames": [
+    "Lady Shoreby"
+   ],
+   "units": [
+    "b4/c3/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-arblaster",
+   "label": "Master Arblaster",
+   "matchNames": [
+    "Master Arblaster"
+   ],
+   "units": [
+    "b3/c4/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-hamley",
+   "label": "Master Hamley",
+   "matchNames": [
+    "Master Hamley"
+   ],
+   "units": [
+    "b5/c6/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-richard-shelton",
+   "label": "Master Richard Shelton",
+   "matchNames": [
+    "Master Richard Shelton"
+   ],
+   "units": [
+    "prologue/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "my-lord-risingham",
+   "label": "My Lord Risingham",
+   "matchNames": [
+    "My Lord Risingham"
+   ],
+   "units": [
+    "b5/c4/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nance",
+   "label": "Nance",
+   "matchNames": [
+    "Nance"
+   ],
+   "units": [
+    "prologue/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nicholas-the-bowman",
+   "label": "Nicholas the bowman",
+   "matchNames": [
+    "Nicholas the bowman"
+   ],
+   "units": [
+    "prologue/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nick-appleyard",
+   "label": "Nick Appleyard",
+   "matchNames": [
+    "Nick Appleyard"
+   ],
+   "units": [
+    "prologue/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-nick",
+   "label": "old Nick",
+   "matchNames": [
+    "old Nick"
+   ],
+   "units": [
+    "prologue/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-crookback",
+   "label": "Richard Crookback",
+   "matchNames": [
+    "Richard Crookback"
+   ],
+   "units": [
+    "b5/c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-iii",
+   "label": "Richard III",
+   "matchNames": [
+    "Richard III"
+   ],
+   "units": [
+    "b5/c3/27"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q133028"
+   },
+   "confidence": "high",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "richard-shelt",
+   "label": "Richard Shelt",
+   "matchNames": [
+    "Richard Shelt"
+   ],
+   "units": [
+    "b5/c4/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-earl-of-warwick",
+   "label": "Richard, Earl of Warwick",
+   "matchNames": [
+    "Richard, Earl of Warwick"
+   ],
+   "units": [
+    "b3/c4/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "simnel",
+   "label": "Simnel",
+   "matchNames": [
+    "Simnel"
+   ],
+   "units": [
+    "prologue/80"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-john-hamley",
+   "label": "Sir John Hamley",
+   "matchNames": [
+    "Sir John Hamley"
+   ],
+   "units": [
+    "b3/c6/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-john-matcham",
+   "label": "Sir John Matcham",
+   "matchNames": [
+    "Sir John Matcham"
+   ],
+   "units": [
+    "b1/c3/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-richard-shelton-knight",
+   "label": "Sir Richard Shelton, Knight",
+   "matchNames": [
+    "Sir Richard Shelton, Knight"
+   ],
+   "units": [
+    "b1/c3/65"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-whiteface",
+   "label": "Sir Whiteface",
+   "matchNames": [
+    "Sir Whiteface"
+   ],
+   "units": [
+    "b1/c2/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-william",
+   "label": "Sir William",
+   "matchNames": [
+    "Sir William"
+   ],
+   "units": [
+    "b5/c6/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "smith",
+   "label": "Smith",
+   "matchNames": [
+    "Smith"
+   ],
+   "units": [
+    "b2/c1/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tom-cuckow",
+   "label": "Tom Cuckow",
+   "matchNames": [
+    "Tom Cuckow"
+   ],
+   "units": [
+    "b1/c4/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wensleydale",
+   "label": "Wensleydale",
+   "matchNames": [
+    "Wensleydale"
+   ],
+   "units": [
+    "b2/c1/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "young-shelton",
+   "label": "Young Shelton",
+   "matchNames": [
+    "Young Shelton"
+   ],
+   "units": [
+    "b3/c4/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "holywood",
+   "label": "Holywood",
+   "matchNames": [
+    "Holywood"
+   ],
+   "units": [
+    "prologue/90",
+    "prologue/112",
+    "b1/c1/4",
+    "b1/c1/52",
+    "b1/c1/58",
+    "b1/c2/15",
+    "b1/c2/20",
+    "b1/c2/21",
+    "b1/c2/56",
+    "b1/c3/53",
+    "b1/c4/43",
+    "b1/c5/2",
+    "b1/c5/3",
+    "b1/c5/7",
+    "b1/c5/8",
+    "b1/c6/14",
+    "b1/c6/34",
+    "b1/c7/2",
+    "b1/c7/31",
+    "b2/c2/38",
+    "b2/c2/49",
+    "b2/c2/54",
+    "b3/c3/1",
+    "b3/c3/3",
+    "b3/c6/9",
+    "b4/c1/1",
+    "b4/c4/43",
+    "b5/c1/46",
+    "b5/c1/48",
+    "b5/c4/32",
+    "b5/c5/7",
+    "b5/c5/11",
+    "b5/c5/14",
+    "b5/c6/34",
+    "b5/c6/44",
+    "b5/c6/46",
+    "b5/c6/47",
+    "b5/c6/51",
+    "b5/c6/53",
+    "b5/c7/10",
+    "b5/c7/11",
+    "b5/c7/13",
+    "b5/c7/14",
+    "b5/c7/15",
+    "b5/c8/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shoreby",
+   "label": "Shoreby",
+   "matchNames": [
+    "Shoreby town",
+    "Shoreby"
+   ],
+   "notNames": [
+    "St. Mary of Shoreby",
+    "Lord of Shoreby"
+   ],
+   "units": [
+    "b1/c1/10",
+    "b1/c1/13",
+    "b1/c6/10",
+    "b1/c6/12",
+    "b1/c7/57",
+    "b3/c1/17",
+    "b3/c1/56",
+    "b3/c2/13",
+    "b3/c2/46",
+    "b3/c3/1",
+    "b3/c4/1",
+    "b3/c4/2",
+    "b3/c4/47",
+    "b3/c6/13",
+    "b4/c1/2",
+    "b4/c1/40",
+    "b4/c1/53",
+    "b4/c2/1",
+    "b4/c3/14",
+    "b4/c5/1",
+    "b4/c5/32",
+    "b4/c6/2",
+    "b4/c6/13",
+    "b4/c6/51",
+    "b4/c6/67",
+    "b4/c6/68",
+    "b4/c6/70",
+    "b5/c1/3",
+    "b5/c1/50",
+    "b5/c1/51",
+    "b5/c1/55",
+    "b5/c1/59",
+    "b5/c2/3",
+    "b5/c2/5",
+    "b5/c4/2",
+    "b5/c4/7",
+    "b5/c4/75",
+    "b5/c4/83",
+    "b5/c6/53"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "notNames": [
+    "Old England"
+   ],
+   "units": [
+    "b1/c1/22",
+    "b1/c1/37",
+    "b1/c1/73",
+    "b1/c2/49",
+    "b2/c3/23",
+    "b3/c1/1",
+    "b3/c3/15",
+    "b3/c4/1",
+    "b3/c6/9",
+    "b3/c6/13",
+    "b3/c6/17",
+    "b3/c6/40",
+    "b3/c6/41",
+    "b3/c6/42",
+    "b4/c1/11",
+    "b4/c2/39",
+    "b4/c5/23",
+    "b5/c4/49",
+    "b5/c5/30",
+    "b5/c5/32",
+    "b5/c6/23",
+    "b5/c6/34",
+    "b5/c6/44"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q179876"
+   },
+   "point": {
+    "lon": -1.3166666666667,
+    "lat": 52.066666666667,
+    "featureId": "wikidata:Q179876",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "moat-house",
+   "label": "Moat House",
+   "matchNames": [
+    "Moat House"
+   ],
+   "units": [
+    "prologue/2",
+    "prologue/3",
+    "prologue/17",
+    "prologue/24",
+    "prologue/114",
+    "prologue/118",
+    "b1/c1/51",
+    "b1/c1/52",
+    "b1/c1/62",
+    "b1/c1/74",
+    "b1/c3/7",
+    "b1/c4/40",
+    "b1/c7/14",
+    "b1/c7/57",
+    "b1/c7/69",
+    "b2/c1/1",
+    "b2/c1/3",
+    "b2/c1/62",
+    "b2/c3/33",
+    "b2/c3/34",
+    "b2/c3/62",
+    "b2/c5/17",
+    "b5/c5/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tunstall",
+   "label": "Tunstall",
+   "matchNames": [
+    "Tunstall hamlet",
+    "Tunstall"
+   ],
+   "notNames": [
+    "knight of Tunstall",
+    "Knight of Tunstall"
+   ],
+   "units": [
+    "prologue/1",
+    "prologue/2",
+    "prologue/89",
+    "prologue/119",
+    "b1/c1/52",
+    "b1/c5/48",
+    "b1/c5/51",
+    "b1/c6/2",
+    "b1/c7/57",
+    "b1/c7/60",
+    "b1/c7/75",
+    "b1/c7/79",
+    "b2/c5/29",
+    "b2/c5/41",
+    "b2/c5/62",
+    "b3/c6/21",
+    "b5/c5/5",
+    "b5/c5/14",
+    "b5/c6/30",
+    "b5/c6/50",
+    "b5/c8/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kettley",
+   "label": "Kettley",
+   "matchNames": [
+    "Kettley"
+   ],
+   "units": [
+    "prologue/4",
+    "prologue/27",
+    "prologue/44",
+    "b1/c1/1",
+    "b1/c1/2",
+    "b1/c1/55",
+    "b1/c1/75",
+    "b1/c2/3",
+    "b1/c3/67",
+    "b1/c3/71",
+    "b1/c6/16",
+    "b2/c4/19",
+    "b5/c1/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "risingham",
+   "label": "Risingham",
+   "matchNames": [
+    "Risingham"
+   ],
+   "notNames": [
+    "Lord Risingham’s niece",
+    "Lord of Risingham"
+   ],
+   "units": [
+    "b1/c1/36",
+    "b1/c6/10",
+    "b2/c1/3",
+    "b2/c3/69",
+    "b3/c3/1",
+    "b4/c1/37",
+    "b5/c1/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tunstall-forest",
+   "label": "Tunstall Forest",
+   "matchNames": [
+    "Tunstall Forest"
+   ],
+   "units": [
+    "prologue/50",
+    "b1/c2/2",
+    "b1/c2/3",
+    "b1/c4/1",
+    "b1/c5/50",
+    "b3/c3/1",
+    "b4/c6/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "till",
+   "label": "Till",
+   "matchNames": [
+    "Till"
+   ],
+   "units": [
+    "b1/c3/1",
+    "b1/c3/71",
+    "b2/c1/24",
+    "b2/c2/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tunstall-moat-house",
+   "label": "Tunstall Moat House",
+   "matchNames": [
+    "Tunstall Moat House"
+   ],
+   "units": [
+    "prologue/1",
+    "b2/c1/72",
+    "b2/c3/5",
+    "b2/c5/56"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brackley",
+   "label": "Brackley",
+   "matchNames": [
+    "Brackley"
+   ],
+   "units": [
+    "prologue/9",
+    "b1/c1/4",
+    "b5/c1/39"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dartmouth",
+   "label": "Dartmouth",
+   "matchNames": [
+    "Dartmouth"
+   ],
+   "units": [
+    "b3/c4/13",
+    "b4/c6/10",
+    "b4/c6/15"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1007083"
+   },
+   "point": {
+    "lon": -3.5786111111111,
+    "lat": 50.350277777778,
+    "featureId": "wikidata:Q1007083",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "grimstone",
+   "label": "Grimstone",
+   "matchNames": [
+    "Grimstone"
+   ],
+   "units": [
+    "prologue/49",
+    "prologue/106",
+    "b1/c4/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "st-bride-s-cross",
+   "label": "St. Bride’s Cross",
+   "matchNames": [
+    "St. Bride’s Cross"
+   ],
+   "units": [
+    "b3/c2/43",
+    "b3/c3/1",
+    "b3/c6/13"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "burgundy",
+   "label": "Burgundy",
+   "matchNames": [
+    "Burgundy"
+   ],
+   "units": [
+    "b4/c1/11",
+    "b5/c7/10"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "matchNames": [
+    "France"
+   ],
+   "units": [
+    "b4/c1/11",
+    "b5/c7/10"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q142"
+   },
+   "point": {
+    "lon": 2,
+    "lat": 47,
+    "featureId": "wikidata:Q142",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "shoreby-on-the-till",
+   "label": "Shoreby-on-the-Till",
+   "matchNames": [
+    "Shoreby-on-the-Till"
+   ],
+   "units": [
+    "b3/c1/2",
+    "b4/c1/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tunstall-house",
+   "label": "Tunstall House",
+   "matchNames": [
+    "Tunstall House"
+   ],
+   "units": [
+    "b1/c7/77",
+    "b2/c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bosworth",
+   "label": "Bosworth",
+   "matchNames": [
+    "Bosworth"
+   ],
+   "units": [
+    "b5/c3/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q744321"
+   },
+   "point": {
+    "lon": -1.4017,
+    "lat": 52.6239,
+    "featureId": "wikidata:Q744321",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brierly-way",
+   "label": "Brierly way",
+   "matchNames": [
+    "Brierly way"
+   ],
+   "units": [
+    "prologue/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "craven",
+   "label": "Craven",
+   "matchNames": [
+    "Craven"
+   ],
+   "units": [
+    "b4/c4/20"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1139085"
+   },
+   "point": {
+    "lon": -2.01666667,
+    "lat": 53.95,
+    "featureId": "wikidata:Q1139085",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "cross-of-st-bride",
+   "label": "Cross of St. Bride",
+   "matchNames": [
+    "Cross of St. Bride"
+   ],
+   "units": [
+    "b5/c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "german-ocean",
+   "label": "German Ocean",
+   "matchNames": [
+    "German Ocean"
+   ],
+   "units": [
+    "b3/c1/57"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1693"
+   },
+   "point": {
+    "lon": 3.6825,
+    "lat": 56.459,
+    "featureId": "wikidata:Q1693",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "holywood-abbey",
+   "label": "Holywood Abbey",
+   "matchNames": [
+    "Holywood Abbey"
+   ],
+   "units": [
+    "prologue/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "kettley-windmill",
+   "label": "Kettley windmill",
+   "matchNames": [
+    "Kettley windmill"
+   ],
+   "units": [
+    "b1/c2/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "london-tower",
+   "label": "London Tower",
+   "matchNames": [
+    "London Tower"
+   ],
+   "units": [
+    "prologue/44"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shoreby-abbey-church",
+   "label": "Shoreby Abbey Church",
+   "matchNames": [
+    "Shoreby Abbey Church"
+   ],
+   "units": [
+    "b4/c4/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shoreby-church-tower",
+   "label": "Shoreby Church tower",
+   "matchNames": [
+    "Shoreby Church tower"
+   ],
+   "units": [
+    "b5/c4/29"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "units": [
+    "b4/c1/11"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q29"
+   },
+   "point": {
+    "lon": -3.5,
+    "lat": 40.2,
+    "featureId": "wikidata:Q29",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "till-ferry",
+   "label": "Till Ferry",
+   "matchNames": [
+    "Till Ferry"
+   ],
+   "units": [
+    "b1/c1/59"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tunstall-woods",
+   "label": "Tunstall Woods",
+   "matchNames": [
+    "Tunstall Woods"
+   ],
+   "units": [
+    "b1/c7/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "york-minster",
+   "label": "York Minster",
+   "matchNames": [
+    "York Minster"
+   ],
+   "units": [
+    "b3/c4/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q252575"
+   },
+   "point": {
+    "lon": -1.081944,
+    "lat": 53.961944,
+    "featureId": "wikidata:Q252575",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  }
+ ],
+ "events": [
+  {
+   "key": "shoreby-battle",
+   "label": "Shoreby Battle",
+   "matchNames": [
+    "Shoreby Battle"
+   ],
+   "units": [
+    "b5/c3/24"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "york",
+   "label": "York",
+   "matchNames": [
+    "York"
+   ],
+   "notNames": [
+    "Lord of York"
+   ],
+   "units": [
+    "prologue/15",
+    "prologue/83",
+    "b1/c6/14",
+    "b2/c1/4",
+    "b3/c1/12",
+    "b3/c6/11",
+    "b3/c6/12",
+    "b3/c6/13",
+    "b3/c6/17",
+    "b4/c2/22",
+    "b4/c5/16",
+    "b4/c5/17",
+    "b4/c5/28",
+    "b5/c1/21",
+    "b5/c1/22",
+    "b5/c3/7",
+    "b5/c3/23",
+    "b5/c5/32",
+    "b5/c5/65",
+    "b5/c6/23",
+    "b5/c6/53",
+    "b5/c7/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancaster",
+   "label": "Lancaster",
+   "matchNames": [
+    "Lancaster"
+   ],
+   "units": [
+    "prologue/15",
+    "prologue/83",
+    "b1/c6/14",
+    "b3/c1/1",
+    "b3/c3/19",
+    "b3/c6/11",
+    "b3/c6/13",
+    "b4/c2/22",
+    "b4/c5/16",
+    "b4/c5/23",
+    "b4/c5/28",
+    "b5/c1/21",
+    "b5/c4/28",
+    "b5/c6/72"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancastrians",
+   "label": "Lancastrians",
+   "matchNames": [
+    "Lancastrians"
+   ],
+   "units": [
+    "b5/c2/3",
+    "b5/c2/7",
+    "b5/c2/26",
+    "b5/c2/38",
+    "b5/c3/3",
+    "b5/c3/19",
+    "b5/c3/23",
+    "b5/c3/24",
+    "b5/c4/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancastrian",
+   "label": "Lancastrian",
+   "matchNames": [
+    "Lancastrian"
+   ],
+   "units": [
+    "b3/c1/2",
+    "b3/c1/17",
+    "b5/c2/10",
+    "b5/c2/34",
+    "b5/c3/16",
+    "b5/c3/20",
+    "b5/c6/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christian",
+   "label": "Christian",
+   "matchNames": [
+    "Christian"
+   ],
+   "units": [
+    "prologue/63",
+    "prologue/112",
+    "b3/c3/8",
+    "b4/c1/5",
+    "b4/c1/35",
+    "b4/c6/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "yorkist",
+   "label": "Yorkist",
+   "matchNames": [
+    "Yorkist"
+   ],
+   "units": [
+    "prologue/82",
+    "b4/c2/21",
+    "b4/c2/22",
+    "b5/c3/19",
+    "b5/c4/30",
+    "b5/c4/42"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yorkists",
+   "label": "Yorkists",
+   "matchNames": [
+    "Yorkists"
+   ],
+   "units": [
+    "b2/c1/48",
+    "b3/c1/1",
+    "b5/c2/33",
+    "b5/c3/22",
+    "b5/c3/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lancastrian-army",
+   "label": "Lancastrian army",
+   "matchNames": [
+    "Lancastrian army"
+   ],
+   "units": [
+    "b1/c6/46",
+    "b3/c3/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "walsinghams",
+   "label": "Walsinghams",
+   "matchNames": [
+    "Walsinghams"
+   ],
+   "units": [
+    "prologue/9",
+    "b1/c1/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frenchmen",
+   "label": "Frenchmen",
+   "matchNames": [
+    "Frenchmen"
+   ],
+   "units": [
+    "b3/c6/42"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "house-of-lancaster",
+   "label": "House of Lancaster",
+   "matchNames": [
+    "House of Lancaster"
+   ],
+   "units": [
+    "b3/c1/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "house-of-york",
+   "label": "House of York",
+   "matchNames": [
+    "House of York"
+   ],
+   "units": [
+    "b4/c3/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-seven-sleepers",
+   "label": "The Seven Sleepers",
+   "matchNames": [
+    "The Seven Sleepers"
+   ],
+   "units": [
+    "b2/c3/60"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-walsinghams",
+   "label": "The Walsinghams",
+   "matchNames": [
+    "The Walsinghams"
+   ],
+   "units": [
+    "prologue/80"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Black Arrow",
+   "kind": "no name"
+  },
+  {
+   "label": "Good Hope",
+   "kind": "other"
+  },
+  {
+   "label": "Duke of Gloucester",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Lord of Risingham",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Grey Friar",
+   "kind": "other"
+  },
+  {
+   "label": "Knight of Tunstall",
+   "kind": "other"
+  },
+  {
+   "label": "Lord of Gloucester",
+   "kind": "other"
+  },
+  {
+   "label": "St. Barbary",
+   "kind": "other"
+  },
+  {
+   "label": "Agincourt",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Ali Baba",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Arblaster’s Gascony",
+   "kind": "other"
+  },
+  {
+   "label": "Caesar",
+   "kind": "other"
+  },
+  {
+   "label": "Charlemagne",
+   "kind": "other"
+  },
+  {
+   "label": "Duckworth and Shelton",
+   "kind": "other"
+  },
+  {
+   "label": "French",
+   "kind": "other"
+  },
+  {
+   "label": "Gossip",
+   "kind": "other"
+  },
+  {
+   "label": "Henry VI",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "knight of Tunstall",
+   "kind": "other"
+  },
+  {
+   "label": "Lord Duke of Gloucester",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Lord Good-Counsel",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Lord of Shoreby",
+   "kind": "other"
+  },
+  {
+   "label": "Lord of York",
+   "kind": "other"
+  },
+  {
+   "label": "Lord Risingham’s niece",
+   "kind": "other"
+  },
+  {
+   "label": "Mother Church",
+   "kind": "other"
+  },
+  {
+   "label": "Old England",
+   "kind": "other"
+  },
+  {
+   "label": "St. Banbury",
+   "kind": "other"
+  },
+  {
+   "label": "St. John",
+   "kind": "other"
+  },
+  {
+   "label": "St. Mary",
+   "kind": "other"
+  },
+  {
+   "label": "St. Mary of Shoreby",
+   "kind": "other"
+  },
+  {
+   "label": "St. Michael",
+   "kind": "other"
+  },
+  {
+   "label": "the Chequers",
+   "kind": "other"
+  },
+  {
+   "label": "the Goat and Bagpipes",
+   "kind": "other"
+  },
+  {
+   "label": "Goat and Bagpipes",
+   "kind": "printed only inside a longer name"
+  }
+ ],
+ "relations": [
+  {
+   "person": "sir-oliver-oates",
+   "place": "moat-house",
+   "unit": "prologue/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bennet",
+   "place": "kettley",
+   "unit": "prologue/27",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hatch",
+   "place": "kettley",
+   "unit": "prologue/27",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "kettley",
+   "unit": "prologue/44",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bennet",
+   "place": "grimstone",
+   "unit": "prologue/49",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hatch",
+   "place": "tunstall-forest",
+   "unit": "prologue/50",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "bennet",
+   "place": "tunstall",
+   "unit": "prologue/89",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hatch",
+   "place": "tunstall",
+   "unit": "prologue/89",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "tunstall",
+   "unit": "prologue/89",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hatch",
+   "place": "moat-house",
+   "unit": "prologue/118",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-oliver",
+   "place": "moat-house",
+   "unit": "prologue/118",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "kettley",
+   "unit": "b1/c1/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "kettley",
+   "unit": "b1/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "condall",
+   "place": "shoreby",
+   "unit": "b1/c1/10",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tyndal",
+   "place": "shoreby",
+   "unit": "b1/c1/13",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "england",
+   "unit": "b1/c1/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "kettley",
+   "unit": "b1/c1/55",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "selden",
+   "place": "kettley",
+   "unit": "b1/c1/75",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "kettley-windmill",
+   "unit": "b1/c2/2",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall-forest",
+   "unit": "b1/c2/2",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "kettley",
+   "unit": "b1/c2/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall-forest",
+   "unit": "b1/c2/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "john-matcham",
+   "place": "holywood",
+   "unit": "b1/c2/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "england",
+   "unit": "b1/c2/49",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "kettley",
+   "unit": "b1/c3/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "till",
+   "unit": "b1/c3/71",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "tunstall",
+   "unit": "b1/c4/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "tunstall-forest",
+   "unit": "b1/c4/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "tunstall",
+   "unit": "b1/c4/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "tunstall-forest",
+   "unit": "b1/c4/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "grimstone",
+   "unit": "b1/c4/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "simon-malmesbury",
+   "place": "grimstone",
+   "unit": "b1/c4/15",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "selden",
+   "place": "tunstall",
+   "unit": "b1/c5/48",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "selden",
+   "place": "tunstall",
+   "unit": "b1/c5/50",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "selden",
+   "place": "tunstall-forest",
+   "unit": "b1/c5/50",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "selden",
+   "place": "tunstall",
+   "unit": "b1/c5/51",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b1/c6/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "risingham",
+   "unit": "b1/c6/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b1/c6/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "risingham",
+   "unit": "b1/c6/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "shoreby",
+   "unit": "b1/c6/10",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "brackley",
+   "unit": "b1/c7/50",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "tunstall",
+   "unit": "b1/c7/57",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b1/c7/57",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "moat-house",
+   "unit": "b1/c7/57",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "tunstall",
+   "unit": "b1/c7/77",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "tunstall-house",
+   "unit": "b1/c7/77",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b1/c7/79",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "tunstall",
+   "unit": "b1/c7/79",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "harry-shelton",
+   "place": "moat-house",
+   "unit": "b2/c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "hatch",
+   "place": "moat-house",
+   "unit": "b2/c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "moat-house",
+   "unit": "b2/c1/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "moat-house",
+   "unit": "b2/c1/62",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "matcham",
+   "place": "moat-house",
+   "unit": "b2/c1/62",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "goody-hatch",
+   "place": "brackley",
+   "unit": "b2/c1/64",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lady-brackley",
+   "place": "brackley",
+   "unit": "b2/c1/64",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b2/c1/72",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall-moat-house",
+   "unit": "b2/c1/72",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "moat-house",
+   "unit": "b2/c1/72",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "till",
+   "unit": "b2/c2/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b2/c3/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "england",
+   "unit": "b2/c3/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "moat-house",
+   "unit": "b2/c3/33",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "moat-house",
+   "unit": "b2/c3/33",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "moat-house",
+   "unit": "b2/c3/34",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "moat-house",
+   "unit": "b2/c3/34",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "moat-house",
+   "unit": "b2/c3/62",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "joanna",
+   "place": "kettley",
+   "unit": "b2/c4/19",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "kettley",
+   "unit": "b2/c4/19",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "moat-house",
+   "unit": "b2/c5/17",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b2/c5/29",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b2/c5/41",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "tunstall",
+   "unit": "b2/c5/41",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "tunstall",
+   "unit": "b2/c5/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ellis",
+   "place": "tunstall",
+   "unit": "b2/c5/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "tunstall",
+   "unit": "b2/c5/62",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "shoreby-on-the-till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "risingham",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "shoreby",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby-on-the-till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "risingham",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby-on-the-till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "till",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "risingham",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b3/c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b3/c1/17",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b3/c1/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "greensheve",
+   "place": "shoreby",
+   "unit": "b3/c1/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "german-ocean",
+   "unit": "b3/c1/57",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "greensheve",
+   "place": "german-ocean",
+   "unit": "b3/c1/57",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b3/c4/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard-shelton",
+   "place": "shoreby",
+   "unit": "b3/c4/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "arblaster",
+   "place": "dartmouth",
+   "unit": "b3/c4/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "holywood",
+   "unit": "b4/c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby-on-the-till",
+   "unit": "b4/c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "till",
+   "unit": "b4/c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "shoreby",
+   "unit": "b4/c1/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "shoreby-on-the-till",
+   "unit": "b4/c1/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "till",
+   "unit": "b4/c1/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "england",
+   "unit": "b4/c1/11",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "france",
+   "unit": "b4/c1/11",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "burgundy",
+   "unit": "b4/c1/11",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "spain",
+   "unit": "b4/c1/11",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c1/40",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "shoreby",
+   "unit": "b4/c1/40",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b4/c2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b4/c2/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lady-brackley",
+   "place": "brackley",
+   "unit": "b4/c2/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "brackley",
+   "unit": "b4/c2/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "brackley",
+   "unit": "b4/c2/19",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c2/56",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c3/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b4/c3/18",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c3/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b4/c3/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c3/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c3/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "shoreby",
+   "unit": "b4/c3/27",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "joanna",
+   "place": "shoreby",
+   "unit": "b4/c3/38",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ellis-duckworth",
+   "place": "craven",
+   "unit": "b4/c4/20",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c4/30",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b4/c4/31",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "risingham",
+   "unit": "b4/c4/63",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "risingham",
+   "unit": "b4/c4/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "risingham",
+   "unit": "b4/c4/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "risingham",
+   "unit": "b4/c4/65",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "shoreby",
+   "unit": "b4/c5/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "risingham",
+   "unit": "b4/c5/9",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-risingham",
+   "place": "risingham",
+   "unit": "b4/c5/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-risingham",
+   "place": "risingham",
+   "unit": "b4/c5/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-risingham",
+   "place": "england",
+   "unit": "b4/c5/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c5/32",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "risingham",
+   "unit": "b4/c6/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "risingham",
+   "unit": "b4/c6/1",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-risingham",
+   "place": "risingham",
+   "unit": "b4/c6/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c6/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "jack",
+   "place": "shoreby",
+   "unit": "b4/c6/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pirret",
+   "place": "shoreby",
+   "unit": "b4/c6/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "tom",
+   "place": "shoreby",
+   "unit": "b4/c6/67",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b4/c6/68",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c1/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "cross-of-st-bride",
+   "unit": "b5/c1/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "holywood",
+   "unit": "b5/c1/46",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "gloucester",
+   "place": "shoreby",
+   "unit": "b5/c2/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard",
+   "place": "shoreby",
+   "unit": "b5/c2/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "brackley",
+   "unit": "b5/c2/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "brackley",
+   "unit": "b5/c2/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard",
+   "place": "shoreby",
+   "unit": "b5/c3/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-risingham",
+   "place": "risingham",
+   "unit": "b5/c3/25",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c4/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c4/29",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby-church-tower",
+   "unit": "b5/c4/29",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "holywood",
+   "unit": "b5/c4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "risingham",
+   "unit": "b5/c4/43",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c4/43",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-risingham",
+   "place": "risingham",
+   "unit": "b5/c4/43",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-shoreby",
+   "place": "shoreby",
+   "unit": "b5/c4/43",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c4/75",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "shoreby",
+   "unit": "b5/c4/83",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sir-daniel",
+   "place": "holywood",
+   "unit": "b5/c5/11",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "holywood",
+   "unit": "b5/c6/34",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "holywood",
+   "unit": "b5/c6/47",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alicia",
+   "place": "holywood",
+   "unit": "b5/c6/51",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "holywood",
+   "unit": "b5/c6/51",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "joanna",
+   "place": "holywood",
+   "unit": "b5/c6/51",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alicia",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "crookback",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dick",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "joanna",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard",
+   "place": "holywood",
+   "unit": "b5/c6/53",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard",
+   "place": "holywood",
+   "unit": "b5/c7/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alicia-risingham",
+   "place": "holywood",
+   "unit": "b5/c8/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lord-foxham",
+   "place": "holywood",
+   "unit": "b5/c8/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "richard-crookback",
+   "place": "holywood",
+   "unit": "b5/c8/1",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lawless",
+   "place": "tunstall",
+   "unit": "b5/c8/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

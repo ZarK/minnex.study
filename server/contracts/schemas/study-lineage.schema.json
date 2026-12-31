@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minnex.app/schemas/study/study-lineage.v1.schema.json",
+  "title": "Minnex Study Lineage Pack (minnex.study-lineage/1)",
+  "description": "World-scoped rulers, sovereign offices, dynasties/houses, acyclic family genealogies, and reigns.",
+  "type": "object",
+  "required": ["format", "worldId", "version", "title", "offices", "houses", "people", "reigns"],
+  "properties": {
+    "format": { "const": "minnex.study-lineage/1" },
+    "worldId": { "$ref": "#/$defs/slug" },
+    "version": { "$ref": "#/$defs/version" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "source": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "builtAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T[\\d:.]+(?:Z|[+-]\\d{2}:\\d{2}))?$"
+    },
+    "trustTier": { "type": "string", "enum": ["official", "publisher", "local"] },
+    "license": {
+      "oneOf": [
+        { "type": "string", "minLength": 1, "maxLength": 200 },
+        { "$ref": "#/$defs/licenseObject" }
+      ]
+    },
+    "offices": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/office" }
+    },
+    "houses": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/house" }
+    },
+    "people": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/person" }
+    },
+    "reigns": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/reign" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    },
+    "entityId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,191}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z._+-]{0,63}$"
+    },
+    "hexColor": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "licenseObject": {
+      "type": "object",
+      "required": ["spdx", "commercial", "limits", "attribution", "acceptance"],
+      "properties": {
+        "spdx": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "file": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "commercial": { "type": "string", "enum": ["allowed", "restricted", "unknown"] },
+        "limits": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 300 }
+        },
+        "attribution": { "type": ["string", "null"], "maxLength": 1000 },
+        "acceptance": { "type": "string", "enum": ["required", "none"] }
+      },
+      "if": {
+        "properties": { "acceptance": { "const": "required" } },
+        "required": ["acceptance"]
+      },
+      "then": { "required": ["file"] },
+      "additionalProperties": false
+    },
+    "office": {
+      "type": "object",
+      "required": ["officeId", "label"],
+      "properties": {
+        "officeId": { "$ref": "#/$defs/entityId" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "realmId": { "$ref": "#/$defs/entityId" },
+        "realmIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "surfaceId": { "$ref": "#/$defs/slug" },
+        "subordinate": { "type": "boolean" },
+        "precededBy": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "continuedBy": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "referenceUrl": { "type": "string", "format": "uri", "pattern": "^https://" }
+      },
+      "additionalProperties": false
+    },
+    "house": {
+      "type": "object",
+      "required": ["houseId", "label"],
+      "properties": {
+        "houseId": { "$ref": "#/$defs/entityId" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "parentHouseId": { "oneOf": [{ "$ref": "#/$defs/entityId" }, { "type": "null" }] },
+        "foundedTick": { "type": "integer" },
+        "dissolvedTick": { "type": "integer" },
+        "colorHex": { "$ref": "#/$defs/hexColor" },
+        "referenceUrl": { "type": "string", "format": "uri", "pattern": "^https://" }
+      },
+      "additionalProperties": false
+    },
+    "person": {
+      "type": "object",
+      "required": ["personId", "label"],
+      "properties": {
+        "personId": { "$ref": "#/$defs/entityId" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 200 }
+        },
+        "houseIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "parentIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "spouseIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
+        "birthTick": { "type": "integer" },
+        "deathTick": { "type": "integer" },
+        "birthPlaceId": { "$ref": "#/$defs/entityId" },
+        "deathPlaceId": { "$ref": "#/$defs/entityId" },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 600 },
+        "referenceUrl": { "type": "string", "format": "uri", "pattern": "^https://" }
+      },
+      "additionalProperties": false
+    },
+    "reign": {
+      "type": "object",
+      "required": ["personId", "officeId"],
+      "properties": {
+        "reignId": { "$ref": "#/$defs/entityId" },
+        "personId": { "$ref": "#/$defs/entityId" },
+        "officeId": { "$ref": "#/$defs/entityId" },
+        "realmId": { "$ref": "#/$defs/entityId" },
+        "startTick": { "type": ["integer", "null"] },
+        "endTick": { "type": ["integer", "null"] },
+        "heldAs": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "precededByPersonId": { "$ref": "#/$defs/entityId" },
+        "succeededByPersonId": { "$ref": "#/$defs/entityId" },
+        "referenceUrl": { "type": "string", "format": "uri", "pattern": "^https://" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

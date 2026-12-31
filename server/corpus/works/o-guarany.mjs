@@ -1,0 +1,80 @@
+// The Guarani: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as O_GUARANY_FIRST_ASSETS, DOWNLOAD_BYTES as O_GUARANY_FIRST_DOWNLOAD_BYTES } from '../sources/o-guarany-1-source.mjs'
+import { ASSETS as O_GUARANY_SECOND_ASSETS, DOWNLOAD_BYTES as O_GUARANY_SECOND_DOWNLOAD_BYTES } from '../sources/o-guarany-2-source.mjs'
+
+export const WORK = {
+  id: 'o-guarany',
+  title: 'The Guarani',
+  originalTitle: 'O Guarany',
+  authors: ['José de Alencar'],
+  originalLanguage: 'por',
+  firstPublished: 1857,
+  editions: [{
+    id: 'portuguese-gutenberg-o-guarany',
+    resourceId: 'o-guarany',
+    label: 'O Guarany (Project Gutenberg 67724 and 67725)',
+    language: 'por',
+    format: 'gutenberg-html',
+    // The two volumes, one after the other: parts one and two with their notes, then three and four with theirs.
+    textAssetIds: [O_GUARANY_FIRST_ASSETS[0].id, O_GUARANY_SECOND_ASSETS[0].id],
+    assetIds: [O_GUARANY_FIRST_ASSETS[0].id, O_GUARANY_SECOND_ASSETS[0].id],
+    spinePaths: [
+      'ao-leitor', 'primeira-parte-os-aventureiros/c1', 'primeira-parte-os-aventureiros/c2',
+      'primeira-parte-os-aventureiros/c3', 'primeira-parte-os-aventureiros/c4',
+      'primeira-parte-os-aventureiros/c5', 'primeira-parte-os-aventureiros/c6',
+      'primeira-parte-os-aventureiros/c7', 'primeira-parte-os-aventureiros/c8',
+      'primeira-parte-os-aventureiros/c9', 'primeira-parte-os-aventureiros/c10',
+      'primeira-parte-os-aventureiros/c11', 'primeira-parte-os-aventureiros/c12',
+      'primeira-parte-os-aventureiros/c13', 'primeira-parte-os-aventureiros/c14',
+      'primeira-parte-os-aventureiros/c15', 'p2/c1', 'p2/c2', 'p2/c3', 'p2/c4', 'p2/c5', 'p2/c6', 'p2/c7', 'p2/c8',
+      'p2/c9', 'p2/c10', 'p2/c11', 'p2/c12', 'p2/c13', 'p2/c14', 'notas-do-tomo-primeiro',
+      'terceira-parte-os-aymores/c1', 'terceira-parte-os-aymores/c2', 'terceira-parte-os-aymores/c3',
+      'terceira-parte-os-aymores/c4', 'terceira-parte-os-aymores/c5', 'terceira-parte-os-aymores/c6',
+      'terceira-parte-os-aymores/c7', 'terceira-parte-os-aymores/c8', 'terceira-parte-os-aymores/c9',
+      'terceira-parte-os-aymores/c10', 'terceira-parte-os-aymores/c11', 'terceira-parte-os-aymores/c12',
+      'terceira-parte-os-aymores/c13', 'terceira-parte-os-aymores/c14', 'p4/c1', 'p4/c2', 'p4/c3', 'p4/c4',
+      'p4/c5', 'p4/c6', 'p4/c7', 'p4/c8', 'p4/c9', 'p4/c10', 'p4/c11', 'notas-do-tomo-segundo',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'o-guarany',
+  shelf: { author: 'José de Alencar', region: 'South America', setting: 'The Paquequer valley, Brazil', startYear: 1604, endYear: 1604 },
+  kind: 'corpus',
+  category: 'historical-novels',
+  language: 'por',
+  languageName: 'Portuguese',
+  title: 'The Guarani',
+  summary: 'José de Alencar’s novel of the Guarani Pery and the household of Dom Antonio de Mariz on the Paquequer in 1604. In the Portuguese of the original, both volumes, with the author’s notes.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/67724',
+  reviewedVersion: 'eBooks #67724 and #67725 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBooks #67724 and #67725 as HTML, read on 2026-12-14',
+  rights: 'Public domain: José de Alencar died in 1877; the Project Gutenberg license applies to the ebook files.',
+  attribution: 'O Guarany by José de Alencar, in two volumes; electronic text from Project Gutenberg.',
+  scope: 'The note to the reader, four parts in 54 chapters and the author’s notes to each volume, in 4,629 paragraphs and 108,548 words, in Portuguese',
+  estimatedDownloadBytes: O_GUARANY_FIRST_DOWNLOAD_BYTES + O_GUARANY_SECOND_DOWNLOAD_BYTES,
+  requiredDiskBytes: 3_000_000,
+  dependentCapabilities: ['The Guarani reading', 'The Guarani search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'o-guarany',
+    editionId: 'portuguese-gutenberg-o-guarany',
+    books: 57,
+    firstBook: 'ao-leitor',
+    lastBook: 'notas-do-tomo-segundo',
+    units: 4629,
+    words: 108_548,
+    footnotes: 0,
+    divisionsSha256: 'a9fd0dda31bb5712f4f6883ef143e8c53c2617ecf6c8d2886d69203caf39c510',
+    title: 'O Guarany - Tomo Primeiro, by J. De Alencar—A Project Gutenberg eBook',
+    samples: [
+      ['ao-leitor', 1, 'Publicando este livro em 1857, se disse '],
+      ['p2/c13', 1, 'Tornemos ao lugar onde deixámos Loredano'],
+      ['notas-do-tomo-segundo', 32, 'É o nome do Noé indigena. A tradição rez'],
+    ],
+  },
+  assets: [...O_GUARANY_FIRST_ASSETS, ...O_GUARANY_SECOND_ASSETS],
+}

@@ -1,0 +1,109 @@
+name: Verify corpus PR bundle
+
+on:
+  pull_request:
+    paths:
+      - "submissions/**"
+      - "bundles/**"
+      - "catalog/**"
+      - "scripts/catalog/verify-pr-bundle.mjs"
+      - "server/pack-tools/**"
+      - "server/contracts/**"
+  workflow_dispatch:
+    inputs:
+      bundle_path:
+        description: "Relative path to a PR bundle directory containing catalog-entry.json"
+        required: true
+        type: string
+      verify_upstream:
+        description: "Also download upstream URL and verify SHA-256 checksum"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: verify-corpus-pr-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-pr-bundles:
+    name: Validate submitted PR bundles
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Discover and verify submitted PR bundles
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_BUNDLE: ${{ inputs.bundle_path }}
+          VERIFY_UPSTREAM: ${{ inputs.verify_upstream }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node -e '
+            const { execFileSync } = require("node:child_process");
+            const fs = require("node:fs");
+            const path = require("node:path");
+
+            const bundleDirs = new Set();
+            if (process.env.EVENT_NAME === "workflow_dispatch" && process.env.INPUT_BUNDLE) {
+              bundleDirs.add(process.env.INPUT_BUNDLE.trim());
+            } else if (process.env.BASE_SHA && process.env.HEAD_SHA) {
+              const changed = execFileSync(
+                "git",
+                ["diff", "--name-only", "--diff-filter=ACMR", process.env.BASE_SHA, process.env.HEAD_SHA],
+                { encoding: "utf8" },
+              ).split(/\r?\n/).filter(Boolean);
+              for (const file of changed) {
+                const dir = path.dirname(file);
+                if (fs.existsSync(path.join(dir, "catalog-entry.json"))) {
+                  bundleDirs.add(dir);
+                }
+              }
+            }
+
+            const targets = [...bundleDirs].sort();
+            if (targets.length === 0) {
+              console.log("No submitted PR bundles (catalog-entry.json) found in this change.");
+              process.exit(0);
+            }
+
+            let failed = 0;
+            const summaries = [];
+            for (const dir of targets) {
+              const args = ["scripts/catalog/verify-pr-bundle.mjs", dir];
+              if (process.env.VERIFY_UPSTREAM === "true") args.push("--verify-upstream");
+              const mdPath = path.join(process.env.RUNNER_TEMP || "/tmp", `bundle-report-${failed}-${summaries.length}.md`);
+              args.push("--output-markdown", mdPath);
+              try {
+                execFileSync(process.execPath, args, { stdio: "inherit" });
+              } catch {
+                failed += 1;
+              }
+              if (fs.existsSync(mdPath)) {
+                summaries.push(fs.readFileSync(mdPath, "utf8"));
+              }
+            }
+
+            if (process.env.GITHUB_STEP_SUMMARY && summaries.length > 0) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaries.join("\n---\n\n"), "utf8");
+            }
+
+            if (failed > 0) {
+              process.exit(1);
+            }
+          '

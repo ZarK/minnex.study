@@ -1,0 +1,75 @@
+// Travels in Central Asia: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as VAMBERY_TRAVELS_CENTRAL_ASIA_ASSETS, DOWNLOAD_BYTES as VAMBERY_TRAVELS_CENTRAL_ASIA_DOWNLOAD_BYTES } from '../sources/vambery-travels-central-asia-source.mjs'
+
+export const WORK = {
+  id: 'vambery-travels-central-asia',
+  title: 'Travels in Central Asia',
+  authors: ['Ármin Vámbéry'],
+  originalLanguage: 'eng',
+  firstPublished: 1864,
+  editions: [{
+    id: 'gutenberg-vambery-travels-central-asia',
+    resourceId: 'vambery-travels-central-asia',
+    label: 'Project Gutenberg 41751 (John Murray 1864)',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: VAMBERY_TRAVELS_CENTRAL_ASIA_ASSETS[0].id,
+    assetIds: [VAMBERY_TRAVELS_CENTRAL_ASIA_ASSETS[0].id],
+    divisionLevels: [2, 3],
+    leaveOutDivisions: [
+      'LONDON PRINTED BY SPOTTISWOODE AND CO. NEW-STREET SQUARE',
+      'CONTENTS.',
+      'Albemarle Street, London, November, 1863.',
+    ],
+    spinePaths: [
+      'preface', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8', 'c9', 'c10', 'c11', 'c12', 'c13', 'c14', 'c15', 'p2', 'c16/opening',
+      'c16/turkomans-in-their-political-and-social', 'c16/c1', 'c16/c2', 'c16/c3', 'c16/c4', 'c16/c5', 'c16/c6', 'c16/c7', 'c16/c8', 'c16/c9',
+      'political-condition-of-the-turkomans', 'social-relations', 'c17/opening', 'c17/khiva-the-capital', 'c17/b-the-khan-and-his-government',
+      'c17/c100', 'c17/c500', 'c17/e-how-the-khanat-is-peopled', 'c17/f-materials-for-a-history-of', 'c18/opening', 'c18/khanat-of-bokhara',
+      'c19/opening', 'c19/the-war-between-bokhara-and-khokand', 'c19/b-the-war-between-bokhara-and', 'c20', 'c21/opening',
+      'c21/routes-in-the-three-khanats-a', 'c21/b-routes-in-the-khanat-of', 'c21/routes-in-the-khanat-of-khokand', 'c21/c500', 'c22/opening',
+      'c22/agriculture', 'c22/b-manufactures', 'c22/c100', 'c23/opening', 'c23/internal-relations', 'c23/b-external-relations', 'c24',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'vambery-travels-central-asia',
+  shelf: { author: 'Ármin Vámbéry', region: 'Asia', setting: 'Persia, the Turkoman desert, Khiva, Bukhara, Samarkand and Herat', startYear: 1863, endYear: 1864 },
+  kind: 'corpus',
+  category: 'travels-and-expeditions',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Travels in Central Asia',
+  summary: 'Ármin Vámbéry’s journey of 1863 from Tehran across the Turkoman desert to Khiva, Bukhara and Samarkand in the dress of a dervish, with his notes on the khanates and their peoples.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/41751',
+  reviewedVersion: 'eBook #41751 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #41751 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Ármin Vámbéry died in 1913; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Travels in Central Asia by Ármin Vámbéry; electronic text from Project Gutenberg.',
+  scope: 'A preface and 24 chapters in two parts in 1,629 paragraphs and 117,912 words, with 162 notes',
+  estimatedDownloadBytes: VAMBERY_TRAVELS_CENTRAL_ASIA_DOWNLOAD_BYTES,
+  requiredDiskBytes: 3_000_000,
+  dependentCapabilities: ['Travels in Central Asia reading', 'Travels in Central Asia search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'vambery-travels-central-asia',
+    editionId: 'gutenberg-vambery-travels-central-asia',
+    books: 56,
+    firstBook: 'preface',
+    lastBook: 'c24',
+    units: 1629,
+    words: 117_912,
+    footnotes: 162,
+    divisionsSha256: '2b8e2603b3d95bf1d7f2ae6bb8700ef6fc009bac70970c2798d0146ab09a79ea',
+    title: 'Travels In Central Asia by Arminius Vámbéry',
+    samples: [
+      ['preface', 1, 'I was born in Hungary in 1832, in the sm'],
+      ['political-condition-of-the-turkomans', 1, 'What surprised me most during my sojourn'],
+      ['c24', 9, 'Without, therefore, lending to the quest'],
+    ],
+  },
+  assets: VAMBERY_TRAVELS_CENTRAL_ASIA_ASSETS,
+}

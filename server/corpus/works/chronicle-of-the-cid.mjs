@@ -1,0 +1,68 @@
+// Chronicle of the Cid: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as CHRONICLE_OF_THE_CID_ASSETS, DOWNLOAD_BYTES as CHRONICLE_OF_THE_CID_DOWNLOAD_BYTES } from '../sources/chronicle-of-the-cid-source.mjs'
+export const WORK = {
+  id: 'chronicle-of-the-cid',
+  title: 'Chronicle of the Cid',
+  originalTitle: 'Crónica del famoso cavallero Cid Ruy Diez Campeador',
+  authors: ['Robert Southey'],
+  originalLanguage: 'spa',
+  firstPublished: 1808,
+  editions: [{
+    id: 'southey-gutenberg-chronicle-of-the-cid',
+    resourceId: 'chronicle-of-the-cid',
+    label: 'Southey translation, Morley introduction (1883)',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: CHRONICLE_OF_THE_CID_ASSETS[0].id,
+    assetIds: [CHRONICLE_OF_THE_CID_ASSETS[0].id],
+    divisionLevels: [1, 2],
+    leaveOutDivisions: ['CHRONICLE OF THE CID'],
+    spinePaths: [
+      'introduction', 'chronicle-of-the-cid/b1', 'chronicle-of-the-cid/b2', 'chronicle-of-the-cid/b3', 'chronicle-of-the-cid/b4',
+      'chronicle-of-the-cid/b5', 'chronicle-of-the-cid/b6', 'chronicle-of-the-cid/b7', 'chronicle-of-the-cid/b8', 'chronicle-of-the-cid/b9',
+      'chronicle-of-the-cid/b10', 'chronicle-of-the-cid/b11',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'chronicle-of-the-cid',
+  shelf: { author: 'Robert Southey', region: 'Europe', setting: 'Spain (Castile, Valencia)', startYear: 1037, endYear: 1102 },
+  kind: 'corpus',
+  category: 'histories-and-chronicles',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Chronicle of the Cid',
+  summary: 'The life of Rodrigo Díaz of Vivar, the Cid, as Robert Southey put it together in English from the Spanish chronicles and the Poem of the Cid, with Henry Morley’s introduction.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/8491',
+  reviewedVersion: 'eBook #8491 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #8491 as HTML, read on 2026-12-14',
+  rights: 'Public domain: the Spanish chronicles are medieval, Robert Southey died in 1843 and Henry Morley in 1894; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Chronicle of the Cid, translated from the Spanish by Robert Southey, with an introduction by Henry Morley (1883); electronic text from Project Gutenberg.',
+  scope: 'The introduction and the eleven books in 322 paragraphs and 121,321 words',
+  estimatedDownloadBytes: CHRONICLE_OF_THE_CID_DOWNLOAD_BYTES,
+  requiredDiskBytes: 2_000_000,
+  dependentCapabilities: ['Chronicle of the Cid reading', 'Chronicle of the Cid search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'chronicle-of-the-cid',
+    editionId: 'southey-gutenberg-chronicle-of-the-cid',
+    books: 12,
+    firstBook: 'introduction',
+    lastBook: 'chronicle-of-the-cid/b11',
+    units: 322,
+    words: 121_321,
+    footnotes: 0,
+    divisionsSha256: '174ea8c046ec432c4e43e2088703fac2af6520c4c5174782e78827a83c1ace3c',
+    title: 'Chronicle of the Cid',
+    translator: 'Robert Southey',
+    samples: [
+      ['introduction', 1, 'Robert Southey\'s "Chronicle of the Cid" '],
+      ['chronicle-of-the-cid/b6', 1, 'I. When Abeniaf had slain his Lord, as y'],
+      ['chronicle-of-the-cid/b11', 38, 'XXXI. There is no doubt that the soul of'],
+    ],
+  },
+  assets: CHRONICLE_OF_THE_CID_ASSETS,
+}

@@ -1,0 +1,65 @@
+// Annals of the Early Caliphate: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as MUIR_ANNALS_EARLY_CALIPHATE_ASSETS, DOWNLOAD_BYTES as MUIR_ANNALS_EARLY_CALIPHATE_DOWNLOAD_BYTES } from '../sources/muir-annals-early-caliphate-source.mjs'
+export const WORK = {
+  id: 'muir-annals-early-caliphate',
+  title: 'Annals of the Early Caliphate',
+  authors: ['William Muir'],
+  originalLanguage: 'eng',
+  firstPublished: 1883,
+  editions: [{
+    id: 'gutenberg-muir-annals-early-caliphate',
+    resourceId: 'muir-annals-early-caliphate',
+    label: 'Smith, Elder 1883',
+    language: 'eng',
+    format: 'gutenberg-html',
+    textAssetId: MUIR_ANNALS_EARLY_CALIPHATE_ASSETS[0].id,
+    marginLines: true,
+    assetIds: [MUIR_ANNALS_EARLY_CALIPHATE_ASSETS[0].id],
+    spinePaths: [
+      'preface', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8', 'c9', 'c10', 'c11', 'c12', 'c13', 'c14', 'c15', 'c16', 'c17', 'c18', 'c19', 'c20',
+      'c21', 'c22', 'c23', 'c24', 'c25', 'c26', 'c27', 'c28', 'c29', 'c30', 'c31', 'c32', 'c33', 'c34', 'c35', 'c36', 'c37', 'c38', 'c39', 'c40',
+      'c41', 'c42', 'c43', 'c44', 'c45', 'c46', 'c47', 'c48', 'c49', 'c50',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'muir-annals-early-caliphate',
+  shelf: { author: 'William Muir', region: 'Asia', setting: 'Arabia, Iraq, Syria, Persia and Egypt', startYear: 632, endYear: 680 },
+  kind: 'corpus',
+  category: 'histories-and-chronicles',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Annals of the Early Caliphate',
+  summary: 'Sir William Muir’s history of the first caliphs from the death of Muhammad in 632 to the tragedy at Kerbala in 680, drawn from the early Arabic sources.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/72386',
+  reviewedVersion: 'eBook #72386 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #72386 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Sir William Muir died in 1905; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Annals of the Early Caliphate by Sir William Muir (1883); electronic text from Project Gutenberg.',
+  scope: 'The preface and 50 chapters in 1,329 paragraphs and 124,375 words, with 612 notes',
+  estimatedDownloadBytes: MUIR_ANNALS_EARLY_CALIPHATE_DOWNLOAD_BYTES,
+  requiredDiskBytes: 4_000_000,
+  dependentCapabilities: ['Annals of the Early Caliphate reading', 'Annals of the Early Caliphate search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'muir-annals-early-caliphate',
+    editionId: 'gutenberg-muir-annals-early-caliphate',
+    books: 51,
+    firstBook: 'preface',
+    lastBook: 'c50',
+    units: 1329,
+    words: 124_375,
+    footnotes: 612,
+    divisionsSha256: '35d804d312326e68b40d052cbd60a3df964e1f920001f36714a32f8524c9ac55',
+    title: 'Annals of the Early Caliphate | Project Gutenberg',
+    samples: [
+      ['preface', 1, 'This work is a continuation of the ‘Life'],
+      ['c25', 1, 'Barrier laid down by Omar towards the Ea'],
+      ['c50', 72, 'As regards the spiritual, social, and do'],
+    ],
+  },
+  assets: MUIR_ANNALS_EARLY_CALIPHATE_ASSETS,
+}

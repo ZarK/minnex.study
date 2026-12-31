@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minnex.app/schemas/study/azgaar-import.v1.schema.json",
+  "title": "Minnex Study Azgaar Import Descriptor (azgaar-import/1)",
+  "description": "Maps Azgaar Fantasy Map Generator Full JSON exports (pack.states, pack.burgs, pack.rivers, pack.routes, pack.cells.h, info/settings eras and seed) into minnex.study-world/1 and minnex.study-lineage/1.",
+  "type": "object",
+  "required": ["format", "worldId", "source", "mapping"],
+  "properties": {
+    "format": { "const": "azgaar-import/1" },
+    "worldId": { "$ref": "#/$defs/slug" },
+    "surfaceId": { "$ref": "#/$defs/slug" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "trustTier": { "type": "string", "enum": ["official", "publisher", "local"] },
+    "source": {
+      "type": "object",
+      "required": ["info", "pack"],
+      "properties": {
+        "mapFile": { "type": "string", "minLength": 1, "maxLength": 260 },
+        "info": {
+          "type": "object",
+          "required": ["mapName", "seed", "width", "height"],
+          "properties": {
+            "mapName": { "type": "string", "minLength": 1, "maxLength": 200 },
+            "seed": { "type": ["string", "integer"] },
+            "width": { "type": "number", "exclusiveMinimum": 0 },
+            "height": { "type": "number", "exclusiveMinimum": 0 },
+            "version": { "type": "string", "minLength": 1, "maxLength": 64 },
+            "era": { "type": "string", "minLength": 1, "maxLength": 120 },
+            "eraShort": { "type": "string", "minLength": 1, "maxLength": 24 },
+            "year": { "type": "integer" }
+          },
+          "additionalProperties": true
+        },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "era": { "type": "string", "minLength": 1, "maxLength": 120 },
+            "eraShort": { "type": "string", "minLength": 1, "maxLength": 24 },
+            "distanceUnit": { "type": "string", "minLength": 1, "maxLength": 24 },
+            "distanceScale": { "type": ["number", "string"] },
+            "populationRate": { "type": "number", "minimum": 0 }
+          },
+          "additionalProperties": true
+        },
+        "pack": {
+          "type": "object",
+          "required": ["states", "burgs"],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["i", "name"],
+                "properties": {
+                  "i": { "type": "integer", "minimum": 0 },
+                  "name": { "type": "string", "minLength": 1 },
+                  "fullName": { "type": "string" },
+                  "form": { "type": "string" },
+                  "formName": { "type": "string" },
+                  "color": { "type": "string" },
+                  "capital": { "type": "integer", "minimum": 0 },
+                  "center": { "type": "integer", "minimum": 0 },
+                  "pole": {
+                    "type": "array",
+                    "items": { "type": "number" },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "removed": { "type": "boolean" }
+                },
+                "additionalProperties": true
+              }
+            },
+            "burgs": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "i": { "type": "integer", "minimum": 0 },
+                  "name": { "type": "string" },
+                  "x": { "type": "number" },
+                  "y": { "type": "number" },
+                  "state": { "type": "integer", "minimum": 0 },
+                  "population": { "type": "number", "minimum": 0 },
+                  "capital": { "type": "integer", "minimum": 0, "maximum": 1 },
+                  "port": { "type": "integer", "minimum": 0 },
+                  "citadel": { "type": "integer", "minimum": 0, "maximum": 1 },
+                  "walls": { "type": "integer", "minimum": 0, "maximum": 1 },
+                  "removed": { "type": "boolean" }
+                },
+                "additionalProperties": true
+              }
+            },
+            "rivers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["i", "name"],
+                "properties": {
+                  "i": { "type": "integer", "minimum": 0 },
+                  "name": { "type": "string", "minLength": 1 },
+                  "type": { "type": "string" },
+                  "cells": { "type": "array", "items": { "type": "integer", "minimum": 0 } },
+                  "length": { "type": "number", "minimum": 0 },
+                  "basin": { "type": "integer", "minimum": 0 }
+                },
+                "additionalProperties": true
+              }
+            },
+            "routes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["i"],
+                "properties": {
+                  "i": { "type": "integer", "minimum": 0 },
+                  "group": { "type": "string" },
+                  "feature": { "type": "integer", "minimum": 0 },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": { "type": "number" },
+                      "minItems": 2,
+                      "maxItems": 3
+                    }
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
+            "cells": {
+              "type": "object",
+              "properties": {
+                "h": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "type": "integer", "minimum": 0, "maximum": 100 }
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "mapping": {
+      "type": "object",
+      "required": ["spatial", "calendar", "semanticSlots"],
+      "properties": {
+        "spatial": {
+          "type": "object",
+          "required": ["crs", "unitScaleKm"],
+          "properties": {
+            "crs": { "const": "planar-bounds" },
+            "unitScaleKm": { "type": "number", "exclusiveMinimum": 0 },
+            "heightmapSeaLevel": { "type": "integer", "minimum": 0, "maximum": 99 },
+            "maxElevationMeters": { "type": "number", "exclusiveMinimum": 0 }
+          },
+          "additionalProperties": false
+        },
+        "calendar": {
+          "type": "object",
+          "required": ["eraId", "eraLabel", "eraShortLabel", "currentTick"],
+          "properties": {
+            "eraId": { "$ref": "#/$defs/slug" },
+            "eraLabel": { "type": "string", "minLength": 1, "maxLength": 120 },
+            "eraShortLabel": { "type": "string", "minLength": 1, "maxLength": 24 },
+            "currentTick": { "type": "integer" },
+            "minTick": { "type": "integer" },
+            "maxTick": { "type": "integer" }
+          },
+          "additionalProperties": false
+        },
+        "semanticSlots": {
+          "type": "object",
+          "required": ["states", "burgs"],
+          "properties": {
+            "states": { "const": "polities" },
+            "burgs": { "const": "settlements" },
+            "rivers": { "enum": ["detail-network", "environment"] },
+            "routes": { "const": "detail-network" },
+            "heightmap": { "const": "relief" },
+            "markers": { "const": "sites" }
+          },
+          "additionalProperties": false
+        },
+        "lineage": {
+          "type": "object",
+          "properties": {
+            "extractStateOffices": { "type": "boolean" },
+            "stateFormToOfficeTitle": {
+              "type": "object",
+              "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 120 }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "format": "minnex.study-corpus/1",
+  "worldId": "aethelgard",
+  "workId": "chronicle-of-iron",
+  "title": "The Chronicle of the Iron Coast",
+  "originalTitle": "Jernkystens krønike",
+  "author": "Signe Halvorsen",
+  "language": "eng",
+  "category": "histories-and-chronicles",
+  "summary": "An account of the unification of the seven ironholds and the Siege of Ravenhold in 412 IR.",
+  "firstPublished": 2026,
+  "setting": {
+    "startTick": 1,
+    "endTick": 412,
+    "surfaceId": "iron-coast",
+    "region": "Northern Fjords",
+    "label": "1 IR - 412 IR"
+  },
+  "editions": [
+    {
+      "editionId": "nordic-press-eng",
+      "label": "English Reader Edition",
+      "language": "eng",
+      "translator": "Maren Solberg",
+      "format": "chaptered-json",
+      "entryAsset": "editions/eng/chapters.json",
+      "chapters": 18,
+      "units": 640,
+      "words": 58400
+    }
+  ],
+  "namesAsset": {
+    "path": "names/chronicle-of-iron.names.json",
+    "format": "minnex.work-names/4",
+    "sha256": "22334455667788990011aabbccddeeff22334455667788990011aabbccddeeff",
+    "bytes": 14820
+  },
+  "trustTier": "local",
+  "license": {
+    "spdx": "LicenseRef-User-Personal",
+    "commercial": "restricted",
+    "limits": [
+      "Personal local library copy on this device only."
+    ],
+    "attribution": "Personal study copy.",
+    "acceptance": "none"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "allow": [
+    {
+      "rule": "personal-path",
+      "files": [
+        "tests/desktop-shell.test.mjs",
+        "tests/brand-icons.test.mjs",
+        "tests/settings-and-first-run.test.mjs"
+      ]
+    },
+    {
+      "rule": "private-host",
+      "files": [
+        "server/graph/bible-graph.mjs",
+        "server/pack-tools/llm-discovery.mjs",
+        "server/pack-tools/pack-workspace.mjs",
+        "server/study-paths.mjs",
+        "src/components/atlas/world/browse-counts.ts",
+        "src/screens/AtlasWorkspace.tsx",
+        "src/screens/people/PeopleHome.tsx",
+        "tests/api-url-prefix.test.mjs",
+        "tests/app-switcher-and-sharing.test.mjs",
+        "tests/catalog-registry-and-local-packs.test.mjs",
+        "tests/gateway-and-pairing.test.mjs",
+        "tests/legacy-migration.test.mjs",
+        "tests/pack-cli-and-local-extract.test.mjs",
+        "tests/resource-recovery.test.mjs",
+        "tests/world-atlas-service.test.mjs"
+      ]
+    },
+    {
+      "rule": "email",
+      "files": [
+        "desktop/minnex-desktop.config.mjs",
+        "pnpm-lock.yaml",
+        "tests/atlas-bible-geography.test.mjs",
+        "tests/desktop-shell.test.mjs",
+        "tests/fixtures/prose-formats/runeberg/**",
+        "tests/wikipedia-preview-service.test.mjs"
+      ]
+    },
+    {
+      "rule": "gitleaks",
+      "files": [
+        "tests/world-atlas-settlement-production.test.mjs",
+        "tests/world-atlas-settlements.test.mjs"
+      ]
+    },
+    {
+      "rule": "forbidden-file",
+      "files": [
+        "reviewed-sources/archaeoglobe/ArchaeoGLOBE_Simplified_Regions.zip",
+        "tests/fixtures/ancient-geographies.zip",
+        "reviewed-sources/lineage/wikidata-lineage-*.json.gz"
+      ]
+    },
+    {
+      "rule": "large-blob",
+      "files": [
+        "reviewed-sources/bible-relations.json",
+        "reviewed-sources/lineage/**",
+        "reviewed-sources/realms/**",
+        "reviewed-sources/wikidata/**",
+        "reviewed-sources/work-names/**",
+        "scripts/data/standards/tei_all.rng",
+        "tests/fixtures/ancient-geographies.zip"
+      ]
+    },
+    {
+      "rule": "deny-list",
+      "files": [
+        "server/corpus/heimskringla-names.mjs",
+        "tests/fixtures/edda/prose-excerpt.txt"
+      ]
+    }
+  ]
+}

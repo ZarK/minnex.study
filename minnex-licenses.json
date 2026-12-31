@@ -1,0 +1,25 @@
+{
+  "format": "minnex.licenses/1",
+  "product": "Minnex.Study",
+  "pnpm": {
+    "importers": [".", "desktop"],
+    "dev": false
+  },
+  "dotnet": false,
+  "thirdParty": ["third-party.json"],
+  "ignore": [
+    "website",
+    "testdata",
+    "docs",
+    "design",
+    "scripts",
+    "build",
+    "dist",
+    "release",
+    "out",
+    "reviewed-sources",
+    "desktop/build",
+    "desktop/packaged",
+    "desktop/release"
+  ]
+}

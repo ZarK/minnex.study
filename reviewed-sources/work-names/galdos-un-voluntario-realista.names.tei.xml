@@ -1,0 +1,3608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Un voluntario realista</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="136"/>
+        <measure unit="place" quantity="98"/>
+        <measure unit="event" quantity="4"/>
+        <measure unit="group" quantity="26"/>
+        <measure unit="identified" quantity="13"/>
+        <measure unit="located" quantity="49"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Minnex Study</publisher>
+        <idno type="workId">galdos-un-voluntario-realista</idno>
+        <idno type="editionId">spanish-gutenberg-un-voluntario-realista</idno>
+        <idno type="release">names-2026-12-31</idno>
+        <idno type="URI">https://github.com/minnexapp/study-packs/releases/download/names-2026-12-31/galdos-un-voluntario-realista.names.tei.xml</idno>
+        <date when="2026-12-30"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Prepared by Minnex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Un voluntario realista</title>
+          <author>Benito Pérez Galdós</author>
+          <edition>eBook #72090 as read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">spanish-gutenberg-un-voluntario-realista</idno>
+          <ref target="https://www.gutenberg.org/ebooks/72090">https://www.gutenberg.org/ebooks/72090</ref>
+          <note type="attribution">Un voluntario realista by Benito Pérez Galdós; electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://gutenberg.pglaf.org/7/2/0/9/72090/72090-0.txt">https://gutenberg.pglaf.org/7/2/0/9/72090/72090-0.txt</ref><idno type="sha256">6dfef2cc279c43365131a7f3d5296599ccd5152eab487de421eb02e11709e1ef</idno><measure unit="byte" quantity="406108"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-30</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="minnex-work-names" version="3">
+          <label>Minnex names builder, format minnex.work-names/3</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Direct OpenAI-compatible HTTP.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="c1"/> <ref cRef="c16"/> <ref cRef="c31"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="0.9761"/><measure type="checkedEntries" quantity="42"/><measure type="referenceNames" quantity="32"/><measure type="referenceRecurring" quantity="22"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Minnex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="es">The names are printed in the language of the edition (es).</language></langUsage>
+      <settingDesc>
+        <setting><date from="1826" to="1827">1826 to 1827</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="tilín">
+        <persName type="main" xml:lang="es">Tilín</persName>
+        <persName type="printed" xml:lang="es">Tilín</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c3/5"/>
+          <ptr cRef="c3/6"/>
+          <ptr cRef="c3/8"/>
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c3/11"/>
+          <ptr cRef="c3/12"/>
+          <ptr cRef="c3/13"/>
+          <ptr cRef="c3/16"/>
+          <ptr cRef="c3/17"/>
+          <ptr cRef="c3/18"/>
+          <ptr cRef="c3/20"/>
+          <ptr cRef="c3/22"/>
+          <ptr cRef="c3/23"/>
+          <ptr cRef="c3/28"/>
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c4/3"/>
+          <ptr cRef="c4/8"/>
+          <ptr cRef="c4/10"/>
+          <ptr cRef="c4/11"/>
+          <ptr cRef="c4/13"/>
+          <ptr cRef="c4/28"/>
+          <ptr cRef="c4/29"/>
+          <ptr cRef="c4/30"/>
+          <ptr cRef="c4/32"/>
+          <ptr cRef="c4/33"/>
+          <ptr cRef="c4/35"/>
+          <ptr cRef="c4/36"/>
+          <ptr cRef="c4/38"/>
+          <ptr cRef="c4/39"/>
+          <ptr cRef="c4/40"/>
+          <ptr cRef="c6/2"/>
+          <ptr cRef="c6/3"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c6/13"/>
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c6/21"/>
+          <ptr cRef="c6/22"/>
+          <ptr cRef="c6/23"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c6/26"/>
+          <ptr cRef="c6/27"/>
+          <ptr cRef="c6/35"/>
+          <ptr cRef="c6/36"/>
+          <ptr cRef="c6/37"/>
+          <ptr cRef="c6/41"/>
+          <ptr cRef="c6/42"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c6/48"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/3"/>
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c7/7"/>
+          <ptr cRef="c7/8"/>
+          <ptr cRef="c7/10"/>
+          <ptr cRef="c7/11"/>
+          <ptr cRef="c7/12"/>
+          <ptr cRef="c7/13"/>
+          <ptr cRef="c7/14"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c8/4"/>
+          <ptr cRef="c8/5"/>
+          <ptr cRef="c8/8"/>
+          <ptr cRef="c8/11"/>
+          <ptr cRef="c8/25"/>
+          <ptr cRef="c8/30"/>
+          <ptr cRef="c8/37"/>
+          <ptr cRef="c8/40"/>
+          <ptr cRef="c8/41"/>
+          <ptr cRef="c8/42"/>
+          <ptr cRef="c8/46"/>
+          <ptr cRef="c8/55"/>
+          <ptr cRef="c8/57"/>
+          <ptr cRef="c8/64"/>
+          <ptr cRef="c8/70"/>
+          <ptr cRef="c8/74"/>
+          <ptr cRef="c8/79"/>
+          <ptr cRef="c8/85"/>
+          <ptr cRef="c8/86"/>
+          <ptr cRef="c8/90"/>
+          <ptr cRef="c8/96"/>
+          <ptr cRef="c8/102"/>
+          <ptr cRef="c9/1"/>
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/4"/>
+          <ptr cRef="c10/5"/>
+          <ptr cRef="c10/7"/>
+          <ptr cRef="c10/9"/>
+          <ptr cRef="c10/10"/>
+          <ptr cRef="c10/13"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c10/15"/>
+          <ptr cRef="c10/16"/>
+          <ptr cRef="c10/17"/>
+          <ptr cRef="c10/18"/>
+          <ptr cRef="c10/20"/>
+          <ptr cRef="c11/1"/>
+          <ptr cRef="c11/2"/>
+          <ptr cRef="c11/3"/>
+          <ptr cRef="c11/4"/>
+          <ptr cRef="c11/5"/>
+          <ptr cRef="c11/8"/>
+          <ptr cRef="c11/9"/>
+          <ptr cRef="c11/11"/>
+          <ptr cRef="c11/15"/>
+          <ptr cRef="c11/30"/>
+          <ptr cRef="c11/31"/>
+          <ptr cRef="c11/36"/>
+          <ptr cRef="c11/37"/>
+          <ptr cRef="c11/40"/>
+          <ptr cRef="c11/42"/>
+          <ptr cRef="c11/43"/>
+          <ptr cRef="c11/46"/>
+          <ptr cRef="c11/47"/>
+          <ptr cRef="c11/53"/>
+          <ptr cRef="c12/3"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c12/7"/>
+          <ptr cRef="c12/8"/>
+          <ptr cRef="c12/12"/>
+          <ptr cRef="c12/16"/>
+          <ptr cRef="c12/20"/>
+          <ptr cRef="c12/24"/>
+          <ptr cRef="c12/30"/>
+          <ptr cRef="c12/31"/>
+          <ptr cRef="c12/33"/>
+          <ptr cRef="c13/4"/>
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c13/10"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/15"/>
+          <ptr cRef="c13/19"/>
+          <ptr cRef="c13/20"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/11"/>
+          <ptr cRef="c14/12"/>
+          <ptr cRef="c14/16"/>
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/18"/>
+          <ptr cRef="c14/19"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c14/25"/>
+          <ptr cRef="c14/35"/>
+          <ptr cRef="c15/6"/>
+          <ptr cRef="c15/16"/>
+          <ptr cRef="c15/18"/>
+          <ptr cRef="c15/19"/>
+          <ptr cRef="c15/24"/>
+          <ptr cRef="c15/28"/>
+          <ptr cRef="c15/32"/>
+          <ptr cRef="c15/45"/>
+          <ptr cRef="c15/50"/>
+          <ptr cRef="c15/55"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/25"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c17/3"/>
+          <ptr cRef="c17/6"/>
+          <ptr cRef="c17/7"/>
+          <ptr cRef="c17/12"/>
+          <ptr cRef="c17/13"/>
+          <ptr cRef="c17/14"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c17/21"/>
+          <ptr cRef="c17/23"/>
+          <ptr cRef="c17/28"/>
+          <ptr cRef="c17/33"/>
+          <ptr cRef="c17/34"/>
+          <ptr cRef="c17/35"/>
+          <ptr cRef="c17/36"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c17/38"/>
+          <ptr cRef="c17/39"/>
+          <ptr cRef="c17/43"/>
+          <ptr cRef="c17/47"/>
+          <ptr cRef="c17/52"/>
+          <ptr cRef="c17/76"/>
+          <ptr cRef="c17/79"/>
+          <ptr cRef="c17/84"/>
+          <ptr cRef="c17/92"/>
+          <ptr cRef="c17/99"/>
+          <ptr cRef="c17/106"/>
+          <ptr cRef="c17/110"/>
+          <ptr cRef="c17/115"/>
+          <ptr cRef="c17/123"/>
+          <ptr cRef="c17/124"/>
+          <ptr cRef="c17/125"/>
+          <ptr cRef="c17/129"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c18/8"/>
+          <ptr cRef="c19/14"/>
+          <ptr cRef="c24/71"/>
+          <ptr cRef="c24/72"/>
+          <ptr cRef="c26/10"/>
+          <ptr cRef="c26/15"/>
+          <ptr cRef="c26/18"/>
+          <ptr cRef="c26/21"/>
+          <ptr cRef="c26/22"/>
+          <ptr cRef="c26/25"/>
+          <ptr cRef="c26/26"/>
+          <ptr cRef="c26/28"/>
+          <ptr cRef="c26/30"/>
+          <ptr cRef="c26/31"/>
+          <ptr cRef="c26/32"/>
+          <ptr cRef="c26/34"/>
+          <ptr cRef="c26/37"/>
+          <ptr cRef="c26/40"/>
+          <ptr cRef="c26/42"/>
+          <ptr cRef="c26/45"/>
+          <ptr cRef="c26/47"/>
+          <ptr cRef="c26/55"/>
+          <ptr cRef="c27/37"/>
+          <ptr cRef="c29/6"/>
+          <ptr cRef="c29/7"/>
+          <ptr cRef="c29/8"/>
+          <ptr cRef="c29/10"/>
+          <ptr cRef="c29/14"/>
+          <ptr cRef="c29/16"/>
+          <ptr cRef="c29/19"/>
+          <ptr cRef="c29/25"/>
+          <ptr cRef="c29/30"/>
+          <ptr cRef="c29/37"/>
+          <ptr cRef="c29/38"/>
+          <ptr cRef="c29/42"/>
+          <ptr cRef="c29/49"/>
+          <ptr cRef="c30/5"/>
+          <ptr cRef="c30/6"/>
+          <ptr cRef="c30/7"/>
+          <ptr cRef="c30/13"/>
+          <ptr cRef="c30/22"/>
+          <ptr cRef="c30/24"/>
+          <ptr cRef="c30/25"/>
+          <ptr cRef="c30/26"/>
+          <ptr cRef="c30/31"/>
+          <ptr cRef="c30/34"/>
+          <ptr cRef="c30/39"/>
+          <ptr cRef="c30/41"/>
+          <ptr cRef="c30/42"/>
+          <ptr cRef="c30/44"/>
+          <ptr cRef="c30/46"/>
+          <ptr cRef="c30/51"/>
+          <ptr cRef="c30/54"/>
+          <ptr cRef="c30/60"/>
+          <ptr cRef="c30/63"/>
+          <ptr cRef="c30/65"/>
+          <ptr cRef="c30/69"/>
+          <ptr cRef="c30/71"/>
+          <ptr cRef="c30/78"/>
+          <ptr cRef="c30/81"/>
+          <ptr cRef="c30/85"/>
+          <ptr cRef="c30/90"/>
+          <ptr cRef="c30/93"/>
+          <ptr cRef="c32/1"/>
+          <ptr cRef="c32/2"/>
+        </listRef>
+      </person>
+      <person xml:id="aransis">
+        <persName type="main" xml:lang="es">Aransis</persName>
+        <persName type="printed" xml:lang="es">sor Teodora de Aransis</persName>
+        <persName type="printed" xml:lang="es">señorita de Aransis</persName>
+        <persName type="printed" xml:lang="es">Teodora de Aransis</persName>
+        <persName type="printed" xml:lang="es">sor Teodora</persName>
+        <persName type="printed" xml:lang="es">Aransis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/16"/>
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c2/29"/>
+          <ptr cRef="c3/11"/>
+          <ptr cRef="c3/21"/>
+          <ptr cRef="c3/30"/>
+          <ptr cRef="c4/14"/>
+          <ptr cRef="c4/22"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c5/25"/>
+          <ptr cRef="c5/27"/>
+          <ptr cRef="c5/28"/>
+          <ptr cRef="c5/30"/>
+          <ptr cRef="c5/33"/>
+          <ptr cRef="c5/42"/>
+          <ptr cRef="c5/45"/>
+          <ptr cRef="c8/101"/>
+          <ptr cRef="c10/15"/>
+          <ptr cRef="c10/19"/>
+          <ptr cRef="c11/3"/>
+          <ptr cRef="c11/18"/>
+          <ptr cRef="c11/36"/>
+          <ptr cRef="c11/43"/>
+          <ptr cRef="c11/44"/>
+          <ptr cRef="c11/49"/>
+          <ptr cRef="c11/53"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c12/2"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c12/6"/>
+          <ptr cRef="c15/7"/>
+          <ptr cRef="c15/8"/>
+          <ptr cRef="c15/9"/>
+          <ptr cRef="c15/11"/>
+          <ptr cRef="c15/12"/>
+          <ptr cRef="c15/13"/>
+          <ptr cRef="c15/15"/>
+          <ptr cRef="c15/21"/>
+          <ptr cRef="c15/46"/>
+          <ptr cRef="c15/57"/>
+          <ptr cRef="c16/3"/>
+          <ptr cRef="c16/16"/>
+          <ptr cRef="c16/17"/>
+          <ptr cRef="c16/18"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c16/20"/>
+          <ptr cRef="c16/21"/>
+          <ptr cRef="c16/24"/>
+          <ptr cRef="c16/25"/>
+          <ptr cRef="c16/26"/>
+          <ptr cRef="c16/29"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c19/14"/>
+          <ptr cRef="c19/31"/>
+          <ptr cRef="c19/43"/>
+          <ptr cRef="c19/50"/>
+          <ptr cRef="c20/8"/>
+          <ptr cRef="c20/15"/>
+          <ptr cRef="c20/22"/>
+          <ptr cRef="c20/44"/>
+          <ptr cRef="c20/60"/>
+          <ptr cRef="c20/64"/>
+          <ptr cRef="c20/68"/>
+          <ptr cRef="c20/79"/>
+          <ptr cRef="c21/2"/>
+          <ptr cRef="c21/23"/>
+          <ptr cRef="c21/28"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c23/18"/>
+          <ptr cRef="c23/20"/>
+          <ptr cRef="c26/17"/>
+          <ptr cRef="c26/21"/>
+          <ptr cRef="c26/31"/>
+          <ptr cRef="c26/34"/>
+          <ptr cRef="c26/36"/>
+          <ptr cRef="c26/49"/>
+          <ptr cRef="c27/4"/>
+          <ptr cRef="c27/6"/>
+          <ptr cRef="c27/13"/>
+          <ptr cRef="c27/20"/>
+          <ptr cRef="c27/33"/>
+          <ptr cRef="c27/37"/>
+          <ptr cRef="c28/61"/>
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c29/3"/>
+          <ptr cRef="c30/23"/>
+          <ptr cRef="c30/40"/>
+          <ptr cRef="c30/70"/>
+          <ptr cRef="c30/83"/>
+          <ptr cRef="c30/105"/>
+          <ptr cRef="c31/5"/>
+        </listRef>
+      </person>
+      <person xml:id="pepet">
+        <persName type="main" xml:lang="es">Pepet</persName>
+        <persName type="printed" xml:lang="es">Pepet</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c2/4"/>
+          <ptr cRef="c2/6"/>
+          <ptr cRef="c2/8"/>
+          <ptr cRef="c2/10"/>
+          <ptr cRef="c2/12"/>
+          <ptr cRef="c2/13"/>
+          <ptr cRef="c2/14"/>
+          <ptr cRef="c2/15"/>
+          <ptr cRef="c2/16"/>
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c2/18"/>
+          <ptr cRef="c2/19"/>
+          <ptr cRef="c2/21"/>
+          <ptr cRef="c2/26"/>
+          <ptr cRef="c2/27"/>
+          <ptr cRef="c2/29"/>
+          <ptr cRef="c3/1"/>
+          <ptr cRef="c3/2"/>
+          <ptr cRef="c3/3"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c3/9"/>
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c3/18"/>
+          <ptr cRef="c3/22"/>
+          <ptr cRef="c3/31"/>
+          <ptr cRef="c3/34"/>
+          <ptr cRef="c4/4"/>
+          <ptr cRef="c4/12"/>
+          <ptr cRef="c4/25"/>
+          <ptr cRef="c4/31"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c8/27"/>
+          <ptr cRef="c8/48"/>
+          <ptr cRef="c8/84"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/15"/>
+          <ptr cRef="c11/10"/>
+          <ptr cRef="c11/17"/>
+          <ptr cRef="c11/20"/>
+          <ptr cRef="c11/41"/>
+          <ptr cRef="c12/4"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c14/11"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c15/4"/>
+          <ptr cRef="c15/27"/>
+          <ptr cRef="c17/9"/>
+          <ptr cRef="c17/102"/>
+          <ptr cRef="c17/103"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c26/10"/>
+          <ptr cRef="c26/48"/>
+          <ptr cRef="c26/54"/>
+          <ptr cRef="c29/9"/>
+          <ptr cRef="c29/18"/>
+          <ptr cRef="c29/47"/>
+          <ptr cRef="c30/27"/>
+          <ptr cRef="c30/29"/>
+          <ptr cRef="c30/63"/>
+          <ptr cRef="c30/98"/>
+          <ptr cRef="c30/99"/>
+          <ptr cRef="c30/101"/>
+          <ptr cRef="c30/102"/>
+          <ptr cRef="c30/105"/>
+          <ptr cRef="c31/8"/>
+          <ptr cRef="c31/26"/>
+          <ptr cRef="c31/34"/>
+        </listRef>
+      </person>
+      <person xml:id="servet">
+        <persName type="main" xml:lang="es">Servet</persName>
+        <persName type="printed" xml:lang="es">Servet</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/53"/>
+          <ptr cRef="c8/72"/>
+          <ptr cRef="c8/76"/>
+          <ptr cRef="c8/85"/>
+          <ptr cRef="c17/10"/>
+          <ptr cRef="c17/13"/>
+          <ptr cRef="c17/15"/>
+          <ptr cRef="c17/27"/>
+          <ptr cRef="c17/36"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c17/79"/>
+          <ptr cRef="c17/84"/>
+          <ptr cRef="c17/90"/>
+          <ptr cRef="c17/101"/>
+          <ptr cRef="c17/105"/>
+          <ptr cRef="c17/106"/>
+          <ptr cRef="c17/110"/>
+          <ptr cRef="c17/115"/>
+          <ptr cRef="c17/123"/>
+          <ptr cRef="c17/125"/>
+          <ptr cRef="c17/126"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c18/2"/>
+          <ptr cRef="c18/6"/>
+          <ptr cRef="c18/8"/>
+          <ptr cRef="c18/9"/>
+          <ptr cRef="c18/13"/>
+          <ptr cRef="c18/18"/>
+          <ptr cRef="c18/23"/>
+          <ptr cRef="c18/26"/>
+          <ptr cRef="c18/34"/>
+          <ptr cRef="c18/35"/>
+          <ptr cRef="c18/50"/>
+          <ptr cRef="c18/55"/>
+          <ptr cRef="c18/56"/>
+          <ptr cRef="c19/1"/>
+          <ptr cRef="c19/3"/>
+          <ptr cRef="c19/4"/>
+          <ptr cRef="c19/5"/>
+          <ptr cRef="c19/7"/>
+          <ptr cRef="c19/32"/>
+          <ptr cRef="c20/11"/>
+          <ptr cRef="c20/39"/>
+          <ptr cRef="c20/64"/>
+          <ptr cRef="c20/66"/>
+          <ptr cRef="c20/77"/>
+          <ptr cRef="c21/17"/>
+          <ptr cRef="c21/33"/>
+          <ptr cRef="c31/45"/>
+          <ptr cRef="c31/46"/>
+          <ptr cRef="c31/50"/>
+          <ptr cRef="c31/53"/>
+          <ptr cRef="c31/54"/>
+        </listRef>
+      </person>
+      <person xml:id="sor-teodora">
+        <persName type="main" xml:lang="es">Sor Teodora</persName>
+        <persName type="printed" xml:lang="es">Sor Teodora</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c11/4"/>
+          <ptr cRef="c12/12"/>
+          <ptr cRef="c12/19"/>
+          <ptr cRef="c12/21"/>
+          <ptr cRef="c15/17"/>
+          <ptr cRef="c15/54"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c16/29"/>
+          <ptr cRef="c16/31"/>
+          <ptr cRef="c19/19"/>
+          <ptr cRef="c19/21"/>
+          <ptr cRef="c19/26"/>
+          <ptr cRef="c19/39"/>
+          <ptr cRef="c19/48"/>
+          <ptr cRef="c20/13"/>
+          <ptr cRef="c20/19"/>
+          <ptr cRef="c20/39"/>
+          <ptr cRef="c20/48"/>
+          <ptr cRef="c20/51"/>
+          <ptr cRef="c20/58"/>
+          <ptr cRef="c20/64"/>
+          <ptr cRef="c21/33"/>
+          <ptr cRef="c23/24"/>
+          <ptr cRef="c26/30"/>
+          <ptr cRef="c26/39"/>
+          <ptr cRef="c27/27"/>
+          <ptr cRef="c27/29"/>
+          <ptr cRef="c27/31"/>
+          <ptr cRef="c29/16"/>
+          <ptr cRef="c29/23"/>
+          <ptr cRef="c30/74"/>
+          <ptr cRef="c30/87"/>
+          <ptr cRef="c31/20"/>
+          <ptr cRef="c31/36"/>
+          <ptr cRef="c31/49"/>
+          <ptr cRef="c31/51"/>
+          <ptr cRef="c31/55"/>
+        </listRef>
+      </person>
+      <person xml:id="pixola">
+        <persName type="main" xml:lang="es">Pixola</persName>
+        <persName type="printed" xml:lang="es">Pixola</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/15"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c6/7"/>
+          <ptr cRef="c6/12"/>
+          <ptr cRef="c6/14"/>
+          <ptr cRef="c6/34"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c7/1"/>
+          <ptr cRef="c7/3"/>
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c7/15"/>
+          <ptr cRef="c7/17"/>
+          <ptr cRef="c8/41"/>
+          <ptr cRef="c8/43"/>
+          <ptr cRef="c8/44"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/2"/>
+          <ptr cRef="c10/4"/>
+          <ptr cRef="c10/6"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c10/13"/>
+          <ptr cRef="c12/39"/>
+          <ptr cRef="c13/5"/>
+          <ptr cRef="c13/14"/>
+          <ptr cRef="c13/15"/>
+          <ptr cRef="c14/3"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/11"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c17/50"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c25/9"/>
+        </listRef>
+      </person>
+      <person xml:id="guimaraens">
+        <persName type="main" xml:lang="es">Guimaraens</persName>
+        <persName type="printed" xml:lang="es">Guimaraens</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/9"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/13"/>
+          <ptr cRef="c6/19"/>
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c6/35"/>
+          <ptr cRef="c6/37"/>
+          <ptr cRef="c6/39"/>
+          <ptr cRef="c6/43"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c6/46"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c17/47"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c27/6"/>
+          <ptr cRef="c27/24"/>
+          <ptr cRef="c28/2"/>
+          <ptr cRef="c28/54"/>
+          <ptr cRef="c28/56"/>
+          <ptr cRef="c28/61"/>
+          <ptr cRef="c30/30"/>
+          <ptr cRef="c30/40"/>
+          <ptr cRef="c30/52"/>
+          <ptr cRef="c31/34"/>
+          <ptr cRef="c31/45"/>
+          <ptr cRef="c32/2"/>
+        </listRef>
+      </person>
+      <person xml:id="jep-dels-estanys">
+        <persName type="main" xml:lang="es">Jep dels Estanys</persName>
+        <persName type="printed" xml:lang="es">Jep dels Estanys</persName>
+        <persName type="printed" xml:lang="es">Jep</persName>
+        <persName type="printed" xml:lang="es">Estanys</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c5/15"/>
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c8/59"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c11/7"/>
+          <ptr cRef="c11/8"/>
+          <ptr cRef="c12/39"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/7"/>
+          <ptr cRef="c13/13"/>
+          <ptr cRef="c13/16"/>
+          <ptr cRef="c14/3"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/13"/>
+          <ptr cRef="c14/16"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c14/34"/>
+          <ptr cRef="c17/123"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/7"/>
+          <ptr cRef="c25/9"/>
+        </listRef>
+      </person>
+      <person xml:id="teodora">
+        <persName type="main" xml:lang="es">Teodora</persName>
+        <persName type="printed" xml:lang="es">Teodora</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c5/31"/>
+          <ptr cRef="c5/42"/>
+          <ptr cRef="c16/1"/>
+          <ptr cRef="c16/11"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c16/20"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c20/1"/>
+          <ptr cRef="c20/72"/>
+          <ptr cRef="c21/21"/>
+          <ptr cRef="c26/62"/>
+          <ptr cRef="c29/7"/>
+          <ptr cRef="c30/53"/>
+          <ptr cRef="c30/62"/>
+          <ptr cRef="c30/95"/>
+          <ptr cRef="c30/103"/>
+          <ptr cRef="c31/23"/>
+          <ptr cRef="c31/27"/>
+        </listRef>
+      </person>
+      <person xml:id="garrote">
+        <persName type="main" xml:lang="es">Garrote</persName>
+        <persName type="printed" xml:lang="es">Garrote</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/3"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/5"/>
+          <ptr cRef="c24/7"/>
+          <ptr cRef="c24/14"/>
+          <ptr cRef="c24/16"/>
+          <ptr cRef="c24/20"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c24/28"/>
+          <ptr cRef="c24/34"/>
+          <ptr cRef="c24/35"/>
+          <ptr cRef="c24/76"/>
+          <ptr cRef="c26/33"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c27/28"/>
+          <ptr cRef="c28/3"/>
+          <ptr cRef="c28/45"/>
+          <ptr cRef="c28/49"/>
+        </listRef>
+      </person>
+      <person xml:id="madre-monserrat">
+        <persName type="main" xml:lang="es">madre Monserrat</persName>
+        <persName type="printed" xml:lang="es">madre Monserrat</persName>
+        <persName type="printed" xml:lang="es">Monserrat</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/24"/>
+          <ptr cRef="c5/27"/>
+          <ptr cRef="c5/31"/>
+          <ptr cRef="c5/34"/>
+          <ptr cRef="c5/42"/>
+          <ptr cRef="c5/44"/>
+          <ptr cRef="c7/13"/>
+          <ptr cRef="c15/9"/>
+          <ptr cRef="c16/7"/>
+          <ptr cRef="c16/12"/>
+          <ptr cRef="c16/26"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/8"/>
+          <ptr cRef="c22/16"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c23/17"/>
+        </listRef>
+      </person>
+      <person xml:id="calomarde">
+        <persName type="main" xml:lang="es">Calomarde</persName>
+        <persName type="printed" xml:lang="es">Calomarde</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/25"/>
+          <ptr cRef="c8/52"/>
+          <ptr cRef="c8/65"/>
+          <ptr cRef="c9/9"/>
+          <ptr cRef="c17/48"/>
+          <ptr cRef="c17/58"/>
+          <ptr cRef="c17/98"/>
+          <ptr cRef="c20/54"/>
+          <ptr cRef="c20/55"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c25/3"/>
+          <ptr cRef="c25/4"/>
+          <ptr cRef="c25/5"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </person>
+      <person xml:id="la-de-aransis">
+        <persName type="main" xml:lang="es">la de Aransis</persName>
+        <persName type="printed" xml:lang="es">la de Aransis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/27"/>
+          <ptr cRef="c5/29"/>
+          <ptr cRef="c10/20"/>
+          <ptr cRef="c12/25"/>
+          <ptr cRef="c15/27"/>
+          <ptr cRef="c16/9"/>
+          <ptr cRef="c20/32"/>
+          <ptr cRef="c20/62"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c27/2"/>
+          <ptr cRef="c29/30"/>
+          <ptr cRef="c30/100"/>
+          <ptr cRef="c31/14"/>
+        </listRef>
+      </person>
+      <person xml:id="mañas">
+        <persName type="main" xml:lang="es">Mañas</persName>
+        <persName type="printed" xml:lang="es">Viejo Mañas</persName>
+        <persName type="printed" xml:lang="es">Mañas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/13"/>
+          <ptr cRef="c15/5"/>
+          <ptr cRef="c24/3"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/7"/>
+          <ptr cRef="c24/19"/>
+          <ptr cRef="c24/23"/>
+          <ptr cRef="c24/53"/>
+          <ptr cRef="c24/62"/>
+          <ptr cRef="c24/63"/>
+          <ptr cRef="c24/64"/>
+          <ptr cRef="c24/77"/>
+          <ptr cRef="c24/78"/>
+        </listRef>
+      </person>
+      <person xml:id="armengol">
+        <persName type="main" xml:lang="es">Armengol</persName>
+        <persName type="printed" xml:lang="es">Armengol</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c3/1"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c8/10"/>
+          <ptr cRef="c8/33"/>
+          <ptr cRef="c8/70"/>
+          <ptr cRef="c11/38"/>
+          <ptr cRef="c11/54"/>
+          <ptr cRef="c14/24"/>
+          <ptr cRef="c16/25"/>
+          <ptr cRef="c30/15"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro-guimaraens">
+        <persName type="main" xml:lang="es">don Pedro Guimaraens</persName>
+        <persName type="printed" xml:lang="es">don Pedro Guimaraens</persName>
+        <persName type="printed" xml:lang="es">Pedro Guimaraens</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/7"/>
+          <ptr cRef="c6/48"/>
+          <ptr cRef="c15/5"/>
+          <ptr cRef="c24/70"/>
+          <ptr cRef="c24/71"/>
+          <ptr cRef="c27/3"/>
+          <ptr cRef="c27/16"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c28/45"/>
+          <ptr cRef="c28/54"/>
+          <ptr cRef="c30/103"/>
+          <ptr cRef="c31/54"/>
+        </listRef>
+      </person>
+      <person xml:id="caragol">
+        <persName type="main" xml:lang="es">Caragol</persName>
+        <persName type="printed" xml:lang="es">Caragol</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/15"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c14/3"/>
+          <ptr cRef="c14/13"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c14/24"/>
+          <ptr cRef="c14/25"/>
+          <ptr cRef="c24/26"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/7"/>
+        </listRef>
+      </person>
+      <person xml:id="jesús">
+        <persName type="main" xml:lang="es">Jesús</persName>
+        <persName type="printed" xml:lang="es">Jesús</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/12"/>
+          <ptr cRef="c4/40"/>
+          <ptr cRef="c11/46"/>
+          <ptr cRef="c11/51"/>
+          <ptr cRef="c15/16"/>
+          <ptr cRef="c20/34"/>
+          <ptr cRef="c21/15"/>
+          <ptr cRef="c22/42"/>
+          <ptr cRef="c23/22"/>
+          <ptr cRef="c23/44"/>
+          <ptr cRef="c23/52"/>
+        </listRef>
+      </person>
+      <person xml:id="satanás">
+        <persName type="main" xml:lang="es">Satanás</persName>
+        <persName type="printed" xml:lang="es">Satanás</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/23"/>
+          <ptr cRef="c4/6"/>
+          <ptr cRef="c4/32"/>
+          <ptr cRef="c8/69"/>
+          <ptr cRef="c11/51"/>
+          <ptr cRef="c11/54"/>
+          <ptr cRef="c12/14"/>
+          <ptr cRef="c12/20"/>
+          <ptr cRef="c17/1"/>
+          <ptr cRef="c17/14"/>
+          <ptr cRef="c26/39"/>
+        </listRef>
+      </person>
+      <person xml:id="josefina-comerford">
+        <persName type="main" xml:lang="es">Josefina Comerford</persName>
+        <persName type="printed" xml:lang="es">doña Josefina Comerford</persName>
+        <persName type="printed" xml:lang="es">Josefina Comerford</persName>
+        <persName type="printed" xml:lang="es">Comerford</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/2"/>
+          <ptr cRef="c5/7"/>
+          <ptr cRef="c5/11"/>
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c5/18"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c8/89"/>
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c11/7"/>
+          <ptr cRef="c16/18"/>
+        </listRef>
+      </person>
+      <person xml:id="chaperón">
+        <persName type="main" xml:lang="es">Chaperón</persName>
+        <persName type="printed" xml:lang="es">Chaperón</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/40"/>
+          <ptr cRef="c28/43"/>
+          <ptr cRef="c28/51"/>
+          <ptr cRef="c28/54"/>
+          <ptr cRef="c30/30"/>
+          <ptr cRef="c30/33"/>
+          <ptr cRef="c30/40"/>
+          <ptr cRef="c31/35"/>
+          <ptr cRef="c31/43"/>
+        </listRef>
+      </person>
+      <person xml:id="cristo">
+        <persName type="main" xml:lang="es">Cristo</persName>
+        <persName type="printed" xml:lang="es">Cristo</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c10/20"/>
+          <ptr cRef="c11/3"/>
+          <ptr cRef="c11/51"/>
+          <ptr cRef="c12/39"/>
+          <ptr cRef="c18/45"/>
+          <ptr cRef="c22/14"/>
+          <ptr cRef="c28/33"/>
+        </listRef>
+      </person>
+      <person xml:id="don-carlos">
+        <persName type="main" xml:lang="es">don Carlos</persName>
+        <persName type="printed" xml:lang="es">don Carlos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c24/20"/>
+          <ptr cRef="c24/22"/>
+          <ptr cRef="c24/59"/>
+          <ptr cRef="c25/2"/>
+          <ptr cRef="c28/34"/>
+        </listRef>
+      </person>
+      <person xml:id="jesucristo">
+        <persName type="main" xml:lang="es">Jesucristo</persName>
+        <persName type="printed" xml:lang="es">Jesucristo</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q302</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c5/26"/>
+          <ptr cRef="c5/43"/>
+          <ptr cRef="c12/1"/>
+          <ptr cRef="c16/22"/>
+          <ptr cRef="c19/31"/>
+          <ptr cRef="c22/9"/>
+          <ptr cRef="c23/7"/>
+        </listRef>
+      </person>
+      <person xml:id="mosén-crispí-de-tortellá">
+        <persName type="main" xml:lang="es">mosén Crispí de Tortellá</persName>
+        <persName type="printed" xml:lang="es">mosén Crispí de Tortellá</persName>
+        <persName type="printed" xml:lang="es">Tortellá</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c6/15"/>
+          <ptr cRef="c8/75"/>
+          <ptr cRef="c16/21"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/14"/>
+          <ptr cRef="c24/58"/>
+        </listRef>
+      </person>
+      <person xml:id="padre-juanico">
+        <persName type="main" xml:lang="es">padre Juanico</persName>
+        <persName type="printed" xml:lang="es">padre Juanico</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/8"/>
+          <ptr cRef="c27/12"/>
+          <ptr cRef="c27/13"/>
+          <ptr cRef="c27/23"/>
+          <ptr cRef="c27/27"/>
+          <ptr cRef="c27/34"/>
+          <ptr cRef="c27/36"/>
+          <ptr cRef="c31/57"/>
+        </listRef>
+      </person>
+      <person xml:id="badoreta">
+        <persName type="main" xml:lang="es">Badoreta</persName>
+        <persName type="printed" xml:lang="es">Badoreta</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/19"/>
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c6/21"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c6/44"/>
+          <ptr cRef="c6/47"/>
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </person>
+      <person xml:id="don-jaime-servet">
+        <persName type="main" xml:lang="es">don Jaime Servet</persName>
+        <persName type="printed" xml:lang="es">don Jaime Servet</persName>
+        <persName type="printed" xml:lang="es">Jaime Servet</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/49"/>
+          <ptr cRef="c8/52"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c15/5"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c30/19"/>
+          <ptr cRef="c30/22"/>
+        </listRef>
+      </person>
+      <person xml:id="padre-maza">
+        <persName type="main" xml:lang="es">padre Maza</persName>
+        <persName type="printed" xml:lang="es">padre Maza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c8/3"/>
+          <ptr cRef="c8/28"/>
+          <ptr cRef="c8/33"/>
+          <ptr cRef="c8/35"/>
+          <ptr cRef="c8/84"/>
+          <ptr cRef="c9/1"/>
+        </listRef>
+      </person>
+      <person xml:id="pepet-armengol">
+        <persName type="main" xml:lang="es">Pepet Armengol</persName>
+        <persName type="printed" xml:lang="es">Pepet Armengol</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c3/6"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/47"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c14/38"/>
+          <ptr cRef="c17/19"/>
+        </listRef>
+      </person>
+      <person xml:id="señor-de-guimaraens">
+        <persName type="main" xml:lang="es">señor de Guimaraens</persName>
+        <persName type="printed" xml:lang="es">señor de Guimaraens</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/21"/>
+          <ptr cRef="c17/15"/>
+          <ptr cRef="c17/35"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c27/28"/>
+          <ptr cRef="c27/32"/>
+        </listRef>
+      </person>
+      <person xml:id="don-francisco">
+        <persName type="main" xml:lang="es">don Francisco</persName>
+        <persName type="printed" xml:lang="es">don Francisco</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/7"/>
+          <ptr cRef="c28/11"/>
+          <ptr cRef="c28/12"/>
+          <ptr cRef="c28/27"/>
+          <ptr cRef="c28/30"/>
+          <ptr cRef="c28/39"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro">
+        <persName type="main" xml:lang="es">Don Pedro</persName>
+        <persName type="printed" xml:lang="es">Don Pedro</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c24/71"/>
+          <ptr cRef="c27/13"/>
+          <ptr cRef="c28/57"/>
+          <ptr cRef="c29/1"/>
+          <ptr cRef="c30/40"/>
+        </listRef>
+      </person>
+      <person xml:id="don-jaime">
+        <persName type="main" xml:lang="es">don Jaime</persName>
+        <persName type="printed" xml:lang="es">don Jaime</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/80"/>
+          <ptr cRef="c17/20"/>
+          <ptr cRef="c17/112"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c20/16"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro-2">
+        <persName type="main" xml:lang="es">don Pedro</persName>
+        <persName type="printed" xml:lang="es">don Pedro</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/47"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c17/35"/>
+          <ptr cRef="c27/10"/>
+          <ptr cRef="c28/54"/>
+        </listRef>
+      </person>
+      <person xml:id="abres">
+        <persName type="main" xml:lang="es">Abres</persName>
+        <persName type="printed" xml:lang="es">Abres</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/11"/>
+          <ptr cRef="c6/13"/>
+          <ptr cRef="c6/16"/>
+          <ptr cRef="c13/1"/>
+        </listRef>
+      </person>
+      <person xml:id="doña-josefina">
+        <persName type="main" xml:lang="es">Doña Josefina</persName>
+        <persName type="printed" xml:lang="es">Doña Josefina</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/2"/>
+          <ptr cRef="c5/16"/>
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c5/46"/>
+        </listRef>
+      </person>
+      <person xml:id="fernando">
+        <persName type="main" xml:lang="es">Fernando</persName>
+        <persName type="printed" xml:lang="es">Fernando</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/78"/>
+          <ptr cRef="c25/4"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/8"/>
+        </listRef>
+      </person>
+      <person xml:id="lucifer">
+        <persName type="main" xml:lang="es">Lucifer</persName>
+        <persName type="printed" xml:lang="es">Lucifer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/17"/>
+          <ptr cRef="c17/52"/>
+          <ptr cRef="c24/59"/>
+          <ptr cRef="c26/29"/>
+        </listRef>
+      </person>
+      <person xml:id="mosén-crispí">
+        <persName type="main" xml:lang="es">mosén Crispí</persName>
+        <persName type="printed" xml:lang="es">mosén Crispí</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c24/13"/>
+          <ptr cRef="c25/8"/>
+        </listRef>
+      </person>
+      <person xml:id="suárez">
+        <persName type="main" xml:lang="es">Suárez</persName>
+        <persName type="printed" xml:lang="es">Suárez</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c6/43"/>
+          <ptr cRef="c6/45"/>
+          <ptr cRef="c6/47"/>
+        </listRef>
+      </person>
+      <person xml:id="valentín">
+        <persName type="main" xml:lang="es">Valentín</persName>
+        <persName type="printed" xml:lang="es">Valentín</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c6/43"/>
+          <ptr cRef="c6/45"/>
+          <ptr cRef="c6/47"/>
+        </listRef>
+      </person>
+      <person xml:id="carlos">
+        <persName type="main" xml:lang="es">Carlos</persName>
+        <persName type="printed" xml:lang="es">Carlos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/15"/>
+          <ptr cRef="c24/60"/>
+          <ptr cRef="c28/36"/>
+        </listRef>
+      </person>
+      <person xml:id="don-francisco-chaperón">
+        <persName type="main" xml:lang="es">don Francisco Chaperón</persName>
+        <persName type="printed" xml:lang="es">don Francisco Chaperón</persName>
+        <persName type="printed" xml:lang="es">Chaperoncillo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/4"/>
+          <ptr cRef="c28/10"/>
+          <ptr cRef="c30/30"/>
+        </listRef>
+      </person>
+      <person xml:id="madre-teodora-de-aransis">
+        <persName type="main" xml:lang="es">madre Teodora de Aransis</persName>
+        <persName type="printed" xml:lang="es">madre Teodora de Aransis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/7"/>
+          <ptr cRef="c16/4"/>
+          <ptr cRef="c27/17"/>
+        </listRef>
+      </person>
+      <person xml:id="martín-de-la-concepción">
+        <persName type="main" xml:lang="es">Martín de la Concepción</persName>
+        <persName type="printed" xml:lang="es">Martín de la Concepción</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/16"/>
+          <ptr cRef="c27/18"/>
+          <ptr cRef="c27/24"/>
+        </listRef>
+      </person>
+      <person xml:id="napoleón">
+        <persName type="main" xml:lang="es">Napoleón</persName>
+        <persName type="printed" xml:lang="es">Napoleón</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c5/31"/>
+          <ptr cRef="c9/11"/>
+        </listRef>
+      </person>
+      <person xml:id="padre-martín-de-la-concepción">
+        <persName type="main" xml:lang="es">padre Martín de la Concepción</persName>
+        <persName type="printed" xml:lang="es">padre Martín de la Concepción</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/8"/>
+          <ptr cRef="c27/14"/>
+          <ptr cRef="c31/57"/>
+        </listRef>
+      </person>
+      <person xml:id="san-fernando">
+        <persName type="main" xml:lang="es">San Fernando</persName>
+        <persName type="printed" xml:lang="es">San Fernando</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/30"/>
+          <ptr cRef="c5/26"/>
+          <ptr cRef="c24/29"/>
+        </listRef>
+      </person>
+      <person xml:id="san-juan">
+        <persName type="main" xml:lang="es">San Juan</persName>
+        <persName type="printed" xml:lang="es">San Juan</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/8"/>
+          <ptr cRef="c17/89"/>
+          <ptr cRef="c24/65"/>
+        </listRef>
+      </person>
+      <person xml:id="carlos-navarro">
+        <persName type="main" xml:lang="es">Carlos Navarro</persName>
+        <persName type="printed" xml:lang="es">don Carlos Navarro</persName>
+        <persName type="printed" xml:lang="es">Carlos Navarro</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/33"/>
+          <ptr cRef="c24/59"/>
+        </listRef>
+      </person>
+      <person xml:id="chirlot">
+        <persName type="main" xml:lang="es">Chirlot</persName>
+        <persName type="printed" xml:lang="es">Chirlot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/25"/>
+          <ptr cRef="c14/31"/>
+        </listRef>
+      </person>
+      <person xml:id="don-carlos-garrote">
+        <persName type="main" xml:lang="es">don Carlos Garrote</persName>
+        <persName type="printed" xml:lang="es">don Carlos Garrote</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/2"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </person>
+      <person xml:id="don-fernando">
+        <persName type="main" xml:lang="es">don Fernando</persName>
+        <persName type="printed" xml:lang="es">don Fernando</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/110"/>
+          <ptr cRef="c24/22"/>
+        </listRef>
+      </person>
+      <person xml:id="don-narciso-abres">
+        <persName type="main" xml:lang="es">don Narciso Abres</persName>
+        <persName type="printed" xml:lang="es">don Narciso Abres</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c6/9"/>
+        </listRef>
+      </person>
+      <person xml:id="fernando-vii">
+        <persName type="main" xml:lang="es">Fernando VII</persName>
+        <persName type="printed" xml:lang="es">Fernando VII</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q186256</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c25/4"/>
+        </listRef>
+      </person>
+      <person xml:id="fray-tinieblas">
+        <persName type="main" xml:lang="es">Fray Tinieblas</persName>
+        <persName type="printed" xml:lang="es">Fray Tinieblas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/6"/>
+          <ptr cRef="c3/1"/>
+        </listRef>
+      </person>
+      <person xml:id="hernán-cortés">
+        <persName type="main" xml:lang="es">Hernán Cortés</persName>
+        <persName type="printed" xml:lang="es">Hernán Cortés</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7326</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+          <ptr cRef="c10/4"/>
+        </listRef>
+      </person>
+      <person xml:id="josé-armengol">
+        <persName type="main" xml:lang="es">José Armengol</persName>
+        <persName type="printed" xml:lang="es">José Armengol</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c2/7"/>
+        </listRef>
+      </person>
+      <person xml:id="marqués-de-campo-sagrado">
+        <persName type="main" xml:lang="es">marqués de Campo-Sagrado</persName>
+        <persName type="printed" xml:lang="es">marqués de Campo-Sagrado</persName>
+        <persName type="printed" xml:lang="es">Campo-Sagrado</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/25"/>
+          <ptr cRef="c8/52"/>
+        </listRef>
+      </person>
+      <person xml:id="martín">
+        <persName type="main" xml:lang="es">Martín</persName>
+        <persName type="printed" xml:lang="es">Martín</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/16"/>
+          <ptr cRef="c27/32"/>
+        </listRef>
+      </person>
+      <person xml:id="mosén-crispí-2">
+        <persName type="main" xml:lang="es">Mosén Crispí</persName>
+        <persName type="printed" xml:lang="es">Mosén Crispí</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/19"/>
+          <ptr cRef="c24/23"/>
+        </listRef>
+      </person>
+      <person xml:id="navarro">
+        <persName type="main" xml:lang="es">Navarro</persName>
+        <persName type="printed" xml:lang="es">Navarro</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/17"/>
+          <ptr cRef="c24/4"/>
+        </listRef>
+      </person>
+      <person xml:id="padre-juanico-2">
+        <persName type="main" xml:lang="es">Padre Juanico</persName>
+        <persName type="printed" xml:lang="es">Padre Juanico</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/32"/>
+          <ptr cRef="c31/41"/>
+        </listRef>
+      </person>
+      <person xml:id="san-martín">
+        <persName type="main" xml:lang="es">San Martín</persName>
+        <persName type="printed" xml:lang="es">San Martín</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/8"/>
+          <ptr cRef="c14/13"/>
+        </listRef>
+      </person>
+      <person xml:id="san-miguel">
+        <persName type="main" xml:lang="es">San Miguel</persName>
+        <persName type="printed" xml:lang="es">San Miguel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/30"/>
+          <ptr cRef="c12/30"/>
+        </listRef>
+      </person>
+      <person xml:id="santo-domingo">
+        <persName type="main" xml:lang="es">Santo Domingo</persName>
+        <persName type="printed" xml:lang="es">Santo Domingo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/18"/>
+          <ptr cRef="c31/52"/>
+        </listRef>
+      </person>
+      <person xml:id="vinader">
+        <persName type="main" xml:lang="es">Vinader</persName>
+        <persName type="printed" xml:lang="es">Vinader</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/2"/>
+          <ptr cRef="c14/13"/>
+        </listRef>
+      </person>
+      <person xml:id="agustín-barrí">
+        <persName type="main" xml:lang="es">Agustín Barrí</persName>
+        <persName type="printed" xml:lang="es">Agustín Barrí</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/61"/>
+        </listRef>
+      </person>
+      <person xml:id="amalia">
+        <persName type="main" xml:lang="es">Amalia</persName>
+        <persName type="printed" xml:lang="es">Amalia</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </person>
+      <person xml:id="barrí-de-santo-domingo">
+        <persName type="main" xml:lang="es">Barrí de Santo Domingo</persName>
+        <persName type="printed" xml:lang="es">Barrí de Santo Domingo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </person>
+      <person xml:id="bernardino-de-chirlot">
+        <persName type="main" xml:lang="es">Bernardino de Chirlot</persName>
+        <persName type="printed" xml:lang="es">Bernardino de Chirlot</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/23"/>
+        </listRef>
+      </person>
+      <person xml:id="calaf">
+        <persName type="main" xml:lang="es">Calaf</persName>
+        <persName type="printed" xml:lang="es">Calaf</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/14"/>
+        </listRef>
+      </person>
+      <person xml:id="carlos-iv">
+        <persName type="main" xml:lang="es">Carlos IV</persName>
+        <persName type="printed" xml:lang="es">Carlos IV</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/1"/>
+        </listRef>
+      </person>
+      <person xml:id="carlos-xii-de-suecia">
+        <persName type="main" xml:lang="es">Carlos XII de Suecia</persName>
+        <persName type="printed" xml:lang="es">Carlos XII de Suecia</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q52934</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </person>
+      <person xml:id="césar">
+        <persName type="main" xml:lang="es">César</persName>
+        <persName type="printed" xml:lang="es">César</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/9"/>
+        </listRef>
+      </person>
+      <person xml:id="chapalangarra">
+        <persName type="main" xml:lang="es">Chapalangarra</persName>
+        <persName type="printed" xml:lang="es">Chapalangarra</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </person>
+      <person xml:id="david">
+        <persName type="main" xml:lang="es">David</persName>
+        <persName type="printed" xml:lang="es">David</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/26"/>
+        </listRef>
+      </person>
+      <person xml:id="don-alejandro-o-donnell">
+        <persName type="main" xml:lang="es">don Alejandro O’Donnell</persName>
+        <persName type="printed" xml:lang="es">don Alejandro O’Donnell</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </person>
+      <person xml:id="don-carlos-españa">
+        <persName type="main" xml:lang="es">don Carlos España</persName>
+        <persName type="printed" xml:lang="es">don Carlos España</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/54"/>
+        </listRef>
+      </person>
+      <person xml:id="don-josé-bussons">
+        <persName type="main" xml:lang="es">Don José Bussons</persName>
+        <persName type="printed" xml:lang="es">Don José Bussons</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/7"/>
+        </listRef>
+      </person>
+      <person xml:id="don-josé-saperes">
+        <persName type="main" xml:lang="es">don José Saperes</persName>
+        <persName type="printed" xml:lang="es">don José Saperes</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/14"/>
+        </listRef>
+      </person>
+      <person xml:id="don-magín-pallás">
+        <persName type="main" xml:lang="es">don Magín Pallás</persName>
+        <persName type="printed" xml:lang="es">don Magín Pallás</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/13"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro-de-braganza">
+        <persName type="main" xml:lang="es">don Pedro de Braganza</persName>
+        <persName type="printed" xml:lang="es">don Pedro de Braganza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/11"/>
+        </listRef>
+      </person>
+      <person xml:id="don-pedro-guimaraens-2">
+        <persName type="main" xml:lang="es">Don Pedro Guimaraens</persName>
+        <persName type="printed" xml:lang="es">Don Pedro Guimaraens</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c30/35"/>
+        </listRef>
+      </person>
+      <person xml:id="don-quijote">
+        <persName type="main" xml:lang="es">don Quijote</persName>
+        <persName type="printed" xml:lang="es">don Quijote</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/3"/>
+        </listRef>
+      </person>
+      <person xml:id="doña-teodora-de-aransis-y-peñafort">
+        <persName type="main" xml:lang="es">doña Teodora de Aransis y Peñafort</persName>
+        <persName type="printed" xml:lang="es">doña Teodora de Aransis y Peñafort</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/12"/>
+        </listRef>
+      </person>
+      <person xml:id="el-padre-puñal">
+        <persName type="main" xml:lang="es">El padre Puñal</persName>
+        <persName type="printed" xml:lang="es">El padre Puñal</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/21"/>
+        </listRef>
+      </person>
+      <person xml:id="epaminondas">
+        <persName type="main" xml:lang="es">Epaminondas</persName>
+        <persName type="printed" xml:lang="es">Epaminondas</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q190436</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </person>
+      <person xml:id="federico">
+        <persName type="main" xml:lang="es">Federico</persName>
+        <persName type="printed" xml:lang="es">Federico</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </person>
+      <person xml:id="gasparó-cort">
+        <persName type="main" xml:lang="es">Gasparó Cort</persName>
+        <persName type="printed" xml:lang="es">Gasparó Cort</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c26/35"/>
+        </listRef>
+      </person>
+      <person xml:id="josé-corrons">
+        <persName type="main" xml:lang="es">José Corrons</persName>
+        <persName type="printed" xml:lang="es">José Corrons</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </person>
+      <person xml:id="josé-guasp">
+        <persName type="main" xml:lang="es">José Guasp</persName>
+        <persName type="printed" xml:lang="es">José Guasp</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/125"/>
+        </listRef>
+      </person>
+      <person xml:id="josé-quinquer">
+        <persName type="main" xml:lang="es">José Quinquer</persName>
+        <persName type="printed" xml:lang="es">José Quinquer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/2"/>
+        </listRef>
+      </person>
+      <person xml:id="josefina">
+        <persName type="main" xml:lang="es">Josefina</persName>
+        <persName type="printed" xml:lang="es">Josefina</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/4"/>
+        </listRef>
+      </person>
+      <person xml:id="la-monserrat">
+        <persName type="main" xml:lang="es">la Monserrat</persName>
+        <persName type="printed" xml:lang="es">la Monserrat</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/2"/>
+        </listRef>
+      </person>
+      <person xml:id="lloret">
+        <persName type="main" xml:lang="es">Lloret</persName>
+        <persName type="printed" xml:lang="es">Lloret</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/12"/>
+        </listRef>
+      </person>
+      <person xml:id="madre-transfiguración">
+        <persName type="main" xml:lang="es">Madre Transfiguración</persName>
+        <persName type="printed" xml:lang="es">Madre Transfiguración</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/10"/>
+        </listRef>
+      </person>
+      <person xml:id="maría-monserrat">
+        <persName type="main" xml:lang="es">María Monserrat</persName>
+        <persName type="printed" xml:lang="es">María Monserrat</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/34"/>
+        </listRef>
+      </person>
+      <person xml:id="mariana">
+        <persName type="main" xml:lang="es">Mariana</persName>
+        <persName type="printed" xml:lang="es">Mariana</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+        </listRef>
+      </person>
+      <person xml:id="mariano-álvarez">
+        <persName type="main" xml:lang="es">Mariano Álvarez</persName>
+        <persName type="printed" xml:lang="es">Mariano Álvarez</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/13"/>
+        </listRef>
+      </person>
+      <person xml:id="masdeu">
+        <persName type="main" xml:lang="es">Masdeu</persName>
+        <persName type="printed" xml:lang="es">Masdeu</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+        </listRef>
+      </person>
+      <person xml:id="mendizábal">
+        <persName type="main" xml:lang="es">Mendizábal</persName>
+        <persName type="printed" xml:lang="es">Mendizábal</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q167743</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </person>
+      <person xml:id="miguel">
+        <persName type="main" xml:lang="es">Miguel</persName>
+        <persName type="printed" xml:lang="es">Miguel</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </person>
+      <person xml:id="monago">
+        <persName type="main" xml:lang="es">Monago</persName>
+        <persName type="printed" xml:lang="es">Monago</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/34"/>
+        </listRef>
+      </person>
+      <person xml:id="nuestra-señora-de-monserrat">
+        <persName type="main" xml:lang="es">Nuestra Señora de Monserrat</persName>
+        <persName type="printed" xml:lang="es">Nuestra Señora de Monserrat</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/6"/>
+        </listRef>
+      </person>
+      <person xml:id="oricaín">
+        <persName type="main" xml:lang="es">Oricaín</persName>
+        <persName type="printed" xml:lang="es">Oricaín</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/10"/>
+        </listRef>
+      </person>
+      <person xml:id="padre-mercader">
+        <persName type="main" xml:lang="es">padre Mercader</persName>
+        <persName type="printed" xml:lang="es">padre Mercader</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+        </listRef>
+      </person>
+      <person xml:id="pallás">
+        <persName type="main" xml:lang="es">Pallás</persName>
+        <persName type="printed" xml:lang="es">Pallás</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/17"/>
+        </listRef>
+      </person>
+      <person xml:id="planas">
+        <persName type="main" xml:lang="es">Planas</persName>
+        <persName type="printed" xml:lang="es">Planas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/12"/>
+        </listRef>
+      </person>
+      <person xml:id="plutarco">
+        <persName type="main" xml:lang="es">Plutarco</persName>
+        <persName type="printed" xml:lang="es">Plutarco</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q41523</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+        </listRef>
+      </person>
+      <person xml:id="ptolomeo">
+        <persName type="main" xml:lang="es">Ptolomeo</persName>
+        <persName type="printed" xml:lang="es">Ptolomeo</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </person>
+      <person xml:id="purificación">
+        <persName type="main" xml:lang="es">Purificación</persName>
+        <persName type="printed" xml:lang="es">Purificación</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/15"/>
+        </listRef>
+      </person>
+      <person xml:id="quinquer">
+        <persName type="main" xml:lang="es">Quinquer</persName>
+        <persName type="printed" xml:lang="es">Quinquer</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/13"/>
+        </listRef>
+      </person>
+      <person xml:id="rafi">
+        <persName type="main" xml:lang="es">Rafi</persName>
+        <persName type="printed" xml:lang="es">Rafi</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/26"/>
+        </listRef>
+      </person>
+      <person xml:id="ricardos">
+        <persName type="main" xml:lang="es">Ricardos</persName>
+        <persName type="printed" xml:lang="es">Ricardos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/25"/>
+        </listRef>
+      </person>
+      <person xml:id="roda">
+        <persName type="main" xml:lang="es">Roda</persName>
+        <persName type="printed" xml:lang="es">Roda</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </person>
+      <person xml:id="rosa-de-san-pedro-regalado">
+        <persName type="main" xml:lang="es">Rosa de San Pedro Regalado</persName>
+        <persName type="printed" xml:lang="es">Rosa de San Pedro Regalado</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/12"/>
+        </listRef>
+      </person>
+      <person xml:id="salvador-monsalud">
+        <persName type="main" xml:lang="es">Salvador Monsalud</persName>
+        <persName type="printed" xml:lang="es">Salvador Monsalud</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c28/23"/>
+        </listRef>
+      </person>
+      <person xml:id="san-jorge">
+        <persName type="main" xml:lang="es">San Jorge</persName>
+        <persName type="printed" xml:lang="es">San Jorge</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q48438</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/30"/>
+        </listRef>
+      </person>
+      <person xml:id="san-luis">
+        <persName type="main" xml:lang="es">San Luis</persName>
+        <persName type="printed" xml:lang="es">San Luis</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q346</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/30"/>
+        </listRef>
+      </person>
+      <person xml:id="sancho-panza">
+        <persName type="main" xml:lang="es">Sancho Panza</persName>
+        <persName type="printed" xml:lang="es">Sancho Panza</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </person>
+      <person xml:id="santiago">
+        <persName type="main" xml:lang="es">Santiago</persName>
+        <persName type="printed" xml:lang="es">Santiago</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/32"/>
+        </listRef>
+      </person>
+      <person xml:id="señor-garrote">
+        <persName type="main" xml:lang="es">señor Garrote</persName>
+        <persName type="printed" xml:lang="es">señor Garrote</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/30"/>
+        </listRef>
+      </person>
+      <person xml:id="señor-guasp">
+        <persName type="main" xml:lang="es">señor Guasp</persName>
+        <persName type="printed" xml:lang="es">señor Guasp</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/23"/>
+        </listRef>
+      </person>
+      <person xml:id="señor-guasp-2">
+        <persName type="main" xml:lang="es">Señor Guasp</persName>
+        <persName type="printed" xml:lang="es">Señor Guasp</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/19"/>
+        </listRef>
+      </person>
+      <person xml:id="solís">
+        <persName type="main" xml:lang="es">Solís</persName>
+        <persName type="printed" xml:lang="es">Solís</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+        </listRef>
+      </person>
+      <person xml:id="sor-ana">
+        <persName type="main" xml:lang="es">Sor Ana</persName>
+        <persName type="printed" xml:lang="es">Sor Ana</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/14"/>
+        </listRef>
+      </person>
+      <person xml:id="sor-ángela-de-san-francisco">
+        <persName type="main" xml:lang="es">sor Ángela de San Francisco</persName>
+        <persName type="printed" xml:lang="es">sor Ángela de San Francisco</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/17"/>
+        </listRef>
+      </person>
+      <person xml:id="sor-melitona-de-san-francisco">
+        <persName type="main" xml:lang="es">sor Melitona de San Francisco</persName>
+        <persName type="printed" xml:lang="es">sor Melitona de San Francisco</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c23/11"/>
+        </listRef>
+      </person>
+      <person xml:id="sor-teodora-de-aransis">
+        <persName type="main" xml:lang="es">Sor Teodora de Aransis</persName>
+        <persName type="printed" xml:lang="es">Sor Teodora de Aransis</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/4"/>
+        </listRef>
+      </person>
+      <person xml:id="tito-livio">
+        <persName type="main" xml:lang="es">Tito Livio</persName>
+        <persName type="printed" xml:lang="es">Tito Livio</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2039</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c3/10"/>
+        </listRef>
+      </person>
+      <person xml:id="torrijos">
+        <persName type="main" xml:lang="es">Torrijos</persName>
+        <persName type="printed" xml:lang="es">Torrijos</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </person>
+      <person xml:id="valdés">
+        <persName type="main" xml:lang="es">Valdés</persName>
+        <persName type="printed" xml:lang="es">Valdés</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+        </listRef>
+      </person>
+      <person xml:id="viriato">
+        <persName type="main" xml:lang="es">Viriato</persName>
+        <persName type="printed" xml:lang="es">Viriato</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </person>
+      <person xml:id="voltaire">
+        <persName type="main" xml:lang="es">Voltaire</persName>
+        <persName type="printed" xml:lang="es">Voltaire</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q9068</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/8"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="san-salomó">
+        <placeName type="main" xml:lang="es">San Salomó</placeName>
+        <placeName type="printed" xml:lang="es">San Salomó</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/3"/>
+          <ptr cRef="c1/4"/>
+          <ptr cRef="c1/5"/>
+          <ptr cRef="c1/7"/>
+          <ptr cRef="c1/9"/>
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c2/8"/>
+          <ptr cRef="c2/13"/>
+          <ptr cRef="c2/17"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c3/10"/>
+          <ptr cRef="c5/1"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c6/13"/>
+          <ptr cRef="c6/25"/>
+          <ptr cRef="c8/85"/>
+          <ptr cRef="c8/101"/>
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c10/17"/>
+          <ptr cRef="c11/8"/>
+          <ptr cRef="c11/38"/>
+          <ptr cRef="c12/29"/>
+          <ptr cRef="c12/43"/>
+          <ptr cRef="c14/21"/>
+          <ptr cRef="c15/9"/>
+          <ptr cRef="c15/13"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c16/18"/>
+          <ptr cRef="c16/20"/>
+          <ptr cRef="c16/21"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c17/2"/>
+          <ptr cRef="c17/13"/>
+          <ptr cRef="c17/24"/>
+          <ptr cRef="c17/26"/>
+          <ptr cRef="c17/39"/>
+          <ptr cRef="c17/40"/>
+          <ptr cRef="c17/95"/>
+          <ptr cRef="c18/55"/>
+          <ptr cRef="c18/58"/>
+          <ptr cRef="c18/59"/>
+          <ptr cRef="c19/10"/>
+          <ptr cRef="c19/24"/>
+          <ptr cRef="c19/44"/>
+          <ptr cRef="c20/12"/>
+          <ptr cRef="c20/29"/>
+          <ptr cRef="c20/54"/>
+          <ptr cRef="c21/5"/>
+          <ptr cRef="c22/8"/>
+          <ptr cRef="c22/45"/>
+          <ptr cRef="c23/3"/>
+          <ptr cRef="c23/4"/>
+          <ptr cRef="c23/58"/>
+          <ptr cRef="c23/59"/>
+          <ptr cRef="c23/61"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/2"/>
+          <ptr cRef="c24/4"/>
+          <ptr cRef="c24/51"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/18"/>
+          <ptr cRef="c27/3"/>
+          <ptr cRef="c27/14"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c28/19"/>
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c29/6"/>
+          <ptr cRef="c30/16"/>
+          <ptr cRef="c30/26"/>
+          <ptr cRef="c30/92"/>
+          <ptr cRef="c31/8"/>
+          <ptr cRef="c31/19"/>
+        </listRef>
+      </place>
+      <place xml:id="solsona">
+        <placeName type="main" xml:lang="es">Solsona</placeName>
+        <placeName type="printed" xml:lang="es">Solsona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q507621" cert="medium"><geo>41.994425 1.517823</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q507621</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+          <ptr cRef="c1/3"/>
+          <ptr cRef="c3/4"/>
+          <ptr cRef="c4/39"/>
+          <ptr cRef="c5/15"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c6/2"/>
+          <ptr cRef="c6/3"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c6/7"/>
+          <ptr cRef="c6/8"/>
+          <ptr cRef="c6/48"/>
+          <ptr cRef="c8/10"/>
+          <ptr cRef="c8/85"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c9/14"/>
+          <ptr cRef="c10/1"/>
+          <ptr cRef="c10/13"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c13/3"/>
+          <ptr cRef="c13/14"/>
+          <ptr cRef="c14/9"/>
+          <ptr cRef="c14/38"/>
+          <ptr cRef="c15/1"/>
+          <ptr cRef="c15/5"/>
+          <ptr cRef="c17/39"/>
+          <ptr cRef="c17/47"/>
+          <ptr cRef="c17/94"/>
+          <ptr cRef="c17/98"/>
+          <ptr cRef="c18/2"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c18/59"/>
+          <ptr cRef="c20/29"/>
+          <ptr cRef="c20/67"/>
+          <ptr cRef="c20/69"/>
+          <ptr cRef="c23/3"/>
+          <ptr cRef="c24/1"/>
+          <ptr cRef="c24/65"/>
+          <ptr cRef="c24/67"/>
+          <ptr cRef="c24/76"/>
+          <ptr cRef="c24/78"/>
+          <ptr cRef="c25/10"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c26/33"/>
+          <ptr cRef="c27/12"/>
+          <ptr cRef="c27/26"/>
+          <ptr cRef="c28/19"/>
+          <ptr cRef="c28/27"/>
+          <ptr cRef="c30/37"/>
+        </listRef>
+      </place>
+      <place xml:id="manresa">
+        <placeName type="main" xml:lang="es">Manresa</placeName>
+        <placeName type="printed" xml:lang="es">Manresa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q16697" cert="medium">
+          <geo>41.726388888889 1.8291666666667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q16697</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/11"/>
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/13"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/11"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c10/13"/>
+          <ptr cRef="c11/5"/>
+          <ptr cRef="c12/39"/>
+          <ptr cRef="c13/1"/>
+          <ptr cRef="c13/3"/>
+          <ptr cRef="c13/4"/>
+          <ptr cRef="c13/12"/>
+          <ptr cRef="c13/17"/>
+          <ptr cRef="c14/1"/>
+          <ptr cRef="c14/2"/>
+          <ptr cRef="c14/11"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c14/19"/>
+          <ptr cRef="c16/28"/>
+          <ptr cRef="c18/7"/>
+          <ptr cRef="c25/6"/>
+          <ptr cRef="c25/7"/>
+        </listRef>
+      </place>
+      <place xml:id="regina-cœli">
+        <placeName type="main" xml:lang="es">Regina Cœli</placeName>
+        <placeName type="printed" xml:lang="es">Regina Cœli</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/104"/>
+          <ptr cRef="c24/71"/>
+          <ptr cRef="c26/29"/>
+          <ptr cRef="c26/45"/>
+          <ptr cRef="c26/56"/>
+          <ptr cRef="c26/61"/>
+          <ptr cRef="c26/62"/>
+          <ptr cRef="c27/12"/>
+          <ptr cRef="c27/14"/>
+          <ptr cRef="c27/16"/>
+          <ptr cRef="c27/22"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c28/2"/>
+          <ptr cRef="c28/10"/>
+          <ptr cRef="c28/11"/>
+          <ptr cRef="c28/26"/>
+          <ptr cRef="c28/29"/>
+          <ptr cRef="c28/45"/>
+          <ptr cRef="c28/53"/>
+          <ptr cRef="c28/54"/>
+          <ptr cRef="c29/2"/>
+          <ptr cRef="c29/8"/>
+          <ptr cRef="c30/16"/>
+          <ptr cRef="c30/30"/>
+        </listRef>
+      </place>
+      <place xml:id="cataluña">
+        <placeName type="main" xml:lang="es">Cataluña</placeName>
+        <placeName type="printed" xml:lang="es">Cataluña</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q5705" cert="medium">
+          <geo>41.85 1.5666666666666667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q5705</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c6/1"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c7/13"/>
+          <ptr cRef="c8/4"/>
+          <ptr cRef="c8/63"/>
+          <ptr cRef="c9/6"/>
+          <ptr cRef="c9/9"/>
+          <ptr cRef="c13/7"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c17/58"/>
+          <ptr cRef="c17/60"/>
+          <ptr cRef="c17/96"/>
+          <ptr cRef="c17/101"/>
+          <ptr cRef="c17/110"/>
+          <ptr cRef="c24/9"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c24/20"/>
+          <ptr cRef="c28/54"/>
+          <ptr cRef="c32/2"/>
+        </listRef>
+      </place>
+      <place xml:id="españa">
+        <placeName type="main" xml:lang="es">España</placeName>
+        <placeName type="printed" xml:lang="es">España</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q29" cert="medium">
+          <geo>40.2 -3.5</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q29</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/12"/>
+          <ptr cRef="c4/13"/>
+          <ptr cRef="c4/20"/>
+          <ptr cRef="c4/21"/>
+          <ptr cRef="c8/63"/>
+          <ptr cRef="c9/9"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c25/8"/>
+          <ptr cRef="c28/2"/>
+          <ptr cRef="c28/21"/>
+          <ptr cRef="c28/36"/>
+          <ptr cRef="c30/25"/>
+        </listRef>
+      </place>
+      <place xml:id="cervera">
+        <placeName type="main" xml:lang="es">Cervera</placeName>
+        <placeName type="printed" xml:lang="es">Cervera</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q847011" cert="medium">
+          <geo>41.6657 1.271001</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q847011</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c7/14"/>
+          <ptr cRef="c7/15"/>
+          <ptr cRef="c8/2"/>
+          <ptr cRef="c8/51"/>
+          <ptr cRef="c8/54"/>
+          <ptr cRef="c8/60"/>
+          <ptr cRef="c17/37"/>
+          <ptr cRef="c17/47"/>
+          <ptr cRef="c20/54"/>
+        </listRef>
+      </place>
+      <place xml:id="la-puerta-del-travesat">
+        <placeName type="main" xml:lang="es">la puerta del Travesat</placeName>
+        <placeName type="printed" xml:lang="es">la puerta del Travesat</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/5"/>
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c15/11"/>
+          <ptr cRef="c17/16"/>
+          <ptr cRef="c17/35"/>
+          <ptr cRef="c17/39"/>
+          <ptr cRef="c18/54"/>
+          <ptr cRef="c18/56"/>
+          <ptr cRef="c18/59"/>
+          <ptr cRef="c26/18"/>
+        </listRef>
+      </place>
+      <place xml:id="madrid">
+        <placeName type="main" xml:lang="es">Madrid</placeName>
+        <placeName type="printed" xml:lang="es">Madrid</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2807" cert="medium"><geo>40.41694444444445 -3.703333333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2807</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c5/15"/>
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c15/13"/>
+          <ptr cRef="c20/57"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c24/22"/>
+          <ptr cRef="c27/8"/>
+          <ptr cRef="c28/25"/>
+          <ptr cRef="c32/4"/>
+        </listRef>
+      </place>
+      <place xml:id="barcelona">
+        <placeName type="main" xml:lang="es">Barcelona</placeName>
+        <placeName type="printed" xml:lang="es">Barcelona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1492" cert="medium"><geo>41.3825 2.1769444444444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1492</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/49"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c9/6"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c14/5"/>
+          <ptr cRef="c14/14"/>
+          <ptr cRef="c24/22"/>
+          <ptr cRef="c25/7"/>
+          <ptr cRef="c25/9"/>
+        </listRef>
+      </place>
+      <place xml:id="cardona">
+        <placeName type="main" xml:lang="es">Cardona</placeName>
+        <placeName type="printed" xml:lang="es">Cardona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q16683" cert="medium"><geo>41.9141431 1.6809864</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q16683</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/7"/>
+          <ptr cRef="c7/15"/>
+          <ptr cRef="c8/1"/>
+          <ptr cRef="c8/39"/>
+          <ptr cRef="c8/42"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c30/26"/>
+        </listRef>
+      </place>
+      <place xml:id="la-isla">
+        <placeName type="main" xml:lang="es">la Isla</placeName>
+        <placeName type="printed" xml:lang="es">la Isla</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/30"/>
+          <ptr cRef="c15/9"/>
+          <ptr cRef="c15/10"/>
+          <ptr cRef="c16/14"/>
+          <ptr cRef="c16/26"/>
+          <ptr cRef="c21/1"/>
+          <ptr cRef="c22/1"/>
+          <ptr cRef="c22/2"/>
+          <ptr cRef="c23/1"/>
+        </listRef>
+      </place>
+      <place xml:id="ayuntamiento">
+        <placeName type="main" xml:lang="es">Ayuntamiento</placeName>
+        <placeName type="printed" xml:lang="es">Ayuntamiento</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/14"/>
+          <ptr cRef="c14/5"/>
+          <ptr cRef="c14/6"/>
+          <ptr cRef="c14/11"/>
+          <ptr cRef="c15/3"/>
+          <ptr cRef="c17/98"/>
+          <ptr cRef="c24/67"/>
+        </listRef>
+      </place>
+      <place xml:id="la-cerdaña">
+        <placeName type="main" xml:lang="es">la Cerdaña</placeName>
+        <placeName type="printed" xml:lang="es">la Cerdaña</placeName>
+        <placeName type="printed" xml:lang="es">Cerdaña</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15385" cert="medium"><geo>42.446666666667 1.9527777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15385</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+          <ptr cRef="c6/20"/>
+          <ptr cRef="c7/3"/>
+          <ptr cRef="c14/2"/>
+          <ptr cRef="c17/100"/>
+          <ptr cRef="c17/104"/>
+          <ptr cRef="c26/26"/>
+        </listRef>
+      </place>
+      <place xml:id="berga">
+        <placeName type="main" xml:lang="es">Berga</placeName>
+        <placeName type="printed" xml:lang="es">Berga</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15487" cert="medium"><geo>42.1 1.8455555555555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15487</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/11"/>
+          <ptr cRef="c6/5"/>
+          <ptr cRef="c7/12"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c10/12"/>
+          <ptr cRef="c25/7"/>
+        </listRef>
+      </place>
+      <place xml:id="zaragoza">
+        <placeName type="main" xml:lang="es">Zaragoza</placeName>
+        <placeName type="printed" xml:lang="es">Zaragoza</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q10305" cert="medium"><geo>41.65 -0.88333333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q10305</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/15"/>
+          <ptr cRef="c9/2"/>
+          <ptr cRef="c9/4"/>
+          <ptr cRef="c9/6"/>
+          <ptr cRef="c9/8"/>
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </place>
+      <place xml:id="francia">
+        <placeName type="main" xml:lang="es">Francia</placeName>
+        <placeName type="printed" xml:lang="es">Francia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q142" cert="medium">
+          <geo>47 2</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q142</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c9/11"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="la-calle-de-los-codos">
+        <placeName type="main" xml:lang="es">la calle de los Codos</placeName>
+        <placeName type="printed" xml:lang="es">la calle de los Codos</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/39"/>
+          <ptr cRef="c17/120"/>
+          <ptr cRef="c18/47"/>
+          <ptr cRef="c18/59"/>
+          <ptr cRef="c19/10"/>
+        </listRef>
+      </place>
+      <place xml:id="la-conca">
+        <placeName type="main" xml:lang="es">la Conca</placeName>
+        <placeName type="printed" xml:lang="es">la Conca</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c26/1"/>
+          <ptr cRef="c27/6"/>
+          <ptr cRef="c28/1"/>
+          <ptr cRef="c28/39"/>
+        </listRef>
+      </place>
+      <place xml:id="río-negro">
+        <placeName type="main" xml:lang="es">río Negro</placeName>
+        <placeName type="printed" xml:lang="es">río Negro</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/13"/>
+          <ptr cRef="c2/15"/>
+          <ptr cRef="c3/3"/>
+          <ptr cRef="c6/7"/>
+          <ptr cRef="c10/14"/>
+        </listRef>
+      </place>
+      <place xml:id="vich">
+        <placeName type="main" xml:lang="es">Vich</placeName>
+        <placeName type="printed" xml:lang="es">Vich</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q106869611" cert="medium"><geo>41.93012 2.25486</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q106869611</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c5/19"/>
+          <ptr cRef="c5/21"/>
+          <ptr cRef="c8/59"/>
+          <ptr cRef="c10/12"/>
+        </listRef>
+      </place>
+      <place xml:id="zugarramundi">
+        <placeName type="main" xml:lang="es">Zugarramundi</placeName>
+        <placeName type="printed" xml:lang="es">Zugarramundi</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/12"/>
+          <ptr cRef="c23/34"/>
+          <ptr cRef="c24/36"/>
+          <ptr cRef="c24/43"/>
+          <ptr cRef="c24/56"/>
+        </listRef>
+      </place>
+      <place xml:id="calle-de-los-codos">
+        <placeName type="main" xml:lang="es">calle de los Codos</placeName>
+        <placeName type="printed" xml:lang="es">calle de los Codos</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/5"/>
+          <ptr cRef="c15/11"/>
+          <ptr cRef="c17/45"/>
+          <ptr cRef="c18/55"/>
+        </listRef>
+      </place>
+      <place xml:id="aragón">
+        <placeName type="main" xml:lang="es">Aragón</placeName>
+        <placeName type="printed" xml:lang="es">Aragón</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4040" cert="medium">
+          <geo>41 -1</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4040</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/9"/>
+          <ptr cRef="c17/114"/>
+          <ptr cRef="c28/1"/>
+        </listRef>
+      </place>
+      <place xml:id="clariana">
+        <placeName type="main" xml:lang="es">Clariana</placeName>
+        <placeName type="printed" xml:lang="es">Clariana</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c8/43"/>
+          <ptr cRef="c8/44"/>
+        </listRef>
+      </place>
+      <place xml:id="guasp">
+        <placeName type="main" xml:lang="es">Guasp</placeName>
+        <placeName type="printed" xml:lang="es">Guasp</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/33"/>
+          <ptr cRef="c18/1"/>
+          <ptr cRef="c18/7"/>
+        </listRef>
+      </place>
+      <place xml:id="la-plazuela-de-las-tablas">
+        <placeName type="main" xml:lang="es">la plazuela de las Tablas</placeName>
+        <placeName type="printed" xml:lang="es">la plazuela de las Tablas</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/47"/>
+          <ptr cRef="c18/48"/>
+          <ptr cRef="c18/51"/>
+        </listRef>
+      </place>
+      <place xml:id="lérida">
+        <placeName type="main" xml:lang="es">Lérida</placeName>
+        <placeName type="printed" xml:lang="es">Lérida</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15090" cert="medium"><geo>41.616666666667 0.63333333333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15090</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/39"/>
+          <ptr cRef="c16/19"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="navarra">
+        <placeName type="main" xml:lang="es">Navarra</placeName>
+        <placeName type="printed" xml:lang="es">Navarra</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4018" cert="medium"><geo>42.816666666667 -1.65</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4018</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c20/29"/>
+          <ptr cRef="c20/54"/>
+        </listRef>
+      </place>
+      <place xml:id="pinós">
+        <placeName type="main" xml:lang="es">Pinós</placeName>
+        <placeName type="printed" xml:lang="es">Pinós</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11941687" cert="medium"><geo>41.82729722 1.5419</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11941687</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c7/7"/>
+          <ptr cRef="c7/15"/>
+        </listRef>
+      </place>
+      <place xml:id="rusia">
+        <placeName type="main" xml:lang="es">Rusia</placeName>
+        <placeName type="printed" xml:lang="es">Rusia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34266" cert="medium">
+          <geo>58.65 70.1167</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34266</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c24/18"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="tarragona">
+        <placeName type="main" xml:lang="es">Tarragona</placeName>
+        <placeName type="printed" xml:lang="es">Tarragona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15088" cert="medium"><geo>41.1175 1.2527777777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15088</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c17/110"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="andorra">
+        <placeName type="main" xml:lang="es">Andorra</placeName>
+        <placeName type="printed" xml:lang="es">Andorra</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q228" cert="medium">
+          <geo>42.5425 1.6</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q228</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/3"/>
+          <ptr cRef="c7/5"/>
+        </listRef>
+      </place>
+      <place xml:id="balaguer">
+        <placeName type="main" xml:lang="es">Balaguer</placeName>
+        <placeName type="printed" xml:lang="es">Balaguer</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q696797" cert="medium"><geo>41.790401 0.805573</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q696797</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/4"/>
+          <ptr cRef="c27/5"/>
+        </listRef>
+      </place>
+      <place xml:id="cadí">
+        <placeName type="main" xml:lang="es">Cadí</placeName>
+        <placeName type="printed" xml:lang="es">Cadí</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/1"/>
+          <ptr cRef="c17/100"/>
+        </listRef>
+      </place>
+      <place xml:id="calle-de-la-sombra">
+        <placeName type="main" xml:lang="es">calle de la Sombra</placeName>
+        <placeName type="printed" xml:lang="es">calle de la Sombra</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/6"/>
+          <ptr cRef="c3/5"/>
+        </listRef>
+      </place>
+      <place xml:id="cardoner">
+        <placeName type="main" xml:lang="es">Cardoner</placeName>
+        <placeName type="printed" xml:lang="es">Cardoner</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/15"/>
+          <ptr cRef="c27/6"/>
+        </listRef>
+      </place>
+      <place xml:id="londres">
+        <placeName type="main" xml:lang="es">Londres</placeName>
+        <placeName type="printed" xml:lang="es">Londres</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q84" cert="medium"><geo>51.507222222222 -0.1275</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q84</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c28/21"/>
+        </listRef>
+      </place>
+      <place xml:id="nargo">
+        <placeName type="main" xml:lang="es">Nargo</placeName>
+        <placeName type="printed" xml:lang="es">Nargo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/104"/>
+          <ptr cRef="c26/29"/>
+        </listRef>
+      </place>
+      <place xml:id="pirineo">
+        <placeName type="main" xml:lang="es">Pirineo</placeName>
+        <placeName type="printed" xml:lang="es">Pirineo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/2"/>
+          <ptr cRef="c18/6"/>
+        </listRef>
+      </place>
+      <place xml:id="querforadat">
+        <placeName type="main" xml:lang="es">Querforadat</placeName>
+        <placeName type="printed" xml:lang="es">Querforadat</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/104"/>
+          <ptr cRef="c26/29"/>
+        </listRef>
+      </place>
+      <place xml:id="río-cardoner">
+        <placeName type="main" xml:lang="es">río Cardoner</placeName>
+        <placeName type="printed" xml:lang="es">río Cardoner</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/5"/>
+          <ptr cRef="c14/2"/>
+        </listRef>
+      </place>
+      <place xml:id="torá">
+        <placeName type="main" xml:lang="es">Torá</placeName>
+        <placeName type="printed" xml:lang="es">Torá</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1766628" cert="medium"><geo>41.812943 1.402873</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1766628</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/12"/>
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </place>
+      <place xml:id="vilaplana">
+        <placeName type="main" xml:lang="es">Vilaplana</placeName>
+        <placeName type="printed" xml:lang="es">Vilaplana</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23991981" cert="medium"><geo>41.228 1.03325</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23991981</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/104"/>
+          <ptr cRef="c26/29"/>
+        </listRef>
+      </place>
+      <place xml:id="ager">
+        <placeName type="main" xml:lang="es">Ager</placeName>
+        <placeName type="printed" xml:lang="es">Ager</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q372127" cert="medium"><geo>41.999751 0.762755</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q372127</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+        </listRef>
+      </place>
+      <place xml:id="alfarrás">
+        <placeName type="main" xml:lang="es">Alfarrás</placeName>
+        <placeName type="printed" xml:lang="es">Alfarrás</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1646865" cert="medium"><geo>41.832777777778 0.57222222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1646865</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/19"/>
+        </listRef>
+      </place>
+      <place xml:id="alicante">
+        <placeName type="main" xml:lang="es">Alicante</placeName>
+        <placeName type="printed" xml:lang="es">Alicante</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+        </listRef>
+      </place>
+      <place xml:id="américa">
+        <placeName type="main" xml:lang="es">América</placeName>
+        <placeName type="printed" xml:lang="es">América</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/11"/>
+        </listRef>
+      </place>
+      <place xml:id="ampurdán">
+        <placeName type="main" xml:lang="es">Ampurdán</placeName>
+        <placeName type="printed" xml:lang="es">Ampurdán</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q597320" cert="medium">
+          <geo>42.081944444444 3.0719444444444</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q597320</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/2"/>
+        </listRef>
+      </place>
+      <place xml:id="arán">
+        <placeName type="main" xml:lang="es">Arán</placeName>
+        <placeName type="printed" xml:lang="es">Arán</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q12602" cert="medium"><geo>42.7225 0.83722222222222</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q12602</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/3"/>
+        </listRef>
+      </place>
+      <place xml:id="aranjuez">
+        <placeName type="main" xml:lang="es">Aranjuez</placeName>
+        <placeName type="printed" xml:lang="es">Aranjuez</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q486792" cert="medium"><geo>40.033333333333 -3.6027777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q486792</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/1"/>
+        </listRef>
+      </place>
+      <place xml:id="austria">
+        <placeName type="main" xml:lang="es">Austria</placeName>
+        <placeName type="printed" xml:lang="es">Austria</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q131964" cert="medium">
+          <geo>48.2 16.35</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q131964</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/18"/>
+        </listRef>
+      </place>
+      <place xml:id="ayuntamiento-de-solsona">
+        <placeName type="main" xml:lang="es">Ayuntamiento de Solsona</placeName>
+        <placeName type="printed" xml:lang="es">Ayuntamiento de Solsona</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/14"/>
+        </listRef>
+      </place>
+      <place xml:id="bruch">
+        <placeName type="main" xml:lang="es">Bruch</placeName>
+        <placeName type="printed" xml:lang="es">Bruch</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q15938" cert="medium"><geo>41.5825 1.7811111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q15938</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/2"/>
+        </listRef>
+      </place>
+      <place xml:id="cabezas-de-san-juan">
+        <placeName type="main" xml:lang="es">Cabezas de San Juan</placeName>
+        <placeName type="printed" xml:lang="es">Cabezas de San Juan</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/15"/>
+        </listRef>
+      </place>
+      <place xml:id="calle-de-san-francisco">
+        <placeName type="main" xml:lang="es">calle de San Francisco</placeName>
+        <placeName type="printed" xml:lang="es">calle de San Francisco</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/2"/>
+        </listRef>
+      </place>
+      <place xml:id="calle-mayor">
+        <placeName type="main" xml:lang="es">calle Mayor</placeName>
+        <placeName type="printed" xml:lang="es">calle Mayor</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/2"/>
+        </listRef>
+      </place>
+      <place xml:id="capua">
+        <placeName type="main" xml:lang="es">Capua</placeName>
+        <placeName type="printed" xml:lang="es">Capua</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3136685" cert="medium"><geo>41.083333333333336 14.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3136685</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/13"/>
+        </listRef>
+      </place>
+      <place xml:id="castelfullit">
+        <placeName type="main" xml:lang="es">Castelfullit</placeName>
+        <placeName type="printed" xml:lang="es">Castelfullit</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </place>
+      <place xml:id="castellnou">
+        <placeName type="main" xml:lang="es">Castellnou</placeName>
+        <placeName type="printed" xml:lang="es">Castellnou</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c27/10"/>
+        </listRef>
+      </place>
+      <place xml:id="cerinola">
+        <placeName type="main" xml:lang="es">Cerinola</placeName>
+        <placeName type="printed" xml:lang="es">Cerinola</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </place>
+      <place xml:id="cordillera-de-cadí">
+        <placeName type="main" xml:lang="es">cordillera de Cadí</placeName>
+        <placeName type="printed" xml:lang="es">cordillera de Cadí</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/2"/>
+        </listRef>
+      </place>
+      <place xml:id="el-bruch">
+        <placeName type="main" xml:lang="es">el Bruch</placeName>
+        <placeName type="printed" xml:lang="es">el Bruch</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/11"/>
+        </listRef>
+      </place>
+      <place xml:id="el-escorial">
+        <placeName type="main" xml:lang="es">El Escorial</placeName>
+        <placeName type="printed" xml:lang="es">El Escorial</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q28471" cert="medium"><geo>40.589167 -4.147778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q28471</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="europa">
+        <placeName type="main" xml:lang="es">Europa</placeName>
+        <placeName type="printed" xml:lang="es">Europa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46" cert="medium">
+          <geo>48.690959 9.14062</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/1"/>
+        </listRef>
+      </place>
+      <place xml:id="fals">
+        <placeName type="main" xml:lang="es">Fals</placeName>
+        <placeName type="printed" xml:lang="es">Fals</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q17182067" cert="medium"><geo>41.74238 1.714135</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q17182067</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </place>
+      <place xml:id="gerona">
+        <placeName type="main" xml:lang="es">Gerona</placeName>
+        <placeName type="printed" xml:lang="es">Gerona</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q7038" cert="medium"><geo>41.983333333333 2.8166666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q7038</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/13"/>
+        </listRef>
+      </place>
+      <place xml:id="guardiola">
+        <placeName type="main" xml:lang="es">Guardiola</placeName>
+        <placeName type="printed" xml:lang="es">Guardiola</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q16733" cert="medium"><geo>41.6797988 1.7671087</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q16733</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/5"/>
+        </listRef>
+      </place>
+      <place xml:id="inglaterra">
+        <placeName type="main" xml:lang="es">Inglaterra</placeName>
+        <placeName type="printed" xml:lang="es">Inglaterra</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q21" cert="medium">
+          <geo>53 -1</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q21</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </place>
+      <place xml:id="la-cuesta-de-peramola">
+        <placeName type="main" xml:lang="es">la cuesta de Peramola</placeName>
+        <placeName type="printed" xml:lang="es">la cuesta de Peramola</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/49"/>
+        </listRef>
+      </place>
+      <place xml:id="la-de-los-codos">
+        <placeName type="main" xml:lang="es">la de los Codos</placeName>
+        <placeName type="printed" xml:lang="es">la de los Codos</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/54"/>
+        </listRef>
+      </place>
+      <place xml:id="la-meca">
+        <placeName type="main" xml:lang="es">la Meca</placeName>
+        <placeName type="printed" xml:lang="es">la Meca</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </place>
+      <place xml:id="la-sombra">
+        <placeName type="main" xml:lang="es">la Sombra</placeName>
+        <placeName type="printed" xml:lang="es">la Sombra</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/6"/>
+        </listRef>
+      </place>
+      <place xml:id="llobera">
+        <placeName type="main" xml:lang="es">Llobera</placeName>
+        <placeName type="printed" xml:lang="es">Llobera</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1901423" cert="medium"><geo>41.951041 1.472456</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1901423</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/20"/>
+        </listRef>
+      </place>
+      <place xml:id="los-codos">
+        <placeName type="main" xml:lang="es">los Codos</placeName>
+        <placeName type="printed" xml:lang="es">los Codos</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/6"/>
+        </listRef>
+      </place>
+      <place xml:id="mantinea">
+        <placeName type="main" xml:lang="es">Mantinea</placeName>
+        <placeName type="printed" xml:lang="es">Mantinea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </place>
+      <place xml:id="méjico">
+        <placeName type="main" xml:lang="es">Méjico</placeName>
+        <placeName type="printed" xml:lang="es">Méjico</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </place>
+      <place xml:id="mogarull">
+        <placeName type="main" xml:lang="es">Mogarull</placeName>
+        <placeName type="printed" xml:lang="es">Mogarull</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c17/33"/>
+        </listRef>
+      </place>
+      <place xml:id="monte-olivete">
+        <placeName type="main" xml:lang="es">Monte Olivete</placeName>
+        <placeName type="printed" xml:lang="es">Monte Olivete</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q23994106" cert="medium"><geo>42.1 -1.4666666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q23994106</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/11"/>
+        </listRef>
+      </place>
+      <place xml:id="montfalcó">
+        <placeName type="main" xml:lang="es">Montfalcó</placeName>
+        <placeName type="printed" xml:lang="es">Montfalcó</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/14"/>
+        </listRef>
+      </place>
+      <place xml:id="narwa">
+        <placeName type="main" xml:lang="es">Narwa</placeName>
+        <placeName type="printed" xml:lang="es">Narwa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/11"/>
+        </listRef>
+      </place>
+      <place xml:id="nueva-españa">
+        <placeName type="main" xml:lang="es">Nueva España</placeName>
+        <placeName type="printed" xml:lang="es">Nueva España</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q170603" cert="medium">
+          <geo>19.43333333 -99.13333333</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q170603</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c10/4"/>
+        </listRef>
+      </place>
+      <place xml:id="palarea">
+        <placeName type="main" xml:lang="es">Palarea</placeName>
+        <placeName type="printed" xml:lang="es">Palarea</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/13"/>
+        </listRef>
+      </place>
+      <place xml:id="panadés">
+        <placeName type="main" xml:lang="es">Panadés</placeName>
+        <placeName type="printed" xml:lang="es">Panadés</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q579384" cert="medium">
+          <geo>41.293283 1.749572</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q579384</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </place>
+      <place xml:id="pekín">
+        <placeName type="main" xml:lang="es">Pekín</placeName>
+        <placeName type="printed" xml:lang="es">Pekín</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q956" cert="medium"><geo>39.90403 116.407526</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q956</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/2"/>
+        </listRef>
+      </place>
+      <place xml:id="peracamps">
+        <placeName type="main" xml:lang="es">Peracamps</placeName>
+        <placeName type="printed" xml:lang="es">Peracamps</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q19605351" cert="medium"><geo>41.9168930556 1.43572444444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q19605351</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/5"/>
+        </listRef>
+      </place>
+      <place xml:id="prades">
+        <placeName type="main" xml:lang="es">Prades</placeName>
+        <placeName type="printed" xml:lang="es">Prades</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1233494" cert="medium"><geo>41.30954 0.98771</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1233494</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/11"/>
+        </listRef>
+      </place>
+      <place xml:id="quadrells">
+        <placeName type="main" xml:lang="es">Quadrells</placeName>
+        <placeName type="printed" xml:lang="es">Quadrells</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/11"/>
+        </listRef>
+      </place>
+      <place xml:id="rabasa">
+        <placeName type="main" xml:lang="es">Rabasa</placeName>
+        <placeName type="printed" xml:lang="es">Rabasa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q17184180" cert="medium"><geo>41.64805556 1.3825</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q17184180</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/14"/>
+        </listRef>
+      </place>
+      <place xml:id="roma">
+        <placeName type="main" xml:lang="es">Roma</placeName>
+        <placeName type="printed" xml:lang="es">Roma</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/2"/>
+        </listRef>
+      </place>
+      <place xml:id="san-fructuoso-de-bagés">
+        <placeName type="main" xml:lang="es">San Fructuoso de Bagés</placeName>
+        <placeName type="printed" xml:lang="es">San Fructuoso de Bagés</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/6"/>
+        </listRef>
+      </place>
+      <place xml:id="san-mateo-de-bagés">
+        <placeName type="main" xml:lang="es">San Mateo de Bagés</placeName>
+        <placeName type="printed" xml:lang="es">San Mateo de Bagés</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/4"/>
+        </listRef>
+      </place>
+      <place xml:id="san-salvador-de-torroella">
+        <placeName type="main" xml:lang="es">San Salvador de Torroella</placeName>
+        <placeName type="printed" xml:lang="es">San Salvador de Torroella</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/7"/>
+        </listRef>
+      </place>
+      <place xml:id="setelsis">
+        <placeName type="main" xml:lang="es">Setelsis</placeName>
+        <placeName type="printed" xml:lang="es">Setelsis</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/1"/>
+        </listRef>
+      </place>
+      <place xml:id="tarifa">
+        <placeName type="main" xml:lang="es">Tarifa</placeName>
+        <placeName type="printed" xml:lang="es">Tarifa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q222702" cert="medium"><geo>36.015305555556 -5.6056666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q222702</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+        </listRef>
+      </place>
+      <place xml:id="tortosa">
+        <placeName type="main" xml:lang="es">Tortosa</placeName>
+        <placeName type="printed" xml:lang="es">Tortosa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q12812" cert="medium"><geo>40.8125 0.52111111111111</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q12812</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/11"/>
+        </listRef>
+      </place>
+      <place xml:id="travesat">
+        <placeName type="main" xml:lang="es">Travesat</placeName>
+        <placeName type="printed" xml:lang="es">Travesat</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c18/1"/>
+        </listRef>
+      </place>
+      <place xml:id="vilamajor">
+        <placeName type="main" xml:lang="es">Vilamajor</placeName>
+        <placeName type="printed" xml:lang="es">Vilamajor</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11954758" cert="medium"><geo>41.67722222 1.4275</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11954758</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/14"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listEvent>
+      <event xml:id="angelus">
+        <eventName type="main" xml:lang="es">Angelus</eventName>
+        <eventName type="printed" xml:lang="es">Angelus</eventName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/38"/>
+          <ptr cRef="c4/39"/>
+          <ptr cRef="c4/40"/>
+        </listRef>
+      </event>
+      <event xml:id="guerra-del-rosellón">
+        <eventName type="main" xml:lang="es">guerra del Rosellón</eventName>
+        <eventName type="printed" xml:lang="es">guerra del Rosellón</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/1"/>
+          <ptr cRef="c6/25"/>
+        </listRef>
+      </event>
+      <event xml:id="guerra-de-la-independencia">
+        <eventName type="main" xml:lang="es">guerra de la Independencia</eventName>
+        <eventName type="printed" xml:lang="es">guerra de la Independencia</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/8"/>
+        </listRef>
+      </event>
+      <event xml:id="semana-santa">
+        <eventName type="main" xml:lang="es">Semana Santa</eventName>
+        <eventName type="printed" xml:lang="es">Semana Santa</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/9"/>
+        </listRef>
+      </event>
+    </listEvent>
+    <listOrg>
+      <org xml:id="junta">
+        <orgName type="main" xml:lang="es">Junta</orgName>
+        <orgName type="printed" xml:lang="es">Junta</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c8/58"/>
+          <ptr cRef="c13/6"/>
+          <ptr cRef="c14/13"/>
+          <ptr cRef="c14/15"/>
+          <ptr cRef="c14/17"/>
+          <ptr cRef="c14/24"/>
+          <ptr cRef="c14/25"/>
+        </listRef>
+      </org>
+      <org xml:id="aragón-y-navarra">
+        <orgName type="main" xml:lang="es">Aragón y Navarra</orgName>
+        <orgName type="printed" xml:lang="es">Aragón y Navarra</orgName>
+        <note type="rule">found by its capital letters; a model read excerpts and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c15/3"/>
+          <ptr cRef="c17/96"/>
+          <ptr cRef="c18/32"/>
+        </listRef>
+      </org>
+      <org xml:id="el-ángel-exterminador">
+        <orgName type="main" xml:lang="es">El Ángel Exterminador</orgName>
+        <orgName type="printed" xml:lang="es">El Ángel Exterminador</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c25/2"/>
+          <ptr cRef="c25/5"/>
+          <ptr cRef="c25/6"/>
+        </listRef>
+      </org>
+      <org xml:id="inquisición">
+        <orgName type="main" xml:lang="es">Inquisición</orgName>
+        <orgName type="printed" xml:lang="es">Inquisición</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c4/30"/>
+          <ptr cRef="c5/8"/>
+          <ptr cRef="c8/91"/>
+        </listRef>
+      </org>
+      <org xml:id="junta-de-barcelona">
+        <orgName type="main" xml:lang="es">Junta de Barcelona</orgName>
+        <orgName type="printed" xml:lang="es">Junta de Barcelona</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/54"/>
+          <ptr cRef="c9/13"/>
+          <ptr cRef="c10/3"/>
+        </listRef>
+      </org>
+      <org xml:id="principado">
+        <orgName type="main" xml:lang="es">Principado</orgName>
+        <orgName type="printed" xml:lang="es">Principado</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/4"/>
+          <ptr cRef="c5/13"/>
+          <ptr cRef="c6/13"/>
+        </listRef>
+      </org>
+      <org xml:id="junta-de-cataluña">
+        <orgName type="main" xml:lang="es">Junta de Cataluña</orgName>
+        <orgName type="printed" xml:lang="es">Junta de Cataluña</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c6/10"/>
+          <ptr cRef="c14/1"/>
+        </listRef>
+      </org>
+      <org xml:id="nuestra-señora-del-claustro">
+        <orgName type="main" xml:lang="es">Nuestra Señora del Claustro</orgName>
+        <orgName type="printed" xml:lang="es">Nuestra Señora del Claustro</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c2/6"/>
+          <ptr cRef="c3/1"/>
+        </listRef>
+      </org>
+      <org xml:id="orden">
+        <orgName type="main" xml:lang="es">Orden</orgName>
+        <orgName type="printed" xml:lang="es">Orden</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/7"/>
+          <ptr cRef="c12/3"/>
+        </listRef>
+      </org>
+      <org xml:id="san-francisco">
+        <orgName type="main" xml:lang="es">San Francisco</orgName>
+        <orgName type="printed" xml:lang="es">San Francisco</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/12"/>
+          <ptr cRef="c8/43"/>
+        </listRef>
+      </org>
+      <org xml:id="ángel-exterminador">
+        <orgName type="main" xml:lang="es">Ángel Exterminador</orgName>
+        <orgName type="printed" xml:lang="es">Ángel Exterminador</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+        </listRef>
+      </org>
+      <org xml:id="bazán">
+        <orgName type="main" xml:lang="es">Bazán</orgName>
+        <orgName type="printed" xml:lang="es">Bazán</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c9/6"/>
+        </listRef>
+      </org>
+      <org xml:id="capuchinos">
+        <orgName type="main" xml:lang="es">Capuchinos</orgName>
+        <orgName type="printed" xml:lang="es">Capuchinos</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </org>
+      <org xml:id="capuchinos-de-cervera">
+        <orgName type="main" xml:lang="es">Capuchinos de Cervera</orgName>
+        <orgName type="printed" xml:lang="es">Capuchinos de Cervera</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/61"/>
+        </listRef>
+      </org>
+      <org xml:id="carratalá">
+        <orgName type="main" xml:lang="es">Carratalá</orgName>
+        <orgName type="printed" xml:lang="es">Carratalá</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c7/13"/>
+        </listRef>
+      </org>
+      <org xml:id="císter">
+        <orgName type="main" xml:lang="es">Císter</orgName>
+        <orgName type="printed" xml:lang="es">Císter</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c1/7"/>
+        </listRef>
+      </org>
+      <org xml:id="excelentísima-junta-superior">
+        <orgName type="main" xml:lang="es">Excelentísima Junta Superior</orgName>
+        <orgName type="printed" xml:lang="es">Excelentísima Junta Superior</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/21"/>
+        </listRef>
+      </org>
+      <org xml:id="junta-apostólica-de-madrid">
+        <orgName type="main" xml:lang="es">Junta Apostólica de Madrid</orgName>
+        <orgName type="printed" xml:lang="es">Junta Apostólica de Madrid</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c24/18"/>
+        </listRef>
+      </org>
+      <org xml:id="junta-de-manresa">
+        <orgName type="main" xml:lang="es">Junta de Manresa</orgName>
+        <orgName type="printed" xml:lang="es">Junta de Manresa</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/14"/>
+        </listRef>
+      </org>
+      <org xml:id="junta-suprema">
+        <orgName type="main" xml:lang="es">Junta Suprema</orgName>
+        <orgName type="printed" xml:lang="es">Junta Suprema</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/1"/>
+        </listRef>
+      </org>
+      <org xml:id="macabeos">
+        <orgName type="main" xml:lang="es">Macabeos</orgName>
+        <orgName type="printed" xml:lang="es">Macabeos</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/26"/>
+        </listRef>
+      </org>
+      <org xml:id="orden-de-mínimos">
+        <orgName type="main" xml:lang="es">Orden de mínimos</orgName>
+        <orgName type="printed" xml:lang="es">Orden de mínimos</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c14/13"/>
+        </listRef>
+      </org>
+      <org xml:id="orden-de-santo-domingo">
+        <orgName type="main" xml:lang="es">Orden de Santo Domingo</orgName>
+        <orgName type="printed" xml:lang="es">Orden de Santo Domingo</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c22/12"/>
+        </listRef>
+      </org>
+      <org xml:id="realistas">
+        <orgName type="main" xml:lang="es">Realistas</orgName>
+        <orgName type="printed" xml:lang="es">Realistas</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c8/16"/>
+        </listRef>
+      </org>
+      <org xml:id="santa-sede">
+        <orgName type="main" xml:lang="es">Santa Sede</orgName>
+        <orgName type="printed" xml:lang="es">Santa Sede</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c5/13"/>
+        </listRef>
+      </org>
+      <org xml:id="sociedad-del-ángel-exterminador">
+        <orgName type="main" xml:lang="es">Sociedad del Ángel Exterminador</orgName>
+        <orgName type="printed" xml:lang="es">Sociedad del Ángel Exterminador</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="c13/6"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>

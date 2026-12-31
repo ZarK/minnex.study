@@ -1,0 +1,5918 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "the-prairie",
+ "editionId": "gutenberg-the-prairie",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": 1804,
+  "endYear": 1805
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 104,
+  "places": 51,
+  "events": 0,
+  "groups": 70,
+  "identified": 6,
+  "located": 25,
+  "relations": 33
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c18",
+   "c34"
+  ],
+  "reference": {
+   "names": 28,
+   "recurring": 21
+  },
+  "coverage": 0.9047,
+  "correctness": 0.9701,
+  "checkedEntries": 67
+ },
+ "people": [
+  {
+   "key": "ishmael",
+   "label": "Ishmael",
+   "matchNames": [
+    "Ishmael"
+   ],
+   "units": [
+    "c4/6",
+    "c4/13",
+    "c4/15",
+    "c4/59",
+    "c4/62",
+    "c4/74",
+    "c4/81",
+    "c4/82",
+    "c5/4",
+    "c5/10",
+    "c5/12",
+    "c5/17",
+    "c5/25",
+    "c5/28",
+    "c5/30",
+    "c5/42",
+    "c5/56",
+    "c5/66",
+    "c6/5",
+    "c6/6",
+    "c6/8",
+    "c6/44",
+    "c7/2",
+    "c7/3",
+    "c7/4",
+    "c7/16",
+    "c7/24",
+    "c7/32",
+    "c7/34",
+    "c7/38",
+    "c7/49",
+    "c7/51",
+    "c7/52",
+    "c7/53",
+    "c7/55",
+    "c7/58",
+    "c7/59",
+    "c7/61",
+    "c7/64",
+    "c8/8",
+    "c8/14",
+    "c8/17",
+    "c8/21",
+    "c8/22",
+    "c8/24",
+    "c8/29",
+    "c8/32",
+    "c8/34",
+    "c8/36",
+    "c8/47",
+    "c8/49",
+    "c8/50",
+    "c8/51",
+    "c8/58",
+    "c8/60",
+    "c8/62",
+    "c8/63",
+    "c8/64",
+    "c8/66",
+    "c8/68",
+    "c9/35",
+    "c9/45",
+    "c9/59",
+    "c9/63",
+    "c9/65",
+    "c11/9",
+    "c11/11",
+    "c11/13",
+    "c11/14",
+    "c11/18",
+    "c11/20",
+    "c11/24",
+    "c11/40",
+    "c11/43",
+    "c11/46",
+    "c11/71",
+    "c12/2",
+    "c12/7",
+    "c12/14",
+    "c12/18",
+    "c12/19",
+    "c12/21",
+    "c12/24",
+    "c12/28",
+    "c12/33",
+    "c12/40",
+    "c12/46",
+    "c12/49",
+    "c12/54",
+    "c12/59",
+    "c12/62",
+    "c13/2",
+    "c13/4",
+    "c13/6",
+    "c13/7",
+    "c13/10",
+    "c13/13",
+    "c13/15",
+    "c13/18",
+    "c13/20",
+    "c13/21",
+    "c13/24",
+    "c13/26",
+    "c13/28",
+    "c13/29",
+    "c13/31",
+    "c13/34",
+    "c13/36",
+    "c13/41",
+    "c13/44",
+    "c14/7",
+    "c14/28",
+    "c14/64",
+    "c15/67",
+    "c16/10",
+    "c16/24",
+    "c16/32",
+    "c16/34",
+    "c16/45",
+    "c17/2",
+    "c17/9",
+    "c17/11",
+    "c17/16",
+    "c17/18",
+    "c18/26",
+    "c19/55",
+    "c20/2",
+    "c20/50",
+    "c20/61",
+    "c20/72",
+    "c21/12",
+    "c21/63",
+    "c22/2",
+    "c24/66",
+    "c25/9",
+    "c25/10",
+    "c27/2",
+    "c27/3",
+    "c27/25",
+    "c27/28",
+    "c27/30",
+    "c27/31",
+    "c27/35",
+    "c29/46",
+    "c29/47",
+    "c30/23",
+    "c30/40",
+    "c31/2",
+    "c31/4",
+    "c31/5",
+    "c31/6",
+    "c31/8",
+    "c31/11",
+    "c31/16",
+    "c31/21",
+    "c31/24",
+    "c31/28",
+    "c31/30",
+    "c31/33",
+    "c31/39",
+    "c31/53",
+    "c31/54",
+    "c31/64",
+    "c31/77",
+    "c31/80",
+    "c32/2",
+    "c32/3",
+    "c32/4",
+    "c32/5",
+    "c32/6",
+    "c32/7",
+    "c32/8",
+    "c32/9",
+    "c32/10",
+    "c32/13",
+    "c32/15",
+    "c32/18",
+    "c32/19",
+    "c32/20",
+    "c32/36",
+    "c32/39",
+    "c32/43",
+    "c32/46",
+    "c32/48",
+    "c32/51",
+    "c32/53",
+    "c32/54",
+    "c32/55",
+    "c32/60",
+    "c32/63",
+    "c32/65",
+    "c32/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paul",
+   "label": "Paul",
+   "matchNames": [
+    "Paul Hover",
+    "Paul"
+   ],
+   "units": [
+    "c3/22",
+    "c3/43",
+    "c3/45",
+    "c3/64",
+    "c4/3",
+    "c4/7",
+    "c4/9",
+    "c4/13",
+    "c4/17",
+    "c4/21",
+    "c4/68",
+    "c5/3",
+    "c5/10",
+    "c5/20",
+    "c5/25",
+    "c5/27",
+    "c5/29",
+    "c5/33",
+    "c5/35",
+    "c5/36",
+    "c6/9",
+    "c7/66",
+    "c7/68",
+    "c7/70",
+    "c9/5",
+    "c9/7",
+    "c9/10",
+    "c9/14",
+    "c9/16",
+    "c9/25",
+    "c9/30",
+    "c9/35",
+    "c9/36",
+    "c9/40",
+    "c9/42",
+    "c9/53",
+    "c9/59",
+    "c9/62",
+    "c9/64",
+    "c9/81",
+    "c10/4",
+    "c10/8",
+    "c10/10",
+    "c10/14",
+    "c10/15",
+    "c10/43",
+    "c10/46",
+    "c10/75",
+    "c10/80",
+    "c10/88",
+    "c11/61",
+    "c14/21",
+    "c14/28",
+    "c14/35",
+    "c14/39",
+    "c14/44",
+    "c14/46",
+    "c14/53",
+    "c14/56",
+    "c14/61",
+    "c14/62",
+    "c14/63",
+    "c14/64",
+    "c16/24",
+    "c16/26",
+    "c16/31",
+    "c16/33",
+    "c16/34",
+    "c16/45",
+    "c16/47",
+    "c16/54",
+    "c16/59",
+    "c16/63",
+    "c17/2",
+    "c17/4",
+    "c17/9",
+    "c17/10",
+    "c17/16",
+    "c18/24",
+    "c18/26",
+    "c18/40",
+    "c18/43",
+    "c19/14",
+    "c19/23",
+    "c19/26",
+    "c19/34",
+    "c19/37",
+    "c19/39",
+    "c19/41",
+    "c19/49",
+    "c19/52",
+    "c20/3",
+    "c20/20",
+    "c20/45",
+    "c20/61",
+    "c20/76",
+    "c21/11",
+    "c21/62",
+    "c21/65",
+    "c22/15",
+    "c22/16",
+    "c22/32",
+    "c22/35",
+    "c22/37",
+    "c23/2",
+    "c23/5",
+    "c23/12",
+    "c23/14",
+    "c23/22",
+    "c23/30",
+    "c23/33",
+    "c23/40",
+    "c23/48",
+    "c23/50",
+    "c23/57",
+    "c23/74",
+    "c23/78",
+    "c23/85",
+    "c23/86",
+    "c23/88",
+    "c23/89",
+    "c24/2",
+    "c24/12",
+    "c24/18",
+    "c24/24",
+    "c24/28",
+    "c24/30",
+    "c24/32",
+    "c24/34",
+    "c24/59",
+    "c24/61",
+    "c24/66",
+    "c24/68",
+    "c24/71",
+    "c24/80",
+    "c24/85",
+    "c25/11",
+    "c25/17",
+    "c26/22",
+    "c26/25",
+    "c26/29",
+    "c27/38",
+    "c29/18",
+    "c29/26",
+    "c29/27",
+    "c29/30",
+    "c29/43",
+    "c29/46",
+    "c31/6",
+    "c31/40",
+    "c31/42",
+    "c31/44",
+    "c31/46",
+    "c31/54",
+    "c31/73",
+    "c33/4",
+    "c33/25",
+    "c33/33",
+    "c33/39",
+    "c33/42",
+    "c33/45",
+    "c34/4",
+    "c34/5",
+    "c34/6",
+    "c34/9",
+    "c34/10",
+    "c34/14"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "middleton",
+   "label": "Middleton",
+   "matchNames": [
+    "Middleton"
+   ],
+   "units": [
+    "c10/44",
+    "c14/60",
+    "c14/61",
+    "c14/64",
+    "c15/4",
+    "c15/5",
+    "c15/6",
+    "c15/8",
+    "c15/10",
+    "c15/11",
+    "c15/12",
+    "c15/13",
+    "c15/16",
+    "c15/18",
+    "c15/21",
+    "c15/22",
+    "c15/23",
+    "c15/25",
+    "c15/27",
+    "c15/28",
+    "c15/33",
+    "c15/35",
+    "c15/52",
+    "c15/63",
+    "c15/64",
+    "c15/66",
+    "c15/67",
+    "c16/2",
+    "c16/4",
+    "c16/9",
+    "c16/12",
+    "c16/14",
+    "c16/21",
+    "c16/33",
+    "c16/34",
+    "c16/35",
+    "c16/37",
+    "c16/42",
+    "c16/52",
+    "c17/7",
+    "c17/14",
+    "c17/17",
+    "c18/24",
+    "c18/55",
+    "c19/4",
+    "c19/6",
+    "c19/7",
+    "c19/14",
+    "c19/23",
+    "c19/26",
+    "c19/27",
+    "c19/37",
+    "c19/39",
+    "c19/54",
+    "c20/3",
+    "c20/45",
+    "c20/47",
+    "c20/50",
+    "c20/61",
+    "c20/76",
+    "c20/77",
+    "c21/4",
+    "c21/8",
+    "c21/10",
+    "c21/62",
+    "c21/65",
+    "c22/3",
+    "c22/6",
+    "c22/17",
+    "c22/31",
+    "c22/32",
+    "c22/35",
+    "c22/37",
+    "c22/39",
+    "c23/2",
+    "c23/4",
+    "c23/7",
+    "c23/10",
+    "c23/14",
+    "c23/18",
+    "c23/25",
+    "c23/28",
+    "c23/35",
+    "c23/37",
+    "c23/40",
+    "c23/43",
+    "c23/47",
+    "c23/50",
+    "c23/53",
+    "c23/66",
+    "c23/68",
+    "c23/76",
+    "c24/2",
+    "c24/14",
+    "c24/20",
+    "c24/28",
+    "c24/32",
+    "c24/34",
+    "c24/59",
+    "c24/66",
+    "c24/68",
+    "c24/71",
+    "c24/80",
+    "c24/85",
+    "c24/87",
+    "c25/11",
+    "c25/13",
+    "c25/15",
+    "c26/19",
+    "c26/24",
+    "c26/25",
+    "c26/28",
+    "c26/45",
+    "c27/38",
+    "c29/20",
+    "c29/31",
+    "c29/43",
+    "c29/46",
+    "c31/6",
+    "c31/9",
+    "c31/11",
+    "c31/17",
+    "c31/21",
+    "c31/25",
+    "c31/56",
+    "c31/69",
+    "c31/71",
+    "c31/74",
+    "c31/82",
+    "c33/2",
+    "c33/4",
+    "c33/6",
+    "c33/7",
+    "c33/10",
+    "c33/12",
+    "c33/17",
+    "c33/23",
+    "c33/29",
+    "c33/35",
+    "c33/44",
+    "c33/45",
+    "c34/3",
+    "c34/4",
+    "c34/5",
+    "c34/6",
+    "c34/8",
+    "c34/11",
+    "c34/12",
+    "c34/14",
+    "c34/16",
+    "c34/17",
+    "c34/25",
+    "c34/27",
+    "c34/29",
+    "c34/33",
+    "c34/37",
+    "c34/41",
+    "c34/43",
+    "c34/50",
+    "c34/51",
+    "c34/52",
+    "c34/54",
+    "c34/56"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ellen",
+   "label": "Ellen",
+   "matchNames": [
+    "Ellen Wade",
+    "Ellen"
+   ],
+   "units": [
+    "c2/15",
+    "c2/53",
+    "c3/14",
+    "c3/23",
+    "c3/31",
+    "c3/32",
+    "c3/41",
+    "c3/42",
+    "c3/46",
+    "c3/63",
+    "c3/69",
+    "c4/8",
+    "c4/10",
+    "c4/12",
+    "c4/21",
+    "c4/27",
+    "c4/64",
+    "c4/68",
+    "c5/3",
+    "c5/18",
+    "c5/23",
+    "c5/27",
+    "c5/28",
+    "c5/36",
+    "c5/67",
+    "c6/8",
+    "c6/9",
+    "c6/10",
+    "c6/11",
+    "c6/16",
+    "c6/19",
+    "c6/22",
+    "c6/24",
+    "c6/29",
+    "c6/33",
+    "c6/34",
+    "c6/35",
+    "c6/36",
+    "c6/37",
+    "c6/40",
+    "c6/41",
+    "c6/43",
+    "c6/44",
+    "c7/50",
+    "c8/20",
+    "c8/23",
+    "c8/25",
+    "c8/27",
+    "c8/30",
+    "c8/34",
+    "c8/36",
+    "c8/38",
+    "c8/49",
+    "c8/50",
+    "c8/65",
+    "c9/36",
+    "c9/39",
+    "c9/40",
+    "c9/65",
+    "c9/67",
+    "c9/69",
+    "c11/3",
+    "c11/5",
+    "c11/9",
+    "c11/22",
+    "c11/23",
+    "c11/48",
+    "c11/54",
+    "c11/58",
+    "c11/59",
+    "c11/62",
+    "c11/65",
+    "c11/67",
+    "c11/72",
+    "c12/2",
+    "c12/17",
+    "c12/25",
+    "c13/37",
+    "c14/2",
+    "c14/5",
+    "c14/7",
+    "c14/8",
+    "c14/9",
+    "c14/14",
+    "c14/16",
+    "c14/18",
+    "c14/21",
+    "c14/24",
+    "c14/28",
+    "c14/32",
+    "c14/35",
+    "c14/36",
+    "c14/40",
+    "c14/42",
+    "c14/46",
+    "c14/53",
+    "c14/57",
+    "c14/60",
+    "c14/62",
+    "c16/20",
+    "c16/23",
+    "c16/33",
+    "c16/34",
+    "c16/36",
+    "c16/39",
+    "c16/44",
+    "c16/52",
+    "c16/54",
+    "c16/64",
+    "c17/2",
+    "c18/24",
+    "c18/25",
+    "c18/26",
+    "c18/41",
+    "c19/14",
+    "c19/21",
+    "c19/23",
+    "c20/45",
+    "c20/58",
+    "c20/76",
+    "c22/3",
+    "c22/15",
+    "c22/32",
+    "c22/37",
+    "c23/2",
+    "c23/5",
+    "c23/22",
+    "c23/40",
+    "c23/57",
+    "c23/59",
+    "c23/86",
+    "c24/7",
+    "c24/24",
+    "c24/27",
+    "c24/32",
+    "c24/80",
+    "c25/17",
+    "c26/28",
+    "c26/29",
+    "c26/31",
+    "c26/33",
+    "c26/47",
+    "c26/59",
+    "c26/61",
+    "c31/6",
+    "c31/40",
+    "c31/41",
+    "c31/46",
+    "c31/49",
+    "c31/52",
+    "c31/53",
+    "c31/81",
+    "c33/4",
+    "c33/25",
+    "c33/33",
+    "c34/4",
+    "c34/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mahtoree",
+   "label": "Mahtoree",
+   "matchNames": [
+    "Mahtoree"
+   ],
+   "units": [
+    "c4/41",
+    "c4/49",
+    "c4/61",
+    "c4/65",
+    "c4/66",
+    "c4/69",
+    "c4/71",
+    "c4/73",
+    "c4/75",
+    "c4/76",
+    "c4/77",
+    "c4/79",
+    "c4/80",
+    "c4/81",
+    "c4/82",
+    "c5/4",
+    "c5/57",
+    "c6/6",
+    "c20/2",
+    "c20/10",
+    "c20/13",
+    "c20/16",
+    "c20/20",
+    "c20/26",
+    "c20/28",
+    "c20/30",
+    "c20/31",
+    "c20/36",
+    "c20/44",
+    "c20/47",
+    "c20/48",
+    "c20/53",
+    "c20/58",
+    "c20/60",
+    "c20/63",
+    "c20/70",
+    "c20/75",
+    "c20/76",
+    "c20/78",
+    "c20/81",
+    "c21/2",
+    "c21/4",
+    "c21/8",
+    "c21/50",
+    "c21/53",
+    "c21/54",
+    "c21/64",
+    "c22/2",
+    "c24/13",
+    "c24/34",
+    "c24/51",
+    "c24/62",
+    "c24/64",
+    "c24/66",
+    "c24/76",
+    "c24/85",
+    "c24/87",
+    "c25/4",
+    "c25/8",
+    "c25/10",
+    "c25/58",
+    "c26/2",
+    "c26/5",
+    "c26/9",
+    "c26/11",
+    "c26/13",
+    "c26/16",
+    "c26/19",
+    "c26/25",
+    "c26/26",
+    "c26/27",
+    "c26/30",
+    "c26/31",
+    "c26/32",
+    "c26/33",
+    "c26/38",
+    "c26/39",
+    "c26/40",
+    "c26/43",
+    "c26/45",
+    "c26/46",
+    "c26/50",
+    "c26/56",
+    "c26/58",
+    "c27/2",
+    "c27/6",
+    "c27/15",
+    "c27/20",
+    "c27/23",
+    "c27/25",
+    "c27/26",
+    "c27/34",
+    "c27/37",
+    "c27/39",
+    "c27/40",
+    "c27/42",
+    "c27/44",
+    "c27/46",
+    "c28/2",
+    "c28/4",
+    "c28/5",
+    "c28/10",
+    "c28/15",
+    "c28/20",
+    "c28/39",
+    "c28/40",
+    "c28/49",
+    "c29/3",
+    "c29/5",
+    "c29/8",
+    "c29/13",
+    "c29/32",
+    "c29/45",
+    "c29/47",
+    "c30/3",
+    "c30/6",
+    "c30/8",
+    "c30/10",
+    "c30/11",
+    "c30/13",
+    "c30/18",
+    "c30/20",
+    "c30/27",
+    "c30/30",
+    "c30/31",
+    "c30/37",
+    "c30/38",
+    "c30/43",
+    "c33/7",
+    "c34/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "esther",
+   "label": "Esther",
+   "matchNames": [
+    "Eest’er",
+    "Esther"
+   ],
+   "units": [
+    "c5/61",
+    "c5/63",
+    "c8/63",
+    "c8/69",
+    "c11/3",
+    "c11/9",
+    "c11/16",
+    "c11/19",
+    "c11/24",
+    "c11/26",
+    "c11/29",
+    "c11/31",
+    "c11/34",
+    "c11/35",
+    "c11/37",
+    "c11/39",
+    "c11/48",
+    "c12/2",
+    "c12/6",
+    "c12/13",
+    "c12/16",
+    "c12/19",
+    "c12/26",
+    "c12/28",
+    "c12/32",
+    "c12/36",
+    "c12/38",
+    "c12/44",
+    "c12/47",
+    "c12/51",
+    "c12/59",
+    "c12/64",
+    "c12/67",
+    "c13/2",
+    "c13/20",
+    "c13/27",
+    "c13/32",
+    "c13/39",
+    "c13/43",
+    "c14/7",
+    "c14/62",
+    "c16/33",
+    "c16/45",
+    "c20/3",
+    "c21/3",
+    "c21/55",
+    "c21/59",
+    "c21/64",
+    "c27/2",
+    "c27/25",
+    "c27/28",
+    "c27/30",
+    "c27/31",
+    "c27/33",
+    "c27/35",
+    "c31/4",
+    "c31/6",
+    "c31/14",
+    "c31/30",
+    "c31/32",
+    "c31/43",
+    "c32/3",
+    "c32/8",
+    "c32/11",
+    "c32/14",
+    "c32/17",
+    "c32/19",
+    "c32/22",
+    "c32/34",
+    "c32/35",
+    "c32/39",
+    "c32/40",
+    "c32/49",
+    "c32/50",
+    "c32/56",
+    "c32/58",
+    "c32/62",
+    "c32/63",
+    "c32/64",
+    "c32/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inez",
+   "label": "Inez",
+   "matchNames": [
+    "Inez"
+   ],
+   "units": [
+    "c14/59",
+    "c15/5",
+    "c15/7",
+    "c15/8",
+    "c15/11",
+    "c15/12",
+    "c15/13",
+    "c15/15",
+    "c15/17",
+    "c15/20",
+    "c15/22",
+    "c15/23",
+    "c15/25",
+    "c15/27",
+    "c16/3",
+    "c16/7",
+    "c16/13",
+    "c16/17",
+    "c16/20",
+    "c16/33",
+    "c16/34",
+    "c16/35",
+    "c16/39",
+    "c16/42",
+    "c17/17",
+    "c18/24",
+    "c18/25",
+    "c18/70",
+    "c19/14",
+    "c19/21",
+    "c19/23",
+    "c20/45",
+    "c20/58",
+    "c20/76",
+    "c21/8",
+    "c22/3",
+    "c22/32",
+    "c22/37",
+    "c23/2",
+    "c23/3",
+    "c23/7",
+    "c23/10",
+    "c23/25",
+    "c23/40",
+    "c24/7",
+    "c24/21",
+    "c24/22",
+    "c24/32",
+    "c24/80",
+    "c24/82",
+    "c24/87",
+    "c26/28",
+    "c26/31",
+    "c26/33",
+    "c26/34",
+    "c26/36",
+    "c26/45",
+    "c26/47",
+    "c26/49",
+    "c26/57",
+    "c26/59",
+    "c26/60",
+    "c26/61",
+    "c31/6",
+    "c31/25",
+    "c32/2",
+    "c33/4",
+    "c33/7",
+    "c33/10",
+    "c34/2",
+    "c34/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-doctor",
+   "label": "the Doctor",
+   "matchNames": [
+    "the Doctor"
+   ],
+   "units": [
+    "c6/35",
+    "c6/36",
+    "c6/40",
+    "c7/41",
+    "c8/31",
+    "c9/12",
+    "c9/26",
+    "c9/35",
+    "c9/46",
+    "c9/53",
+    "c9/62",
+    "c9/64",
+    "c9/71",
+    "c9/73",
+    "c10/27",
+    "c10/28",
+    "c10/75",
+    "c10/88",
+    "c11/15",
+    "c11/34",
+    "c11/35",
+    "c11/39",
+    "c11/44",
+    "c11/48",
+    "c11/72",
+    "c12/2",
+    "c12/15",
+    "c12/37",
+    "c14/21",
+    "c14/30",
+    "c16/33",
+    "c17/18",
+    "c17/38",
+    "c17/42",
+    "c17/44",
+    "c18/4",
+    "c18/24",
+    "c19/10",
+    "c19/12",
+    "c19/34",
+    "c19/35",
+    "c19/39",
+    "c20/3",
+    "c21/16",
+    "c21/18",
+    "c21/20",
+    "c21/47",
+    "c22/18",
+    "c22/23",
+    "c22/33",
+    "c22/54",
+    "c22/56",
+    "c22/78",
+    "c22/79",
+    "c23/61",
+    "c23/84",
+    "c23/88",
+    "c24/49",
+    "c24/50",
+    "c24/55",
+    "c24/68",
+    "c24/70",
+    "c27/46",
+    "c27/47",
+    "c27/49",
+    "c29/13",
+    "c31/72",
+    "c33/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hard-heart",
+   "label": "Hard-Heart",
+   "matchNames": [
+    "Hard-Heart"
+   ],
+   "units": [
+    "c18/36",
+    "c18/42",
+    "c24/88",
+    "c25/11",
+    "c25/19",
+    "c25/21",
+    "c25/29",
+    "c25/35",
+    "c25/39",
+    "c25/49",
+    "c25/51",
+    "c25/57",
+    "c28/4",
+    "c28/16",
+    "c28/22",
+    "c28/26",
+    "c28/28",
+    "c28/39",
+    "c28/42",
+    "c28/47",
+    "c28/50",
+    "c29/6",
+    "c29/7",
+    "c29/12",
+    "c30/3",
+    "c30/5",
+    "c30/7",
+    "c30/9",
+    "c30/11",
+    "c30/15",
+    "c30/20",
+    "c30/23",
+    "c30/26",
+    "c30/29",
+    "c30/30",
+    "c30/33",
+    "c30/36",
+    "c30/39",
+    "c30/40",
+    "c31/7",
+    "c32/2",
+    "c33/3",
+    "c33/5",
+    "c33/7",
+    "c33/8",
+    "c34/9",
+    "c34/12",
+    "c34/13",
+    "c34/14",
+    "c34/16",
+    "c34/18",
+    "c34/21",
+    "c34/46",
+    "c34/50",
+    "c34/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abiram",
+   "label": "Abiram",
+   "matchNames": [
+    "Abiram"
+   ],
+   "units": [
+    "c8/6",
+    "c8/10",
+    "c8/14",
+    "c8/15",
+    "c8/16",
+    "c8/32",
+    "c8/47",
+    "c8/51",
+    "c8/53",
+    "c8/57",
+    "c8/58",
+    "c8/71",
+    "c11/10",
+    "c11/12",
+    "c11/15",
+    "c11/20",
+    "c11/22",
+    "c11/25",
+    "c12/9",
+    "c12/10",
+    "c12/21",
+    "c12/24",
+    "c12/27",
+    "c12/29",
+    "c12/33",
+    "c12/34",
+    "c12/43",
+    "c12/49",
+    "c12/54",
+    "c12/57",
+    "c12/62",
+    "c13/2",
+    "c13/9",
+    "c13/15",
+    "c13/30",
+    "c13/38",
+    "c15/59",
+    "c25/9",
+    "c25/10",
+    "c27/2",
+    "c27/31",
+    "c31/5",
+    "c31/15",
+    "c31/76",
+    "c31/79",
+    "c32/2",
+    "c32/9",
+    "c32/25",
+    "c32/31",
+    "c32/36",
+    "c32/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dahcotah",
+   "label": "Dahcotah",
+   "matchNames": [
+    "Dahcotah"
+   ],
+   "units": [
+    "c4/52",
+    "c4/53",
+    "c4/58",
+    "c4/70",
+    "c4/75",
+    "c4/76",
+    "c5/6",
+    "c20/26",
+    "c20/29",
+    "c20/31",
+    "c20/32",
+    "c20/40",
+    "c20/43",
+    "c20/47",
+    "c20/49",
+    "c20/57",
+    "c20/61",
+    "c20/79",
+    "c21/2",
+    "c21/28",
+    "c21/31",
+    "c26/9",
+    "c26/14",
+    "c26/31",
+    "c26/42",
+    "c26/46",
+    "c26/50",
+    "c27/14",
+    "c27/22",
+    "c27/25",
+    "c27/41",
+    "c27/43",
+    "c28/4",
+    "c28/5",
+    "c28/19",
+    "c28/31",
+    "c28/38",
+    "c30/14",
+    "c30/17",
+    "c30/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asa",
+   "label": "Asa",
+   "matchNames": [
+    "Asa"
+   ],
+   "units": [
+    "c1/24",
+    "c5/59",
+    "c8/26",
+    "c8/31",
+    "c8/38",
+    "c8/41",
+    "c8/51",
+    "c8/55",
+    "c8/57",
+    "c8/58",
+    "c8/71",
+    "c11/12",
+    "c11/19",
+    "c11/21",
+    "c11/25",
+    "c11/27",
+    "c11/29",
+    "c11/30",
+    "c12/4",
+    "c12/8",
+    "c12/15",
+    "c12/17",
+    "c12/69",
+    "c13/5",
+    "c13/10",
+    "c13/17",
+    "c13/20",
+    "c13/27",
+    "c13/28",
+    "c13/30",
+    "c13/31",
+    "c13/36",
+    "c17/18",
+    "c31/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "obed",
+   "label": "Obed",
+   "matchNames": [
+    "Obed"
+   ],
+   "units": [
+    "c6/30",
+    "c7/2",
+    "c9/29",
+    "c11/30",
+    "c11/34",
+    "c14/64",
+    "c20/45",
+    "c21/35",
+    "c21/40",
+    "c21/47",
+    "c21/49",
+    "c21/51",
+    "c22/20",
+    "c22/25",
+    "c22/27",
+    "c22/29",
+    "c22/31",
+    "c22/38",
+    "c22/39",
+    "c22/43",
+    "c22/79",
+    "c24/40",
+    "c24/67",
+    "c27/46",
+    "c27/47",
+    "c27/50",
+    "c27/53",
+    "c27/55",
+    "c28/2",
+    "c29/14",
+    "c29/42",
+    "c31/6",
+    "c31/28",
+    "c33/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "battius",
+   "label": "Battius",
+   "matchNames": [
+    "Dr. Battius",
+    "Battius"
+   ],
+   "units": [
+    "c6/5",
+    "c7/20",
+    "c7/31",
+    "c9/39",
+    "c10/7",
+    "c10/15",
+    "c10/18",
+    "c11/31",
+    "c11/40",
+    "c11/41",
+    "c11/42",
+    "c11/45",
+    "c12/12",
+    "c12/17",
+    "c12/18",
+    "c12/25",
+    "c12/33",
+    "c14/10",
+    "c14/19",
+    "c14/64",
+    "c16/31",
+    "c16/34",
+    "c16/52",
+    "c19/23",
+    "c21/32",
+    "c24/2",
+    "c33/11",
+    "c33/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ishmael-bush",
+   "label": "Ishmael Bush",
+   "matchNames": [
+    "Ishmael Bush"
+   ],
+   "units": [
+    "c4/17",
+    "c5/61",
+    "c5/62",
+    "c6/5",
+    "c7/44",
+    "c8/4",
+    "c8/45",
+    "c9/2",
+    "c9/43",
+    "c9/58",
+    "c9/59",
+    "c11/4",
+    "c11/6",
+    "c11/66",
+    "c12/6",
+    "c14/17",
+    "c14/55",
+    "c27/12",
+    "c27/29",
+    "c29/45",
+    "c31/9",
+    "c31/18",
+    "c31/29",
+    "c31/41"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "weucha",
+   "label": "Weucha",
+   "matchNames": [
+    "Weucha"
+   ],
+   "units": [
+    "c4/37",
+    "c4/40",
+    "c4/62",
+    "c4/64",
+    "c5/4",
+    "c5/7",
+    "c5/9",
+    "c5/15",
+    "c19/54",
+    "c19/56",
+    "c20/2",
+    "c20/10",
+    "c20/63",
+    "c21/35",
+    "c21/37",
+    "c21/40",
+    "c21/59",
+    "c24/49",
+    "c24/51",
+    "c27/48",
+    "c28/41",
+    "c28/46",
+    "c28/48",
+    "c29/12"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abner",
+   "label": "Abner",
+   "matchNames": [
+    "Abner"
+   ],
+   "units": [
+    "c1/24",
+    "c11/27",
+    "c11/31",
+    "c11/32",
+    "c11/34",
+    "c12/8",
+    "c12/39",
+    "c12/42",
+    "c12/49",
+    "c12/52",
+    "c12/60",
+    "c12/65",
+    "c13/2",
+    "c13/4",
+    "c13/8",
+    "c13/10",
+    "c13/20",
+    "c13/37",
+    "c27/31",
+    "c31/24",
+    "c31/80",
+    "c32/24",
+    "c32/38"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "shakespeare",
+   "label": "Shakespeare",
+   "matchNames": [
+    "Shakespeare"
+   ],
+   "units": [
+    "c6/1",
+    "c15/1",
+    "c16/1",
+    "c17/1",
+    "c18/1",
+    "c19/1",
+    "c20/1",
+    "c21/1",
+    "c23/1",
+    "c24/1",
+    "c25/1",
+    "c26/1",
+    "c28/1",
+    "c29/1",
+    "c30/1",
+    "c31/1",
+    "c32/1",
+    "c33/1",
+    "c34/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q692"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "le-balafré",
+   "label": "Le Balafré",
+   "matchNames": [
+    "Le Balafré"
+   ],
+   "units": [
+    "c28/9",
+    "c28/12",
+    "c28/13",
+    "c28/14",
+    "c28/16",
+    "c28/19",
+    "c28/20",
+    "c28/23",
+    "c28/24",
+    "c28/27",
+    "c28/29",
+    "c28/30",
+    "c28/37",
+    "c28/40",
+    "c31/33",
+    "c34/16",
+    "c34/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nelly",
+   "label": "Nelly",
+   "matchNames": [
+    "Nelly"
+   ],
+   "units": [
+    "c9/37",
+    "c9/66",
+    "c9/68",
+    "c11/43",
+    "c11/46",
+    "c11/56",
+    "c11/61",
+    "c13/35",
+    "c13/37",
+    "c14/4",
+    "c14/13",
+    "c14/17",
+    "c24/30",
+    "c31/42",
+    "c31/47",
+    "c31/48",
+    "c33/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-augustin",
+   "label": "Don Augustin",
+   "matchNames": [
+    "Don Augustin"
+   ],
+   "units": [
+    "c15/6",
+    "c15/10",
+    "c15/11",
+    "c15/12",
+    "c15/13",
+    "c15/15",
+    "c15/17",
+    "c15/18",
+    "c15/21",
+    "c15/26",
+    "c15/67",
+    "c34/3",
+    "c34/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tachechana",
+   "label": "Tachechana",
+   "matchNames": [
+    "Tachechana",
+    "the Fawn"
+   ],
+   "units": [
+    "c26/30",
+    "c26/33",
+    "c26/54",
+    "c26/56",
+    "c26/59",
+    "c26/60",
+    "c26/62",
+    "c26/63",
+    "c27/25",
+    "c27/28",
+    "c28/14",
+    "c31/33",
+    "c34/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doctor-battius",
+   "label": "Doctor Battius",
+   "matchNames": [
+    "Doctor Battius"
+   ],
+   "units": [
+    "c6/31",
+    "c9/14",
+    "c11/60",
+    "c14/49",
+    "c17/18",
+    "c17/36",
+    "c20/80",
+    "c21/48",
+    "c22/47",
+    "c24/36",
+    "c24/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eester",
+   "label": "Eester",
+   "matchNames": [
+    "Eester"
+   ],
+   "units": [
+    "c8/65",
+    "c11/8",
+    "c11/15",
+    "c12/14",
+    "c12/31",
+    "c13/11",
+    "c13/22",
+    "c13/25",
+    "c13/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "anan",
+   "label": "Anan",
+   "matchNames": [
+    "Anan"
+   ],
+   "units": [
+    "c19/42",
+    "c22/49",
+    "c23/36",
+    "c23/58",
+    "c23/81",
+    "c24/15",
+    "c24/43",
+    "c33/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "uncas",
+   "label": "Uncas",
+   "matchNames": [
+    "Uncas"
+   ],
+   "units": [
+    "c10/30",
+    "c10/32",
+    "c10/34",
+    "c10/36",
+    "c10/39",
+    "c10/47",
+    "c10/54",
+    "c14/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abiram-white",
+   "label": "Abiram White",
+   "matchNames": [
+    "Abiram White"
+   ],
+   "units": [
+    "c15/59",
+    "c15/61",
+    "c32/27",
+    "c32/33",
+    "c32/45",
+    "c32/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "enoch",
+   "label": "Enoch",
+   "matchNames": [
+    "Enoch"
+   ],
+   "units": [
+    "c12/60",
+    "c12/65",
+    "c13/8",
+    "c13/12",
+    "c13/20",
+    "c27/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nell",
+   "label": "Nell",
+   "matchNames": [
+    "Nell"
+   ],
+   "units": [
+    "c8/22",
+    "c8/24",
+    "c8/31",
+    "c8/35",
+    "c11/4",
+    "c11/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bush",
+   "label": "Bush",
+   "matchNames": [
+    "Mrs. Bush",
+    "Bush"
+   ],
+   "units": [
+    "c9/36",
+    "c11/36",
+    "c12/15",
+    "c12/34",
+    "c31/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hetty",
+   "label": "Hetty",
+   "matchNames": [
+    "Hetty"
+   ],
+   "units": [
+    "c11/13",
+    "c14/9",
+    "c14/17",
+    "c14/63",
+    "c25/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nelly-wade",
+   "label": "Nelly Wade",
+   "matchNames": [
+    "Nelly Wade",
+    "Wade"
+   ],
+   "units": [
+    "c9/50",
+    "c14/44",
+    "c14/45",
+    "c14/55",
+    "c26/23"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "phoebe",
+   "label": "Phoebe",
+   "matchNames": [
+    "Phoebe"
+   ],
+   "units": [
+    "c14/4",
+    "c14/9",
+    "c14/17",
+    "c14/60",
+    "c21/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-knife",
+   "label": "Big-knife",
+   "matchNames": [
+    "Big-knife"
+   ],
+   "units": [
+    "c18/45",
+    "c27/14",
+    "c28/5",
+    "c28/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ignatius",
+   "label": "Ignatius",
+   "matchNames": [
+    "Ignatius"
+   ],
+   "units": [
+    "c15/8",
+    "c16/10",
+    "c26/28",
+    "c34/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bohrecheena",
+   "label": "Bohrecheena",
+   "matchNames": [
+    "Bohrecheena"
+   ],
+   "units": [
+    "c27/41",
+    "c28/7",
+    "c30/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buffon",
+   "label": "Buffon",
+   "matchNames": [
+    "Buffon"
+   ],
+   "units": [
+    "c6/16",
+    "c9/75"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q229264"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "columbus",
+   "label": "Columbus",
+   "matchNames": [
+    "Columbus"
+   ],
+   "units": [
+    "c18/28",
+    "c23/46"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q7322"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "father-ignatius",
+   "label": "Father Ignatius",
+   "matchNames": [
+    "Father Ignatius"
+   ],
+   "units": [
+    "c15/12",
+    "c15/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hover",
+   "label": "Hover",
+   "matchNames": [
+    "Hover"
+   ],
+   "units": [
+    "c11/63",
+    "c34/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hugh",
+   "label": "Hugh",
+   "matchNames": [
+    "Hugh"
+   ],
+   "units": [
+    "c21/38",
+    "c26/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "inesella",
+   "label": "Inesella",
+   "matchNames": [
+    "Inesella"
+   ],
+   "units": [
+    "c15/18",
+    "c15/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-john",
+   "label": "King John",
+   "matchNames": [
+    "King John"
+   ],
+   "units": [
+    "c11/1",
+    "c14/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q129308"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "le-cerf-agile",
+   "label": "Le Cerf Agile",
+   "matchNames": [
+    "Le Cerf Agile"
+   ],
+   "units": [
+    "c10/52",
+    "c14/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "obed-battius",
+   "label": "Obed Battius",
+   "matchNames": [
+    "Obed Battius"
+   ],
+   "units": [
+    "c11/28",
+    "c14/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pistol",
+   "label": "Pistol",
+   "matchNames": [
+    "Pistol"
+   ],
+   "units": [
+    "c20/1",
+    "c25/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-william",
+   "label": "Sir William",
+   "matchNames": [
+    "Sir William"
+   ],
+   "units": [
+    "c16/28",
+    "c16/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "abraham",
+   "label": "Abraham",
+   "matchNames": [
+    "Abraham"
+   ],
+   "units": [
+    "c13/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "absalom",
+   "label": "Absalom",
+   "matchNames": [
+    "Absalom"
+   ],
+   "units": [
+    "c11/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "adam",
+   "label": "Adam",
+   "matchNames": [
+    "Adam"
+   ],
+   "units": [
+    "c10/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alice",
+   "label": "Alice",
+   "matchNames": [
+    "Alice"
+   ],
+   "units": [
+    "c10/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alston",
+   "label": "Alston",
+   "matchNames": [
+    "Alston"
+   ],
+   "units": [
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "balaam",
+   "label": "Balaam",
+   "matchNames": [
+    "Balaam"
+   ],
+   "units": [
+    "c19/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "berkeley",
+   "label": "Berkeley",
+   "matchNames": [
+    "Berkeley"
+   ],
+   "units": [
+    "c14/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "binkerschoek",
+   "label": "Binkerschoek",
+   "matchNames": [
+    "Binkerschoek"
+   ],
+   "units": [
+    "c14/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ceres",
+   "label": "Ceres",
+   "matchNames": [
+    "Ceres"
+   ],
+   "units": [
+    "c6/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cymbeline",
+   "label": "Cymbeline",
+   "matchNames": [
+    "Cymbeline"
+   ],
+   "units": [
+    "c5/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-buffon",
+   "label": "De Buffon",
+   "matchNames": [
+    "De Buffon"
+   ],
+   "units": [
+    "c6/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dieskau",
+   "label": "Dieskau",
+   "matchNames": [
+    "Dieskau"
+   ],
+   "units": [
+    "c16/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diomed",
+   "label": "Diomed",
+   "matchNames": [
+    "Diomed"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "doctor-bat",
+   "label": "Doctor Bat",
+   "matchNames": [
+    "Doctor Bat"
+   ],
+   "units": [
+    "c6/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "don-augustin-de-certavallos",
+   "label": "Don Augustin de Certavallos",
+   "matchNames": [
+    "Don Augustin de Certavallos"
+   ],
+   "units": [
+    "c15/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-bat",
+   "label": "Dr. Bat",
+   "matchNames": [
+    "Dr. Bat"
+   ],
+   "units": [
+    "c6/44"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duke-of-york",
+   "label": "Duke of York",
+   "matchNames": [
+    "Duke of York"
+   ],
+   "units": [
+    "c12/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duncan",
+   "label": "Duncan",
+   "matchNames": [
+    "Duncan"
+   ],
+   "units": [
+    "c10/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duncan-uncas-heyward",
+   "label": "Duncan Uncas Heyward",
+   "matchNames": [
+    "Duncan Uncas Heyward"
+   ],
+   "units": [
+    "c10/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "duncan-uncas-middleton",
+   "label": "Duncan Uncas Middleton",
+   "matchNames": [
+    "Duncan Uncas Middleton"
+   ],
+   "units": [
+    "c10/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "elsie",
+   "label": "Elsie",
+   "matchNames": [
+    "Elsie"
+   ],
+   "units": [
+    "c10/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ferdinand",
+   "label": "Ferdinand",
+   "matchNames": [
+    "Ferdinand"
+   ],
+   "units": [
+    "c23/46"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gabriel",
+   "label": "Gabriel",
+   "matchNames": [
+    "Gabriel"
+   ],
+   "units": [
+    "c12/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-buffaloe",
+   "label": "Great Buffaloe",
+   "matchNames": [
+    "Great Buffaloe"
+   ],
+   "units": [
+    "c27/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "great-serpent-of-the-delawares",
+   "label": "Great Serpent of the Delawares",
+   "matchNames": [
+    "the Great Serpent of the Delawares",
+    "Great Serpent of the Delawares"
+   ],
+   "units": [
+    "c22/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greenough",
+   "label": "Greenough",
+   "matchNames": [
+    "Greenough"
+   ],
+   "units": [
+    "c18/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hal",
+   "label": "Hal",
+   "matchNames": [
+    "Hal"
+   ],
+   "units": [
+    "c24/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "henry-vi",
+   "label": "Henry VI",
+   "matchNames": [
+    "Henry VI"
+   ],
+   "units": [
+    "c12/1"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q160337"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "jefferson",
+   "label": "Jefferson",
+   "matchNames": [
+    "Jefferson"
+   ],
+   "units": [
+    "c10/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jesse",
+   "label": "Jesse",
+   "matchNames": [
+    "Jesse"
+   ],
+   "units": [
+    "c27/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jezebel",
+   "label": "Jezebel",
+   "matchNames": [
+    "Jezebel"
+   ],
+   "units": [
+    "c31/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jove",
+   "label": "Jove",
+   "matchNames": [
+    "Jove"
+   ],
+   "units": [
+    "c18/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "king-henry-iv",
+   "label": "King Henry IV",
+   "matchNames": [
+    "King Henry IV"
+   ],
+   "units": [
+    "c27/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lear",
+   "label": "Lear",
+   "matchNames": [
+    "Lear"
+   ],
+   "units": [
+    "c7/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lewis",
+   "label": "Lewis",
+   "matchNames": [
+    "Lewis"
+   ],
+   "units": [
+    "c10/85"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "linnaeus",
+   "label": "Linnaeus",
+   "matchNames": [
+    "Linnaeus"
+   ],
+   "units": [
+    "c17/18"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q1043"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "mad-anthony",
+   "label": "Mad Anthony",
+   "matchNames": [
+    "Mad Anthony"
+   ],
+   "units": [
+    "c5/63"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mahhah",
+   "label": "Mahhah",
+   "matchNames": [
+    "Mahhah"
+   ],
+   "units": [
+    "c28/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mahomet",
+   "label": "Mahomet",
+   "matchNames": [
+    "Mahomet"
+   ],
+   "units": [
+    "c20/45"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "munro",
+   "label": "Munro",
+   "matchNames": [
+    "Munro"
+   ],
+   "units": [
+    "c10/61"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nell-wade",
+   "label": "Nell Wade",
+   "matchNames": [
+    "Nell Wade"
+   ],
+   "units": [
+    "c9/39"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "obed-bat",
+   "label": "Obed Bat",
+   "matchNames": [
+    "Obed Bat"
+   ],
+   "units": [
+    "c6/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "obed-batt",
+   "label": "Obed Batt",
+   "matchNames": [
+    "Obed Batt"
+   ],
+   "units": [
+    "c31/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "paley",
+   "label": "Paley",
+   "matchNames": [
+    "Paley"
+   ],
+   "units": [
+    "c14/33"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "philemon",
+   "label": "Philemon",
+   "matchNames": [
+    "Philemon"
+   ],
+   "units": [
+    "c18/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "richard-the-third",
+   "label": "Richard the Third",
+   "matchNames": [
+    "Richard the Third"
+   ],
+   "units": [
+    "c2/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sir-paul",
+   "label": "Sir Paul",
+   "matchNames": [
+    "Sir Paul"
+   ],
+   "units": [
+    "c16/29"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skipping-fawn",
+   "label": "Skipping Fawn",
+   "matchNames": [
+    "Skipping Fawn"
+   ],
+   "units": [
+    "c27/27"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skirting-ishmael",
+   "label": "Skirting Ishmael",
+   "matchNames": [
+    "Skirting Ishmael"
+   ],
+   "units": [
+    "c3/52"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "solander",
+   "label": "Solander",
+   "matchNames": [
+    "Solander"
+   ],
+   "units": [
+    "c6/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swooping-eagle",
+   "label": "Swooping Eagle",
+   "matchNames": [
+    "Swooping Eagle"
+   ],
+   "units": [
+    "c30/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "found by its capital letters; a model read excerpts and gave its kind"
+  },
+  {
+   "key": "tetao",
+   "label": "Tetao",
+   "matchNames": [
+    "Tetao"
+   ],
+   "units": [
+    "c28/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-great-serpent",
+   "label": "the Great Serpent",
+   "matchNames": [
+    "the Great Serpent"
+   ],
+   "units": [
+    "c10/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-swooping-eagle",
+   "label": "the Swooping Eagle",
+   "matchNames": [
+    "the Swooping Eagle"
+   ],
+   "units": [
+    "c30/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tristram-shandy",
+   "label": "Tristram Shandy",
+   "matchNames": [
+    "Tristram Shandy"
+   ],
+   "units": [
+    "c26/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wahconshecheh",
+   "label": "Wahconshecheh",
+   "matchNames": [
+    "Wahconshecheh"
+   ],
+   "units": [
+    "c21/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "washington",
+   "label": "Washington",
+   "matchNames": [
+    "Washington"
+   ],
+   "units": [
+    "c7/34"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "kentucky",
+   "label": "Kentucky",
+   "matchNames": [
+    "Kentucky"
+   ],
+   "units": [
+    "c1/5",
+    "c5/10",
+    "c5/23",
+    "c8/53",
+    "c9/35",
+    "c9/56",
+    "c9/69",
+    "c10/12",
+    "c11/19",
+    "c11/58",
+    "c11/61",
+    "c12/56",
+    "c16/33",
+    "c17/16",
+    "c18/41",
+    "c24/61",
+    "c25/17",
+    "c26/23",
+    "c29/18",
+    "c29/30",
+    "c34/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1603"
+   },
+   "point": {
+    "lon": -85,
+    "lat": 37.5,
+    "featureId": "wikidata:Q1603",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rocky-mountains",
+   "label": "Rocky Mountains",
+   "matchNames": [
+    "Rocky Mountains"
+   ],
+   "units": [
+    "c1/8",
+    "c4/6",
+    "c5/30",
+    "c7/43",
+    "c9/28",
+    "c10/12",
+    "c18/19",
+    "c22/65",
+    "c24/37",
+    "c25/2",
+    "c28/26",
+    "c30/25"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5463"
+   },
+   "point": {
+    "lon": -113.8,
+    "lat": 44.15,
+    "featureId": "wikidata:Q5463",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "america",
+   "label": "America",
+   "matchNames": [
+    "America"
+   ],
+   "units": [
+    "c5/16",
+    "c5/45",
+    "c6/3",
+    "c7/9",
+    "c8/65",
+    "c9/15",
+    "c13/22",
+    "c20/37",
+    "c23/56",
+    "c25/18",
+    "c31/20"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mississippi",
+   "label": "Mississippi",
+   "matchNames": [
+    "Mississippi"
+   ],
+   "units": [
+    "c1/3",
+    "c1/37",
+    "c10/14",
+    "c14/38",
+    "c15/7",
+    "c15/66",
+    "c18/19",
+    "c22/59",
+    "c22/65",
+    "c24/22",
+    "c26/24"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1497"
+   },
+   "point": {
+    "lon": -95.2075,
+    "lat": 47.2397,
+    "featureId": "wikidata:Q1497",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "kentuck",
+   "label": "Kentuck",
+   "matchNames": [
+    "Kentuck"
+   ],
+   "units": [
+    "c3/29",
+    "c3/54",
+    "c4/17",
+    "c7/12",
+    "c7/34",
+    "c8/52",
+    "c10/46"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "york",
+   "label": "York",
+   "matchNames": [
+    "York"
+   ],
+   "units": [
+    "c5/45",
+    "c7/9",
+    "c7/11",
+    "c22/59",
+    "c23/56",
+    "c24/35"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "la-platte",
+   "label": "La Platte",
+   "matchNames": [
+    "La Platte"
+   ],
+   "units": [
+    "c1/8",
+    "c6/14",
+    "c17/5",
+    "c18/17",
+    "c21/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "missouri",
+   "label": "Missouri",
+   "matchNames": [
+    "Missouri"
+   ],
+   "units": [
+    "c15/66",
+    "c18/51",
+    "c24/22",
+    "c25/2",
+    "c34/6"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5419"
+   },
+   "point": {
+    "lon": -111.5081,
+    "lat": 45.9275,
+    "featureId": "wikidata:Q5419",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "the-canadas",
+   "label": "the Canadas",
+   "matchNames": [
+    "the Canadas",
+    "Canadas"
+   ],
+   "units": [
+    "c10/2",
+    "c26/26",
+    "c26/32",
+    "c28/9",
+    "c34/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tennessee",
+   "label": "Tennessee",
+   "matchNames": [
+    "Tennessee"
+   ],
+   "units": [
+    "c4/17",
+    "c6/33",
+    "c8/53",
+    "c13/35"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1509"
+   },
+   "point": {
+    "lon": -86,
+    "lat": 36,
+    "featureId": "wikidata:Q1509",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "united-states",
+   "label": "United States",
+   "matchNames": [
+    "United States"
+   ],
+   "units": [
+    "c1/2",
+    "c6/3",
+    "c10/6",
+    "c15/3"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q30"
+   },
+   "point": {
+    "lon": -98.5795,
+    "lat": 39.828175,
+    "featureId": "wikidata:Q30",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "louisiana",
+   "label": "Louisiana",
+   "matchNames": [
+    "Louisiana"
+   ],
+   "units": [
+    "c1/2",
+    "c10/2",
+    "c15/7"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q658054"
+   },
+   "point": {
+    "lon": -100,
+    "lat": 40,
+    "featureId": "wikidata:Q658054",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mexicos",
+   "label": "Mexicos",
+   "matchNames": [
+    "Mexicos"
+   ],
+   "units": [
+    "c18/17",
+    "c18/41",
+    "c21/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "old-world",
+   "label": "Old World",
+   "matchNames": [
+    "Old World"
+   ],
+   "units": [
+    "c22/45",
+    "c22/46",
+    "c22/59"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q174807"
+   },
+   "point": {
+    "lon": 44.307273,
+    "lat": 25.508798,
+    "featureId": "wikidata:Q174807",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "matchNames": [
+    "Africa"
+   ],
+   "units": [
+    "c22/54",
+    "c22/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q15"
+   },
+   "point": {
+    "lon": 7.1881,
+    "lat": 21.09375,
+    "featureId": "wikidata:Q15",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "matchNames": [
+    "Egypt"
+   ],
+   "units": [
+    "c22/56",
+    "c22/60"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q79"
+   },
+   "point": {
+    "lon": 29,
+    "lat": 27,
+    "featureId": "wikidata:Q79",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hudson",
+   "label": "Hudson",
+   "matchNames": [
+    "Hudson"
+   ],
+   "units": [
+    "c2/34",
+    "c7/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3140"
+   },
+   "point": {
+    "lon": -73.9358,
+    "lat": 44.1067,
+    "featureId": "wikidata:Q3140",
+    "source": "wikidata"
+   },
+   "spatialRole": "river",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "mexico",
+   "label": "Mexico",
+   "matchNames": [
+    "Mexico"
+   ],
+   "units": [
+    "c1/13",
+    "c18/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ohio",
+   "label": "Ohio",
+   "matchNames": [
+    "Ohio"
+   ],
+   "units": [
+    "c1/5",
+    "c8/12"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1397"
+   },
+   "point": {
+    "lon": -82.5,
+    "lat": 40.5,
+    "featureId": "wikidata:Q1397",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "otsego-hills",
+   "label": "Otsego hills",
+   "matchNames": [
+    "Otsego hills",
+    "Otsego"
+   ],
+   "units": [
+    "c16/30",
+    "c34/28"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pacific",
+   "label": "Pacific",
+   "matchNames": [
+    "Pacific"
+   ],
+   "units": [
+    "c1/2",
+    "c7/8"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q98"
+   },
+   "point": {
+    "lon": -160,
+    "lat": 0,
+    "featureId": "wikidata:Q98",
+    "source": "wikidata"
+   },
+   "spatialRole": "sea",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "rome",
+   "label": "Rome",
+   "matchNames": [
+    "Rome"
+   ],
+   "units": [
+    "c16/7",
+    "c34/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "matchNames": [
+    "Spain"
+   ],
+   "notNames": [
+    "King of Spain"
+   ],
+   "units": [
+    "c10/16",
+    "c15/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q170603"
+   },
+   "point": {
+    "lon": -99.13333333,
+    "lat": 19.43333333,
+    "featureId": "wikidata:Q170603",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "alleghanies",
+   "label": "Alleghanies",
+   "matchNames": [
+    "Alleghanies"
+   ],
+   "units": [
+    "c9/25"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "arabia",
+   "label": "Arabia",
+   "matchNames": [
+    "Arabia"
+   ],
+   "units": [
+    "c22/56"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q31945"
+   },
+   "point": {
+    "lon": 46,
+    "lat": 23,
+    "featureId": "wikidata:Q31945",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "matchNames": [
+    "Asia"
+   ],
+   "units": [
+    "c22/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q48"
+   },
+   "point": {
+    "lon": 87.33111111111111,
+    "lat": 43.681111111111115,
+    "featureId": "wikidata:Q48",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "babylon",
+   "label": "Babylon",
+   "matchNames": [
+    "Babylon"
+   ],
+   "units": [
+    "c22/48"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q5684"
+   },
+   "point": {
+    "lon": 44.42111111111111,
+    "lat": 32.5425,
+    "featureId": "wikidata:Q5684",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "balbec",
+   "label": "Balbec",
+   "matchNames": [
+    "Balbec"
+   ],
+   "units": [
+    "c22/72"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q178835"
+   },
+   "point": {
+    "lon": 36.208611111111,
+    "lat": 34.006111111111,
+    "featureId": "wikidata:Q178835",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "big-river",
+   "label": "Big-river",
+   "matchNames": [
+    "Big-river"
+   ],
+   "units": [
+    "c18/16"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "buffaloe-lick",
+   "label": "Buffaloe lick",
+   "matchNames": [
+    "Buffaloe lick"
+   ],
+   "units": [
+    "c5/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "central-america",
+   "label": "Central-America",
+   "matchNames": [
+    "Central-America"
+   ],
+   "units": [
+    "c18/43"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "matchNames": [
+    "England"
+   ],
+   "units": [
+    "c6/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21"
+   },
+   "point": {
+    "lon": -1,
+    "lat": 53,
+    "featureId": "wikidata:Q21",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "matchNames": [
+    "Europe"
+   ],
+   "units": [
+    "c22/54"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "floridas",
+   "label": "Floridas",
+   "matchNames": [
+    "Floridas"
+   ],
+   "units": [
+    "c15/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3827684"
+   },
+   "point": {
+    "lon": -85,
+    "lat": 30,
+    "featureId": "wikidata:Q3827684",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "matchNames": [
+    "France"
+   ],
+   "units": [
+    "c28/9"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q142"
+   },
+   "point": {
+    "lon": 2,
+    "lat": 47,
+    "featureId": "wikidata:Q142",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "gulf-of-mexico",
+   "label": "gulf of Mexico",
+   "matchNames": [
+    "gulf of Mexico"
+   ],
+   "units": [
+    "c11/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "italy",
+   "label": "Italy",
+   "matchNames": [
+    "Italy"
+   ],
+   "units": [
+    "c3/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "london",
+   "label": "London",
+   "matchNames": [
+    "London"
+   ],
+   "units": [
+    "c19/34"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q84"
+   },
+   "point": {
+    "lon": -0.1275,
+    "lat": 51.507222222222,
+    "featureId": "wikidata:Q84",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "long-river",
+   "label": "Long River",
+   "matchNames": [
+    "Long River"
+   ],
+   "units": [
+    "c7/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-river-2",
+   "label": "Long-river",
+   "matchNames": [
+    "Long-river"
+   ],
+   "units": [
+    "c18/18"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "loup-river",
+   "label": "Loup river",
+   "matchNames": [
+    "Loup river"
+   ],
+   "units": [
+    "c25/38"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "new-spain",
+   "label": "New Spain",
+   "matchNames": [
+    "New Spain"
+   ],
+   "units": [
+    "c15/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q170603"
+   },
+   "point": {
+    "lon": -99.13333333,
+    "lat": 19.43333333,
+    "featureId": "wikidata:Q170603",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "new-states",
+   "label": "New States",
+   "matchNames": [
+    "New States"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "north-america",
+   "label": "North America",
+   "matchNames": [
+    "North America"
+   ],
+   "units": [
+    "c6/30"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q49"
+   },
+   "point": {
+    "lon": -105,
+    "lat": 47,
+    "featureId": "wikidata:Q49",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "old-york",
+   "label": "Old York",
+   "matchNames": [
+    "Old York"
+   ],
+   "units": [
+    "c22/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otsego-mountains",
+   "label": "Otsego mountains",
+   "matchNames": [
+    "Otsego mountains"
+   ],
+   "units": [
+    "c33/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "salt-lake",
+   "label": "Salt-lake",
+   "matchNames": [
+    "Salt-lake"
+   ],
+   "units": [
+    "c25/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "smithfield",
+   "label": "Smithfield",
+   "matchNames": [
+    "Smithfield"
+   ],
+   "units": [
+    "c28/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teton-trail",
+   "label": "Teton trail",
+   "matchNames": [
+    "Teton trail"
+   ],
+   "units": [
+    "c12/30"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-lakes",
+   "label": "the Lakes",
+   "matchNames": [
+    "the Lakes"
+   ],
+   "units": [
+    "c22/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thebes",
+   "label": "Thebes",
+   "matchNames": [
+    "Thebes"
+   ],
+   "units": [
+    "c22/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "teton",
+   "label": "Teton",
+   "matchNames": [
+    "Teton"
+   ],
+   "units": [
+    "c4/38",
+    "c4/54",
+    "c4/58",
+    "c4/66",
+    "c4/69",
+    "c4/72",
+    "c4/74",
+    "c4/76",
+    "c4/78",
+    "c4/79",
+    "c4/81",
+    "c4/83",
+    "c4/84",
+    "c5/2",
+    "c5/14",
+    "c5/16",
+    "c7/35",
+    "c20/11",
+    "c20/15",
+    "c20/21",
+    "c20/29",
+    "c20/36",
+    "c20/40",
+    "c20/52",
+    "c20/58",
+    "c20/59",
+    "c20/60",
+    "c20/66",
+    "c20/72",
+    "c20/80",
+    "c21/7",
+    "c21/11",
+    "c21/25",
+    "c21/27",
+    "c21/33",
+    "c21/34",
+    "c21/54",
+    "c22/79",
+    "c23/19",
+    "c23/22",
+    "c23/49",
+    "c23/60",
+    "c24/5",
+    "c24/35",
+    "c24/50",
+    "c24/61",
+    "c24/62",
+    "c24/63",
+    "c24/74",
+    "c24/84",
+    "c25/8",
+    "c25/9",
+    "c25/14",
+    "c25/24",
+    "c25/39",
+    "c26/8",
+    "c26/10",
+    "c26/12",
+    "c26/18",
+    "c26/26",
+    "c26/30",
+    "c26/33",
+    "c26/37",
+    "c26/40",
+    "c26/47",
+    "c26/51",
+    "c26/53",
+    "c26/57",
+    "c26/60",
+    "c27/2",
+    "c27/11",
+    "c27/14",
+    "c27/25",
+    "c27/26",
+    "c27/27",
+    "c28/3",
+    "c28/4",
+    "c28/5",
+    "c28/10",
+    "c28/15",
+    "c28/17",
+    "c28/29",
+    "c28/33",
+    "c28/38",
+    "c28/46",
+    "c28/49",
+    "c29/6",
+    "c29/8",
+    "c29/13",
+    "c29/23",
+    "c29/29",
+    "c29/41",
+    "c30/3",
+    "c30/8",
+    "c30/9",
+    "c30/10",
+    "c30/11",
+    "c30/13",
+    "c30/14",
+    "c30/18",
+    "c30/21",
+    "c30/23",
+    "c30/26",
+    "c30/28",
+    "c30/29",
+    "c30/30",
+    "c30/47",
+    "c31/2",
+    "c33/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pawnee",
+   "label": "Pawnee",
+   "matchNames": [
+    "Pawnee"
+   ],
+   "units": [
+    "c7/35",
+    "c18/9",
+    "c18/21",
+    "c18/24",
+    "c18/29",
+    "c18/43",
+    "c18/44",
+    "c18/55",
+    "c18/56",
+    "c18/59",
+    "c18/69",
+    "c19/2",
+    "c19/6",
+    "c19/13",
+    "c19/38",
+    "c20/26",
+    "c20/58",
+    "c24/2",
+    "c24/4",
+    "c24/5",
+    "c24/7",
+    "c24/8",
+    "c24/10",
+    "c24/12",
+    "c24/13",
+    "c24/21",
+    "c24/31",
+    "c24/33",
+    "c24/34",
+    "c24/35",
+    "c24/40",
+    "c24/49",
+    "c24/50",
+    "c24/51",
+    "c24/52",
+    "c24/55",
+    "c24/65",
+    "c24/68",
+    "c24/73",
+    "c24/80",
+    "c24/82",
+    "c24/83",
+    "c25/16",
+    "c25/18",
+    "c25/24",
+    "c25/31",
+    "c25/33",
+    "c25/34",
+    "c25/35",
+    "c25/40",
+    "c25/44",
+    "c25/45",
+    "c25/49",
+    "c25/55",
+    "c26/2",
+    "c26/5",
+    "c26/7",
+    "c26/12",
+    "c27/36",
+    "c27/38",
+    "c27/41",
+    "c27/43",
+    "c28/4",
+    "c28/7",
+    "c28/14",
+    "c28/19",
+    "c28/22",
+    "c28/25",
+    "c28/26",
+    "c28/42",
+    "c28/44",
+    "c28/46",
+    "c28/48",
+    "c29/25",
+    "c29/37",
+    "c30/2",
+    "c30/4",
+    "c30/6",
+    "c30/8",
+    "c30/11",
+    "c30/14",
+    "c30/16",
+    "c30/21",
+    "c30/28",
+    "c30/30",
+    "c30/32",
+    "c30/35",
+    "c30/39",
+    "c30/44",
+    "c31/34",
+    "c31/67",
+    "c31/82",
+    "c33/2",
+    "c33/11",
+    "c33/21",
+    "c33/32",
+    "c34/6",
+    "c34/22",
+    "c34/34"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "siouxes",
+   "label": "Siouxes",
+   "matchNames": [
+    "Siouxes"
+   ],
+   "units": [
+    "c3/70",
+    "c3/71",
+    "c3/83",
+    "c3/86",
+    "c4/2",
+    "c4/24",
+    "c4/31",
+    "c4/54",
+    "c4/57",
+    "c5/61",
+    "c6/44",
+    "c7/18",
+    "c7/25",
+    "c7/30",
+    "c7/54",
+    "c8/32",
+    "c8/43",
+    "c9/45",
+    "c12/4",
+    "c13/6",
+    "c18/55",
+    "c19/38",
+    "c19/40",
+    "c19/46",
+    "c19/48",
+    "c19/54",
+    "c19/55",
+    "c20/2",
+    "c20/6",
+    "c20/7",
+    "c20/46",
+    "c20/47",
+    "c21/12",
+    "c21/15",
+    "c21/32",
+    "c21/56",
+    "c22/30",
+    "c23/19",
+    "c23/57",
+    "c23/60",
+    "c24/6",
+    "c25/3",
+    "c25/20",
+    "c25/30",
+    "c25/45",
+    "c25/58",
+    "c26/9",
+    "c26/10",
+    "c27/27",
+    "c27/34",
+    "c27/43",
+    "c28/2",
+    "c28/12",
+    "c28/25",
+    "c28/46",
+    "c29/2",
+    "c29/6",
+    "c29/29",
+    "c30/2",
+    "c30/3",
+    "c30/7",
+    "c30/13",
+    "c30/35",
+    "c30/36",
+    "c30/38",
+    "c30/39",
+    "c30/40",
+    "c30/42",
+    "c30/47",
+    "c31/60",
+    "c33/2",
+    "c33/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sioux",
+   "label": "Sioux",
+   "matchNames": [
+    "Sioux"
+   ],
+   "units": [
+    "c4/30",
+    "c4/34",
+    "c5/16",
+    "c5/31",
+    "c6/5",
+    "c7/34",
+    "c11/13",
+    "c18/14",
+    "c18/54",
+    "c20/5",
+    "c20/8",
+    "c20/49",
+    "c21/9",
+    "c23/55",
+    "c24/19",
+    "c24/29",
+    "c24/73",
+    "c25/9",
+    "c25/16",
+    "c25/39",
+    "c26/5",
+    "c26/7",
+    "c26/25",
+    "c26/27",
+    "c26/30",
+    "c26/31",
+    "c26/52",
+    "c26/56",
+    "c26/59",
+    "c26/62",
+    "c26/63",
+    "c27/5",
+    "c27/6",
+    "c27/23",
+    "c27/25",
+    "c27/41",
+    "c27/47",
+    "c27/54",
+    "c28/4",
+    "c28/8",
+    "c28/22",
+    "c28/26",
+    "c28/33",
+    "c28/42",
+    "c28/45",
+    "c28/47",
+    "c29/32",
+    "c29/39",
+    "c29/41",
+    "c30/9",
+    "c30/10",
+    "c30/16",
+    "c30/19",
+    "c30/24",
+    "c30/25",
+    "c30/30",
+    "c30/36",
+    "c30/39",
+    "c30/44"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tetons",
+   "label": "Tetons",
+   "matchNames": [
+    "Tetons"
+   ],
+   "units": [
+    "c4/60",
+    "c5/5",
+    "c5/30",
+    "c5/60",
+    "c11/14",
+    "c11/21",
+    "c12/11",
+    "c18/53",
+    "c18/54",
+    "c20/17",
+    "c20/20",
+    "c20/81",
+    "c21/7",
+    "c21/47",
+    "c21/61",
+    "c22/4",
+    "c22/6",
+    "c22/22",
+    "c23/17",
+    "c23/36",
+    "c23/62",
+    "c23/64",
+    "c23/75",
+    "c23/77",
+    "c24/3",
+    "c24/9",
+    "c24/13",
+    "c24/51",
+    "c24/52",
+    "c24/55",
+    "c24/66",
+    "c24/73",
+    "c24/88",
+    "c25/22",
+    "c25/37",
+    "c25/41",
+    "c25/45",
+    "c26/2",
+    "c27/23",
+    "c27/25",
+    "c27/34",
+    "c27/36",
+    "c27/49",
+    "c28/14",
+    "c28/19",
+    "c28/24",
+    "c28/26",
+    "c28/50",
+    "c29/37",
+    "c30/6",
+    "c30/7",
+    "c30/14",
+    "c30/16",
+    "c30/25",
+    "c30/34",
+    "c30/36",
+    "c30/38",
+    "c30/41",
+    "c30/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pawnees",
+   "label": "Pawnees",
+   "matchNames": [
+    "the Pawnees",
+    "Pawnees"
+   ],
+   "units": [
+    "c4/29",
+    "c4/31",
+    "c4/32",
+    "c4/34",
+    "c4/47",
+    "c18/13",
+    "c18/32",
+    "c18/46",
+    "c18/54",
+    "c19/38",
+    "c19/40",
+    "c19/55",
+    "c21/33",
+    "c23/3",
+    "c25/4",
+    "c25/30",
+    "c25/35",
+    "c26/46",
+    "c26/56",
+    "c28/4",
+    "c28/8",
+    "c28/39",
+    "c28/50",
+    "c29/2",
+    "c29/6",
+    "c29/9",
+    "c30/3",
+    "c30/7",
+    "c30/12",
+    "c30/13",
+    "c30/14",
+    "c30/25",
+    "c30/34",
+    "c30/36",
+    "c30/38",
+    "c30/39",
+    "c30/41",
+    "c30/42",
+    "c30/45",
+    "c31/56",
+    "c33/3",
+    "c33/4",
+    "c33/9",
+    "c34/11",
+    "c34/17",
+    "c34/56"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indians",
+   "label": "Indians",
+   "matchNames": [
+    "Indians"
+   ],
+   "units": [
+    "c4/4",
+    "c4/23",
+    "c5/30",
+    "c5/54",
+    "c7/15",
+    "c11/12",
+    "c11/15",
+    "c11/22",
+    "c14/22",
+    "c19/56",
+    "c20/7",
+    "c21/32",
+    "c26/35",
+    "c27/46",
+    "c28/14",
+    "c29/32",
+    "c30/14",
+    "c30/22",
+    "c32/2",
+    "c33/5",
+    "c33/9",
+    "c34/36",
+    "c34/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "loups",
+   "label": "Loups",
+   "matchNames": [
+    "the Loups",
+    "Loups"
+   ],
+   "units": [
+    "c4/34",
+    "c18/24",
+    "c18/27",
+    "c18/42",
+    "c18/45",
+    "c18/49",
+    "c18/51",
+    "c18/53",
+    "c18/55",
+    "c24/19",
+    "c25/24",
+    "c30/2",
+    "c30/11",
+    "c30/13",
+    "c30/14",
+    "c30/32",
+    "c30/40",
+    "c33/8",
+    "c33/9",
+    "c34/6",
+    "c34/10",
+    "c34/20",
+    "c34/21"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-states",
+   "label": "the States",
+   "matchNames": [
+    "the States",
+    "States"
+   ],
+   "units": [
+    "c2/39",
+    "c5/51",
+    "c5/63",
+    "c5/64",
+    "c6/3",
+    "c7/17",
+    "c7/36",
+    "c8/53",
+    "c10/2",
+    "c10/33",
+    "c10/84",
+    "c14/23",
+    "c15/7",
+    "c15/21",
+    "c18/24",
+    "c19/18",
+    "c24/17",
+    "c24/55",
+    "c25/17",
+    "c25/31",
+    "c31/59",
+    "c33/2",
+    "c33/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dahcotahs",
+   "label": "Dahcotahs",
+   "matchNames": [
+    "Dahcotahs"
+   ],
+   "units": [
+    "c4/35",
+    "c4/57",
+    "c4/61",
+    "c17/45",
+    "c20/14",
+    "c20/22",
+    "c20/36",
+    "c20/53",
+    "c20/59",
+    "c20/62",
+    "c20/75",
+    "c21/34",
+    "c21/53",
+    "c24/52",
+    "c24/59",
+    "c24/79",
+    "c26/24",
+    "c26/56",
+    "c26/58",
+    "c26/62",
+    "c28/24",
+    "c28/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "big-knives",
+   "label": "Big-knives",
+   "matchNames": [
+    "Big-knives"
+   ],
+   "units": [
+    "c18/10",
+    "c18/16",
+    "c18/69",
+    "c20/20",
+    "c20/24",
+    "c20/26",
+    "c20/42",
+    "c20/49",
+    "c20/54",
+    "c20/59",
+    "c20/60",
+    "c20/71",
+    "c20/79",
+    "c21/29",
+    "c21/32",
+    "c21/37",
+    "c24/10",
+    "c26/46",
+    "c27/43",
+    "c33/8",
+    "c33/11"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wahcondah",
+   "label": "Wahcondah",
+   "matchNames": [
+    "Wahcondah"
+   ],
+   "units": [
+    "c5/6",
+    "c5/7",
+    "c18/21",
+    "c18/23",
+    "c18/31",
+    "c20/37",
+    "c25/28",
+    "c25/33",
+    "c25/35",
+    "c25/42",
+    "c26/62",
+    "c27/43",
+    "c28/13",
+    "c28/31",
+    "c30/7",
+    "c30/14",
+    "c33/3",
+    "c33/8",
+    "c34/34",
+    "c34/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pale-faces",
+   "label": "Pale-faces",
+   "matchNames": [
+    "Pale-faces"
+   ],
+   "units": [
+    "c18/7",
+    "c18/50",
+    "c18/58",
+    "c20/36",
+    "c20/57",
+    "c20/65",
+    "c21/26",
+    "c26/15",
+    "c26/30",
+    "c26/37",
+    "c26/62",
+    "c27/23",
+    "c28/26",
+    "c33/6",
+    "c33/8",
+    "c34/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-skins",
+   "label": "Red-skins",
+   "matchNames": [
+    "Red-skins"
+   ],
+   "units": [
+    "c18/27",
+    "c18/69",
+    "c19/38",
+    "c20/26",
+    "c21/7",
+    "c23/56",
+    "c25/28",
+    "c27/31",
+    "c28/36",
+    "c33/4",
+    "c33/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "long-knives",
+   "label": "Long-knives",
+   "matchNames": [
+    "Long-knives"
+   ],
+   "units": [
+    "c4/40",
+    "c5/5",
+    "c18/21",
+    "c18/67",
+    "c20/12",
+    "c21/32",
+    "c21/33",
+    "c29/8",
+    "c29/39",
+    "c30/22"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-delawares",
+   "label": "the Delawares",
+   "matchNames": [
+    "the Delawares"
+   ],
+   "units": [
+    "c10/62",
+    "c16/30",
+    "c18/34",
+    "c19/48",
+    "c22/59",
+    "c25/24",
+    "c25/40",
+    "c33/14",
+    "c33/38"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "konza",
+   "label": "Konza",
+   "matchNames": [
+    "Konza"
+   ],
+   "units": [
+    "c7/35",
+    "c20/36",
+    "c26/5",
+    "c27/43",
+    "c28/14",
+    "c30/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "konzas",
+   "label": "Konzas",
+   "matchNames": [
+    "Konzas"
+   ],
+   "units": [
+    "c18/27",
+    "c20/68",
+    "c21/33",
+    "c26/46",
+    "c28/24",
+    "c33/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mingo",
+   "label": "Mingo",
+   "matchNames": [
+    "Mingo"
+   ],
+   "notNames": [
+    "Red Mingo"
+   ],
+   "units": [
+    "c5/62",
+    "c7/69",
+    "c22/8",
+    "c23/56",
+    "c28/35"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mingoes",
+   "label": "Mingoes",
+   "matchNames": [
+    "Mingoes"
+   ],
+   "units": [
+    "c22/59",
+    "c24/35",
+    "c34/23"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omahaws",
+   "label": "Omahaws",
+   "matchNames": [
+    "Omahaws"
+   ],
+   "units": [
+    "c18/51",
+    "c18/52",
+    "c21/33"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osages",
+   "label": "Osages",
+   "matchNames": [
+    "Osages"
+   ],
+   "units": [
+    "c21/33",
+    "c25/35",
+    "c30/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pawnee-loups",
+   "label": "Pawnee Loups",
+   "matchNames": [
+    "Pawnee Loups"
+   ],
+   "units": [
+    "c1/25",
+    "c33/8",
+    "c33/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-delaware",
+   "label": "the Delaware",
+   "matchNames": [
+    "the Delaware",
+    "Delaware"
+   ],
+   "units": [
+    "c7/13",
+    "c10/51",
+    "c25/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "union",
+   "label": "Union",
+   "matchNames": [
+    "Union"
+   ],
+   "units": [
+    "c1/6",
+    "c10/71",
+    "c14/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "confederacy",
+   "label": "Confederacy",
+   "matchNames": [
+    "Confederacy"
+   ],
+   "units": [
+    "c10/6",
+    "c14/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frenchers",
+   "label": "Frenchers",
+   "matchNames": [
+    "Frenchers"
+   ],
+   "units": [
+    "c18/17",
+    "c34/44"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moravians",
+   "label": "Moravians",
+   "matchNames": [
+    "Moravians"
+   ],
+   "units": [
+    "c22/59",
+    "c25/40"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omawhaw",
+   "label": "Omawhaw",
+   "matchNames": [
+    "Omawhaw"
+   ],
+   "units": [
+    "c26/5",
+    "c30/14"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pawnee-loup",
+   "label": "Pawnee-Loup",
+   "matchNames": [
+    "Pawnee-Loup"
+   ],
+   "units": [
+    "c18/11",
+    "c28/18"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "american-states",
+   "label": "American States",
+   "matchNames": [
+    "American States"
+   ],
+   "units": [
+    "c10/28"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "assiniboine",
+   "label": "Assiniboine",
+   "matchNames": [
+    "Assiniboine"
+   ],
+   "units": [
+    "c4/37"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atlantic-states",
+   "label": "Atlantic states",
+   "matchNames": [
+    "Atlantic states"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "canada-traders",
+   "label": "Canada traders",
+   "matchNames": [
+    "Canada traders"
+   ],
+   "units": [
+    "c2/19"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "chaldeans",
+   "label": "Chaldeans",
+   "matchNames": [
+    "Chaldeans"
+   ],
+   "units": [
+    "c22/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cherokees",
+   "label": "Cherokees",
+   "matchNames": [
+    "Cherokees"
+   ],
+   "units": [
+    "c5/63"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christendom",
+   "label": "Christendom",
+   "matchNames": [
+    "Christendom"
+   ],
+   "units": [
+    "c22/50"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "confederacy-of-the-united-sovereign-states-of-north-america",
+   "label": "Confederacy of the United Sovereign States of North America",
+   "matchNames": [
+    "Confederacy of the United Sovereign States of North America"
+   ],
+   "units": [
+    "c14/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dahcotah-band",
+   "label": "Dahcotah band",
+   "matchNames": [
+    "Dahcotah band"
+   ],
+   "units": [
+    "c24/63"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dahcotah-nation",
+   "label": "Dahcotah nation",
+   "matchNames": [
+    "Dahcotah nation"
+   ],
+   "units": [
+    "c22/73"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "delawares",
+   "label": "Delawares",
+   "matchNames": [
+    "Delawares"
+   ],
+   "units": [
+    "c5/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "egyptians",
+   "label": "Egyptians",
+   "matchNames": [
+    "Egyptians"
+   ],
+   "units": [
+    "c22/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frenchers-of-the-canadas",
+   "label": "Frenchers of the Canadas",
+   "matchNames": [
+    "Frenchers of the Canadas"
+   ],
+   "units": [
+    "c25/31"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "greeks",
+   "label": "Greeks",
+   "matchNames": [
+    "Greeks"
+   ],
+   "units": [
+    "c22/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iroquois",
+   "label": "Iroquois",
+   "matchNames": [
+    "Iroquois"
+   ],
+   "units": [
+    "c23/56"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ishmaelites",
+   "label": "Ishmaelites",
+   "matchNames": [
+    "Ishmaelites"
+   ],
+   "units": [
+    "c4/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jews",
+   "label": "Jews",
+   "matchNames": [
+    "Jews"
+   ],
+   "units": [
+    "c22/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lenape",
+   "label": "Lenape",
+   "matchNames": [
+    "Lenape"
+   ],
+   "units": [
+    "c22/59"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "menahashah",
+   "label": "Menahashah",
+   "matchNames": [
+    "Menahashah"
+   ],
+   "units": [
+    "c21/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mexicans",
+   "label": "Mexicans",
+   "matchNames": [
+    "Mexicans"
+   ],
+   "units": [
+    "c5/44"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omahaw",
+   "label": "Omahaw",
+   "matchNames": [
+    "Omahaw"
+   ],
+   "units": [
+    "c20/26"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "omawhaws",
+   "label": "Omawhaws",
+   "matchNames": [
+    "Omawhaws"
+   ],
+   "units": [
+    "c26/46"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "osage",
+   "label": "Osage",
+   "matchNames": [
+    "Osage"
+   ],
+   "units": [
+    "c27/43"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "palefaces",
+   "label": "Palefaces",
+   "matchNames": [
+    "Palefaces"
+   ],
+   "units": [
+    "c27/45"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pawnee-loups-2",
+   "label": "Pawnee-Loups",
+   "matchNames": [
+    "Pawnee-Loups"
+   ],
+   "units": [
+    "c18/20"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pharisees",
+   "label": "Pharisees",
+   "matchNames": [
+    "Pharisees"
+   ],
+   "units": [
+    "c26/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "red-hurons",
+   "label": "Red Hurons",
+   "matchNames": [
+    "Red Hurons"
+   ],
+   "units": [
+    "c22/8"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "redskins",
+   "label": "Redskins",
+   "matchNames": [
+    "Redskins"
+   ],
+   "units": [
+    "c21/63"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "romans",
+   "label": "Romans",
+   "matchNames": [
+    "Romans"
+   ],
+   "units": [
+    "c22/41"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sioux-band",
+   "label": "Sioux band",
+   "matchNames": [
+    "Sioux band"
+   ],
+   "units": [
+    "c5/57"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sioux-indians",
+   "label": "Sioux-Indians",
+   "matchNames": [
+    "Sioux-Indians"
+   ],
+   "units": [
+    "c14/4"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "spaniards",
+   "label": "Spaniards",
+   "matchNames": [
+    "Spaniards"
+   ],
+   "units": [
+    "c21/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tawney-faces",
+   "label": "Tawney-faces",
+   "matchNames": [
+    "Tawney-faces"
+   ],
+   "units": [
+    "c18/16"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "teton-tribe",
+   "label": "Teton tribe",
+   "matchNames": [
+    "Teton tribe"
+   ],
+   "units": [
+    "c26/24"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-english-army",
+   "label": "the English army",
+   "matchNames": [
+    "the English army"
+   ],
+   "units": [
+    "c10/62"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tribe-of-bush",
+   "label": "tribe of Bush",
+   "matchNames": [
+    "tribe of Bush"
+   ],
+   "units": [
+    "c16/45"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "washsheomantiqua",
+   "label": "Washsheomantiqua",
+   "matchNames": [
+    "Washsheomantiqua"
+   ],
+   "units": [
+    "c21/32"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "welshers",
+   "label": "Welshers",
+   "matchNames": [
+    "Welshers"
+   ],
+   "units": [
+    "c18/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "wolf-tribe-of-the-pawnees",
+   "label": "Wolf-tribe of the Pawnees",
+   "matchNames": [
+    "Wolf-tribe of the Pawnees"
+   ],
+   "units": [
+    "c18/27"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "yanktons",
+   "label": "Yanktons",
+   "matchNames": [
+    "Yanktons"
+   ],
+   "units": [
+    "c18/53"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "Hector",
+   "kind": "other"
+  },
+  {
+   "label": "Asinus",
+   "kind": "other"
+  },
+  {
+   "label": "Red-men",
+   "kind": "other"
+  },
+  {
+   "label": "American deserts",
+   "kind": "no name"
+  },
+  {
+   "label": "Long-knife",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Loup",
+   "kind": "other"
+  },
+  {
+   "label": "Pale-face",
+   "kind": "other"
+  },
+  {
+   "label": "Red Mingo",
+   "kind": "other"
+  },
+  {
+   "label": "Red-skin",
+   "kind": "other"
+  },
+  {
+   "label": "Araby",
+   "kind": "other"
+  },
+  {
+   "label": "Asinus domesticus Americanus",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Babel",
+   "kind": "other"
+  },
+  {
+   "label": "English",
+   "kind": "other"
+  },
+  {
+   "label": "French",
+   "kind": "other"
+  },
+  {
+   "label": "Huron",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "King of Spain",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Louisianian",
+   "kind": "other"
+  },
+  {
+   "label": "Master of Life",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Miss",
+   "kind": "no name"
+  },
+  {
+   "label": "Parisian",
+   "kind": "other"
+  },
+  {
+   "label": "Pharaoh",
+   "kind": "other"
+  },
+  {
+   "label": "Spanish",
+   "kind": "other"
+  },
+  {
+   "label": "the Eagle of my tribe",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "the East",
+   "kind": "other"
+  },
+  {
+   "label": "Uncle Sam",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Wagh",
+   "kind": "other"
+  },
+  {
+   "label": "Doctor",
+   "kind": "not a name of the Doctor"
+  },
+  {
+   "label": "Pawnees of the Loup",
+   "kind": "printed only inside a longer name"
+  }
+ ],
+ "relations": [
+  {
+   "person": "the-doctor",
+   "place": "hudson",
+   "unit": "c2/34",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "kentuck",
+   "unit": "c3/54",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "america",
+   "unit": "c5/45",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "la-platte",
+   "unit": "c6/14",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "doctor-bat",
+   "place": "north-america",
+   "unit": "c6/30",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "america",
+   "unit": "c7/9",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "york",
+   "unit": "c7/9",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "york",
+   "unit": "c7/11",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "hudson",
+   "unit": "c7/13",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "kentuck",
+   "unit": "c7/34",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "paul",
+   "place": "kentuck",
+   "unit": "c10/46",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ishmael",
+   "place": "teton-trail",
+   "unit": "c12/30",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "don-augustin-de-certavallos",
+   "place": "floridas",
+   "unit": "c15/4",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "don-augustin-de-certavallos",
+   "place": "new-spain",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "don-augustin-de-certavallos",
+   "place": "spain",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "inez",
+   "place": "new-spain",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "inez",
+   "place": "spain",
+   "unit": "c15/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "inez",
+   "place": "spain",
+   "unit": "c15/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "inez",
+   "place": "louisiana",
+   "unit": "c15/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "inez",
+   "place": "mississippi",
+   "unit": "c15/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "middleton",
+   "place": "mississippi",
+   "unit": "c15/66",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "middleton",
+   "place": "missouri",
+   "unit": "c15/66",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "missouri",
+   "unit": "c18/51",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "america",
+   "unit": "c20/37",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "the-lakes",
+   "unit": "c22/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "old-york",
+   "unit": "c22/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "the-doctor",
+   "place": "york",
+   "unit": "c22/8",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "paul",
+   "place": "kentucky",
+   "unit": "c25/17",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ellen",
+   "place": "kentucky",
+   "unit": "c34/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "middleton",
+   "place": "kentucky",
+   "unit": "c34/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "paul",
+   "place": "kentucky",
+   "unit": "c34/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "middleton",
+   "place": "missouri",
+   "unit": "c34/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "paul",
+   "place": "missouri",
+   "unit": "c34/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

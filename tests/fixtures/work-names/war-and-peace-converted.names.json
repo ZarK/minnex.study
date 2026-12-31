@@ -1,0 +1,175 @@
+{
+ "format": "memex.work-names/2",
+ "workId": "war-and-peace",
+ "editionId": "maude-standard-ebooks",
+ "builder": {
+  "id": "memex-work-names",
+  "version": 2
+ },
+ "convertedFrom": {
+  "format": "memex.work-names/1",
+  "builder": {
+   "id": "memex-work-names",
+   "version": 1
+  }
+ },
+ "model": {
+  "id": "gemma-4-31b-it",
+  "via": "Memex Node"
+ },
+ "data": [
+  {
+   "id": "reba-cities",
+   "version": "Chandler v3 (10.6084/m9.figshare.2059494.v3), Modelski Ancient v2 (10.6084/m9.figshare.2059497.v2), Modelski Modern v3 (10.6084/m9.figshare.2059500.v3), combination method v1",
+   "rights": "CC BY 4.0",
+   "attribution": "Reba, M., Reitsma, F. and Seto, K. C. (2016), Spatializing 6,000 years of global urbanization from 3700 BC to AD 2000, Scientific Data 3, 160034. City coordinates selected and matched to the names this text prints.",
+   "url": "https://doi.org/10.1038/sdata.2016.34"
+  },
+  {
+   "id": "natural-earth-countries",
+   "version": "Admin 0 countries 1:110m, natural-earth-vector commit 9380cca83db5f9aef52d5e762765100745f84b27",
+   "rights": "Public domain",
+   "attribution": "Made with Natural Earth.",
+   "url": "https://www.naturalearthdata.com/"
+  },
+  {
+   "id": "natural-earth-places",
+   "version": "Populated places 1:10m, 5.1.2",
+   "rights": "Public domain",
+   "attribution": "Made with Natural Earth.",
+   "url": "https://www.naturalearthdata.com/"
+  },
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-11-01",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-11-01",
+ "setting": {
+  "startYear": 1805,
+  "endYear": 1820
+ },
+ "counts": {
+  "people": 5,
+  "places": 2,
+  "events": 0,
+  "groups": 0,
+  "identified": 1,
+  "located": 2
+ },
+ "quality": {
+  "method": "not measured",
+  "chapters": [],
+  "reference": {
+   "names": 0,
+   "recurring": 0
+  },
+  "coverage": null,
+  "correctness": null,
+  "checkedEntries": 0
+ },
+ "people": [
+  {
+   "key": "anna-pavlovna",
+   "label": "Anna Pávlovna",
+   "matchNames": [
+    "Anna Pávlovna"
+   ],
+   "count": 147,
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text"
+  },
+  {
+   "key": "speranski",
+   "label": "Speránski",
+   "matchNames": [
+    "Speránski"
+   ],
+   "count": 78,
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text"
+  },
+  {
+   "key": "dron",
+   "label": "Dron",
+   "matchNames": [
+    "Dron"
+   ],
+   "count": 53,
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text"
+  },
+  {
+   "key": "karataev",
+   "label": "Karatáev",
+   "matchNames": [
+    "Karatáev"
+   ],
+   "count": 52,
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text"
+  },
+  {
+   "key": "barclay",
+   "label": "Barclay",
+   "matchNames": [
+    "Barclay",
+    "Barclay de Tolly"
+   ],
+   "count": 52,
+   "kind": "person",
+   "identity": {
+    "qid": "Q157632"
+   },
+   "confidence": "medium",
+   "rule": "Wikidata holds one notable human with the printed name whose life reaches into the book's years; a model read up to three excerpts and said it is that person"
+  }
+ ],
+ "places": [
+  {
+   "key": "moscow",
+   "label": "Moscow",
+   "matchNames": [
+    "Moscow"
+   ],
+   "count": 702,
+   "kind": "place",
+   "point": {
+    "lon": 37.61556,
+    "lat": 55.75222,
+    "featureId": "settlement:reba:2541a3c9cdbb077a1494",
+    "source": "reba-cities"
+   },
+   "confidence": "medium",
+   "rule": "one place in the book's years"
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "matchNames": [
+    "Russia"
+   ],
+   "count": 167,
+   "kind": "place",
+   "point": {
+    "lon": 44.686469,
+    "lat": 58.249357,
+    "featureId": "country:1159321201",
+    "source": "natural-earth-countries"
+   },
+   "approximate": true,
+   "confidence": "low",
+   "rule": "the only place of that name on the map"
+  }
+ ],
+ "events": [],
+ "groups": [],
+ "removed": []
+}

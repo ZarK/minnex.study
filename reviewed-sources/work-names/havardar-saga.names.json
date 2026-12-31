@@ -1,0 +1,3338 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "havardar-saga",
+ "editionId": "morris-magnusson-sagadb-havardar-saga",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-29",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-29",
+ "setting": {
+  "startYear": 980,
+  "endYear": 1010
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 68,
+  "places": 32,
+  "events": 0,
+  "groups": 2,
+  "identified": 0,
+  "located": 2,
+  "relations": 139
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "c1",
+   "c12",
+   "c24"
+  ],
+  "reference": {
+   "names": 44,
+   "recurring": 29
+  },
+  "coverage": 1,
+  "correctness": 1,
+  "checkedEntries": 45
+ },
+ "people": [
+  {
+   "key": "howard",
+   "label": "Howard",
+   "matchNames": [
+    "Howard"
+   ],
+   "units": [
+    "c1/2",
+    "c2/2",
+    "c2/16",
+    "c2/17",
+    "c2/18",
+    "c2/20",
+    "c3/1",
+    "c3/2",
+    "c3/12",
+    "c3/14",
+    "c5/1",
+    "c5/2",
+    "c5/3",
+    "c5/4",
+    "c5/5",
+    "c5/6",
+    "c5/7",
+    "c6/1",
+    "c6/3",
+    "c7/2",
+    "c7/3",
+    "c7/5",
+    "c7/6",
+    "c7/7",
+    "c7/9",
+    "c7/11",
+    "c7/12",
+    "c7/13",
+    "c7/17",
+    "c7/20",
+    "c7/21",
+    "c7/23",
+    "c7/26",
+    "c7/28",
+    "c7/30",
+    "c7/31",
+    "c8/21",
+    "c9/1",
+    "c9/7",
+    "c9/18",
+    "c9/19",
+    "c9/21",
+    "c9/23",
+    "c9/24",
+    "c9/25",
+    "c9/28",
+    "c9/32",
+    "c10/4",
+    "c10/6",
+    "c11/1",
+    "c11/2",
+    "c11/3",
+    "c11/4",
+    "c11/5",
+    "c11/8",
+    "c11/10",
+    "c11/11",
+    "c11/12",
+    "c11/14",
+    "c12/1",
+    "c12/2",
+    "c12/3",
+    "c12/4",
+    "c12/5",
+    "c12/7",
+    "c12/10",
+    "c12/11",
+    "c13/1",
+    "c13/3",
+    "c13/5",
+    "c13/6",
+    "c13/7",
+    "c13/10",
+    "c13/12",
+    "c13/13",
+    "c13/16",
+    "c14/19",
+    "c14/20",
+    "c14/22",
+    "c15/5",
+    "c17/2",
+    "c18/1",
+    "c19/1",
+    "c20/3",
+    "c21/2",
+    "c21/5",
+    "c21/6",
+    "c22/2",
+    "c22/3",
+    "c22/4",
+    "c22/6",
+    "c23/1",
+    "c23/2",
+    "c24/1",
+    "c24/2",
+    "c24/5",
+    "c24/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbiorn",
+   "label": "Thorbiorn",
+   "matchNames": [
+    "Thorbiorn"
+   ],
+   "units": [
+    "c1/1",
+    "c1/5",
+    "c1/6",
+    "c1/7",
+    "c1/8",
+    "c2/3",
+    "c2/4",
+    "c2/5",
+    "c2/6",
+    "c2/8",
+    "c2/10",
+    "c2/12",
+    "c2/15",
+    "c2/23",
+    "c3/1",
+    "c3/2",
+    "c3/9",
+    "c3/12",
+    "c3/13",
+    "c4/3",
+    "c4/4",
+    "c4/6",
+    "c4/9",
+    "c4/10",
+    "c4/12",
+    "c4/14",
+    "c4/15",
+    "c4/17",
+    "c4/18",
+    "c4/19",
+    "c4/20",
+    "c4/21",
+    "c4/22",
+    "c4/23",
+    "c4/26",
+    "c4/27",
+    "c5/3",
+    "c5/4",
+    "c5/5",
+    "c5/8",
+    "c6/1",
+    "c6/2",
+    "c7/2",
+    "c7/6",
+    "c7/7",
+    "c7/8",
+    "c7/10",
+    "c7/14",
+    "c7/17",
+    "c7/19",
+    "c7/20",
+    "c7/21",
+    "c7/22",
+    "c7/23",
+    "c7/24",
+    "c7/26",
+    "c7/29",
+    "c7/30",
+    "c8/1",
+    "c8/3",
+    "c8/4",
+    "c8/5",
+    "c9/1",
+    "c9/30",
+    "c10/1",
+    "c10/2",
+    "c10/5",
+    "c10/6",
+    "c11/1",
+    "c11/2",
+    "c11/3",
+    "c11/5",
+    "c12/3",
+    "c12/10",
+    "c12/12",
+    "c14/2",
+    "c14/3",
+    "c14/4",
+    "c14/16",
+    "c14/23",
+    "c15/7",
+    "c21/2",
+    "c22/4",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf",
+   "label": "Olaf",
+   "matchNames": [
+    "Olaf"
+   ],
+   "units": [
+    "c1/2",
+    "c2/1",
+    "c2/4",
+    "c2/5",
+    "c2/8",
+    "c2/9",
+    "c2/10",
+    "c2/12",
+    "c2/13",
+    "c2/14",
+    "c2/15",
+    "c2/17",
+    "c2/20",
+    "c2/21",
+    "c2/22",
+    "c2/23",
+    "c3/3",
+    "c3/4",
+    "c3/5",
+    "c3/7",
+    "c3/8",
+    "c3/9",
+    "c3/11",
+    "c3/12",
+    "c3/13",
+    "c4/7",
+    "c4/8",
+    "c4/9",
+    "c4/10",
+    "c4/12",
+    "c4/14",
+    "c4/16",
+    "c4/17",
+    "c4/19",
+    "c4/20",
+    "c4/21",
+    "c4/22",
+    "c4/25",
+    "c4/26",
+    "c5/1",
+    "c5/2",
+    "c5/4",
+    "c6/2",
+    "c6/3",
+    "c7/6",
+    "c7/7",
+    "c7/23",
+    "c7/27",
+    "c8/6",
+    "c9/2",
+    "c9/3",
+    "c9/17",
+    "c11/3",
+    "c11/10",
+    "c24/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "steinthor",
+   "label": "Steinthor",
+   "matchNames": [
+    "Steinthor"
+   ],
+   "units": [
+    "c7/2",
+    "c7/5",
+    "c7/7",
+    "c7/13",
+    "c7/30",
+    "c13/1",
+    "c13/2",
+    "c13/4",
+    "c13/5",
+    "c13/6",
+    "c13/10",
+    "c13/12",
+    "c13/15",
+    "c13/16",
+    "c14/16",
+    "c14/17",
+    "c14/19",
+    "c15/1",
+    "c15/2",
+    "c15/5",
+    "c15/6",
+    "c15/7",
+    "c15/8",
+    "c15/9",
+    "c15/10",
+    "c15/12",
+    "c16/2",
+    "c16/3",
+    "c16/5",
+    "c16/6",
+    "c16/7",
+    "c16/8",
+    "c16/9",
+    "c16/11",
+    "c17/6",
+    "c17/7",
+    "c18/1",
+    "c19/2",
+    "c20/4",
+    "c22/2",
+    "c22/6",
+    "c22/8",
+    "c22/9",
+    "c22/10",
+    "c23/2",
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atli",
+   "label": "Atli",
+   "matchNames": [
+    "Atli"
+   ],
+   "units": [
+    "c15/2",
+    "c15/4",
+    "c15/6",
+    "c15/8",
+    "c15/9",
+    "c15/10",
+    "c15/11",
+    "c16/1",
+    "c16/3",
+    "c16/6",
+    "c16/8",
+    "c16/9",
+    "c16/10",
+    "c16/11",
+    "c17/6",
+    "c18/1",
+    "c19/3",
+    "c20/1",
+    "c20/2",
+    "c20/4",
+    "c21/2",
+    "c21/3",
+    "c21/4",
+    "c21/5",
+    "c22/10",
+    "c23/1",
+    "c23/2",
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vakr",
+   "label": "Vakr",
+   "matchNames": [
+    "Vakr"
+   ],
+   "units": [
+    "c1/5",
+    "c1/6",
+    "c1/7",
+    "c2/5",
+    "c2/6",
+    "c2/7",
+    "c2/10",
+    "c2/13",
+    "c2/14",
+    "c3/9",
+    "c4/9",
+    "c4/11",
+    "c4/14",
+    "c4/18",
+    "c4/20",
+    "c4/22",
+    "c5/6",
+    "c10/1",
+    "c10/2",
+    "c10/4",
+    "c10/5",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hallgrim",
+   "label": "Hallgrim",
+   "matchNames": [
+    "Hallgrim"
+   ],
+   "units": [
+    "c8/21",
+    "c9/24",
+    "c9/25",
+    "c9/29",
+    "c10/4",
+    "c10/6",
+    "c11/3",
+    "c11/9",
+    "c11/11",
+    "c11/14",
+    "c11/15",
+    "c12/7",
+    "c12/11",
+    "c12/12",
+    "c13/12",
+    "c13/14",
+    "c17/2",
+    "c17/4",
+    "c21/2",
+    "c21/5",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liot",
+   "label": "Liot",
+   "matchNames": [
+    "Liot"
+   ],
+   "units": [
+    "c1/4",
+    "c11/11",
+    "c11/12",
+    "c12/1",
+    "c12/2",
+    "c12/4",
+    "c12/5",
+    "c12/6",
+    "c13/3",
+    "c14/1",
+    "c14/3",
+    "c14/4",
+    "c14/7",
+    "c14/10",
+    "c14/11",
+    "c14/13",
+    "c14/18",
+    "c14/19",
+    "c14/23",
+    "c22/3",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guest",
+   "label": "Guest",
+   "matchNames": [
+    "Guest"
+   ],
+   "units": [
+    "c4/3",
+    "c4/4",
+    "c7/7",
+    "c7/12",
+    "c7/14",
+    "c7/16",
+    "c7/18",
+    "c7/20",
+    "c7/21",
+    "c7/22",
+    "c7/23",
+    "c7/25",
+    "c7/26",
+    "c7/29",
+    "c7/30",
+    "c22/3",
+    "c22/6",
+    "c22/8",
+    "c22/9",
+    "c23/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorhall",
+   "label": "Thorhall",
+   "matchNames": [
+    "Thorhall"
+   ],
+   "units": [
+    "c2/2",
+    "c5/1",
+    "c5/6",
+    "c7/32",
+    "c8/4",
+    "c8/7",
+    "c8/15",
+    "c8/20",
+    "c9/16",
+    "c9/18",
+    "c9/25",
+    "c11/14",
+    "c13/12",
+    "c21/2",
+    "c21/5",
+    "c22/4",
+    "c24/2",
+    "c24/4",
+    "c24/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "biargey",
+   "label": "Biargey",
+   "matchNames": [
+    "Biargey"
+   ],
+   "units": [
+    "c1/2",
+    "c5/1",
+    "c5/3",
+    "c6/1",
+    "c7/32",
+    "c8/1",
+    "c8/6",
+    "c8/21",
+    "c9/1",
+    "c9/16",
+    "c11/9",
+    "c23/1",
+    "c24/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sigrid",
+   "label": "Sigrid",
+   "matchNames": [
+    "Sigrid"
+   ],
+   "units": [
+    "c1/1",
+    "c1/8",
+    "c2/4",
+    "c2/5",
+    "c2/7",
+    "c2/9",
+    "c2/10",
+    "c4/5",
+    "c4/6",
+    "c4/8",
+    "c4/9",
+    "c4/13",
+    "c4/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valbrand",
+   "label": "Valbrand",
+   "matchNames": [
+    "Valbrand"
+   ],
+   "units": [
+    "c8/8",
+    "c8/9",
+    "c9/18",
+    "c9/19",
+    "c9/21",
+    "c9/23",
+    "c13/12",
+    "c17/3",
+    "c21/2",
+    "c21/7",
+    "c22/4",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brand",
+   "label": "Brand",
+   "matchNames": [
+    "Brand"
+   ],
+   "units": [
+    "c1/5",
+    "c3/3",
+    "c3/5",
+    "c3/6",
+    "c3/8",
+    "c3/9",
+    "c3/10",
+    "c3/11",
+    "c8/5",
+    "c10/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thordis",
+   "label": "Thordis",
+   "matchNames": [
+    "Thordis"
+   ],
+   "units": [
+    "c1/7",
+    "c4/14",
+    "c4/20",
+    "c4/23",
+    "c4/24",
+    "c15/2",
+    "c15/9",
+    "c15/11",
+    "c16/2",
+    "c16/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torfi",
+   "label": "Torfi",
+   "matchNames": [
+    "Torfi"
+   ],
+   "units": [
+    "c8/8",
+    "c10/3",
+    "c11/8",
+    "c11/15",
+    "c12/7",
+    "c13/12",
+    "c20/3",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grim",
+   "label": "Grim",
+   "matchNames": [
+    "Grim"
+   ],
+   "units": [
+    "c14/2",
+    "c14/7",
+    "c14/8",
+    "c14/10",
+    "c14/11",
+    "c14/15",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorarin",
+   "label": "Thorarin",
+   "matchNames": [
+    "Thorarin"
+   ],
+   "units": [
+    "c19/1",
+    "c21/2",
+    "c21/5",
+    "c22/1",
+    "c22/4",
+    "c22/6",
+    "c22/8",
+    "c22/9",
+    "c23/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgrim",
+   "label": "Thorgrim",
+   "matchNames": [
+    "Thorgrim"
+   ],
+   "units": [
+    "c19/1",
+    "c19/2",
+    "c19/3",
+    "c21/1",
+    "c21/2",
+    "c21/3",
+    "c21/4",
+    "c21/5",
+    "c22/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorstein",
+   "label": "Thorstein",
+   "matchNames": [
+    "Thorstein"
+   ],
+   "units": [
+    "c14/2",
+    "c14/7",
+    "c14/9",
+    "c14/10",
+    "c14/11",
+    "c14/16",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guest-oddleifson",
+   "label": "Guest Oddleifson",
+   "matchNames": [
+    "Guest Oddleifson"
+   ],
+   "units": [
+    "c4/2",
+    "c4/3",
+    "c6/2",
+    "c7/12",
+    "c22/1",
+    "c22/2",
+    "c23/1",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dyri",
+   "label": "Dyri",
+   "matchNames": [
+    "Dyri"
+   ],
+   "units": [
+    "c19/1",
+    "c21/2",
+    "c21/5",
+    "c22/1",
+    "c22/6",
+    "c22/8",
+    "c22/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyjulf",
+   "label": "Eyjulf",
+   "matchNames": [
+    "Eyjulf"
+   ],
+   "units": [
+    "c8/8",
+    "c11/14",
+    "c12/4",
+    "c13/12",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "odd",
+   "label": "Odd",
+   "matchNames": [
+    "Odd"
+   ],
+   "units": [
+    "c8/15",
+    "c9/24",
+    "c11/14",
+    "c13/12",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "steinthor-of-ere",
+   "label": "Steinthor of Ere",
+   "matchNames": [
+    "Steinthor of Ere"
+   ],
+   "units": [
+    "c7/2",
+    "c12/10",
+    "c14/16",
+    "c15/2",
+    "c19/1",
+    "c22/1",
+    "c23/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sturla",
+   "label": "Sturla",
+   "matchNames": [
+    "Sturla"
+   ],
+   "units": [
+    "c8/1",
+    "c10/1",
+    "c10/7",
+    "c11/8",
+    "c12/3",
+    "c13/3",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorir",
+   "label": "Thorir",
+   "matchNames": [
+    "Thorir"
+   ],
+   "units": [
+    "c8/15",
+    "c9/24",
+    "c11/14",
+    "c13/12",
+    "c21/2",
+    "c21/5",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "an",
+   "label": "An",
+   "matchNames": [
+    "An"
+   ],
+   "units": [
+    "c9/24",
+    "c10/6",
+    "c11/8",
+    "c11/9",
+    "c14/10",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thiodrek",
+   "label": "Thiodrek",
+   "matchNames": [
+    "Thiodrek"
+   ],
+   "units": [
+    "c1/1",
+    "c10/1",
+    "c12/12",
+    "c13/3",
+    "c19/1",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbiorn-thiodrekson",
+   "label": "Thorbiorn Thiodrekson",
+   "matchNames": [
+    "Thorbiorn Thiodrekson"
+   ],
+   "units": [
+    "c4/1",
+    "c4/9",
+    "c9/26",
+    "c13/3",
+    "c14/1",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbrand",
+   "label": "Thorbrand",
+   "matchNames": [
+    "Thorbrand"
+   ],
+   "units": [
+    "c8/15",
+    "c8/16",
+    "c12/5",
+    "c13/12",
+    "c22/4",
+    "c23/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thormod",
+   "label": "Thormod",
+   "matchNames": [
+    "Thormod"
+   ],
+   "units": [
+    "c1/3",
+    "c2/17",
+    "c2/18",
+    "c2/22",
+    "c3/5",
+    "c3/7"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brand-the-strong",
+   "label": "Brand the Strong",
+   "matchNames": [
+    "Brand the Strong"
+   ],
+   "units": [
+    "c3/3",
+    "c10/1",
+    "c10/6",
+    "c13/3",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "torfi-valbrandson",
+   "label": "Torfi Valbrandson",
+   "matchNames": [
+    "Torfi Valbrandson"
+   ],
+   "units": [
+    "c10/7",
+    "c11/5",
+    "c11/13",
+    "c12/10",
+    "c20/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "holmgang-liot",
+   "label": "Holmgang-Liot",
+   "matchNames": [
+    "Holmgang-Liot"
+   ],
+   "units": [
+    "c14/1",
+    "c14/7",
+    "c14/11",
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thor-biorn",
+   "label": "Thor-biorn",
+   "matchNames": [
+    "Thor-biorn"
+   ],
+   "units": [
+    "c1/4",
+    "c3/11",
+    "c4/25",
+    "c21/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf-howardson",
+   "label": "Olaf Howardson",
+   "matchNames": [
+    "Olaf Howardson"
+   ],
+   "units": [
+    "c2/1",
+    "c2/3",
+    "c4/20"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgerd",
+   "label": "Thorgerd",
+   "matchNames": [
+    "Thorgerd"
+   ],
+   "units": [
+    "c1/3",
+    "c2/21",
+    "c7/30"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asbrand",
+   "label": "Asbrand",
+   "matchNames": [
+    "Asbrand"
+   ],
+   "units": [
+    "c8/21",
+    "c9/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "earl-hakon",
+   "label": "Earl Hakon",
+   "matchNames": [
+    "Earl Hakon",
+    "Hakon"
+   ],
+   "units": [
+    "c23/4",
+    "c24/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hall-grim",
+   "label": "Hall-grim",
+   "matchNames": [
+    "Hall-grim"
+   ],
+   "units": [
+    "c9/24",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-howard",
+   "label": "Master Howard",
+   "matchNames": [
+    "Master Howard"
+   ],
+   "units": [
+    "c4/7",
+    "c10/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "odin",
+   "label": "Odin",
+   "matchNames": [
+    "Odin"
+   ],
+   "units": [
+    "c9/29",
+    "c13/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "scart",
+   "label": "Scart",
+   "matchNames": [
+    "Scart"
+   ],
+   "units": [
+    "c1/7",
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "skart",
+   "label": "Skart",
+   "matchNames": [
+    "Skart"
+   ],
+   "units": [
+    "c4/20",
+    "c4/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swart",
+   "label": "Swart",
+   "matchNames": [
+    "Swart"
+   ],
+   "units": [
+    "c17/1",
+    "c17/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thoralf",
+   "label": "Thoralf",
+   "matchNames": [
+    "Thoralf"
+   ],
+   "units": [
+    "c1/8",
+    "c4/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgils",
+   "label": "Thorgils",
+   "matchNames": [
+    "Thorgils"
+   ],
+   "units": [
+    "c7/20",
+    "c7/21"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorkel",
+   "label": "Thorkel",
+   "matchNames": [
+    "Thorkel"
+   ],
+   "units": [
+    "c1/5",
+    "c3/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atli-the-little",
+   "label": "Atli the Little",
+   "matchNames": [
+    "Atli the Little"
+   ],
+   "units": [
+    "c21/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "atli-the-miser",
+   "label": "Atli the Miser",
+   "matchNames": [
+    "Atli the Miser"
+   ],
+   "units": [
+    "c19/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyjolf",
+   "label": "Eyjolf",
+   "matchNames": [
+    "Eyjolf"
+   ],
+   "units": [
+    "c12/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eyjulf-valbrandson",
+   "label": "Eyjulf Valbrandson",
+   "matchNames": [
+    "Eyjulf Valbrandson"
+   ],
+   "units": [
+    "c11/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "geirdi",
+   "label": "Geirdi",
+   "matchNames": [
+    "Geirdi"
+   ],
+   "units": [
+    "c12/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gylfi",
+   "label": "Gylfi",
+   "matchNames": [
+    "Gylfi"
+   ],
+   "units": [
+    "c17/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hallgrim-asbrand-s-son",
+   "label": "Hallgrim Asbrand's son",
+   "matchNames": [
+    "Hallgrim Asbrand's son"
+   ],
+   "units": [
+    "c22/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "knott",
+   "label": "Knott",
+   "matchNames": [
+    "Knott"
+   ],
+   "units": [
+    "c12/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "liot-of-moonberg",
+   "label": "Liot of Moonberg",
+   "matchNames": [
+    "Liot of Moonberg"
+   ],
+   "units": [
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "master-thorbiorn",
+   "label": "Master Thorbiorn",
+   "matchNames": [
+    "Master Thorbiorn"
+   ],
+   "units": [
+    "c2/16"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf-howard-son",
+   "label": "Olaf Howard-son",
+   "matchNames": [
+    "Olaf Howard-son"
+   ],
+   "units": [
+    "c22/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf-howardson-the-bluemire",
+   "label": "Olaf Howardson the Bluemire",
+   "matchNames": [
+    "Olaf Howardson the Bluemire"
+   ],
+   "units": [
+    "c2/6"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "olaf-trygvison",
+   "label": "Olaf Trygvison",
+   "matchNames": [
+    "Olaf Trygvison"
+   ],
+   "units": [
+    "c24/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "stein-thor",
+   "label": "Stein-thor",
+   "matchNames": [
+    "Stein-thor"
+   ],
+   "units": [
+    "c17/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thio-drek",
+   "label": "Thio-drek",
+   "matchNames": [
+    "Thio-drek"
+   ],
+   "units": [
+    "c8/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thor-brand",
+   "label": "Thor-brand",
+   "matchNames": [
+    "Thor-brand"
+   ],
+   "units": [
+    "c21/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thor-hall",
+   "label": "Thor-hall",
+   "matchNames": [
+    "Thor-hall"
+   ],
+   "units": [
+    "c12/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorgerd-of-bank",
+   "label": "Thorgerd of Bank",
+   "matchNames": [
+    "Thorgerd of Bank"
+   ],
+   "units": [
+    "c2/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorstein-thorbiornson",
+   "label": "Thorstein Thorbiornson",
+   "matchNames": [
+    "Thorstein Thorbiornson"
+   ],
+   "units": [
+    "c21/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "places": [
+  {
+   "key": "icefirth",
+   "label": "Icefirth",
+   "matchNames": [
+    "Icefirth"
+   ],
+   "units": [
+    "c1/1",
+    "c1/4",
+    "c1/5",
+    "c1/7",
+    "c2/3",
+    "c2/13",
+    "c2/23",
+    "c3/1",
+    "c3/16",
+    "c4/5",
+    "c4/14",
+    "c4/25",
+    "c6/1",
+    "c7/30",
+    "c13/9",
+    "c21/7",
+    "c23/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bathstead",
+   "label": "Bathstead",
+   "matchNames": [
+    "Bathstead"
+   ],
+   "units": [
+    "c1/1",
+    "c1/5",
+    "c2/3",
+    "c2/4",
+    "c2/10",
+    "c2/18",
+    "c4/5",
+    "c4/6",
+    "c4/9",
+    "c5/3",
+    "c9/30",
+    "c10/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ere",
+   "label": "Ere",
+   "matchNames": [
+    "Ere"
+   ],
+   "units": [
+    "c13/1",
+    "c13/16",
+    "c14/2",
+    "c14/16",
+    "c15/1",
+    "c15/3",
+    "c16/11",
+    "c17/1",
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otterdale",
+   "label": "Otterdale",
+   "matchNames": [
+    "Otterdale"
+   ],
+   "units": [
+    "c15/2",
+    "c15/3",
+    "c19/2",
+    "c19/3",
+    "c20/2",
+    "c22/9",
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bardstrand",
+   "label": "Bardstrand",
+   "matchNames": [
+    "Bardstrand"
+   ],
+   "units": [
+    "c4/2",
+    "c4/4",
+    "c7/30",
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "loonsere",
+   "label": "Loonsere",
+   "matchNames": [
+    "Loonsere"
+   ],
+   "units": [
+    "c1/8",
+    "c4/5",
+    "c4/8",
+    "c4/26"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bluemire",
+   "label": "Bluemire",
+   "matchNames": [
+    "Bluemire"
+   ],
+   "units": [
+    "c1/2",
+    "c2/1",
+    "c2/23"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "matchNames": [
+    "Norway"
+   ],
+   "units": [
+    "c23/3",
+    "c23/4",
+    "c24/2"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q20"
+   },
+   "point": {
+    "lon": 10.683333333333334,
+    "lat": 59.93333333333333,
+    "featureId": "wikidata:Q20",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "redsand",
+   "label": "Redsand",
+   "matchNames": [
+    "Redsand"
+   ],
+   "units": [
+    "c14/1",
+    "c14/23",
+    "c21/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "asbrandstead",
+   "label": "Asbrandstead",
+   "matchNames": [
+    "Asbrandstead"
+   ],
+   "units": [
+    "c8/21",
+    "c9/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bath-stead",
+   "label": "Bath-stead",
+   "matchNames": [
+    "Bath-stead"
+   ],
+   "units": [
+    "c2/9",
+    "c5/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dyrafirth",
+   "label": "Dyrafirth",
+   "matchNames": [
+    "Dyrafirth"
+   ],
+   "units": [
+    "c19/1",
+    "c21/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "howardstead",
+   "label": "Howardstead",
+   "matchNames": [
+    "Howardstead"
+   ],
+   "units": [
+    "c8/24",
+    "c24/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "iceland",
+   "label": "Iceland",
+   "matchNames": [
+    "Iceland"
+   ],
+   "units": [
+    "c24/2",
+    "c24/5"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q3740828"
+   },
+   "point": {
+    "lon": -18,
+    "lat": 65,
+    "featureId": "wikidata:Q3740828",
+    "source": "wikidata"
+   },
+   "spatialRole": "island",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "moonberg",
+   "label": "Moonberg",
+   "matchNames": [
+    "Moonberg"
+   ],
+   "units": [
+    "c1/4",
+    "c11/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorbrandstead",
+   "label": "Thorbrandstead",
+   "matchNames": [
+    "Thorbrandstead"
+   ],
+   "units": [
+    "c8/15",
+    "c9/24"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vadil",
+   "label": "Vadil",
+   "matchNames": [
+    "Vadil"
+   ],
+   "units": [
+    "c8/1",
+    "c23/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bank",
+   "label": "Bank",
+   "matchNames": [
+    "Bank"
+   ],
+   "units": [
+    "c1/3"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eider-isle",
+   "label": "Eider-isle",
+   "matchNames": [
+    "Eider-isle"
+   ],
+   "units": [
+    "c1/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "howard-stead",
+   "label": "Howard-stead",
+   "matchNames": [
+    "Howard-stead"
+   ],
+   "units": [
+    "c3/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "moon-berg",
+   "label": "Moon-berg",
+   "matchNames": [
+    "Moon-berg"
+   ],
+   "units": [
+    "c11/11"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "northlands",
+   "label": "Northlands",
+   "matchNames": [
+    "Northlands"
+   ],
+   "units": [
+    "c11/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "otter-dale",
+   "label": "Otter-dale",
+   "matchNames": [
+    "Otter-dale"
+   ],
+   "units": [
+    "c18/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "outlands",
+   "label": "Outlands",
+   "matchNames": [
+    "Outlands"
+   ],
+   "units": [
+    "c11/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "oxdale",
+   "label": "Oxdale",
+   "matchNames": [
+    "Oxdale"
+   ],
+   "units": [
+    "c24/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "swarfadardale",
+   "label": "Swarfadardale",
+   "matchNames": [
+    "Swarfadardale"
+   ],
+   "units": [
+    "c24/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-knoll",
+   "label": "the Knoll",
+   "matchNames": [
+    "the Knoll"
+   ],
+   "units": [
+    "c1/7"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "the-mead",
+   "label": "the Mead",
+   "matchNames": [
+    "the Mead"
+   ],
+   "units": [
+    "c4/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorhallsdale",
+   "label": "Thorhallsdale",
+   "matchNames": [
+    "Thorhallsdale"
+   ],
+   "units": [
+    "c24/2"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thorhallstead",
+   "label": "Thorhallstead",
+   "matchNames": [
+    "Thorhallstead"
+   ],
+   "units": [
+    "c24/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valbrandstead",
+   "label": "Valbrandstead",
+   "matchNames": [
+    "Valbrandstead"
+   ],
+   "units": [
+    "c8/8"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "valkyrs-fire",
+   "label": "Valkyrs'fire",
+   "matchNames": [
+    "Valkyrs'fire"
+   ],
+   "units": [
+    "c13/9"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [],
+ "groups": [
+  {
+   "key": "dyrafirthers",
+   "label": "Dyrafirthers",
+   "matchNames": [
+    "Dyrafirthers"
+   ],
+   "units": [
+    "c21/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "thingmen",
+   "label": "Thingmen",
+   "matchNames": [
+    "Thingmen"
+   ],
+   "units": [
+    "c18/1"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "the Thing",
+   "kind": "other"
+  },
+  {
+   "label": "Firth's-sun",
+   "kind": "other"
+  },
+  {
+   "label": "Hallason",
+   "kind": "other"
+  },
+  {
+   "label": "Hild",
+   "kind": "other"
+  },
+  {
+   "label": "Valkyr",
+   "kind": "other"
+  }
+ ],
+ "relations": [
+  {
+   "person": "sigrid",
+   "place": "icefirth",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "icefirth",
+   "unit": "c1/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "biargey",
+   "place": "bluemire",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "bluemire",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "bluemire",
+   "unit": "c1/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgerd",
+   "place": "bank",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thormod",
+   "place": "bank",
+   "unit": "c1/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot",
+   "place": "icefirth",
+   "unit": "c1/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot",
+   "place": "moonberg",
+   "unit": "c1/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel",
+   "place": "eider-isle",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorkel",
+   "place": "icefirth",
+   "unit": "c1/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "scart",
+   "place": "icefirth",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "scart",
+   "place": "the-knoll",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thordis",
+   "place": "icefirth",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thordis",
+   "place": "the-knoll",
+   "unit": "c1/7",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thoralf",
+   "place": "loonsere",
+   "unit": "c1/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf-howardson",
+   "place": "bluemire",
+   "unit": "c2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf-howardson",
+   "place": "bathstead",
+   "unit": "c2/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf-howardson",
+   "place": "icefirth",
+   "unit": "c2/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c2/3",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "bathstead",
+   "unit": "c2/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrid",
+   "place": "bathstead",
+   "unit": "c2/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "bathstead",
+   "unit": "c2/10",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c2/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vakr",
+   "place": "bathstead",
+   "unit": "c2/10",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "icefirth",
+   "unit": "c2/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vakr",
+   "place": "icefirth",
+   "unit": "c2/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgerd",
+   "place": "bank",
+   "unit": "c2/17",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "bluemire",
+   "unit": "c2/23",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "icefirth",
+   "unit": "c3/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "icefirth",
+   "unit": "c3/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "howard-stead",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "howard-stead",
+   "unit": "c3/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest-oddleifson",
+   "place": "bardstrand",
+   "unit": "c4/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest-oddleifson",
+   "place": "the-mead",
+   "unit": "c4/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "bardstrand",
+   "unit": "c4/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bardstrand",
+   "unit": "c4/4",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrid",
+   "place": "bathstead",
+   "unit": "c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrid",
+   "place": "icefirth",
+   "unit": "c4/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrid",
+   "place": "loonsere",
+   "unit": "c4/5",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thoralf",
+   "place": "icefirth",
+   "unit": "c4/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thoralf",
+   "place": "loonsere",
+   "unit": "c4/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c4/6",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf",
+   "place": "loonsere",
+   "unit": "c4/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sigrid",
+   "place": "loonsere",
+   "unit": "c4/8",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "icefirth",
+   "unit": "c4/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vakr",
+   "place": "icefirth",
+   "unit": "c4/14",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "loonsere",
+   "unit": "c4/26",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "icefirth",
+   "unit": "c6/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "ere",
+   "unit": "c7/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c7/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c7/2",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "icefirth",
+   "unit": "c7/30",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "bardstrand",
+   "unit": "c7/30",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgerd",
+   "place": "icefirth",
+   "unit": "c7/30",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgerd",
+   "place": "bardstrand",
+   "unit": "c7/30",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "sturla",
+   "place": "vadil",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thio-drek",
+   "place": "vadil",
+   "unit": "c8/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "eyjulf",
+   "place": "valbrandstead",
+   "unit": "c8/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "torfi",
+   "place": "valbrandstead",
+   "unit": "c8/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "valbrand",
+   "place": "valbrandstead",
+   "unit": "c8/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbrand",
+   "place": "thorbrandstead",
+   "unit": "c8/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "asbrand",
+   "place": "asbrandstead",
+   "unit": "c8/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "biargey",
+   "place": "asbrandstead",
+   "unit": "c8/21",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "biargey",
+   "place": "howardstead",
+   "unit": "c8/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorhall",
+   "place": "howardstead",
+   "unit": "c8/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "an",
+   "place": "asbrandstead",
+   "unit": "c9/24",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "hallgrim",
+   "place": "asbrandstead",
+   "unit": "c9/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "thorbrandstead",
+   "unit": "c9/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "asbrandstead",
+   "unit": "c9/24",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "odd",
+   "place": "thorbrandstead",
+   "unit": "c9/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorir",
+   "place": "thorbrandstead",
+   "unit": "c9/24",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c9/30",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "brand-the-strong",
+   "place": "bathstead",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "sturla",
+   "place": "bathstead",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thiodrek",
+   "place": "bathstead",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn",
+   "place": "bathstead",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vakr",
+   "place": "bathstead",
+   "unit": "c10/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot",
+   "place": "moon-berg",
+   "unit": "c11/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "moonberg",
+   "unit": "c11/12",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot",
+   "place": "moonberg",
+   "unit": "c11/12",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c12/10",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "ere",
+   "unit": "c13/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c13/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c13/16",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "holmgang-liot",
+   "place": "redsand",
+   "unit": "c14/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "liot",
+   "place": "redsand",
+   "unit": "c14/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "high"
+  },
+  {
+   "person": "grim",
+   "place": "ere",
+   "unit": "c14/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c14/16",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorbiorn-thiodrekson",
+   "place": "ere",
+   "unit": "c14/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorstein",
+   "place": "ere",
+   "unit": "c14/16",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot",
+   "place": "redsand",
+   "unit": "c14/23",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c15/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "otterdale",
+   "unit": "c15/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c15/2",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thordis",
+   "place": "ere",
+   "unit": "c15/2",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "otterdale",
+   "unit": "c15/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c15/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "ere",
+   "unit": "c16/11",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "swart",
+   "place": "ere",
+   "unit": "c17/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "otter-dale",
+   "unit": "c18/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "otter-dale",
+   "unit": "c18/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c19/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorarin",
+   "place": "dyrafirth",
+   "unit": "c19/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli-the-miser",
+   "place": "otterdale",
+   "unit": "c19/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor",
+   "place": "otterdale",
+   "unit": "c19/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgrim",
+   "place": "otterdale",
+   "unit": "c19/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "otterdale",
+   "unit": "c20/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "torfi-valbrandson",
+   "place": "otterdale",
+   "unit": "c20/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorgrim",
+   "place": "dyrafirth",
+   "unit": "c21/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c22/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "liot-of-moonberg",
+   "place": "moonberg",
+   "unit": "c22/3",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "icefirth",
+   "unit": "c23/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest-oddleifson",
+   "place": "icefirth",
+   "unit": "c23/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "icefirth",
+   "unit": "c23/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c23/1",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "icefirth",
+   "unit": "c23/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "otterdale",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "vadil",
+   "unit": "c23/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "atli",
+   "place": "norway",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "bardstrand",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "vadil",
+   "unit": "c23/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "guest",
+   "place": "norway",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "ere",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "vadil",
+   "unit": "c23/3",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "steinthor-of-ere",
+   "place": "norway",
+   "unit": "c23/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "earl-hakon",
+   "place": "norway",
+   "unit": "c23/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "swarfadardale",
+   "unit": "c24/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "oxdale",
+   "unit": "c24/1",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "howardstead",
+   "unit": "c24/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "biargey",
+   "place": "norway",
+   "unit": "c24/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "norway",
+   "unit": "c24/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "iceland",
+   "unit": "c24/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "howard",
+   "place": "thorhallsdale",
+   "unit": "c24/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "olaf-trygvison",
+   "place": "norway",
+   "unit": "c24/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorhall",
+   "place": "norway",
+   "unit": "c24/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorhall",
+   "place": "iceland",
+   "unit": "c24/2",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "thorhall",
+   "place": "thorhallstead",
+   "unit": "c24/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

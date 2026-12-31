@@ -1,0 +1,75 @@
+// Narrative of an Expedition into Central Australia: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as STURT_EXPEDITION_CENTRAL_AUSTRALIA_ASSETS, DOWNLOAD_BYTES as STURT_EXPEDITION_CENTRAL_AUSTRALIA_DOWNLOAD_BYTES } from '../sources/sturt-expedition-central-australia-source.mjs'
+
+export const WORK = {
+  id: 'sturt-expedition-central-australia',
+  title: 'Narrative of an Expedition into Central Australia',
+  authors: ['Charles Sturt'],
+  originalLanguage: 'eng',
+  firstPublished: 1849,
+  editions: [{
+    id: 'gutenberg-sturt-expedition-central-australia',
+    resourceId: 'sturt-expedition-central-australia',
+    label: 'Project Gutenberg 4976',
+    language: 'eng',
+    format: 'gutenberg-html',
+    encoding: 'declared',
+    textAssetId: STURT_EXPEDITION_CENTRAL_AUSTRALIA_ASSETS[0].id,
+    assetIds: [STURT_EXPEDITION_CENTRAL_AUSTRALIA_ASSETS[0].id],
+    leaveOutDivisions: [
+      'CONTENTS',
+    ],
+    spinePaths: [
+      'narrative-of-an-expedition-into-central/to-the-right-honorable-the-earl', 'narrative-of-an-expedition-into-central/notice', 'v1',
+      'travels-in-australia/c1', 'travels-in-australia/c2', 'travels-in-australia/c3', 'travels-in-australia/c4', 'travels-in-australia/c5',
+      'travels-in-australia/c6', 'travels-in-australia/c7', 'travels-in-australia/c8', 'travels-in-australia/c9', 'v2/c1',
+      'v2/c2', 'v2/c3', 'v2/c4', 'account-of-the-sea-coast-and/c1',
+      'account-of-the-sea-coast-and/c2', 'account-of-the-sea-coast-and/c3', 'account-of-the-sea-coast-and/mr-kennedy-s-survey-of-the',
+      'account-of-the-sea-coast-and/appendix/animals', 'account-of-the-sea-coast-and/appendix/birds',
+      'account-of-the-sea-coast-and/appendix/no-i-list-of-specimens-and', 'account-of-the-sea-coast-and/appendix/no-ii-localities-of-the-different',
+      'account-of-the-sea-coast-and/appendix/botanical-appendix-robert-brown-esq-d',
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'sturt-expedition-central-australia',
+  shelf: { author: 'Charles Sturt', region: 'Oceania', setting: 'South Australia, the Darling and the Stony Desert', startYear: 1844, endYear: 1846 },
+  kind: 'corpus',
+  category: 'travels-and-expeditions',
+  language: 'eng',
+  languageName: 'English',
+  title: 'Narrative of an Expedition into Central Australia',
+  summary: 'Charles Sturt’s narrative of his expedition of 1844 to 1846 from Adelaide up the Darling into the desert at the centre of Australia, with his account of South Australia and the botanical appendix by Robert Brown.',
+  sourceName: 'Project Gutenberg',
+  sourceUrl: 'https://www.gutenberg.org/ebooks/4976',
+  reviewedVersion: 'eBook #4976 as HTML, read on 2026-12-14',
+  publishedVersion: 'eBook #4976 as HTML, read on 2026-12-14',
+  rights: 'Public domain: Charles Sturt died in 1869, and Robert Brown, who wrote the botanical appendix, in 1858; the Project Gutenberg license applies to the ebook file.',
+  attribution: 'Narrative of an Expedition into Central Australia by Charles Sturt; electronic text from Project Gutenberg.',
+  scope: '2 volumes: 13 chapters of the expedition, 3 on South Australia, Kennedy’s survey of the Victoria and an appendix, in 1,549 paragraphs and 215,519 words',
+  estimatedDownloadBytes: STURT_EXPEDITION_CENTRAL_AUSTRALIA_DOWNLOAD_BYTES,
+  requiredDiskBytes: 4_000_000,
+  dependentCapabilities: ['Narrative of an Expedition into Central Australia reading', 'Narrative of an Expedition into Central Australia search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'sturt-expedition-central-australia',
+    editionId: 'gutenberg-sturt-expedition-central-australia',
+    books: 25,
+    firstBook: 'narrative-of-an-expedition-into-central/to-the-right-honorable-the-earl',
+    lastBook: 'account-of-the-sea-coast-and/appendix/botanical-appendix-robert-brown-esq-d',
+    units: 1549,
+    words: 215_519,
+    footnotes: 0,
+    divisionsSha256: '8e1eb2e79c9e8c2e6e56a37a476e188df989004a5b21a6ef5cb394618cbbb86f',
+    title: 'Expedition into Central Australia',
+    author: 'Charles Sturt',
+    samples: [
+      ['narrative-of-an-expedition-into-central/to-the-right-honorable-the-earl', 1, 'MY LORD,'],
+      ['v2/c1', 1, 'REFLECTIONS ON OUR DIFFICULTIES COMMENCE'],
+      ['account-of-the-sea-coast-and/appendix/botanical-appendix-robert-brown-esq-d', 181, 'A still greater reduction of the peculia'],
+    ],
+  },
+  assets: STURT_EXPEDITION_CENTRAL_AUSTRALIA_ASSETS,
+}

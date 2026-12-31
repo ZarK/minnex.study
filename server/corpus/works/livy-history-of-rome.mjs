@@ -1,0 +1,75 @@
+// Livy’s History of Rome: the Work, its edition, and the catalog entry the Library offers it under.
+
+import { ASSETS as LIVY_HISTORY_OF_ROME_ASSETS, DOWNLOAD_BYTES as LIVY_HISTORY_OF_ROME_DOWNLOAD_BYTES, SOURCE_COMMIT as LIVY_HISTORY_OF_ROME_SOURCE_COMMIT } from '../sources/livy-history-of-rome-source.mjs'
+import { divisionRun } from './shared/classical.mjs'
+
+export const WORK = {
+  id: 'livy-history-of-rome',
+  title: 'The History of Rome',
+  originalTitle: 'Ab Urbe Condita',
+  authors: ['Livy'],
+  originalLanguage: 'lat',
+  firstPublished: -27,
+  editions: [{
+    id: 'roberts-perseus-livy',
+    resourceId: 'livy-history-of-rome',
+    label: 'Roberts translation (Perseus TEI)',
+    language: 'eng',
+    format: 'perseus-tei',
+    textAssetId: LIVY_HISTORY_OF_ROME_ASSETS[0].id,
+    assetIds: [LIVY_HISTORY_OF_ROME_ASSETS[0].id],
+    spinePaths: [
+      ...divisionRun('b1/c', 0, 60), ...divisionRun('b2/c', 1, 65), ...divisionRun('b3/c', 1, 72), ...divisionRun('b4/c', 1, 10),
+      ...divisionRun('b4/c', 13, 49), ...divisionRun('b4/c', 51, 61), 'b5/c1', 'b5/c2', ...divisionRun('b5/c', 4, 55), ...divisionRun('b6/c', 1, 15),
+      ...divisionRun('b6/c', 17, 42), ...divisionRun('b7/c', 1, 42), ...divisionRun('b8/c', 1, 5), ...divisionRun('b8/c', 7, 20),
+      ...divisionRun('b8/c', 22, 40), ...divisionRun('b9/c', 1, 46), ...divisionRun('b10/c', 1, 47), ...divisionRun('b21/c', 1, 63),
+      ...divisionRun('b22/c', 1, 61), ...divisionRun('b23/c', 1, 49), ...divisionRun('b24/c', 1, 49), ...divisionRun('b25/c', 1, 41),
+      ...divisionRun('b26/c', 1, 51), ...divisionRun('b27/c', 1, 51), ...divisionRun('b28/c', 1, 46), ...divisionRun('b29/c', 1, 38),
+      ...divisionRun('b30/c', 1, 45), ...divisionRun('b31/c', 1, 49), ...divisionRun('b32/c', 1, 40), ...divisionRun('b33/c', 1, 49),
+      ...divisionRun('b34/c', 1, 62), ...divisionRun('b35/c', 1, 51), ...divisionRun('b36/c', 1, 45), ...divisionRun('b37/c', 1, 60),
+      ...divisionRun('b38/c', 1, 60), ...divisionRun('b39/c', 1, 56), ...divisionRun('b40/c', 1, 59), ...divisionRun('b41/c', 1, 28),
+      ...divisionRun('b42/c', 1, 67), ...divisionRun('b43/c', 1, 23), ...divisionRun('b44/c', 1, 46), ...divisionRun('b45/c', 1, 44),
+    ],
+  }],
+}
+
+export const RESOURCE = {
+  id: 'livy-history-of-rome',
+  shelf: { author: 'Livy', region: 'Europe', setting: 'Italy and the Mediterranean', startYear: -753, endYear: -167 },
+  kind: 'corpus',
+  category: 'classical',
+  language: 'eng',
+  languageName: 'English',
+  title: 'The History of Rome',
+  summary: 'Livy’s history of Rome from its founding: the 35 books that survive, 1 to 10 and 21 to 45, complete in Canon Roberts’s translation.',
+  sourceName: 'Perseus Digital Library',
+  sourceUrl: 'https://github.com/PerseusDL/canonical-latinLit/tree/master/data/phi0914/phi001',
+  reviewedVersion: `canonical-latinLit at commit ${LIVY_HISTORY_OF_ROME_SOURCE_COMMIT.slice(0, 7)}`,
+  publishedVersion: `canonical-latinLit at commit ${LIVY_HISTORY_OF_ROME_SOURCE_COMMIT.slice(0, 7)}`,
+  rights: 'Public domain text: Livy died about 17 and William Masfen Roberts, whose translation was published from 1912, died in 1927, so the text is free in the United States and Norway. The Perseus TEI markup is shared under the Creative Commons Attribution-ShareAlike 4.0 license.',
+  attribution: 'The History of Rome by Livy, translated by Rev. Canon Roberts (J. M. Dent and Sons and E. P. Dutton, from 1912); TEI text from the Perseus Digital Library, Tufts University, CC BY-SA 4.0.',
+  scope: 'The 35 surviving books, 1 to 10 and 21 to 45, in 1,757 chapters, 20,158 sections and 847,835 words, with 464 notes. The ancient summaries of the lost books are not part of this edition',
+  estimatedDownloadBytes: LIVY_HISTORY_OF_ROME_DOWNLOAD_BYTES,
+  requiredDiskBytes: 24_000_000,
+  dependentCapabilities: ['Livy’s History of Rome reading', 'Livy’s History of Rome search'],
+  validator: {
+    kind: 'chaptered-prose',
+    workId: 'livy-history-of-rome',
+    editionId: 'roberts-perseus-livy',
+    books: 1757,
+    firstBook: 'b1/c0',
+    lastBook: 'b45/c44',
+    units: 20158,
+    words: 847835,
+    footnotes: 464,
+    divisionsSha256: '3aa33e75b302014a80aaa3e6f3b343090945a12f9953e10cba4a063c860d6cdf',
+    title: 'History of Rome, books 1-10, 21-45',
+    author: 'Titus Livius (Livy)',
+    samples: [
+      ['b1/c0', 1, 'Whether the task I have undertaken of wr'],
+      ['b27/c41', 1, 'Hannibal assembled the whole of his forc'],
+      ['b45/c44', 21, 'A war in Asia was begun (between Eumenes'],
+    ],
+  },
+  assets: LIVY_HISTORY_OF_ROME_ASSETS,
+}

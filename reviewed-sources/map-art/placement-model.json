@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "coordinateConvention": "EPSG:4326 source cells; geodesic distances in kilometers; canonical Web Mercator tile ownership after global sampling",
+  "sourceResolution": {
+    "terrain": "30 arc-seconds from ETOPO 2022 v1 surface elevation",
+    "historicalLandUse": "5 arc-minutes from HYDE; never described as 1 km historical truth",
+    "ecoregions": "RESOLVE Ecoregions 2017 source polygons",
+    "landAndLakes": "Natural Earth 1:50m generalized land with its separate lake polygons subtracted",
+    "bathymetry": "Natural Earth 1:10m generalized depth polygons",
+    "rivers": "Natural Earth 1:50m generalized river and lake-centerline geometry; a present-day placement guide, not historical hydrography"
+  },
+  "sampling": {
+    "algorithm": "deterministic weighted Poisson-disc over a global metric candidate grid",
+    "seed": "memex-study-world-map-art-v3",
+    "maximumGroundGlyphsPerTile": 300,
+    "maximumVectorTileBytes": 1048576,
+    "revealRankMaximum": 65535
+  },
+  "ecotone": {
+    "featherWidthKm": 20,
+    "boundaryWeight": 0.5,
+    "rule": "Only the two source-neighbor families mix inside the feather band."
+  },
+  "spriteEligibility": {
+    "rule": "A region-specific sprite part is eligible only when every reviewed ecoregion, realm, latitude, and physical-coast restriction for that part matches the source candidate.",
+    "fallback": "Unscoped parts remain eligible so every biome retains deterministic coverage.",
+    "disclosure": "Sprite restrictions prevent region-specific plants and landforms from being shown as generic global vegetation."
+  },
+  "coastalMotifs": {
+    "resolveEcoregion": {
+      "id": "791",
+      "name": "Eastern Mediterranean conifer-broadleaf forests",
+      "source": "RESOLVE Ecoregions 2017"
+    },
+    "coastProbe": "Natural Earth 1:10m bathymetry is sampled at the source candidate and at four points 0.15 latitude-degrees north, south, east, and west, with the east-west offset adjusted by latitude.",
+    "sharedPartRule": "A shared art part remains attributed to its reviewed source family and is eligible in another family only through an explicit RESOLVE ecoregion scope and physical-coast requirement.",
+    "disclosure": "The coast probe is a present-day generalized artistic placement guide, not a reconstruction of a historical shoreline or vegetation survey."
+  },
+  "landUse": {
+    "croplandSuppression": 1,
+    "builtupSuppression": 1,
+    "pastureSuppression": 0.82,
+    "rangelandSuppression": 0.52,
+    "missingBuiltupBehavior": "reject-build"
+  },
+  "terrain": {
+    "treelineModel": "latitude envelope 4200 m at 0–20 degrees, 2600 m at 45 degrees, 900 m at 65 degrees, and 0 m at 78 degrees; linear between anchors",
+    "treelineDisclosure": "Global placement approximation derived from latitude and ETOPO elevation, not an observed historical treeline.",
+    "slopeUnits": "geodesic degrees",
+    "waterMask": "Natural Earth physical land geometry minus Natural Earth lake polygons, not elevation greater than zero",
+    "reliefExtraction": "ETOPO elevation, slope and aspect samples retain local ridge and peak candidates while rejecting hillside points; ridge-segment rotation follows the sampled ridge tangent."
+  },
+  "riparian": {
+    "riverDistance": "Geodesic distance to Natural Earth 1:50m river centerlines",
+    "valleyFloor": "Low-slope land cells on the mapped river corridor act as the deterministic valley-floor and accumulated-flow proxy.",
+    "delta": "Low-slope major-river endpoints near Natural Earth ocean bathymetry switch to flooded-grassland reed art.",
+    "disclosure": "River corridors and endpoint deltas guide artistic density. They do not reconstruct a historical river course, measured flow accumulation, or surveyed wetland boundary."
+  },
+  "registers": {
+    "world": { "fullUntil": 3.6, "fadeOutUntil": 4.4 },
+    "region": { "fadeInFrom": 3.6, "fullFrom": 4.4, "fullUntil": 7.6, "fadeOutUntil": 8.4 },
+    "battle": { "fadeInFrom": 7.6, "fullFrom": 8.4 }
+  },
+  "reliefHandoff": {
+    "hachureFadeOut": [6.6, 8.4],
+    "hillshadeFadeIn": [6.6, 8.4],
+    "rule": "Complementary weights sum to one; both representations are never full strength together."
+  }
+}

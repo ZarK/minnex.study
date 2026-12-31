@@ -1,0 +1,665 @@
+{
+  "format": "minnex.third-party/1",
+  "items": [
+    {
+      "id": "lucide-icons",
+      "name": "Lucide Icons",
+      "kind": "icon",
+      "version": "copied SVGs",
+      "source": "https://lucide.dev/",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "ISC",
+        "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Lucide Icons (ISC; portions from Feather under MIT), Copyright (c) Lucide Contributors."
+      },
+      "notice": "Category line icons used in the Minnex Study interface.",
+      "blocker": null,
+      "paths": ["src/components/icons", "assets/icons/lucide"]
+    },
+    {
+      "id": "whatwg-html-entities",
+      "name": "WHATWG HTML Named Character References",
+      "kind": "data",
+      "version": "Living Standard",
+      "source": "https://html.spec.whatwg.org/entities.json",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Copyright (c) WHATWG (Apple, Google, Mozilla, Microsoft), licensed under CC BY 4.0."
+      },
+      "notice": "Named HTML character reference lookup table used when decoding edition files.",
+      "blocker": null,
+      "paths": ["server/corpus/html-entities.mjs"]
+    },
+    {
+      "id": "archaeoglobe-bundled",
+      "name": "ArchaeoGLOBE Worldwide Human Landscapes",
+      "kind": "data",
+      "version": "Harvard Dataverse 6.0 / 3.0",
+      "source": "https://doi.org/10.7910/DVN/CNCANQ",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "ArchaeoGLOBE Project contributors (CC0 1.0)."
+      },
+      "notice": "Reviewed local copy of ArchaeoGLOBE simplified regions, consensus assessment, and public data tables.",
+      "blocker": null,
+      "paths": ["reviewed-sources/archaeoglobe"]
+    },
+    {
+      "id": "wikidata-landmarks-starter",
+      "name": "Wikidata Landmarks Starter Snapshot",
+      "kind": "data",
+      "version": "2026-08-01",
+      "source": "https://www.wikidata.org/",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Reviewed 28-entity starter landmark snapshot bundled as a local fallback for the world history atlas.",
+      "blocker": null,
+      "paths": ["reviewed-sources/wikidata/wikidata-landmarks-2026-08-01.json"]
+    },
+    {
+      "id": "bible-multilingual-names",
+      "name": "Bible Multilingual Proper Names",
+      "kind": "data",
+      "version": "2026-12-28",
+      "source": "https://www.wikidata.org/",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "CC0-1.0 AND CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Multilingual biblical proper-name forms derived from Wikidata (CC0 1.0), mapped to STEPBible TIPNR (CC BY 4.0) and OpenBible.info (CC BY 4.0)."
+      },
+      "notice": "Cross-language biblical proper-name crosswalk bundled with Minnex Study.",
+      "blocker": null,
+      "paths": ["reviewed-sources/bible-multilingual-names.json"]
+    },
+    {
+      "id": "norse-multilingual-names",
+      "name": "Norse and Norwegian Multilingual Proper Names",
+      "kind": "data",
+      "version": "2026-12-28",
+      "source": "https://www.wikidata.org/",
+      "delivery": "bundled",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Cross-language Norse, Icelandic, and Norwegian proper-name crosswalk bundled with Minnex Study.",
+      "blocker": null,
+      "paths": ["reviewed-sources/norse-multilingual-names.json"]
+    },
+    {
+      "id": "world-terrain-relief",
+      "name": "World Terrain Relief (Mapterhorn and Copernicus DEM GLO-30)",
+      "kind": "map",
+      "version": "2026-12-29",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://mapterhorn.com/attribution/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "(c) Mapterhorn; contains Copernicus DEM GLO-30 data (DLR e.V. 2010-2014, Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA) and open national elevation datasets listed at mapterhorn.com/attribution."
+      },
+      "notice": "Offline Terrarium WebP elevation PMTiles archives (z0-z6 default and z0-z5 compact) hosted on Minnexapp/study-packs.",
+      "blocker": null
+    },
+    {
+      "id": "ohm-offline-packs",
+      "name": "OpenHistoricalMap Offline Map and Borders Packs",
+      "kind": "map",
+      "version": "2026-12-29",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "OpenHistoricalMap contributors (CC0 1.0; feature-level attribution tags preserved where present)."
+      },
+      "notice": "Offline PMTiles v3 MVT vector archive (z0-z9) and dated country borders SQLite index built from the OpenHistoricalMap planet.",
+      "blocker": null
+    },
+    {
+      "id": "wikidata-realms-pack",
+      "name": "Wikidata Realm Names and Dates Snapshot",
+      "kind": "map",
+      "version": "2026-12-30",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Verified realm names, active dates, and succession links hosted on Minnexapp/study-packs with a reviewed local copy.",
+      "blocker": null,
+      "paths": ["reviewed-sources/realms/wikidata-realms-2026-12-30.json"]
+    },
+    {
+      "id": "wikidata-lineage-pack",
+      "name": "Wikidata Rulers and Families Lineage Pack",
+      "kind": "data",
+      "version": "2026-12-30",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Historical rulers, governing offices, reigns, and family links hosted on Minnexapp/study-packs with a reviewed local copy.",
+      "blocker": null,
+      "paths": ["reviewed-sources/lineage/wikidata-lineage-2026-12-30.json.gz"]
+    },
+    {
+      "id": "settlement-claims-pack",
+      "name": "Reviewed Settlement Identities and Capital Periods",
+      "kind": "data",
+      "version": "2026-08-24",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Minnex Study reviewed crosswalk citing Wikidata, Statistics Norway, Store norske leksikon, and the City of Oslo (factual fields only; no source text redistributed)."
+      },
+      "notice": "Reviewed settlement identity and capital-period claims hosted on Minnexapp/study-packs.",
+      "blocker": null,
+      "paths": ["reviewed-sources/settlements/settlement-claims-2026-08-24.json"]
+    },
+    {
+      "id": "world-settlement-art-pack",
+      "name": "City and Settlement Art Pack",
+      "kind": "map",
+      "version": "2026-08-25",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "LicenseRef-Minnex-Study-Art AND CC0-1.0 AND CC-BY-3.0 AND CC-BY-SA-3.0 AND LicenseRef-Public-Domain",
+        "url": "https://github.com/minnexapp/study-packs/releases/tag/map-packs-2026-12-29",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Minnex Study project art (AGPL-3.0-or-later); Wikidata contributors (CC0 1.0); Pleiades contributors (CC BY 3.0); UNESCO World Heritage Centre (CC BY-SA 3.0 IGO); The New Student's Reference Work via Wikimedia Commons (Public Domain)."
+      },
+      "notice": "Reviewed SQLite pack of 2,280 period architectural city portraits and engraved map decorations hosted on Minnexapp/study-packs.",
+      "blocker": null,
+      "paths": ["reviewed-sources/settlement-art"]
+    },
+    {
+      "id": "work-names-packs",
+      "name": "Corpus Work Names Packs (JSON, TEI P5, and LPF)",
+      "kind": "data",
+      "version": "names-2026-12-31",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/names-2026-12-31",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Prepared by Minnex from public-domain texts with zero prose excerpts; identities and coordinates from Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Per-work people, places, events, and groups packs hosted on Minnexapp/study-packs.",
+      "blocker": null,
+      "paths": ["reviewed-sources/work-names"]
+    },
+    {
+      "id": "kransen-produced-text",
+      "name": "Kransen (Sigrid Undset, 1920) Produced Text",
+      "kind": "corpus",
+      "version": "texts-2026-12-15",
+      "source": "https://github.com/minnexapp/study-packs/releases/tag/texts-2026-12-15",
+      "delivery": "hosted",
+      "license": {
+        "spdx": "LicenseRef-Public-Domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Kransen by Sigrid Undset (1920, public domain), prepared by Minnex from the National Library of Norway scan."
+      },
+      "notice": "Public-domain Norwegian text prepared by Minnex and hosted on Minnexapp/study-packs.",
+      "blocker": null,
+      "paths": ["reviewed-sources/produced-texts/kransen/kransen.txt"]
+    },
+    {
+      "id": "cliopatria",
+      "name": "Cliopatria Worldwide Historical Realms",
+      "kind": "map",
+      "version": "ad28a691",
+      "source": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Cliopatria, Seshat Global History Databank contributors (CC BY 4.0)."
+      },
+      "notice": "Worldwide historical realm and country boundaries from 3400 BCE through 2024 CE.",
+      "blocker": null
+    },
+    {
+      "id": "natural-earth",
+      "name": "Natural Earth Physical and Cultural Vectors",
+      "kind": "map",
+      "version": "5.1.2",
+      "source": "https://www.naturalearthdata.com/",
+      "delivery": "download",
+      "license": {
+        "spdx": "LicenseRef-Public-Domain",
+        "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Natural Earth (public domain)."
+      },
+      "notice": "Physical land, ocean, coastline, lakes, rivers, marine names, countries, and populated places layers.",
+      "blocker": null
+    },
+    {
+      "id": "pleiades",
+      "name": "Pleiades Ancient Places Gazetteer",
+      "kind": "map",
+      "version": "4.1",
+      "source": "https://pleiades.stoa.org/",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Pleiades contributors (CC BY 3.0)."
+      },
+      "notice": "Ancient cities, sites, and historical place names across the Mediterranean and Near East.",
+      "blocker": null
+    },
+    {
+      "id": "p3k14c",
+      "name": "p3k14c Archaeological Radiocarbon Database",
+      "kind": "data",
+      "version": "f61462b",
+      "source": "https://github.com/people3k/p3k14c",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Bird et al., p3k14c: a synthetic global database of archaeological radiocarbon dates (CC0 1.0)."
+      },
+      "notice": "Global archaeological radiocarbon samples with publicly obscured coordinates rendered as density clusters.",
+      "blocker": null
+    },
+    {
+      "id": "intcal20",
+      "name": "IntCal20, SHCal20, and Marine20 Calibration Curves",
+      "kind": "data",
+      "version": "2020",
+      "source": "https://www.intcal.org/curves.html",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://doi.org/10.1017/RDC.2020.41",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "IntCal20, SHCal20, and Marine20 curve authors (CC BY 4.0)."
+      },
+      "notice": "Radiocarbon-to-calendar calibration curves used for deep-time archaeological records.",
+      "blocker": null
+    },
+    {
+      "id": "ohm-map-style-and-glyphs",
+      "name": "OpenHistoricalMap Style Snapshot and Map Lettering Glyphs",
+      "kind": "map",
+      "version": "f8e79988",
+      "source": "https://github.com/OpenHistoricalMap/map-styles",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC0-1.0 AND OFL-1.1",
+        "url": "https://wiki.openstreetmap.org/wiki/Open_Historical_Map/Reuse",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "OpenHistoricalMap style (CC0 1.0); OpenHistorical map lettering built from Open Sans (Copyright 2020 The Open Sans Project Authors, OFL 1.1) and GNU Unifont (OFL 1.1)."
+      },
+      "notice": "Map style snapshot and local PBF map lettering glyph ranges.",
+      "blocker": null
+    },
+    {
+      "id": "reba-settlements",
+      "name": "Reba, Reitsma, and Seto Historical City Populations (Chandler and Modelski)",
+      "kind": "data",
+      "version": "2016 (Chandler v3, Modelski v2/v3)",
+      "source": "https://doi.org/10.1038/sdata.2016.34",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Reba, M., Reitsma, F. and Seto, K. C. (2016), Scientific Data 3, 160034 (Chandler v3, Modelski Ancient v2, Modelski Modern v3, CC BY 4.0)."
+      },
+      "notice": "Historical city population observations from 3700 BCE through 2000 CE.",
+      "blocker": null
+    },
+    {
+      "id": "stepbible-openbible",
+      "name": "STEPBible Data and OpenBible.info Bible Geocoding Data",
+      "kind": "data",
+      "version": "b86d26c / 7eb18a5",
+      "source": "https://github.com/STEPBible/STEPBible-Data",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-4.0 AND ODbL-1.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "STEP Bible (CC BY 4.0); OpenBible.info Bible Geocoding Data (CC BY 4.0; embedded OpenStreetMap geometry ODbL 1.0)."
+      },
+      "notice": "Optional biblical people, places, alignments, and geocoding datasets downloaded from upstream repositories.",
+      "blocker": null
+    },
+    {
+      "id": "ancient-geographies-odyssey",
+      "name": "Ancient Geographies Odyssey Annotations",
+      "kind": "data",
+      "version": "10.5281/zenodo.17591343",
+      "source": "https://doi.org/10.5281/zenodo.17591343",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Palladino, Bailey, Kemp, Russell, and the Ancient Geographies project (CC BY 4.0)."
+      },
+      "notice": "Line-by-line index of people and mapped places in the Greek Odyssey.",
+      "blocker": null
+    },
+    {
+      "id": "perseus-odyssey",
+      "name": "Perseus Digital Library Canonical Greek and Latin Literature",
+      "kind": "corpus",
+      "version": "0a333ddb",
+      "source": "https://github.com/PerseusDL/canonical-greekLit",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Perseus Digital Library contributors (CC BY-SA 4.0)."
+      },
+      "notice": "Classical Greek and Latin editions downloaded directly from Perseus Digital Library repositories.",
+      "blocker": null
+    },
+    {
+      "id": "ebible-corpora",
+      "name": "eBible.org Scripture Editions",
+      "kind": "corpus",
+      "version": "2026 pinned snapshots",
+      "source": "https://ebible.org/",
+      "delivery": "download",
+      "license": {
+        "spdx": "LicenseRef-Public-Domain AND CC-BY-SA-4.0 AND CC-BY-ND-4.0 AND CC-BY-NC-ND-4.0",
+        "url": "https://ebible.org/",
+        "commercial": "restricted",
+        "limits": ["Individual scripture editions carry Public Domain, CC BY-SA 4.0, CC BY-ND 4.0, or non-commercial CC BY-NC-ND 4.0 terms displayed per edition in the Library."],
+        "territories": [],
+        "attribution": "Supplied by eBible.org; individual translator and publisher attributions are displayed per edition in the Library."
+      },
+      "notice": "Multilingual scripture editions downloaded directly from eBible.org by the user.",
+      "blocker": null
+    },
+    {
+      "id": "public-domain-literature-corpora",
+      "name": "Public Domain Literature and Historical Texts",
+      "kind": "corpus",
+      "version": "2026 pinned editions",
+      "source": "https://standardebooks.org/",
+      "delivery": "download",
+      "license": {
+        "spdx": "LicenseRef-Public-Domain AND CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Individual authors, translators, and digital libraries (Standard Ebooks CC0, Project Gutenberg, Wikisource, Project Runeberg, SagaDB, Internet Archive) are credited per work in the Library."
+      },
+      "notice": "Optional historical literature, chronicles, and sagas downloaded directly from public digital libraries.",
+      "blocker": null
+    },
+    {
+      "id": "wikidata-world-landmarks",
+      "name": "Worldwide Landmark Places (Wikidata)",
+      "kind": "map",
+      "version": "2026-08-02",
+      "source": "https://www.wikidata.org/",
+      "delivery": "download",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Region-balanced historical landmarks across all continents.",
+      "blocker": null
+    },
+    {
+      "id": "openhistoricalmap-live-tiles",
+      "name": "OpenHistoricalMap Live Vector Tiles",
+      "kind": "service",
+      "version": "live",
+      "source": "https://www.openhistoricalmap.org/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC0-1.0 AND ODbL-1.0",
+        "url": "https://wiki.openstreetmap.org/wiki/Open_Historical_Map/Reuse",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "OpenHistoricalMap contributors (CC0 1.0); OpenStreetMap contributors for OSM-derived layers (ODbL 1.0)."
+      },
+      "notice": "Optional live historical vector tile overlay filtered by year.",
+      "blocker": null
+    },
+    {
+      "id": "mapterhorn-live-terrain",
+      "name": "Mapterhorn Live Terrain Elevation Tiles",
+      "kind": "service",
+      "version": "live",
+      "source": "https://mapterhorn.com/attribution/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://mapterhorn.com/attribution/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "(c) Mapterhorn; retain source-specific credits listed at mapterhorn.com/attribution."
+      },
+      "notice": "Optional live Terrarium WebP terrain hillshading tiles cached locally on demand.",
+      "blocker": null
+    },
+    {
+      "id": "nasa-gibs",
+      "name": "NASA GIBS Satellite and Earth Science Layers",
+      "kind": "service",
+      "version": "live",
+      "source": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/data-use-policy",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "NASA Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS); SEDAC/CIESIN for Croplands 2000."
+      },
+      "notice": "Optional satellite, bathymetry, land-cover, vegetation, climate, and soil moisture background layers.",
+      "blocker": null
+    },
+    {
+      "id": "esa-worldcover-worldcereal",
+      "name": "ESA WorldCover 2021 and WorldCereal 2021 (Terrascope)",
+      "kind": "service",
+      "version": "2021",
+      "source": "https://esa-worldcover.org/en/data-access",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "ESA WorldCover 2021 and ESA WorldCereal 2021, containing modified Copernicus Sentinel data (2021)."
+      },
+      "notice": "Optional 10 m regional land-cover and crop classification map layers.",
+      "blocker": null
+    },
+    {
+      "id": "isric-soilgrids",
+      "name": "ISRIC SoilGrids 2.0",
+      "kind": "service",
+      "version": "2.0",
+      "source": "https://docs.isric.org/globaldata/soilgrids/index.html",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "SoilGrids 2.0, ISRIC - World Soil Information (CC BY 4.0)."
+      },
+      "notice": "Optional topsoil pH WMS background layer.",
+      "blocker": null
+    },
+    {
+      "id": "wikipedia-live-preview",
+      "name": "Wikipedia REST Summary Preview",
+      "kind": "service",
+      "version": "live",
+      "source": "https://www.wikipedia.org/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikipedia contributors (CC BY-SA 4.0)."
+      },
+      "notice": "Optional online article summary previews for people and places.",
+      "blocker": null
+    },
+    {
+      "id": "wikidata-live-preview",
+      "name": "Wikidata Live Entity Preview",
+      "kind": "service",
+      "version": "live",
+      "source": "https://www.wikidata.org/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Wikidata contributors (CC0 1.0)."
+      },
+      "notice": "Optional online entity previews when inspecting people, places, and realms.",
+      "blocker": null
+    },
+    {
+      "id": "pleiades-live-preview",
+      "name": "Pleiades Live Place Preview",
+      "kind": "service",
+      "version": "live",
+      "source": "https://pleiades.stoa.org/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Pleiades contributors (CC BY 3.0)."
+      },
+      "notice": "Optional online Pleiades gazetteer previews.",
+      "blocker": null
+    },
+    {
+      "id": "seshat-live-preview",
+      "name": "Seshat Global History Databank Preview",
+      "kind": "service",
+      "version": "live",
+      "source": "https://seshat-db.com/",
+      "delivery": "service",
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "commercial": "allowed",
+        "limits": [],
+        "territories": [],
+        "attribution": "Seshat Global History Databank contributors (CC BY-SA 4.0)."
+      },
+      "notice": "Optional online polity variable previews from Seshat.",
+      "blocker": null
+    }
+  ]
+}

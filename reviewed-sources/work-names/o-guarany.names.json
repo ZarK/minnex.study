@@ -1,0 +1,5935 @@
+{
+ "format": "minnex.work-names/3",
+ "workId": "o-guarany",
+ "editionId": "portuguese-gutenberg-o-guarany",
+ "builder": {
+  "id": "minnex-work-names",
+  "version": 3
+ },
+ "model": {
+  "id": "gemma-4-26b-a4b-it",
+  "via": "Direct OpenAI-compatible HTTP"
+ },
+ "data": [
+  {
+   "id": "wikidata",
+   "version": "items as read on or before 2026-12-30",
+   "rights": "CC0 1.0",
+   "attribution": "Wikidata contributors.",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "builtAt": "2026-12-30",
+ "setting": {
+  "startYear": 1604,
+  "endYear": 1604
+ },
+ "paratextExcluded": true,
+ "counts": {
+  "people": 93,
+  "places": 45,
+  "events": 2,
+  "groups": 14,
+  "identified": 3,
+  "located": 18,
+  "relations": 97
+ },
+ "quality": {
+  "method": "An independent reading of three chapters (start, middle, end) by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.",
+  "chapters": [
+   "primeira-parte-os-aventureiros/c1",
+   "p2/c14",
+   "notas-do-tomo-segundo"
+  ],
+  "reference": {
+   "names": 35,
+   "recurring": 15
+  },
+  "coverage": 1,
+  "correctness": 0.975,
+  "checkedEntries": 40
+ },
+ "people": [
+  {
+   "key": "pery",
+   "label": "Pery",
+   "matchNames": [
+    "Pery de braços cruzados",
+    "Pery"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c5/41",
+    "primeira-parte-os-aventureiros/c5/55",
+    "primeira-parte-os-aventureiros/c7/36",
+    "primeira-parte-os-aventureiros/c7/49",
+    "primeira-parte-os-aventureiros/c7/71",
+    "primeira-parte-os-aventureiros/c7/80",
+    "primeira-parte-os-aventureiros/c8/49",
+    "primeira-parte-os-aventureiros/c8/56",
+    "primeira-parte-os-aventureiros/c9/9",
+    "primeira-parte-os-aventureiros/c9/12",
+    "primeira-parte-os-aventureiros/c9/27",
+    "primeira-parte-os-aventureiros/c9/33",
+    "primeira-parte-os-aventureiros/c10/2",
+    "primeira-parte-os-aventureiros/c10/6",
+    "primeira-parte-os-aventureiros/c10/8",
+    "primeira-parte-os-aventureiros/c10/9",
+    "primeira-parte-os-aventureiros/c10/12",
+    "primeira-parte-os-aventureiros/c10/14",
+    "primeira-parte-os-aventureiros/c10/16",
+    "primeira-parte-os-aventureiros/c10/18",
+    "primeira-parte-os-aventureiros/c10/23",
+    "primeira-parte-os-aventureiros/c10/27",
+    "primeira-parte-os-aventureiros/c10/29",
+    "primeira-parte-os-aventureiros/c10/31",
+    "primeira-parte-os-aventureiros/c10/32",
+    "primeira-parte-os-aventureiros/c10/33",
+    "primeira-parte-os-aventureiros/c10/39",
+    "primeira-parte-os-aventureiros/c10/42",
+    "primeira-parte-os-aventureiros/c10/46",
+    "primeira-parte-os-aventureiros/c10/50",
+    "primeira-parte-os-aventureiros/c10/51",
+    "primeira-parte-os-aventureiros/c10/52",
+    "primeira-parte-os-aventureiros/c10/54",
+    "primeira-parte-os-aventureiros/c10/55",
+    "primeira-parte-os-aventureiros/c10/57",
+    "primeira-parte-os-aventureiros/c10/60",
+    "primeira-parte-os-aventureiros/c10/64",
+    "primeira-parte-os-aventureiros/c10/66",
+    "primeira-parte-os-aventureiros/c10/73",
+    "primeira-parte-os-aventureiros/c10/77",
+    "primeira-parte-os-aventureiros/c11/24",
+    "primeira-parte-os-aventureiros/c11/27",
+    "primeira-parte-os-aventureiros/c11/32",
+    "primeira-parte-os-aventureiros/c11/35",
+    "primeira-parte-os-aventureiros/c11/37",
+    "primeira-parte-os-aventureiros/c11/44",
+    "primeira-parte-os-aventureiros/c11/47",
+    "primeira-parte-os-aventureiros/c11/53",
+    "primeira-parte-os-aventureiros/c11/57",
+    "primeira-parte-os-aventureiros/c11/60",
+    "primeira-parte-os-aventureiros/c11/62",
+    "primeira-parte-os-aventureiros/c12/2",
+    "primeira-parte-os-aventureiros/c12/55",
+    "primeira-parte-os-aventureiros/c12/57",
+    "primeira-parte-os-aventureiros/c12/66",
+    "primeira-parte-os-aventureiros/c12/81",
+    "primeira-parte-os-aventureiros/c13/5",
+    "primeira-parte-os-aventureiros/c13/27",
+    "primeira-parte-os-aventureiros/c13/36",
+    "primeira-parte-os-aventureiros/c13/48",
+    "primeira-parte-os-aventureiros/c13/54",
+    "primeira-parte-os-aventureiros/c13/56",
+    "primeira-parte-os-aventureiros/c13/63",
+    "primeira-parte-os-aventureiros/c14/1",
+    "primeira-parte-os-aventureiros/c14/4",
+    "primeira-parte-os-aventureiros/c14/10",
+    "primeira-parte-os-aventureiros/c14/13",
+    "primeira-parte-os-aventureiros/c14/18",
+    "primeira-parte-os-aventureiros/c14/24",
+    "primeira-parte-os-aventureiros/c14/27",
+    "primeira-parte-os-aventureiros/c14/29",
+    "primeira-parte-os-aventureiros/c14/35",
+    "primeira-parte-os-aventureiros/c14/38",
+    "primeira-parte-os-aventureiros/c14/43",
+    "primeira-parte-os-aventureiros/c14/47",
+    "primeira-parte-os-aventureiros/c14/51",
+    "primeira-parte-os-aventureiros/c14/52",
+    "primeira-parte-os-aventureiros/c14/54",
+    "primeira-parte-os-aventureiros/c14/59",
+    "primeira-parte-os-aventureiros/c14/63",
+    "p2/c2/29",
+    "p2/c2/31",
+    "p2/c2/37",
+    "p2/c2/39",
+    "p2/c2/41",
+    "p2/c2/43",
+    "p2/c2/45",
+    "p2/c2/47",
+    "p2/c2/49",
+    "p2/c2/50",
+    "p2/c2/51",
+    "p2/c2/54",
+    "p2/c2/55",
+    "p2/c2/56",
+    "p2/c2/58",
+    "p2/c2/59",
+    "p2/c2/62",
+    "p2/c2/64",
+    "p2/c2/66",
+    "p2/c2/68",
+    "p2/c2/71",
+    "p2/c2/72",
+    "p2/c2/73",
+    "p2/c2/75",
+    "p2/c2/76",
+    "p2/c2/77",
+    "p2/c2/78",
+    "p2/c2/79",
+    "p2/c2/80",
+    "p2/c2/85",
+    "p2/c2/86",
+    "p2/c2/89",
+    "p2/c2/90",
+    "p2/c2/92",
+    "p2/c2/94",
+    "p2/c2/99",
+    "p2/c2/100",
+    "p2/c3/1",
+    "p2/c3/5",
+    "p2/c3/6",
+    "p2/c4/1",
+    "p2/c4/8",
+    "p2/c4/10",
+    "p2/c4/13",
+    "p2/c4/19",
+    "p2/c4/20",
+    "p2/c4/22",
+    "p2/c4/26",
+    "p2/c4/29",
+    "p2/c4/36",
+    "p2/c4/38",
+    "p2/c4/41",
+    "p2/c4/46",
+    "p2/c4/47",
+    "p2/c4/48",
+    "p2/c4/50",
+    "p2/c4/51",
+    "p2/c4/52",
+    "p2/c4/55",
+    "p2/c4/61",
+    "p2/c4/66",
+    "p2/c4/73",
+    "p2/c4/76",
+    "p2/c4/78",
+    "p2/c4/79",
+    "p2/c4/80",
+    "p2/c4/81",
+    "p2/c4/83",
+    "p2/c4/86",
+    "p2/c4/89",
+    "p2/c4/90",
+    "p2/c4/91",
+    "p2/c4/93",
+    "p2/c4/97",
+    "p2/c4/103",
+    "p2/c4/105",
+    "p2/c4/109",
+    "p2/c4/118",
+    "p2/c5/28",
+    "p2/c5/29",
+    "p2/c5/30",
+    "p2/c6/5",
+    "p2/c6/9",
+    "p2/c6/14",
+    "p2/c6/24",
+    "p2/c6/31",
+    "p2/c6/35",
+    "p2/c6/37",
+    "p2/c6/38",
+    "p2/c6/40",
+    "p2/c6/42",
+    "p2/c6/44",
+    "p2/c6/46",
+    "p2/c6/48",
+    "p2/c6/50",
+    "p2/c6/51",
+    "p2/c6/52",
+    "p2/c6/64",
+    "p2/c6/66",
+    "p2/c6/72",
+    "p2/c6/74",
+    "p2/c6/75",
+    "p2/c6/76",
+    "p2/c6/77",
+    "p2/c6/79",
+    "p2/c6/80",
+    "p2/c6/81",
+    "p2/c6/91",
+    "p2/c7/1",
+    "p2/c7/6",
+    "p2/c7/10",
+    "p2/c7/13",
+    "p2/c7/17",
+    "p2/c7/20",
+    "p2/c7/22",
+    "p2/c7/24",
+    "p2/c7/29",
+    "p2/c7/33",
+    "p2/c7/37",
+    "p2/c7/40",
+    "p2/c7/44",
+    "p2/c7/54",
+    "p2/c7/62",
+    "p2/c7/68",
+    "p2/c7/70",
+    "p2/c7/72",
+    "p2/c7/76",
+    "p2/c7/78",
+    "p2/c7/82",
+    "p2/c7/93",
+    "p2/c7/94",
+    "p2/c7/97",
+    "p2/c7/101",
+    "p2/c8/5",
+    "p2/c8/10",
+    "p2/c8/11",
+    "p2/c8/17",
+    "p2/c8/19",
+    "p2/c8/24",
+    "p2/c8/26",
+    "p2/c8/28",
+    "p2/c8/30",
+    "p2/c8/31",
+    "p2/c8/44",
+    "p2/c9/38",
+    "p2/c9/50",
+    "p2/c9/63",
+    "p2/c9/66",
+    "p2/c9/72",
+    "p2/c9/76",
+    "p2/c9/78",
+    "p2/c9/80",
+    "p2/c9/81",
+    "p2/c9/86",
+    "p2/c9/88",
+    "p2/c10/1",
+    "p2/c10/2",
+    "p2/c10/4",
+    "p2/c10/7",
+    "p2/c10/10",
+    "p2/c10/11",
+    "p2/c10/14",
+    "p2/c10/16",
+    "p2/c10/23",
+    "p2/c10/25",
+    "p2/c10/27",
+    "p2/c10/29",
+    "p2/c10/31",
+    "p2/c10/34",
+    "p2/c10/36",
+    "p2/c10/37",
+    "p2/c10/38",
+    "p2/c10/41",
+    "p2/c10/45",
+    "p2/c10/47",
+    "p2/c10/49",
+    "p2/c10/53",
+    "p2/c10/56",
+    "p2/c10/70",
+    "p2/c10/73",
+    "p2/c10/75",
+    "p2/c10/81",
+    "p2/c12/57",
+    "p2/c12/59",
+    "p2/c12/61",
+    "p2/c12/66",
+    "p2/c12/67",
+    "p2/c12/68",
+    "p2/c12/69",
+    "p2/c12/74",
+    "p2/c12/76",
+    "p2/c12/81",
+    "p2/c13/2",
+    "p2/c13/22",
+    "p2/c13/71",
+    "p2/c13/79",
+    "p2/c13/84",
+    "p2/c13/87",
+    "p2/c13/90",
+    "p2/c14/1",
+    "p2/c14/13",
+    "p2/c14/14",
+    "p2/c14/22",
+    "p2/c14/24",
+    "p2/c14/28",
+    "p2/c14/32",
+    "p2/c14/34",
+    "p2/c14/39",
+    "p2/c14/40",
+    "p2/c14/43",
+    "p2/c14/46",
+    "p2/c14/48",
+    "p2/c14/49",
+    "p2/c14/54",
+    "p2/c14/57",
+    "p2/c14/59",
+    "p2/c14/61",
+    "p2/c14/63",
+    "p2/c14/64",
+    "p2/c14/66",
+    "p2/c14/67",
+    "p2/c14/70",
+    "p2/c14/71",
+    "p2/c14/76",
+    "p2/c14/78",
+    "p2/c14/80",
+    "p2/c14/82",
+    "notas-do-tomo-primeiro/30",
+    "terceira-parte-os-aymores/c1/3",
+    "terceira-parte-os-aymores/c2/1",
+    "terceira-parte-os-aymores/c2/5",
+    "terceira-parte-os-aymores/c2/7",
+    "terceira-parte-os-aymores/c2/9",
+    "terceira-parte-os-aymores/c2/10",
+    "terceira-parte-os-aymores/c2/12",
+    "terceira-parte-os-aymores/c2/15",
+    "terceira-parte-os-aymores/c2/17",
+    "terceira-parte-os-aymores/c2/19",
+    "terceira-parte-os-aymores/c2/22",
+    "terceira-parte-os-aymores/c2/24",
+    "terceira-parte-os-aymores/c2/30",
+    "terceira-parte-os-aymores/c2/32",
+    "terceira-parte-os-aymores/c2/34",
+    "terceira-parte-os-aymores/c2/38",
+    "terceira-parte-os-aymores/c2/40",
+    "terceira-parte-os-aymores/c2/43",
+    "terceira-parte-os-aymores/c2/48",
+    "terceira-parte-os-aymores/c2/55",
+    "terceira-parte-os-aymores/c2/56",
+    "terceira-parte-os-aymores/c2/59",
+    "terceira-parte-os-aymores/c2/62",
+    "terceira-parte-os-aymores/c2/66",
+    "terceira-parte-os-aymores/c2/68",
+    "terceira-parte-os-aymores/c4/68",
+    "terceira-parte-os-aymores/c5/5",
+    "terceira-parte-os-aymores/c5/9",
+    "terceira-parte-os-aymores/c5/11",
+    "terceira-parte-os-aymores/c5/20",
+    "terceira-parte-os-aymores/c5/23",
+    "terceira-parte-os-aymores/c5/26",
+    "terceira-parte-os-aymores/c5/27",
+    "terceira-parte-os-aymores/c5/28",
+    "terceira-parte-os-aymores/c5/33",
+    "terceira-parte-os-aymores/c5/36",
+    "terceira-parte-os-aymores/c5/41",
+    "terceira-parte-os-aymores/c5/43",
+    "terceira-parte-os-aymores/c5/49",
+    "terceira-parte-os-aymores/c5/52",
+    "terceira-parte-os-aymores/c5/55",
+    "terceira-parte-os-aymores/c5/57",
+    "terceira-parte-os-aymores/c5/60",
+    "terceira-parte-os-aymores/c5/62",
+    "terceira-parte-os-aymores/c5/73",
+    "terceira-parte-os-aymores/c6/1",
+    "terceira-parte-os-aymores/c6/4",
+    "terceira-parte-os-aymores/c6/22",
+    "terceira-parte-os-aymores/c6/31",
+    "terceira-parte-os-aymores/c6/60",
+    "terceira-parte-os-aymores/c7/24",
+    "terceira-parte-os-aymores/c7/44",
+    "terceira-parte-os-aymores/c7/46",
+    "terceira-parte-os-aymores/c7/51",
+    "terceira-parte-os-aymores/c7/55",
+    "terceira-parte-os-aymores/c7/57",
+    "terceira-parte-os-aymores/c8/10",
+    "terceira-parte-os-aymores/c8/20",
+    "terceira-parte-os-aymores/c8/23",
+    "terceira-parte-os-aymores/c8/25",
+    "terceira-parte-os-aymores/c8/27",
+    "terceira-parte-os-aymores/c8/29",
+    "terceira-parte-os-aymores/c9/40",
+    "terceira-parte-os-aymores/c9/44",
+    "terceira-parte-os-aymores/c9/47",
+    "terceira-parte-os-aymores/c9/49",
+    "terceira-parte-os-aymores/c9/53",
+    "terceira-parte-os-aymores/c9/57",
+    "terceira-parte-os-aymores/c9/61",
+    "terceira-parte-os-aymores/c9/67",
+    "terceira-parte-os-aymores/c9/70",
+    "terceira-parte-os-aymores/c9/72",
+    "terceira-parte-os-aymores/c9/74",
+    "terceira-parte-os-aymores/c9/78",
+    "terceira-parte-os-aymores/c9/80",
+    "terceira-parte-os-aymores/c9/82",
+    "terceira-parte-os-aymores/c9/86",
+    "terceira-parte-os-aymores/c10/1",
+    "terceira-parte-os-aymores/c10/13",
+    "terceira-parte-os-aymores/c11/1",
+    "terceira-parte-os-aymores/c11/4",
+    "terceira-parte-os-aymores/c11/8",
+    "terceira-parte-os-aymores/c11/10",
+    "terceira-parte-os-aymores/c11/17",
+    "terceira-parte-os-aymores/c11/20",
+    "terceira-parte-os-aymores/c11/21",
+    "terceira-parte-os-aymores/c11/22",
+    "terceira-parte-os-aymores/c11/52",
+    "terceira-parte-os-aymores/c11/54",
+    "terceira-parte-os-aymores/c11/59",
+    "terceira-parte-os-aymores/c11/62",
+    "terceira-parte-os-aymores/c12/9",
+    "terceira-parte-os-aymores/c12/10",
+    "terceira-parte-os-aymores/c12/19",
+    "terceira-parte-os-aymores/c12/24",
+    "terceira-parte-os-aymores/c12/26",
+    "terceira-parte-os-aymores/c12/31",
+    "terceira-parte-os-aymores/c12/36",
+    "terceira-parte-os-aymores/c12/37",
+    "terceira-parte-os-aymores/c12/41",
+    "terceira-parte-os-aymores/c12/46",
+    "terceira-parte-os-aymores/c12/48",
+    "terceira-parte-os-aymores/c12/50",
+    "terceira-parte-os-aymores/c12/52",
+    "terceira-parte-os-aymores/c12/55",
+    "terceira-parte-os-aymores/c12/56",
+    "terceira-parte-os-aymores/c12/58",
+    "terceira-parte-os-aymores/c12/59",
+    "terceira-parte-os-aymores/c12/61",
+    "terceira-parte-os-aymores/c12/64",
+    "terceira-parte-os-aymores/c12/66",
+    "terceira-parte-os-aymores/c12/70",
+    "terceira-parte-os-aymores/c12/73",
+    "terceira-parte-os-aymores/c12/74",
+    "terceira-parte-os-aymores/c12/76",
+    "terceira-parte-os-aymores/c12/78",
+    "terceira-parte-os-aymores/c12/80",
+    "terceira-parte-os-aymores/c13/33",
+    "terceira-parte-os-aymores/c13/40",
+    "terceira-parte-os-aymores/c13/43",
+    "terceira-parte-os-aymores/c13/46",
+    "terceira-parte-os-aymores/c13/47",
+    "terceira-parte-os-aymores/c13/48",
+    "terceira-parte-os-aymores/c13/51",
+    "terceira-parte-os-aymores/c13/54",
+    "terceira-parte-os-aymores/c14/1",
+    "terceira-parte-os-aymores/c14/2",
+    "terceira-parte-os-aymores/c14/5",
+    "terceira-parte-os-aymores/c14/10",
+    "terceira-parte-os-aymores/c14/15",
+    "terceira-parte-os-aymores/c14/16",
+    "terceira-parte-os-aymores/c14/17",
+    "terceira-parte-os-aymores/c14/19",
+    "terceira-parte-os-aymores/c14/22",
+    "terceira-parte-os-aymores/c14/24",
+    "terceira-parte-os-aymores/c14/25",
+    "terceira-parte-os-aymores/c14/28",
+    "terceira-parte-os-aymores/c14/30",
+    "terceira-parte-os-aymores/c14/32",
+    "terceira-parte-os-aymores/c14/35",
+    "terceira-parte-os-aymores/c14/37",
+    "terceira-parte-os-aymores/c14/42",
+    "terceira-parte-os-aymores/c14/44",
+    "p4/c2/1",
+    "p4/c2/4",
+    "p4/c2/6",
+    "p4/c2/8",
+    "p4/c2/10",
+    "p4/c2/13",
+    "p4/c2/15",
+    "p4/c2/17",
+    "p4/c2/23",
+    "p4/c2/27",
+    "p4/c2/28",
+    "p4/c2/36",
+    "p4/c2/39",
+    "p4/c2/42",
+    "p4/c2/43",
+    "p4/c2/57",
+    "p4/c2/60",
+    "p4/c2/63",
+    "p4/c2/66",
+    "p4/c3/4",
+    "p4/c3/7",
+    "p4/c3/8",
+    "p4/c3/10",
+    "p4/c3/12",
+    "p4/c3/23",
+    "p4/c3/72",
+    "p4/c3/77",
+    "p4/c3/78",
+    "p4/c3/80",
+    "p4/c4/1",
+    "p4/c4/5",
+    "p4/c4/6",
+    "p4/c4/8",
+    "p4/c4/10",
+    "p4/c4/13",
+    "p4/c4/14",
+    "p4/c4/16",
+    "p4/c4/17",
+    "p4/c4/19",
+    "p4/c4/21",
+    "p4/c4/24",
+    "p4/c4/33",
+    "p4/c4/36",
+    "p4/c4/39",
+    "p4/c4/42",
+    "p4/c4/45",
+    "p4/c4/46",
+    "p4/c4/50",
+    "p4/c4/52",
+    "p4/c4/53",
+    "p4/c4/56",
+    "p4/c4/58",
+    "p4/c4/61",
+    "p4/c4/62",
+    "p4/c4/65",
+    "p4/c4/68",
+    "p4/c5/2",
+    "p4/c5/6",
+    "p4/c5/9",
+    "p4/c5/11",
+    "p4/c5/14",
+    "p4/c5/18",
+    "p4/c5/19",
+    "p4/c5/23",
+    "p4/c5/25",
+    "p4/c5/29",
+    "p4/c5/38",
+    "p4/c5/42",
+    "p4/c6/3",
+    "p4/c6/36",
+    "p4/c7/2",
+    "p4/c7/3",
+    "p4/c7/5",
+    "p4/c7/6",
+    "p4/c7/7",
+    "p4/c7/8",
+    "p4/c7/10",
+    "p4/c7/14",
+    "p4/c7/15",
+    "p4/c7/17",
+    "p4/c7/19",
+    "p4/c7/24",
+    "p4/c7/29",
+    "p4/c7/30",
+    "p4/c7/31",
+    "p4/c7/32",
+    "p4/c7/37",
+    "p4/c8/1",
+    "p4/c8/9",
+    "p4/c8/10",
+    "p4/c8/11",
+    "p4/c8/12",
+    "p4/c8/14",
+    "p4/c8/16",
+    "p4/c8/18",
+    "p4/c8/20",
+    "p4/c8/23",
+    "p4/c8/51",
+    "p4/c8/52",
+    "p4/c8/53",
+    "p4/c8/55",
+    "p4/c8/57",
+    "p4/c9/6",
+    "p4/c9/7",
+    "p4/c9/8",
+    "p4/c9/10",
+    "p4/c9/12",
+    "p4/c9/26",
+    "p4/c9/29",
+    "p4/c9/34",
+    "p4/c9/39",
+    "p4/c9/55",
+    "p4/c10/2",
+    "p4/c10/6",
+    "p4/c10/8",
+    "p4/c10/9",
+    "p4/c10/13",
+    "p4/c10/16",
+    "p4/c10/17",
+    "p4/c10/20",
+    "p4/c10/22",
+    "p4/c10/23",
+    "p4/c10/25",
+    "p4/c10/30",
+    "p4/c10/33",
+    "p4/c10/35",
+    "p4/c10/36",
+    "p4/c10/41",
+    "p4/c10/43",
+    "p4/c10/46",
+    "p4/c10/48",
+    "p4/c10/50",
+    "p4/c10/56",
+    "p4/c10/58",
+    "p4/c10/59",
+    "p4/c10/61",
+    "p4/c10/63",
+    "p4/c10/66",
+    "p4/c10/68",
+    "p4/c10/70",
+    "p4/c10/72",
+    "p4/c10/74",
+    "p4/c10/79",
+    "p4/c10/81",
+    "p4/c11/7",
+    "p4/c11/11",
+    "p4/c11/13",
+    "p4/c11/15",
+    "p4/c11/18",
+    "p4/c11/19",
+    "p4/c11/26",
+    "p4/c11/31",
+    "p4/c11/36",
+    "p4/c11/38",
+    "p4/c11/41",
+    "p4/c11/42",
+    "p4/c11/44",
+    "p4/c11/46",
+    "p4/c11/51",
+    "p4/c11/52",
+    "p4/c11/53",
+    "p4/c11/56",
+    "p4/c11/59",
+    "p4/c11/61",
+    "p4/c11/63",
+    "p4/c11/64",
+    "p4/c11/68",
+    "p4/c11/69",
+    "p4/c11/70",
+    "p4/c11/75",
+    "p4/c11/82",
+    "p4/c11/91",
+    "p4/c11/96",
+    "p4/c11/100",
+    "p4/c11/109",
+    "p4/c11/113",
+    "p4/c11/115",
+    "p4/c11/118",
+    "p4/c11/121",
+    "p4/c11/124",
+    "p4/c11/126",
+    "p4/c11/128",
+    "p4/c11/133",
+    "p4/c11/139",
+    "p4/c11/141",
+    "p4/c11/143",
+    "p4/c11/149",
+    "p4/c11/159",
+    "p4/c11/162",
+    "p4/c11/165",
+    "p4/c11/168",
+    "p4/c11/169",
+    "p4/c11/179",
+    "p4/c11/182",
+    "p4/c11/186",
+    "p4/c11/188",
+    "p4/c11/190",
+    "p4/c11/192",
+    "p4/c11/194",
+    "p4/c11/195",
+    "p4/c11/197",
+    "p4/c11/199",
+    "p4/c11/204",
+    "p4/c11/207",
+    "p4/c11/209",
+    "p4/c11/210",
+    "p4/c11/215",
+    "p4/c11/218",
+    "p4/c11/220",
+    "p4/c11/225",
+    "p4/c11/231",
+    "p4/c11/234",
+    "p4/c11/238",
+    "p4/c11/250",
+    "p4/c11/263",
+    "p4/c11/273",
+    "p4/c11/275",
+    "p4/c11/277",
+    "p4/c11/280",
+    "p4/c11/283",
+    "p4/c11/291",
+    "p4/c11/298",
+    "p4/c11/302",
+    "p4/c11/304",
+    "p4/c11/311",
+    "p4/c11/322",
+    "p4/c11/329",
+    "p4/c11/330",
+    "p4/c11/332",
+    "p4/c11/336",
+    "p4/c11/337",
+    "p4/c11/352",
+    "p4/c11/356",
+    "p4/c11/358",
+    "p4/c11/364",
+    "p4/c11/369",
+    "p4/c11/371",
+    "notas-do-tomo-segundo/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cecilia",
+   "label": "Cecilia",
+   "matchNames": [
+    "D. Cecilia",
+    "Cecilia"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/32",
+    "primeira-parte-os-aventureiros/c5/9",
+    "primeira-parte-os-aventureiros/c5/19",
+    "primeira-parte-os-aventureiros/c5/21",
+    "primeira-parte-os-aventureiros/c5/23",
+    "primeira-parte-os-aventureiros/c5/28",
+    "primeira-parte-os-aventureiros/c5/37",
+    "primeira-parte-os-aventureiros/c5/41",
+    "primeira-parte-os-aventureiros/c5/43",
+    "primeira-parte-os-aventureiros/c5/52",
+    "primeira-parte-os-aventureiros/c5/55",
+    "primeira-parte-os-aventureiros/c5/57",
+    "primeira-parte-os-aventureiros/c5/60",
+    "primeira-parte-os-aventureiros/c5/65",
+    "primeira-parte-os-aventureiros/c5/66",
+    "primeira-parte-os-aventureiros/c5/68",
+    "primeira-parte-os-aventureiros/c5/79",
+    "primeira-parte-os-aventureiros/c5/89",
+    "primeira-parte-os-aventureiros/c5/102",
+    "primeira-parte-os-aventureiros/c6/72",
+    "primeira-parte-os-aventureiros/c6/74",
+    "primeira-parte-os-aventureiros/c6/76",
+    "primeira-parte-os-aventureiros/c7/18",
+    "primeira-parte-os-aventureiros/c7/23",
+    "primeira-parte-os-aventureiros/c7/33",
+    "primeira-parte-os-aventureiros/c7/37",
+    "primeira-parte-os-aventureiros/c7/41",
+    "primeira-parte-os-aventureiros/c7/48",
+    "primeira-parte-os-aventureiros/c7/51",
+    "primeira-parte-os-aventureiros/c7/55",
+    "primeira-parte-os-aventureiros/c7/56",
+    "primeira-parte-os-aventureiros/c7/58",
+    "primeira-parte-os-aventureiros/c7/59",
+    "primeira-parte-os-aventureiros/c7/62",
+    "primeira-parte-os-aventureiros/c7/74",
+    "primeira-parte-os-aventureiros/c8/43",
+    "primeira-parte-os-aventureiros/c8/45",
+    "primeira-parte-os-aventureiros/c8/47",
+    "primeira-parte-os-aventureiros/c8/52",
+    "primeira-parte-os-aventureiros/c8/55",
+    "primeira-parte-os-aventureiros/c8/56",
+    "primeira-parte-os-aventureiros/c8/60",
+    "primeira-parte-os-aventureiros/c9/1",
+    "primeira-parte-os-aventureiros/c9/7",
+    "primeira-parte-os-aventureiros/c9/8",
+    "primeira-parte-os-aventureiros/c9/9",
+    "primeira-parte-os-aventureiros/c9/10",
+    "primeira-parte-os-aventureiros/c9/12",
+    "primeira-parte-os-aventureiros/c9/13",
+    "primeira-parte-os-aventureiros/c9/23",
+    "primeira-parte-os-aventureiros/c9/28",
+    "primeira-parte-os-aventureiros/c9/29",
+    "primeira-parte-os-aventureiros/c9/35",
+    "primeira-parte-os-aventureiros/c9/40",
+    "primeira-parte-os-aventureiros/c10/1",
+    "primeira-parte-os-aventureiros/c10/4",
+    "primeira-parte-os-aventureiros/c10/17",
+    "primeira-parte-os-aventureiros/c10/26",
+    "primeira-parte-os-aventureiros/c10/38",
+    "primeira-parte-os-aventureiros/c10/41",
+    "primeira-parte-os-aventureiros/c10/43",
+    "primeira-parte-os-aventureiros/c10/53",
+    "primeira-parte-os-aventureiros/c10/59",
+    "primeira-parte-os-aventureiros/c10/64",
+    "primeira-parte-os-aventureiros/c10/66",
+    "primeira-parte-os-aventureiros/c10/68",
+    "primeira-parte-os-aventureiros/c10/73",
+    "primeira-parte-os-aventureiros/c11/1",
+    "primeira-parte-os-aventureiros/c11/5",
+    "primeira-parte-os-aventureiros/c11/8",
+    "primeira-parte-os-aventureiros/c11/11",
+    "primeira-parte-os-aventureiros/c11/22",
+    "primeira-parte-os-aventureiros/c11/26",
+    "primeira-parte-os-aventureiros/c11/36",
+    "primeira-parte-os-aventureiros/c11/38",
+    "primeira-parte-os-aventureiros/c11/41",
+    "primeira-parte-os-aventureiros/c11/43",
+    "primeira-parte-os-aventureiros/c11/47",
+    "primeira-parte-os-aventureiros/c11/51",
+    "primeira-parte-os-aventureiros/c11/53",
+    "primeira-parte-os-aventureiros/c11/56",
+    "primeira-parte-os-aventureiros/c11/59",
+    "primeira-parte-os-aventureiros/c11/65",
+    "primeira-parte-os-aventureiros/c12/2",
+    "primeira-parte-os-aventureiros/c13/1",
+    "primeira-parte-os-aventureiros/c13/2",
+    "primeira-parte-os-aventureiros/c13/4",
+    "primeira-parte-os-aventureiros/c13/11",
+    "primeira-parte-os-aventureiros/c13/13",
+    "primeira-parte-os-aventureiros/c13/17",
+    "primeira-parte-os-aventureiros/c13/18",
+    "primeira-parte-os-aventureiros/c13/21",
+    "primeira-parte-os-aventureiros/c13/24",
+    "primeira-parte-os-aventureiros/c13/27",
+    "primeira-parte-os-aventureiros/c13/31",
+    "primeira-parte-os-aventureiros/c13/34",
+    "primeira-parte-os-aventureiros/c13/41",
+    "primeira-parte-os-aventureiros/c13/64",
+    "primeira-parte-os-aventureiros/c13/65",
+    "primeira-parte-os-aventureiros/c13/66",
+    "primeira-parte-os-aventureiros/c13/75",
+    "primeira-parte-os-aventureiros/c13/84",
+    "primeira-parte-os-aventureiros/c13/89",
+    "primeira-parte-os-aventureiros/c13/96",
+    "primeira-parte-os-aventureiros/c13/97",
+    "primeira-parte-os-aventureiros/c13/98",
+    "primeira-parte-os-aventureiros/c13/103",
+    "primeira-parte-os-aventureiros/c13/104",
+    "primeira-parte-os-aventureiros/c13/106",
+    "primeira-parte-os-aventureiros/c13/113",
+    "primeira-parte-os-aventureiros/c13/115",
+    "primeira-parte-os-aventureiros/c14/12",
+    "p2/c2/6",
+    "p2/c2/12",
+    "p2/c2/16",
+    "p2/c2/18",
+    "p2/c2/20",
+    "p2/c2/24",
+    "p2/c2/84",
+    "p2/c2/85",
+    "p2/c2/101",
+    "p2/c3/3",
+    "p2/c3/6",
+    "p2/c3/57",
+    "p2/c3/63",
+    "p2/c4/1",
+    "p2/c4/7",
+    "p2/c4/9",
+    "p2/c4/14",
+    "p2/c4/18",
+    "p2/c4/24",
+    "p2/c4/30",
+    "p2/c4/35",
+    "p2/c4/39",
+    "p2/c4/40",
+    "p2/c4/76",
+    "p2/c4/93",
+    "p2/c4/96",
+    "p2/c4/99",
+    "p2/c4/102",
+    "p2/c4/113",
+    "p2/c5/6",
+    "p2/c5/7",
+    "p2/c5/29",
+    "p2/c5/60",
+    "p2/c5/62",
+    "p2/c6/27",
+    "p2/c6/41",
+    "p2/c6/49",
+    "p2/c6/62",
+    "p2/c6/63",
+    "p2/c6/65",
+    "p2/c6/67",
+    "p2/c6/76",
+    "p2/c6/86",
+    "p2/c7/1",
+    "p2/c7/45",
+    "p2/c7/54",
+    "p2/c7/58",
+    "p2/c7/60",
+    "p2/c7/62",
+    "p2/c7/63",
+    "p2/c7/69",
+    "p2/c7/86",
+    "p2/c7/97",
+    "p2/c7/99",
+    "p2/c7/103",
+    "p2/c8/1",
+    "p2/c8/5",
+    "p2/c8/8",
+    "p2/c8/16",
+    "p2/c8/18",
+    "p2/c8/27",
+    "p2/c8/28",
+    "p2/c8/29",
+    "p2/c8/36",
+    "p2/c8/41",
+    "p2/c8/45",
+    "p2/c8/48",
+    "p2/c8/50",
+    "p2/c8/52",
+    "p2/c8/60",
+    "p2/c8/61",
+    "p2/c8/63",
+    "p2/c8/64",
+    "p2/c8/65",
+    "p2/c8/67",
+    "p2/c8/70",
+    "p2/c8/72",
+    "p2/c8/73",
+    "p2/c8/76",
+    "p2/c8/79",
+    "p2/c8/80",
+    "p2/c8/82",
+    "p2/c9/1",
+    "p2/c9/21",
+    "p2/c9/45",
+    "p2/c9/48",
+    "p2/c9/51",
+    "p2/c9/60",
+    "p2/c9/65",
+    "p2/c9/79",
+    "p2/c9/90",
+    "p2/c10/8",
+    "p2/c10/12",
+    "p2/c10/42",
+    "p2/c10/49",
+    "p2/c10/58",
+    "p2/c10/62",
+    "p2/c10/73",
+    "p2/c11/1",
+    "p2/c11/2",
+    "p2/c11/3",
+    "p2/c11/6",
+    "p2/c11/10",
+    "p2/c11/13",
+    "p2/c11/15",
+    "p2/c11/20",
+    "p2/c11/22",
+    "p2/c11/31",
+    "p2/c11/32",
+    "p2/c11/34",
+    "p2/c11/35",
+    "p2/c11/40",
+    "p2/c11/43",
+    "p2/c11/44",
+    "p2/c11/45",
+    "p2/c11/51",
+    "p2/c11/64",
+    "p2/c11/68",
+    "p2/c11/69",
+    "p2/c12/2",
+    "p2/c12/18",
+    "p2/c12/47",
+    "p2/c12/51",
+    "p2/c12/57",
+    "p2/c12/64",
+    "p2/c13/45",
+    "p2/c13/46",
+    "p2/c13/90",
+    "p2/c14/7",
+    "p2/c14/12",
+    "p2/c14/54",
+    "p2/c14/57",
+    "p2/c14/62",
+    "p2/c14/64",
+    "p2/c14/66",
+    "p2/c14/68",
+    "p2/c14/74",
+    "p2/c14/83",
+    "terceira-parte-os-aymores/c1/80",
+    "terceira-parte-os-aymores/c2/5",
+    "terceira-parte-os-aymores/c2/10",
+    "terceira-parte-os-aymores/c2/16",
+    "terceira-parte-os-aymores/c2/23",
+    "terceira-parte-os-aymores/c2/25",
+    "terceira-parte-os-aymores/c2/50",
+    "terceira-parte-os-aymores/c2/52",
+    "terceira-parte-os-aymores/c2/56",
+    "terceira-parte-os-aymores/c2/59",
+    "terceira-parte-os-aymores/c2/64",
+    "terceira-parte-os-aymores/c2/85",
+    "terceira-parte-os-aymores/c2/92",
+    "terceira-parte-os-aymores/c2/93",
+    "terceira-parte-os-aymores/c3/60",
+    "terceira-parte-os-aymores/c3/77",
+    "terceira-parte-os-aymores/c3/82",
+    "terceira-parte-os-aymores/c3/93",
+    "terceira-parte-os-aymores/c4/46",
+    "terceira-parte-os-aymores/c4/48",
+    "terceira-parte-os-aymores/c4/54",
+    "terceira-parte-os-aymores/c4/56",
+    "terceira-parte-os-aymores/c4/64",
+    "terceira-parte-os-aymores/c5/1",
+    "terceira-parte-os-aymores/c5/7",
+    "terceira-parte-os-aymores/c5/13",
+    "terceira-parte-os-aymores/c5/15",
+    "terceira-parte-os-aymores/c5/24",
+    "terceira-parte-os-aymores/c5/57",
+    "terceira-parte-os-aymores/c5/62",
+    "terceira-parte-os-aymores/c5/65",
+    "terceira-parte-os-aymores/c5/70",
+    "terceira-parte-os-aymores/c6/1",
+    "terceira-parte-os-aymores/c6/4",
+    "terceira-parte-os-aymores/c6/70",
+    "terceira-parte-os-aymores/c7/24",
+    "terceira-parte-os-aymores/c7/52",
+    "terceira-parte-os-aymores/c8/10",
+    "terceira-parte-os-aymores/c8/19",
+    "terceira-parte-os-aymores/c8/21",
+    "terceira-parte-os-aymores/c8/24",
+    "terceira-parte-os-aymores/c8/26",
+    "terceira-parte-os-aymores/c8/29",
+    "terceira-parte-os-aymores/c8/30",
+    "terceira-parte-os-aymores/c8/47",
+    "terceira-parte-os-aymores/c9/15",
+    "terceira-parte-os-aymores/c9/20",
+    "terceira-parte-os-aymores/c9/42",
+    "terceira-parte-os-aymores/c9/46",
+    "terceira-parte-os-aymores/c9/52",
+    "terceira-parte-os-aymores/c9/59",
+    "terceira-parte-os-aymores/c9/65",
+    "terceira-parte-os-aymores/c9/66",
+    "terceira-parte-os-aymores/c9/74",
+    "terceira-parte-os-aymores/c9/76",
+    "terceira-parte-os-aymores/c9/78",
+    "terceira-parte-os-aymores/c10/1",
+    "terceira-parte-os-aymores/c10/7",
+    "terceira-parte-os-aymores/c10/14",
+    "terceira-parte-os-aymores/c10/52",
+    "terceira-parte-os-aymores/c11/1",
+    "terceira-parte-os-aymores/c11/6",
+    "terceira-parte-os-aymores/c11/10",
+    "terceira-parte-os-aymores/c11/11",
+    "terceira-parte-os-aymores/c11/63",
+    "terceira-parte-os-aymores/c12/3",
+    "terceira-parte-os-aymores/c12/5",
+    "terceira-parte-os-aymores/c12/30",
+    "terceira-parte-os-aymores/c12/33",
+    "terceira-parte-os-aymores/c12/36",
+    "terceira-parte-os-aymores/c12/37",
+    "terceira-parte-os-aymores/c12/40",
+    "terceira-parte-os-aymores/c12/50",
+    "terceira-parte-os-aymores/c12/56",
+    "terceira-parte-os-aymores/c12/58",
+    "terceira-parte-os-aymores/c12/62",
+    "terceira-parte-os-aymores/c12/64",
+    "terceira-parte-os-aymores/c12/68",
+    "terceira-parte-os-aymores/c12/77",
+    "terceira-parte-os-aymores/c12/79",
+    "terceira-parte-os-aymores/c13/56",
+    "terceira-parte-os-aymores/c14/11",
+    "terceira-parte-os-aymores/c14/15",
+    "terceira-parte-os-aymores/c14/17",
+    "terceira-parte-os-aymores/c14/31",
+    "p4/c1/24",
+    "p4/c2/6",
+    "p4/c2/8",
+    "p4/c2/10",
+    "p4/c2/13",
+    "p4/c2/65",
+    "p4/c3/9",
+    "p4/c3/16",
+    "p4/c3/20",
+    "p4/c3/24",
+    "p4/c3/25",
+    "p4/c3/35",
+    "p4/c3/40",
+    "p4/c3/41",
+    "p4/c3/72",
+    "p4/c4/16",
+    "p4/c4/21",
+    "p4/c4/38",
+    "p4/c4/61",
+    "p4/c5/1",
+    "p4/c5/5",
+    "p4/c5/7",
+    "p4/c5/8",
+    "p4/c5/12",
+    "p4/c5/17",
+    "p4/c5/29",
+    "p4/c5/37",
+    "p4/c6/17",
+    "p4/c6/30",
+    "p4/c6/35",
+    "p4/c7/2",
+    "p4/c7/7",
+    "p4/c7/10",
+    "p4/c7/13",
+    "p4/c7/31",
+    "p4/c7/34",
+    "p4/c7/37",
+    "p4/c8/6",
+    "p4/c8/8",
+    "p4/c8/9",
+    "p4/c8/51",
+    "p4/c8/53",
+    "p4/c8/54",
+    "p4/c8/58",
+    "p4/c9/2",
+    "p4/c9/3",
+    "p4/c9/9",
+    "p4/c9/13",
+    "p4/c9/14",
+    "p4/c9/23",
+    "p4/c9/28",
+    "p4/c9/36",
+    "p4/c9/39",
+    "p4/c10/12",
+    "p4/c10/29",
+    "p4/c10/33",
+    "p4/c10/39",
+    "p4/c10/47",
+    "p4/c10/51",
+    "p4/c10/58",
+    "p4/c10/61",
+    "p4/c10/66",
+    "p4/c10/67",
+    "p4/c11/11",
+    "p4/c11/13",
+    "p4/c11/15",
+    "p4/c11/18",
+    "p4/c11/27",
+    "p4/c11/34",
+    "p4/c11/40",
+    "p4/c11/48",
+    "p4/c11/49",
+    "p4/c11/60",
+    "p4/c11/69",
+    "p4/c11/75",
+    "p4/c11/86",
+    "p4/c11/92",
+    "p4/c11/96",
+    "p4/c11/102",
+    "p4/c11/105",
+    "p4/c11/110",
+    "p4/c11/119",
+    "p4/c11/126",
+    "p4/c11/130",
+    "p4/c11/138",
+    "p4/c11/142",
+    "p4/c11/152",
+    "p4/c11/157",
+    "p4/c11/164",
+    "p4/c11/166",
+    "p4/c11/172",
+    "p4/c11/179",
+    "p4/c11/181",
+    "p4/c11/197",
+    "p4/c11/203",
+    "p4/c11/208",
+    "p4/c11/210",
+    "p4/c11/221",
+    "p4/c11/232",
+    "p4/c11/241",
+    "p4/c11/245",
+    "p4/c11/264",
+    "p4/c11/265",
+    "p4/c11/266",
+    "p4/c11/267",
+    "p4/c11/274",
+    "p4/c11/276",
+    "p4/c11/278",
+    "p4/c11/290",
+    "p4/c11/295",
+    "p4/c11/301",
+    "p4/c11/304",
+    "p4/c11/311",
+    "p4/c11/322",
+    "p4/c11/329",
+    "p4/c11/330",
+    "p4/c11/353",
+    "p4/c11/354",
+    "p4/c11/366"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-antonio-de-mariz",
+   "label": "D. Antonio de Mariz",
+   "matchNames": [
+    "D. Antonio de Mariz",
+    "Sr. D. Antonio",
+    "D. Antonio"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/1",
+    "primeira-parte-os-aventureiros/c2/7",
+    "primeira-parte-os-aventureiros/c2/10",
+    "primeira-parte-os-aventureiros/c2/14",
+    "primeira-parte-os-aventureiros/c2/19",
+    "primeira-parte-os-aventureiros/c2/21",
+    "primeira-parte-os-aventureiros/c2/23",
+    "primeira-parte-os-aventureiros/c2/27",
+    "primeira-parte-os-aventureiros/c2/28",
+    "primeira-parte-os-aventureiros/c2/33",
+    "primeira-parte-os-aventureiros/c3/57",
+    "primeira-parte-os-aventureiros/c3/67",
+    "primeira-parte-os-aventureiros/c6/6",
+    "primeira-parte-os-aventureiros/c6/20",
+    "primeira-parte-os-aventureiros/c6/27",
+    "primeira-parte-os-aventureiros/c6/30",
+    "primeira-parte-os-aventureiros/c6/44",
+    "primeira-parte-os-aventureiros/c6/47",
+    "primeira-parte-os-aventureiros/c6/49",
+    "primeira-parte-os-aventureiros/c6/50",
+    "primeira-parte-os-aventureiros/c6/54",
+    "primeira-parte-os-aventureiros/c6/56",
+    "primeira-parte-os-aventureiros/c6/65",
+    "primeira-parte-os-aventureiros/c6/69",
+    "primeira-parte-os-aventureiros/c6/78",
+    "primeira-parte-os-aventureiros/c6/81",
+    "primeira-parte-os-aventureiros/c7/14",
+    "primeira-parte-os-aventureiros/c7/32",
+    "primeira-parte-os-aventureiros/c7/34",
+    "primeira-parte-os-aventureiros/c7/47",
+    "primeira-parte-os-aventureiros/c7/55",
+    "primeira-parte-os-aventureiros/c9/3",
+    "primeira-parte-os-aventureiros/c9/14",
+    "primeira-parte-os-aventureiros/c10/57",
+    "primeira-parte-os-aventureiros/c12/54",
+    "primeira-parte-os-aventureiros/c12/59",
+    "primeira-parte-os-aventureiros/c12/64",
+    "primeira-parte-os-aventureiros/c12/74",
+    "primeira-parte-os-aventureiros/c12/86",
+    "primeira-parte-os-aventureiros/c13/5",
+    "primeira-parte-os-aventureiros/c13/16",
+    "primeira-parte-os-aventureiros/c13/33",
+    "primeira-parte-os-aventureiros/c13/43",
+    "primeira-parte-os-aventureiros/c13/53",
+    "primeira-parte-os-aventureiros/c13/61",
+    "primeira-parte-os-aventureiros/c14/36",
+    "primeira-parte-os-aventureiros/c14/38",
+    "primeira-parte-os-aventureiros/c15/29",
+    "primeira-parte-os-aventureiros/c15/44",
+    "primeira-parte-os-aventureiros/c15/51",
+    "primeira-parte-os-aventureiros/c15/56",
+    "primeira-parte-os-aventureiros/c15/119",
+    "primeira-parte-os-aventureiros/c15/121",
+    "p2/c2/1",
+    "p2/c2/5",
+    "p2/c2/12",
+    "p2/c2/17",
+    "p2/c2/20",
+    "p2/c2/22",
+    "p2/c2/25",
+    "p2/c2/32",
+    "p2/c2/84",
+    "p2/c2/85",
+    "p2/c2/91",
+    "p2/c2/98",
+    "p2/c3/1",
+    "p2/c3/6",
+    "p2/c3/7",
+    "p2/c3/25",
+    "p2/c3/29",
+    "p2/c3/37",
+    "p2/c3/39",
+    "p2/c3/44",
+    "p2/c3/47",
+    "p2/c3/51",
+    "p2/c3/66",
+    "p2/c3/68",
+    "p2/c3/69",
+    "p2/c4/1",
+    "p2/c4/2",
+    "p2/c4/3",
+    "p2/c4/12",
+    "p2/c4/19",
+    "p2/c4/23",
+    "p2/c4/28",
+    "p2/c4/39",
+    "p2/c4/54",
+    "p2/c4/98",
+    "p2/c4/113",
+    "p2/c5/4",
+    "p2/c5/52",
+    "p2/c6/20",
+    "p2/c6/26",
+    "p2/c6/30",
+    "p2/c6/33",
+    "p2/c6/35",
+    "p2/c6/39",
+    "p2/c7/6",
+    "p2/c7/32",
+    "p2/c7/36",
+    "p2/c9/1",
+    "p2/c9/3",
+    "p2/c9/4",
+    "p2/c9/6",
+    "p2/c9/9",
+    "p2/c9/11",
+    "p2/c9/15",
+    "p2/c9/18",
+    "p2/c9/32",
+    "p2/c9/37",
+    "p2/c9/47",
+    "p2/c9/66",
+    "p2/c9/68",
+    "p2/c9/70",
+    "p2/c9/72",
+    "p2/c9/79",
+    "p2/c9/82",
+    "p2/c9/87",
+    "p2/c10/1",
+    "p2/c10/4",
+    "p2/c10/13",
+    "p2/c10/15",
+    "p2/c10/17",
+    "p2/c10/21",
+    "p2/c10/30",
+    "p2/c10/34",
+    "p2/c10/36",
+    "p2/c10/38",
+    "p2/c10/53",
+    "p2/c10/56",
+    "p2/c10/61",
+    "p2/c10/64",
+    "p2/c10/71",
+    "p2/c10/73",
+    "p2/c10/74",
+    "p2/c10/75",
+    "p2/c10/77",
+    "p2/c11/21",
+    "p2/c11/33",
+    "p2/c11/35",
+    "p2/c12/16",
+    "p2/c12/34",
+    "p2/c12/51",
+    "p2/c13/71",
+    "p2/c14/5",
+    "p2/c14/36",
+    "p2/c14/45",
+    "notas-do-tomo-primeiro/7",
+    "notas-do-tomo-primeiro/15",
+    "terceira-parte-os-aymores/c1/1",
+    "terceira-parte-os-aymores/c1/10",
+    "terceira-parte-os-aymores/c1/22",
+    "terceira-parte-os-aymores/c1/45",
+    "terceira-parte-os-aymores/c1/52",
+    "terceira-parte-os-aymores/c1/61",
+    "terceira-parte-os-aymores/c2/1",
+    "terceira-parte-os-aymores/c2/10",
+    "terceira-parte-os-aymores/c2/69",
+    "terceira-parte-os-aymores/c2/71",
+    "terceira-parte-os-aymores/c2/72",
+    "terceira-parte-os-aymores/c2/92",
+    "terceira-parte-os-aymores/c2/93",
+    "terceira-parte-os-aymores/c2/94",
+    "terceira-parte-os-aymores/c3/4",
+    "terceira-parte-os-aymores/c4/6",
+    "terceira-parte-os-aymores/c4/8",
+    "terceira-parte-os-aymores/c5/22",
+    "terceira-parte-os-aymores/c5/25",
+    "terceira-parte-os-aymores/c5/28",
+    "terceira-parte-os-aymores/c6/2",
+    "terceira-parte-os-aymores/c6/47",
+    "terceira-parte-os-aymores/c6/49",
+    "terceira-parte-os-aymores/c6/58",
+    "terceira-parte-os-aymores/c6/60",
+    "terceira-parte-os-aymores/c6/67",
+    "terceira-parte-os-aymores/c6/74",
+    "terceira-parte-os-aymores/c6/78",
+    "terceira-parte-os-aymores/c6/80",
+    "terceira-parte-os-aymores/c6/86",
+    "terceira-parte-os-aymores/c6/87",
+    "terceira-parte-os-aymores/c6/91",
+    "terceira-parte-os-aymores/c6/92",
+    "terceira-parte-os-aymores/c7/1",
+    "terceira-parte-os-aymores/c7/7",
+    "terceira-parte-os-aymores/c7/9",
+    "terceira-parte-os-aymores/c7/16",
+    "terceira-parte-os-aymores/c7/18",
+    "terceira-parte-os-aymores/c7/23",
+    "terceira-parte-os-aymores/c7/27",
+    "terceira-parte-os-aymores/c7/29",
+    "terceira-parte-os-aymores/c7/35",
+    "terceira-parte-os-aymores/c7/37",
+    "terceira-parte-os-aymores/c7/40",
+    "terceira-parte-os-aymores/c7/42",
+    "terceira-parte-os-aymores/c7/45",
+    "terceira-parte-os-aymores/c7/47",
+    "terceira-parte-os-aymores/c7/50",
+    "terceira-parte-os-aymores/c8/1",
+    "terceira-parte-os-aymores/c8/6",
+    "terceira-parte-os-aymores/c8/9",
+    "terceira-parte-os-aymores/c8/14",
+    "terceira-parte-os-aymores/c8/35",
+    "terceira-parte-os-aymores/c8/37",
+    "terceira-parte-os-aymores/c10/4",
+    "terceira-parte-os-aymores/c10/7",
+    "terceira-parte-os-aymores/c10/10",
+    "terceira-parte-os-aymores/c10/11",
+    "terceira-parte-os-aymores/c10/13",
+    "terceira-parte-os-aymores/c10/16",
+    "terceira-parte-os-aymores/c10/51",
+    "terceira-parte-os-aymores/c10/56",
+    "terceira-parte-os-aymores/c10/57",
+    "terceira-parte-os-aymores/c10/69",
+    "terceira-parte-os-aymores/c10/73",
+    "terceira-parte-os-aymores/c11/23",
+    "terceira-parte-os-aymores/c11/24",
+    "terceira-parte-os-aymores/c12/5",
+    "terceira-parte-os-aymores/c12/32",
+    "terceira-parte-os-aymores/c12/37",
+    "terceira-parte-os-aymores/c12/49",
+    "terceira-parte-os-aymores/c12/52",
+    "terceira-parte-os-aymores/c12/58",
+    "terceira-parte-os-aymores/c12/60",
+    "terceira-parte-os-aymores/c12/65",
+    "terceira-parte-os-aymores/c12/73",
+    "terceira-parte-os-aymores/c12/77",
+    "terceira-parte-os-aymores/c13/6",
+    "terceira-parte-os-aymores/c14/11",
+    "terceira-parte-os-aymores/c14/17",
+    "p4/c1/24",
+    "p4/c1/80",
+    "p4/c3/11",
+    "p4/c3/14",
+    "p4/c3/19",
+    "p4/c3/22",
+    "p4/c3/27",
+    "p4/c3/29",
+    "p4/c3/30",
+    "p4/c3/31",
+    "p4/c3/36",
+    "p4/c3/74",
+    "p4/c3/75",
+    "p4/c4/20",
+    "p4/c4/39",
+    "p4/c4/49",
+    "p4/c4/67",
+    "p4/c4/69",
+    "p4/c4/72",
+    "p4/c5/28",
+    "p4/c5/30",
+    "p4/c5/32",
+    "p4/c5/37",
+    "p4/c5/38",
+    "p4/c5/39",
+    "p4/c5/43",
+    "p4/c5/45",
+    "p4/c5/48",
+    "p4/c5/53",
+    "p4/c6/4",
+    "p4/c6/11",
+    "p4/c6/12",
+    "p4/c6/16",
+    "p4/c6/18",
+    "p4/c6/21",
+    "p4/c6/36",
+    "p4/c6/39",
+    "p4/c7/1",
+    "p4/c7/4",
+    "p4/c7/7",
+    "p4/c7/36",
+    "p4/c8/5",
+    "p4/c9/2",
+    "p4/c9/13",
+    "p4/c9/18",
+    "p4/c9/41",
+    "p4/c9/43",
+    "p4/c9/46",
+    "p4/c9/51",
+    "p4/c10/1",
+    "p4/c10/5",
+    "p4/c10/7",
+    "p4/c10/8",
+    "p4/c10/14",
+    "p4/c10/28",
+    "p4/c10/32",
+    "p4/c10/34",
+    "p4/c10/42",
+    "p4/c10/55",
+    "p4/c10/68",
+    "p4/c10/76",
+    "p4/c11/8",
+    "p4/c11/49",
+    "p4/c11/51",
+    "p4/c11/63",
+    "p4/c11/102",
+    "p4/c11/204",
+    "p4/c11/228",
+    "p4/c11/273",
+    "notas-do-tomo-segundo/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alvaro",
+   "label": "Alvaro",
+   "matchNames": [
+    "Alvaro"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c3/13",
+    "primeira-parte-os-aventureiros/c3/15",
+    "primeira-parte-os-aventureiros/c3/18",
+    "primeira-parte-os-aventureiros/c3/23",
+    "primeira-parte-os-aventureiros/c3/25",
+    "primeira-parte-os-aventureiros/c3/31",
+    "primeira-parte-os-aventureiros/c3/34",
+    "primeira-parte-os-aventureiros/c3/62",
+    "primeira-parte-os-aventureiros/c3/66",
+    "primeira-parte-os-aventureiros/c3/74",
+    "primeira-parte-os-aventureiros/c3/86",
+    "primeira-parte-os-aventureiros/c6/68",
+    "primeira-parte-os-aventureiros/c6/73",
+    "primeira-parte-os-aventureiros/c6/80",
+    "primeira-parte-os-aventureiros/c6/82",
+    "primeira-parte-os-aventureiros/c7/15",
+    "primeira-parte-os-aventureiros/c7/18",
+    "primeira-parte-os-aventureiros/c7/23",
+    "primeira-parte-os-aventureiros/c7/26",
+    "primeira-parte-os-aventureiros/c7/31",
+    "primeira-parte-os-aventureiros/c7/32",
+    "primeira-parte-os-aventureiros/c7/33",
+    "primeira-parte-os-aventureiros/c7/39",
+    "primeira-parte-os-aventureiros/c7/55",
+    "primeira-parte-os-aventureiros/c7/58",
+    "primeira-parte-os-aventureiros/c7/69",
+    "primeira-parte-os-aventureiros/c7/73",
+    "primeira-parte-os-aventureiros/c7/77",
+    "primeira-parte-os-aventureiros/c7/82",
+    "primeira-parte-os-aventureiros/c8/45",
+    "primeira-parte-os-aventureiros/c8/55",
+    "primeira-parte-os-aventureiros/c9/6",
+    "primeira-parte-os-aventureiros/c9/8",
+    "primeira-parte-os-aventureiros/c9/12",
+    "primeira-parte-os-aventureiros/c9/20",
+    "primeira-parte-os-aventureiros/c9/22",
+    "primeira-parte-os-aventureiros/c9/29",
+    "primeira-parte-os-aventureiros/c9/31",
+    "primeira-parte-os-aventureiros/c9/32",
+    "primeira-parte-os-aventureiros/c9/40",
+    "primeira-parte-os-aventureiros/c10/38",
+    "primeira-parte-os-aventureiros/c10/67",
+    "primeira-parte-os-aventureiros/c10/69",
+    "primeira-parte-os-aventureiros/c11/13",
+    "primeira-parte-os-aventureiros/c12/2",
+    "primeira-parte-os-aventureiros/c12/66",
+    "primeira-parte-os-aventureiros/c13/64",
+    "primeira-parte-os-aventureiros/c13/83",
+    "primeira-parte-os-aventureiros/c13/89",
+    "primeira-parte-os-aventureiros/c13/98",
+    "primeira-parte-os-aventureiros/c13/99",
+    "primeira-parte-os-aventureiros/c13/101",
+    "p2/c5/5",
+    "p2/c5/19",
+    "p2/c5/23",
+    "p2/c5/25",
+    "p2/c5/28",
+    "p2/c5/30",
+    "p2/c5/32",
+    "p2/c5/42",
+    "p2/c5/44",
+    "p2/c5/46",
+    "p2/c5/55",
+    "p2/c5/59",
+    "p2/c5/60",
+    "p2/c6/1",
+    "p2/c6/8",
+    "p2/c6/12",
+    "p2/c6/15",
+    "p2/c6/17",
+    "p2/c6/37",
+    "p2/c6/39",
+    "p2/c6/41",
+    "p2/c6/47",
+    "p2/c6/51",
+    "p2/c6/53",
+    "p2/c6/55",
+    "p2/c6/61",
+    "p2/c6/63",
+    "p2/c6/73",
+    "p2/c6/78",
+    "p2/c6/80",
+    "p2/c6/86",
+    "p2/c7/46",
+    "p2/c7/51",
+    "p2/c7/53",
+    "p2/c7/54",
+    "p2/c7/63",
+    "p2/c7/91",
+    "p2/c7/99",
+    "p2/c8/26",
+    "p2/c8/28",
+    "p2/c8/29",
+    "p2/c8/64",
+    "p2/c8/72",
+    "p2/c9/2",
+    "p2/c9/8",
+    "p2/c9/14",
+    "p2/c9/15",
+    "p2/c9/20",
+    "p2/c9/21",
+    "p2/c9/24",
+    "p2/c9/32",
+    "p2/c9/34",
+    "p2/c9/38",
+    "p2/c11/7",
+    "p2/c11/21",
+    "p2/c11/32",
+    "p2/c11/33",
+    "p2/c11/35",
+    "p2/c11/42",
+    "p2/c11/44",
+    "p2/c11/45",
+    "p2/c11/46",
+    "p2/c11/47",
+    "p2/c11/54",
+    "p2/c11/56",
+    "p2/c11/60",
+    "p2/c11/68",
+    "p2/c11/70",
+    "p2/c11/71",
+    "p2/c11/81",
+    "p2/c11/87",
+    "p2/c11/92",
+    "p2/c11/101",
+    "p2/c11/103",
+    "p2/c12/1",
+    "p2/c12/3",
+    "p2/c12/11",
+    "p2/c12/16",
+    "p2/c12/21",
+    "p2/c12/29",
+    "p2/c12/31",
+    "p2/c12/34",
+    "p2/c12/38",
+    "p2/c12/42",
+    "p2/c12/44",
+    "p2/c12/55",
+    "p2/c12/67",
+    "p2/c12/71",
+    "p2/c12/72",
+    "p2/c12/74",
+    "p2/c12/75",
+    "p2/c13/2",
+    "p2/c13/87",
+    "p2/c13/88",
+    "p2/c14/6",
+    "p2/c14/13",
+    "p2/c14/31",
+    "p2/c14/38",
+    "p2/c14/44",
+    "p2/c14/52",
+    "p2/c14/56",
+    "p2/c14/59",
+    "p2/c14/64",
+    "p2/c14/66",
+    "terceira-parte-os-aymores/c1/4",
+    "terceira-parte-os-aymores/c1/26",
+    "terceira-parte-os-aymores/c1/27",
+    "terceira-parte-os-aymores/c1/30",
+    "terceira-parte-os-aymores/c1/55",
+    "terceira-parte-os-aymores/c1/60",
+    "terceira-parte-os-aymores/c1/70",
+    "terceira-parte-os-aymores/c1/72",
+    "terceira-parte-os-aymores/c1/81",
+    "terceira-parte-os-aymores/c2/4",
+    "terceira-parte-os-aymores/c2/43",
+    "terceira-parte-os-aymores/c2/55",
+    "terceira-parte-os-aymores/c2/63",
+    "terceira-parte-os-aymores/c2/65",
+    "terceira-parte-os-aymores/c2/75",
+    "terceira-parte-os-aymores/c2/77",
+    "terceira-parte-os-aymores/c2/79",
+    "terceira-parte-os-aymores/c2/80",
+    "terceira-parte-os-aymores/c2/91",
+    "terceira-parte-os-aymores/c4/2",
+    "terceira-parte-os-aymores/c5/21",
+    "terceira-parte-os-aymores/c5/25",
+    "terceira-parte-os-aymores/c6/60",
+    "terceira-parte-os-aymores/c6/66",
+    "terceira-parte-os-aymores/c6/69",
+    "terceira-parte-os-aymores/c7/17",
+    "terceira-parte-os-aymores/c7/20",
+    "terceira-parte-os-aymores/c7/27",
+    "terceira-parte-os-aymores/c7/51",
+    "terceira-parte-os-aymores/c8/32",
+    "terceira-parte-os-aymores/c8/37",
+    "terceira-parte-os-aymores/c8/38",
+    "terceira-parte-os-aymores/c8/43",
+    "terceira-parte-os-aymores/c8/46",
+    "terceira-parte-os-aymores/c8/49",
+    "terceira-parte-os-aymores/c9/1",
+    "terceira-parte-os-aymores/c9/6",
+    "terceira-parte-os-aymores/c9/16",
+    "terceira-parte-os-aymores/c9/18",
+    "terceira-parte-os-aymores/c9/25",
+    "terceira-parte-os-aymores/c9/33",
+    "terceira-parte-os-aymores/c9/37",
+    "terceira-parte-os-aymores/c9/40",
+    "terceira-parte-os-aymores/c10/7",
+    "terceira-parte-os-aymores/c10/13",
+    "terceira-parte-os-aymores/c10/56",
+    "terceira-parte-os-aymores/c12/1",
+    "terceira-parte-os-aymores/c12/5",
+    "terceira-parte-os-aymores/c12/16",
+    "terceira-parte-os-aymores/c12/81",
+    "terceira-parte-os-aymores/c14/11",
+    "terceira-parte-os-aymores/c14/14",
+    "p4/c3/4",
+    "p4/c3/7",
+    "p4/c3/15",
+    "p4/c3/19",
+    "p4/c3/26",
+    "p4/c3/30",
+    "p4/c3/35",
+    "p4/c3/43",
+    "p4/c3/66",
+    "p4/c3/67",
+    "p4/c3/70",
+    "p4/c3/73",
+    "p4/c3/79",
+    "p4/c4/1",
+    "p4/c4/7",
+    "p4/c4/15",
+    "p4/c4/37",
+    "p4/c4/63",
+    "p4/c4/67",
+    "p4/c5/30",
+    "p4/c5/32",
+    "p4/c5/37",
+    "p4/c5/38",
+    "p4/c5/49",
+    "p4/c6/12",
+    "p4/c6/17",
+    "p4/c7/5",
+    "p4/c7/21",
+    "p4/c7/25",
+    "p4/c7/27",
+    "p4/c7/29",
+    "p4/c7/30",
+    "p4/c7/31",
+    "p4/c7/39",
+    "p4/c8/29",
+    "p4/c8/35",
+    "p4/c8/40",
+    "p4/c8/43",
+    "p4/c8/44",
+    "p4/c8/46",
+    "p4/c8/52",
+    "p4/c10/21",
+    "p4/c11/177"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "isabel",
+   "label": "Isabel",
+   "matchNames": [
+    "D. Isabel",
+    "Isabel"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/33",
+    "primeira-parte-os-aventureiros/c5/24",
+    "primeira-parte-os-aventureiros/c5/40",
+    "primeira-parte-os-aventureiros/c5/55",
+    "primeira-parte-os-aventureiros/c5/59",
+    "primeira-parte-os-aventureiros/c5/62",
+    "primeira-parte-os-aventureiros/c5/74",
+    "primeira-parte-os-aventureiros/c5/87",
+    "primeira-parte-os-aventureiros/c5/94",
+    "primeira-parte-os-aventureiros/c5/96",
+    "primeira-parte-os-aventureiros/c5/100",
+    "primeira-parte-os-aventureiros/c6/64",
+    "primeira-parte-os-aventureiros/c6/72",
+    "primeira-parte-os-aventureiros/c6/80",
+    "primeira-parte-os-aventureiros/c7/24",
+    "primeira-parte-os-aventureiros/c7/48",
+    "primeira-parte-os-aventureiros/c9/39",
+    "primeira-parte-os-aventureiros/c9/44",
+    "primeira-parte-os-aventureiros/c9/49",
+    "primeira-parte-os-aventureiros/c10/48",
+    "primeira-parte-os-aventureiros/c10/50",
+    "primeira-parte-os-aventureiros/c11/2",
+    "primeira-parte-os-aventureiros/c11/3",
+    "primeira-parte-os-aventureiros/c11/9",
+    "primeira-parte-os-aventureiros/c11/14",
+    "primeira-parte-os-aventureiros/c11/15",
+    "primeira-parte-os-aventureiros/c11/37",
+    "primeira-parte-os-aventureiros/c11/42",
+    "primeira-parte-os-aventureiros/c11/45",
+    "primeira-parte-os-aventureiros/c13/1",
+    "primeira-parte-os-aventureiros/c13/11",
+    "primeira-parte-os-aventureiros/c13/18",
+    "primeira-parte-os-aventureiros/c13/19",
+    "primeira-parte-os-aventureiros/c13/22",
+    "primeira-parte-os-aventureiros/c13/25",
+    "primeira-parte-os-aventureiros/c13/29",
+    "primeira-parte-os-aventureiros/c13/33",
+    "primeira-parte-os-aventureiros/c13/52",
+    "primeira-parte-os-aventureiros/c13/97",
+    "primeira-parte-os-aventureiros/c13/99",
+    "primeira-parte-os-aventureiros/c13/103",
+    "primeira-parte-os-aventureiros/c13/104",
+    "primeira-parte-os-aventureiros/c13/108",
+    "primeira-parte-os-aventureiros/c13/112",
+    "primeira-parte-os-aventureiros/c13/114",
+    "p2/c2/5",
+    "p2/c2/24",
+    "p2/c3/4",
+    "p2/c5/7",
+    "p2/c5/60",
+    "p2/c7/46",
+    "p2/c7/48",
+    "p2/c7/54",
+    "p2/c7/57",
+    "p2/c7/61",
+    "p2/c8/45",
+    "p2/c8/52",
+    "p2/c8/57",
+    "p2/c8/60",
+    "p2/c8/68",
+    "p2/c8/72",
+    "p2/c8/73",
+    "p2/c8/77",
+    "p2/c8/79",
+    "p2/c8/84",
+    "p2/c8/93",
+    "p2/c8/96",
+    "p2/c8/99",
+    "p2/c9/1",
+    "p2/c9/26",
+    "p2/c9/27",
+    "p2/c10/70",
+    "p2/c11/1",
+    "p2/c11/2",
+    "p2/c11/3",
+    "p2/c11/7",
+    "p2/c11/12",
+    "p2/c11/15",
+    "p2/c11/22",
+    "p2/c11/34",
+    "p2/c11/35",
+    "p2/c11/40",
+    "p2/c11/41",
+    "p2/c11/42",
+    "p2/c11/44",
+    "p2/c11/45",
+    "p2/c11/46",
+    "p2/c11/48",
+    "p2/c11/49",
+    "p2/c11/54",
+    "p2/c11/56",
+    "p2/c11/58",
+    "p2/c11/59",
+    "p2/c11/66",
+    "p2/c11/69",
+    "p2/c11/74",
+    "p2/c11/78",
+    "p2/c11/81",
+    "p2/c11/83",
+    "p2/c11/84",
+    "p2/c11/85",
+    "p2/c11/93",
+    "p2/c11/97",
+    "p2/c11/102",
+    "p2/c12/2",
+    "p2/c12/6",
+    "p2/c12/14",
+    "p2/c12/16",
+    "p2/c12/18",
+    "p2/c12/19",
+    "p2/c12/22",
+    "p2/c12/28",
+    "p2/c12/31",
+    "p2/c12/36",
+    "p2/c12/40",
+    "p2/c12/42",
+    "p2/c12/47",
+    "p2/c12/49",
+    "p2/c12/50",
+    "p2/c14/8",
+    "p2/c14/9",
+    "terceira-parte-os-aymores/c1/80",
+    "terceira-parte-os-aymores/c2/55",
+    "terceira-parte-os-aymores/c2/73",
+    "terceira-parte-os-aymores/c2/79",
+    "terceira-parte-os-aymores/c2/82",
+    "terceira-parte-os-aymores/c2/91",
+    "terceira-parte-os-aymores/c6/70",
+    "terceira-parte-os-aymores/c7/52",
+    "terceira-parte-os-aymores/c8/30",
+    "terceira-parte-os-aymores/c8/31",
+    "terceira-parte-os-aymores/c8/32",
+    "terceira-parte-os-aymores/c8/37",
+    "terceira-parte-os-aymores/c8/38",
+    "terceira-parte-os-aymores/c8/41",
+    "terceira-parte-os-aymores/c8/43",
+    "terceira-parte-os-aymores/c8/46",
+    "terceira-parte-os-aymores/c8/48",
+    "terceira-parte-os-aymores/c8/50",
+    "terceira-parte-os-aymores/c8/52",
+    "terceira-parte-os-aymores/c9/2",
+    "terceira-parte-os-aymores/c9/5",
+    "terceira-parte-os-aymores/c9/10",
+    "terceira-parte-os-aymores/c9/12",
+    "terceira-parte-os-aymores/c9/17",
+    "terceira-parte-os-aymores/c9/19",
+    "terceira-parte-os-aymores/c9/21",
+    "terceira-parte-os-aymores/c9/25",
+    "terceira-parte-os-aymores/c9/27",
+    "terceira-parte-os-aymores/c9/28",
+    "terceira-parte-os-aymores/c9/33",
+    "terceira-parte-os-aymores/c9/34",
+    "terceira-parte-os-aymores/c9/37",
+    "terceira-parte-os-aymores/c9/39",
+    "terceira-parte-os-aymores/c9/40",
+    "terceira-parte-os-aymores/c12/1",
+    "terceira-parte-os-aymores/c12/3",
+    "terceira-parte-os-aymores/c12/5",
+    "terceira-parte-os-aymores/c12/7",
+    "p4/c3/16",
+    "p4/c3/43",
+    "p4/c3/47",
+    "p4/c3/49",
+    "p4/c3/51",
+    "p4/c3/57",
+    "p4/c3/59",
+    "p4/c3/68",
+    "p4/c4/38",
+    "p4/c5/37",
+    "p4/c6/17",
+    "p4/c6/33",
+    "p4/c6/34",
+    "p4/c7/4",
+    "p4/c8/3",
+    "p4/c8/4",
+    "p4/c8/7",
+    "p4/c8/8",
+    "p4/c8/10",
+    "p4/c8/11",
+    "p4/c8/13",
+    "p4/c8/17",
+    "p4/c8/21",
+    "p4/c8/24",
+    "p4/c8/30",
+    "p4/c8/34",
+    "p4/c8/36",
+    "p4/c8/40",
+    "p4/c8/43",
+    "p4/c8/45",
+    "p4/c8/48",
+    "p4/c8/53",
+    "p4/c9/37",
+    "p4/c11/37",
+    "p4/c11/177"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "loredano",
+   "label": "Loredano",
+   "matchNames": [
+    "Loredano"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c3/11",
+    "primeira-parte-os-aventureiros/c3/13",
+    "primeira-parte-os-aventureiros/c3/19",
+    "primeira-parte-os-aventureiros/c3/28",
+    "primeira-parte-os-aventureiros/c3/43",
+    "primeira-parte-os-aventureiros/c3/46",
+    "primeira-parte-os-aventureiros/c3/55",
+    "primeira-parte-os-aventureiros/c3/66",
+    "primeira-parte-os-aventureiros/c3/68",
+    "primeira-parte-os-aventureiros/c3/75",
+    "primeira-parte-os-aventureiros/c3/81",
+    "primeira-parte-os-aventureiros/c6/79",
+    "primeira-parte-os-aventureiros/c7/18",
+    "primeira-parte-os-aventureiros/c8/11",
+    "primeira-parte-os-aventureiros/c8/14",
+    "primeira-parte-os-aventureiros/c8/18",
+    "primeira-parte-os-aventureiros/c8/36",
+    "primeira-parte-os-aventureiros/c8/40",
+    "primeira-parte-os-aventureiros/c8/42",
+    "primeira-parte-os-aventureiros/c8/55",
+    "primeira-parte-os-aventureiros/c9/3",
+    "primeira-parte-os-aventureiros/c9/12",
+    "primeira-parte-os-aventureiros/c9/24",
+    "primeira-parte-os-aventureiros/c9/29",
+    "primeira-parte-os-aventureiros/c9/31",
+    "primeira-parte-os-aventureiros/c10/74",
+    "primeira-parte-os-aventureiros/c12/2",
+    "primeira-parte-os-aventureiros/c15/1",
+    "primeira-parte-os-aventureiros/c15/5",
+    "primeira-parte-os-aventureiros/c15/11",
+    "primeira-parte-os-aventureiros/c15/17",
+    "primeira-parte-os-aventureiros/c15/21",
+    "primeira-parte-os-aventureiros/c15/31",
+    "primeira-parte-os-aventureiros/c15/36",
+    "primeira-parte-os-aventureiros/c15/43",
+    "primeira-parte-os-aventureiros/c15/44",
+    "primeira-parte-os-aventureiros/c15/52",
+    "primeira-parte-os-aventureiros/c15/63",
+    "primeira-parte-os-aventureiros/c15/65",
+    "primeira-parte-os-aventureiros/c15/100",
+    "primeira-parte-os-aventureiros/c15/105",
+    "primeira-parte-os-aventureiros/c15/110",
+    "primeira-parte-os-aventureiros/c15/114",
+    "primeira-parte-os-aventureiros/c15/124",
+    "p2/c1/100",
+    "p2/c3/9",
+    "p2/c3/30",
+    "p2/c3/39",
+    "p2/c3/62",
+    "p2/c3/66",
+    "p2/c3/69",
+    "p2/c4/1",
+    "p2/c5/2",
+    "p2/c5/3",
+    "p2/c5/8",
+    "p2/c5/15",
+    "p2/c5/25",
+    "p2/c5/31",
+    "p2/c5/40",
+    "p2/c5/45",
+    "p2/c6/5",
+    "p2/c6/19",
+    "p2/c6/22",
+    "p2/c6/26",
+    "p2/c6/33",
+    "p2/c6/37",
+    "p2/c6/40",
+    "p2/c13/1",
+    "p2/c13/4",
+    "p2/c13/6",
+    "p2/c13/17",
+    "p2/c13/21",
+    "p2/c13/39",
+    "p2/c13/41",
+    "p2/c13/67",
+    "p2/c13/79",
+    "p2/c13/82",
+    "p2/c13/83",
+    "p2/c13/85",
+    "p2/c14/1",
+    "terceira-parte-os-aymores/c1/33",
+    "terceira-parte-os-aymores/c1/41",
+    "terceira-parte-os-aymores/c1/46",
+    "terceira-parte-os-aymores/c1/51",
+    "terceira-parte-os-aymores/c1/59",
+    "terceira-parte-os-aymores/c1/63",
+    "terceira-parte-os-aymores/c1/67",
+    "terceira-parte-os-aymores/c1/73",
+    "terceira-parte-os-aymores/c1/76",
+    "terceira-parte-os-aymores/c2/48",
+    "terceira-parte-os-aymores/c3/52",
+    "terceira-parte-os-aymores/c3/55",
+    "terceira-parte-os-aymores/c3/58",
+    "terceira-parte-os-aymores/c3/65",
+    "terceira-parte-os-aymores/c3/67",
+    "terceira-parte-os-aymores/c3/77",
+    "terceira-parte-os-aymores/c3/79",
+    "terceira-parte-os-aymores/c3/81",
+    "terceira-parte-os-aymores/c3/87",
+    "terceira-parte-os-aymores/c3/95",
+    "terceira-parte-os-aymores/c4/2",
+    "terceira-parte-os-aymores/c4/8",
+    "terceira-parte-os-aymores/c4/11",
+    "terceira-parte-os-aymores/c4/17",
+    "terceira-parte-os-aymores/c4/42",
+    "terceira-parte-os-aymores/c4/46",
+    "terceira-parte-os-aymores/c4/51",
+    "terceira-parte-os-aymores/c4/53",
+    "terceira-parte-os-aymores/c5/1",
+    "terceira-parte-os-aymores/c5/5",
+    "terceira-parte-os-aymores/c5/10",
+    "terceira-parte-os-aymores/c5/21",
+    "terceira-parte-os-aymores/c5/36",
+    "terceira-parte-os-aymores/c6/3",
+    "terceira-parte-os-aymores/c6/11",
+    "terceira-parte-os-aymores/c6/24",
+    "terceira-parte-os-aymores/c6/30",
+    "terceira-parte-os-aymores/c6/42",
+    "terceira-parte-os-aymores/c6/78",
+    "terceira-parte-os-aymores/c6/89",
+    "terceira-parte-os-aymores/c7/3",
+    "terceira-parte-os-aymores/c7/7",
+    "terceira-parte-os-aymores/c7/13",
+    "terceira-parte-os-aymores/c7/43",
+    "terceira-parte-os-aymores/c7/48",
+    "terceira-parte-os-aymores/c7/53",
+    "terceira-parte-os-aymores/c7/55",
+    "terceira-parte-os-aymores/c10/1",
+    "terceira-parte-os-aymores/c10/7",
+    "terceira-parte-os-aymores/c10/27",
+    "terceira-parte-os-aymores/c10/32",
+    "terceira-parte-os-aymores/c10/33",
+    "terceira-parte-os-aymores/c10/37",
+    "terceira-parte-os-aymores/c10/45",
+    "terceira-parte-os-aymores/c10/50",
+    "terceira-parte-os-aymores/c10/53",
+    "terceira-parte-os-aymores/c10/55",
+    "terceira-parte-os-aymores/c10/60",
+    "terceira-parte-os-aymores/c10/69",
+    "terceira-parte-os-aymores/c10/71",
+    "terceira-parte-os-aymores/c11/2",
+    "terceira-parte-os-aymores/c11/3",
+    "terceira-parte-os-aymores/c11/8",
+    "terceira-parte-os-aymores/c11/10",
+    "terceira-parte-os-aymores/c11/14",
+    "terceira-parte-os-aymores/c11/16",
+    "terceira-parte-os-aymores/c11/20",
+    "terceira-parte-os-aymores/c11/24",
+    "terceira-parte-os-aymores/c11/26",
+    "terceira-parte-os-aymores/c11/50",
+    "p4/c1/1",
+    "p4/c1/10",
+    "p4/c1/28",
+    "p4/c1/43",
+    "p4/c1/49",
+    "p4/c1/54",
+    "p4/c1/60",
+    "p4/c1/64",
+    "p4/c1/67",
+    "p4/c1/69",
+    "p4/c1/75",
+    "p4/c1/77",
+    "p4/c3/18",
+    "p4/c5/34",
+    "p4/c5/41",
+    "p4/c5/43",
+    "p4/c5/46",
+    "p4/c5/55",
+    "p4/c6/4",
+    "p4/c6/7",
+    "p4/c6/10",
+    "p4/c9/46",
+    "p4/c10/72"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ayres-gomes",
+   "label": "Ayres Gomes",
+   "matchNames": [
+    "Ayres Gomes"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/7",
+    "primeira-parte-os-aventureiros/c6/9",
+    "primeira-parte-os-aventureiros/c6/28",
+    "primeira-parte-os-aventureiros/c7/20",
+    "primeira-parte-os-aventureiros/c8/23",
+    "primeira-parte-os-aventureiros/c8/29",
+    "primeira-parte-os-aventureiros/c8/39",
+    "primeira-parte-os-aventureiros/c12/10",
+    "primeira-parte-os-aventureiros/c12/17",
+    "primeira-parte-os-aventureiros/c12/20",
+    "primeira-parte-os-aventureiros/c12/24",
+    "primeira-parte-os-aventureiros/c12/34",
+    "primeira-parte-os-aventureiros/c12/41",
+    "primeira-parte-os-aventureiros/c12/52",
+    "primeira-parte-os-aventureiros/c12/69",
+    "primeira-parte-os-aventureiros/c12/70",
+    "primeira-parte-os-aventureiros/c13/52",
+    "primeira-parte-os-aventureiros/c13/56",
+    "primeira-parte-os-aventureiros/c15/120",
+    "p2/c3/6",
+    "p2/c3/9",
+    "p2/c3/20",
+    "p2/c3/23",
+    "p2/c3/29",
+    "p2/c3/32",
+    "p2/c3/42",
+    "p2/c6/87",
+    "p2/c7/2",
+    "p2/c7/7",
+    "p2/c7/10",
+    "p2/c7/12",
+    "p2/c7/23",
+    "p2/c7/37",
+    "p2/c7/39",
+    "p2/c7/41",
+    "p2/c7/44",
+    "p2/c10/59",
+    "p2/c10/72",
+    "p2/c10/74",
+    "p2/c10/77",
+    "terceira-parte-os-aymores/c1/4",
+    "terceira-parte-os-aymores/c1/32",
+    "terceira-parte-os-aymores/c1/42",
+    "terceira-parte-os-aymores/c1/44",
+    "terceira-parte-os-aymores/c1/47",
+    "terceira-parte-os-aymores/c1/52",
+    "terceira-parte-os-aymores/c1/56",
+    "terceira-parte-os-aymores/c1/60",
+    "terceira-parte-os-aymores/c1/75",
+    "terceira-parte-os-aymores/c1/81",
+    "terceira-parte-os-aymores/c3/12",
+    "terceira-parte-os-aymores/c4/11",
+    "terceira-parte-os-aymores/c4/13",
+    "terceira-parte-os-aymores/c4/35",
+    "terceira-parte-os-aymores/c5/42",
+    "terceira-parte-os-aymores/c6/60",
+    "terceira-parte-os-aymores/c6/64",
+    "terceira-parte-os-aymores/c7/23",
+    "terceira-parte-os-aymores/c7/26",
+    "terceira-parte-os-aymores/c7/51",
+    "terceira-parte-os-aymores/c8/35",
+    "terceira-parte-os-aymores/c10/13",
+    "terceira-parte-os-aymores/c10/56",
+    "p4/c3/5",
+    "p4/c3/73",
+    "p4/c4/15",
+    "p4/c4/72",
+    "p4/c5/40",
+    "p4/c5/43",
+    "p4/c6/11",
+    "p4/c6/36",
+    "p4/c9/13",
+    "p4/c10/77"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-lauriana",
+   "label": "D. Lauriana",
+   "matchNames": [
+    "D. Lauriana"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/30",
+    "primeira-parte-os-aventureiros/c6/16",
+    "primeira-parte-os-aventureiros/c6/45",
+    "primeira-parte-os-aventureiros/c6/51",
+    "primeira-parte-os-aventureiros/c6/52",
+    "primeira-parte-os-aventureiros/c6/55",
+    "primeira-parte-os-aventureiros/c6/67",
+    "primeira-parte-os-aventureiros/c6/73",
+    "primeira-parte-os-aventureiros/c7/24",
+    "primeira-parte-os-aventureiros/c7/27",
+    "primeira-parte-os-aventureiros/c7/32",
+    "primeira-parte-os-aventureiros/c7/43",
+    "primeira-parte-os-aventureiros/c7/57",
+    "primeira-parte-os-aventureiros/c12/9",
+    "primeira-parte-os-aventureiros/c12/14",
+    "primeira-parte-os-aventureiros/c12/16",
+    "primeira-parte-os-aventureiros/c12/20",
+    "primeira-parte-os-aventureiros/c12/23",
+    "primeira-parte-os-aventureiros/c12/27",
+    "primeira-parte-os-aventureiros/c12/37",
+    "primeira-parte-os-aventureiros/c12/51",
+    "primeira-parte-os-aventureiros/c12/53",
+    "primeira-parte-os-aventureiros/c12/58",
+    "primeira-parte-os-aventureiros/c12/61",
+    "primeira-parte-os-aventureiros/c12/65",
+    "primeira-parte-os-aventureiros/c12/73",
+    "primeira-parte-os-aventureiros/c12/79",
+    "primeira-parte-os-aventureiros/c12/81",
+    "primeira-parte-os-aventureiros/c12/87",
+    "primeira-parte-os-aventureiros/c13/8",
+    "primeira-parte-os-aventureiros/c13/12",
+    "primeira-parte-os-aventureiros/c13/19",
+    "primeira-parte-os-aventureiros/c13/25",
+    "primeira-parte-os-aventureiros/c13/28",
+    "primeira-parte-os-aventureiros/c13/55",
+    "primeira-parte-os-aventureiros/c13/59",
+    "p2/c2/24",
+    "p2/c3/5",
+    "p2/c7/6",
+    "p2/c7/26",
+    "p2/c9/45",
+    "p2/c9/79",
+    "p2/c9/89",
+    "p2/c10/54",
+    "p2/c10/55",
+    "p2/c10/73",
+    "p2/c11/21",
+    "notas-do-tomo-primeiro/14",
+    "terceira-parte-os-aymores/c7/52",
+    "terceira-parte-os-aymores/c8/33",
+    "p4/c5/37",
+    "p4/c7/35",
+    "p4/c10/55"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-diogo",
+   "label": "D. Diogo",
+   "matchNames": [
+    "D. Diogo"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/10",
+    "primeira-parte-os-aventureiros/c6/18",
+    "primeira-parte-os-aventureiros/c6/39",
+    "primeira-parte-os-aventureiros/c6/52",
+    "primeira-parte-os-aventureiros/c6/57",
+    "primeira-parte-os-aventureiros/c6/59",
+    "primeira-parte-os-aventureiros/c6/82",
+    "primeira-parte-os-aventureiros/c7/15",
+    "primeira-parte-os-aventureiros/c14/15",
+    "primeira-parte-os-aventureiros/c14/18",
+    "p2/c9/2",
+    "p2/c9/8",
+    "p2/c9/13",
+    "p2/c9/16",
+    "p2/c9/19",
+    "p2/c9/20",
+    "p2/c9/21",
+    "p2/c9/24",
+    "p2/c9/26",
+    "p2/c9/43",
+    "p2/c9/45",
+    "p2/c9/65",
+    "p2/c10/4",
+    "p2/c10/64",
+    "p2/c10/73",
+    "p2/c11/21",
+    "p2/c14/77",
+    "terceira-parte-os-aymores/c1/4",
+    "terceira-parte-os-aymores/c1/14",
+    "terceira-parte-os-aymores/c1/19",
+    "terceira-parte-os-aymores/c1/20",
+    "terceira-parte-os-aymores/c1/21",
+    "terceira-parte-os-aymores/c1/23",
+    "terceira-parte-os-aymores/c1/27",
+    "terceira-parte-os-aymores/c1/28",
+    "terceira-parte-os-aymores/c1/61",
+    "terceira-parte-os-aymores/c1/80",
+    "terceira-parte-os-aymores/c2/58",
+    "terceira-parte-os-aymores/c2/64",
+    "terceira-parte-os-aymores/c2/70",
+    "terceira-parte-os-aymores/c2/94",
+    "terceira-parte-os-aymores/c4/16",
+    "terceira-parte-os-aymores/c4/44",
+    "p4/c6/12",
+    "p4/c11/262"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruy-soeiro",
+   "label": "Ruy Soeiro",
+   "matchNames": [
+    "Ruy Soeiro"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c8/14",
+    "primeira-parte-os-aventureiros/c8/19",
+    "primeira-parte-os-aventureiros/c8/25",
+    "primeira-parte-os-aventureiros/c8/40",
+    "primeira-parte-os-aventureiros/c12/4",
+    "primeira-parte-os-aventureiros/c15/2",
+    "primeira-parte-os-aventureiros/c15/4",
+    "primeira-parte-os-aventureiros/c15/12",
+    "primeira-parte-os-aventureiros/c15/17",
+    "primeira-parte-os-aventureiros/c15/19",
+    "primeira-parte-os-aventureiros/c15/24",
+    "primeira-parte-os-aventureiros/c15/25",
+    "primeira-parte-os-aventureiros/c15/32",
+    "primeira-parte-os-aventureiros/c15/36",
+    "primeira-parte-os-aventureiros/c15/42",
+    "primeira-parte-os-aventureiros/c15/58",
+    "primeira-parte-os-aventureiros/c15/83",
+    "primeira-parte-os-aventureiros/c15/86",
+    "primeira-parte-os-aventureiros/c15/94",
+    "primeira-parte-os-aventureiros/c15/115",
+    "primeira-parte-os-aventureiros/c15/119",
+    "primeira-parte-os-aventureiros/c15/124",
+    "p2/c3/65",
+    "p2/c3/67",
+    "p2/c5/5",
+    "p2/c5/12",
+    "p2/c5/14",
+    "p2/c6/33",
+    "p2/c13/5",
+    "p2/c13/39",
+    "p2/c14/1",
+    "terceira-parte-os-aymores/c1/33",
+    "terceira-parte-os-aymores/c1/74",
+    "terceira-parte-os-aymores/c1/77",
+    "terceira-parte-os-aymores/c2/59",
+    "terceira-parte-os-aymores/c4/5",
+    "terceira-parte-os-aymores/c4/8",
+    "terceira-parte-os-aymores/c4/10",
+    "terceira-parte-os-aymores/c5/59",
+    "terceira-parte-os-aymores/c6/2",
+    "terceira-parte-os-aymores/c6/7",
+    "terceira-parte-os-aymores/c6/16",
+    "terceira-parte-os-aymores/c7/46",
+    "terceira-parte-os-aymores/c10/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bento-simões",
+   "label": "Bento Simões",
+   "matchNames": [
+    "Bento Simões",
+    "Simões"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c8/12",
+    "primeira-parte-os-aventureiros/c8/18",
+    "primeira-parte-os-aventureiros/c8/33",
+    "primeira-parte-os-aventureiros/c8/40",
+    "primeira-parte-os-aventureiros/c12/5",
+    "primeira-parte-os-aventureiros/c15/2",
+    "primeira-parte-os-aventureiros/c15/9",
+    "primeira-parte-os-aventureiros/c15/25",
+    "primeira-parte-os-aventureiros/c15/32",
+    "primeira-parte-os-aventureiros/c15/35",
+    "primeira-parte-os-aventureiros/c15/41",
+    "primeira-parte-os-aventureiros/c15/57",
+    "primeira-parte-os-aventureiros/c15/60",
+    "primeira-parte-os-aventureiros/c15/70",
+    "primeira-parte-os-aventureiros/c15/73",
+    "primeira-parte-os-aventureiros/c15/84",
+    "primeira-parte-os-aventureiros/c15/89",
+    "primeira-parte-os-aventureiros/c15/115",
+    "primeira-parte-os-aventureiros/c15/119",
+    "primeira-parte-os-aventureiros/c15/120",
+    "primeira-parte-os-aventureiros/c15/124",
+    "p2/c3/65",
+    "p2/c5/5",
+    "p2/c5/16",
+    "p2/c5/18",
+    "p2/c6/33",
+    "p2/c13/5",
+    "p2/c13/12",
+    "p2/c13/20",
+    "p2/c13/23",
+    "p2/c13/26",
+    "p2/c13/49",
+    "p2/c13/63",
+    "p2/c13/72",
+    "p2/c13/82",
+    "p2/c13/90",
+    "p2/c13/92",
+    "terceira-parte-os-aymores/c1/33",
+    "terceira-parte-os-aymores/c6/2",
+    "terceira-parte-os-aymores/c6/6",
+    "terceira-parte-os-aymores/c6/10",
+    "terceira-parte-os-aymores/c6/26",
+    "terceira-parte-os-aymores/c10/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ruy",
+   "label": "Ruy",
+   "matchNames": [
+    "Ruy"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/50",
+    "primeira-parte-os-aventureiros/c15/71",
+    "primeira-parte-os-aventureiros/c15/99",
+    "p2/c13/21",
+    "p2/c13/50",
+    "p2/c13/56",
+    "p2/c13/74",
+    "p2/c13/83",
+    "terceira-parte-os-aymores/c1/35",
+    "terceira-parte-os-aymores/c1/41",
+    "terceira-parte-os-aymores/c1/44",
+    "terceira-parte-os-aymores/c3/31",
+    "terceira-parte-os-aymores/c3/50",
+    "terceira-parte-os-aymores/c3/56",
+    "terceira-parte-os-aymores/c3/59",
+    "terceira-parte-os-aymores/c3/61",
+    "terceira-parte-os-aymores/c3/64",
+    "terceira-parte-os-aymores/c3/65",
+    "terceira-parte-os-aymores/c3/66",
+    "terceira-parte-os-aymores/c3/68",
+    "terceira-parte-os-aymores/c3/72",
+    "terceira-parte-os-aymores/c3/74",
+    "terceira-parte-os-aymores/c3/75",
+    "terceira-parte-os-aymores/c3/79",
+    "terceira-parte-os-aymores/c4/40",
+    "terceira-parte-os-aymores/c4/41",
+    "terceira-parte-os-aymores/c4/49",
+    "terceira-parte-os-aymores/c5/35",
+    "terceira-parte-os-aymores/c5/36",
+    "terceira-parte-os-aymores/c6/17"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cecy",
+   "label": "Cecy",
+   "matchNames": [
+    "Cecy"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c10/10",
+    "primeira-parte-os-aventureiros/c10/12",
+    "primeira-parte-os-aventureiros/c10/14",
+    "primeira-parte-os-aventureiros/c10/16",
+    "primeira-parte-os-aventureiros/c10/27",
+    "primeira-parte-os-aventureiros/c10/34",
+    "primeira-parte-os-aventureiros/c10/35",
+    "primeira-parte-os-aventureiros/c11/30",
+    "primeira-parte-os-aventureiros/c14/10",
+    "p2/c4/98",
+    "p2/c4/99",
+    "p2/c4/101",
+    "p2/c4/105",
+    "p2/c4/114",
+    "p2/c4/115",
+    "p2/c4/119",
+    "p2/c6/75",
+    "p2/c6/79",
+    "p2/c6/81",
+    "p2/c14/32",
+    "p2/c14/51",
+    "p2/c14/72",
+    "p2/c14/79",
+    "p2/c14/85",
+    "notas-do-tomo-primeiro/38",
+    "p4/c11/111",
+    "p4/c11/191"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nunes",
+   "label": "Nunes",
+   "matchNames": [
+    "mestre Nunes",
+    "Nunes"
+   ],
+   "units": [
+    "p2/c1/18",
+    "p2/c1/26",
+    "p2/c1/28",
+    "p2/c1/38",
+    "p2/c1/82",
+    "p2/c1/83",
+    "p2/c1/89",
+    "terceira-parte-os-aymores/c2/95",
+    "terceira-parte-os-aymores/c4/13",
+    "terceira-parte-os-aymores/c4/14",
+    "terceira-parte-os-aymores/c4/15",
+    "terceira-parte-os-aymores/c4/26",
+    "terceira-parte-os-aymores/c4/28",
+    "terceira-parte-os-aymores/c4/33",
+    "terceira-parte-os-aymores/c4/34",
+    "terceira-parte-os-aymores/c4/36",
+    "terceira-parte-os-aymores/c4/39",
+    "terceira-parte-os-aymores/c6/61",
+    "terceira-parte-os-aymores/c6/63",
+    "terceira-parte-os-aymores/c6/65",
+    "terceira-parte-os-aymores/c7/51",
+    "terceira-parte-os-aymores/c11/50",
+    "terceira-parte-os-aymores/c11/51",
+    "p4/c1/68",
+    "p4/c6/36",
+    "p4/c7/3"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ararê",
+   "label": "Ararê",
+   "matchNames": [
+    "Ararê"
+   ],
+   "units": [
+    "p2/c2/29",
+    "p2/c2/36",
+    "p2/c2/38",
+    "p2/c2/41",
+    "p2/c2/45",
+    "p2/c2/47",
+    "p2/c2/60",
+    "p2/c2/71",
+    "p2/c2/80",
+    "p2/c2/99",
+    "p2/c4/22",
+    "p2/c4/77",
+    "p2/c4/78",
+    "p2/c4/79",
+    "p2/c4/89",
+    "terceira-parte-os-aymores/c9/82",
+    "p4/c4/42",
+    "p4/c4/43",
+    "p4/c4/44",
+    "p4/c4/46",
+    "p4/c11/192"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-alvaro",
+   "label": "Sr. Alvaro",
+   "matchNames": [
+    "Sr. Alvaro"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c5/92",
+    "primeira-parte-os-aventureiros/c6/74",
+    "primeira-parte-os-aventureiros/c7/52",
+    "primeira-parte-os-aventureiros/c7/68",
+    "primeira-parte-os-aventureiros/c11/2",
+    "primeira-parte-os-aventureiros/c13/66",
+    "primeira-parte-os-aventureiros/c13/72",
+    "primeira-parte-os-aventureiros/c13/76",
+    "primeira-parte-os-aventureiros/c13/85",
+    "p2/c11/23",
+    "p2/c11/29",
+    "p2/c11/41",
+    "p2/c14/77",
+    "terceira-parte-os-aymores/c2/44",
+    "terceira-parte-os-aymores/c2/81",
+    "terceira-parte-os-aymores/c2/87",
+    "p4/c3/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roberio-dias",
+   "label": "Roberio Dias",
+   "matchNames": [
+    "Roberio Dias",
+    "Roberio",
+    "Dias"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/85",
+    "primeira-parte-os-aventureiros/c15/86",
+    "primeira-parte-os-aventureiros/c15/92",
+    "primeira-parte-os-aventureiros/c15/104",
+    "primeira-parte-os-aventureiros/c15/111",
+    "p2/c1/45",
+    "p2/c1/46",
+    "p2/c1/50",
+    "p2/c1/51",
+    "p2/c1/60",
+    "p2/c1/74",
+    "p2/c3/48",
+    "notas-do-tomo-primeiro/65",
+    "notas-do-tomo-primeiro/66",
+    "notas-do-tomo-primeiro/67"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martim-vaz",
+   "label": "Martim Vaz",
+   "matchNames": [
+    "Martim Vaz"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c8/13",
+    "primeira-parte-os-aventureiros/c8/29",
+    "primeira-parte-os-aventureiros/c8/38",
+    "terceira-parte-os-aymores/c1/36",
+    "terceira-parte-os-aymores/c1/40",
+    "terceira-parte-os-aymores/c6/17",
+    "terceira-parte-os-aymores/c6/40",
+    "terceira-parte-os-aymores/c10/17",
+    "terceira-parte-os-aymores/c10/69",
+    "p4/c1/5",
+    "p4/c1/16",
+    "p4/c5/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ayres",
+   "label": "Ayres",
+   "matchNames": [
+    "Ayres"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/23",
+    "primeira-parte-os-aventureiros/c8/26",
+    "primeira-parte-os-aventureiros/c12/38",
+    "p2/c7/14",
+    "p2/c10/76",
+    "p2/c10/79",
+    "terceira-parte-os-aymores/c4/15",
+    "terceira-parte-os-aymores/c4/18",
+    "terceira-parte-os-aymores/c4/31",
+    "terceira-parte-os-aymores/c6/62",
+    "terceira-parte-os-aymores/c8/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fr-angelo",
+   "label": "Fr. Angelo",
+   "matchNames": [
+    "Fr. Angelo"
+   ],
+   "units": [
+    "p2/c1/23",
+    "p2/c1/27",
+    "p2/c1/37",
+    "p2/c1/60",
+    "p2/c1/66",
+    "p2/c1/71",
+    "p2/c1/81",
+    "p2/c3/54"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "alvaro-de-sá",
+   "label": "Alvaro de Sá",
+   "matchNames": [
+    "Sr. Alvaro de Sá",
+    "Alvaro de Sá"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c3/10",
+    "primeira-parte-os-aventureiros/c3/41",
+    "primeira-parte-os-aventureiros/c3/83",
+    "primeira-parte-os-aventureiros/c4/24",
+    "primeira-parte-os-aventureiros/c6/65",
+    "primeira-parte-os-aventureiros/c6/67",
+    "primeira-parte-os-aventureiros/c15/119"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aymoré",
+   "label": "Aymoré",
+   "matchNames": [
+    "Aymoré"
+   ],
+   "units": [
+    "p2/c10/20",
+    "p2/c10/43",
+    "terceira-parte-os-aymores/c8/23",
+    "p4/c2/52",
+    "p4/c2/55",
+    "p4/c2/56",
+    "p4/c3/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "joão-feio",
+   "label": "João Feio",
+   "matchNames": [
+    "João Feio"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c6/50",
+    "terceira-parte-os-aymores/c7/49",
+    "terceira-parte-os-aymores/c10/30",
+    "terceira-parte-os-aymores/c10/71",
+    "terceira-parte-os-aymores/c11/28",
+    "p4/c1/1",
+    "p4/c1/68"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "christo",
+   "label": "Christo",
+   "matchNames": [
+    "Christo"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/40",
+    "p2/c1/71",
+    "p2/c6/22",
+    "p4/c8/26",
+    "p4/c10/76",
+    "p4/c11/330"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fr-angelo-di-luca",
+   "label": "Fr. Angelo di Luca",
+   "matchNames": [
+    "Fr. Angelo di Luca"
+   ],
+   "units": [
+    "p2/c1/11",
+    "p2/c1/13",
+    "p2/c1/99",
+    "p2/c1/102",
+    "p2/c3/9",
+    "p2/c3/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "sr-mariz",
+   "label": "Sr. Mariz",
+   "matchNames": [
+    "Sr. Mariz"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/58",
+    "primeira-parte-os-aventureiros/c12/36",
+    "primeira-parte-os-aventureiros/c12/65",
+    "primeira-parte-os-aventureiros/c12/75",
+    "primeira-parte-os-aventureiros/c12/82",
+    "primeira-parte-os-aventureiros/c13/28"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "b-da-s-lisboa",
+   "label": "B. da S. Lisboa",
+   "matchNames": [
+    "B. da S. Lisboa"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/15",
+    "notas-do-tomo-primeiro/27",
+    "notas-do-tomo-primeiro/67",
+    "notas-do-tomo-primeiro/69",
+    "notas-do-tomo-primeiro/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-diogo-de-mariz",
+   "label": "D. Diogo de Mariz",
+   "matchNames": [
+    "D. Diogo de Mariz"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/31",
+    "primeira-parte-os-aventureiros/c6/31",
+    "primeira-parte-os-aventureiros/c14/13",
+    "notas-do-tomo-primeiro/16",
+    "terceira-parte-os-aymores/c4/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tamandaré",
+   "label": "Tamandaré",
+   "matchNames": [
+    "Tamandaré"
+   ],
+   "units": [
+    "p4/c11/342",
+    "p4/c11/345",
+    "p4/c11/347",
+    "p4/c11/350",
+    "notas-do-tomo-segundo/31"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bento",
+   "label": "Bento",
+   "matchNames": [
+    "Bento"
+   ],
+   "units": [
+    "p2/c13/58",
+    "p2/c13/83",
+    "p2/c13/85",
+    "terceira-parte-os-aymores/c6/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "felippe-ii",
+   "label": "Felippe II",
+   "matchNames": [
+    "Felippe II"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/90",
+    "primeira-parte-os-aventureiros/c15/93",
+    "primeira-parte-os-aventureiros/c15/104",
+    "notas-do-tomo-primeiro/66"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fernão-aines",
+   "label": "Fernão Aines",
+   "matchNames": [
+    "Fernão Aines"
+   ],
+   "units": [
+    "p2/c1/15",
+    "p2/c1/22",
+    "p2/c1/28",
+    "p2/c1/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vasco-affonso",
+   "label": "Vasco Affonso",
+   "matchNames": [
+    "Vasco Affonso"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c8/15",
+    "primeira-parte-os-aventureiros/c8/34",
+    "terceira-parte-os-aymores/c6/24",
+    "p4/c1/71"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gabriel-soares",
+   "label": "Gabriel Soares",
+   "matchNames": [
+    "Gabriel Soares"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/21",
+    "notas-do-tomo-primeiro/60",
+    "notas-do-tomo-primeiro/86"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "garcia-ferreira",
+   "label": "Garcia Ferreira",
+   "matchNames": [
+    "Garcia Ferreira"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/51",
+    "notas-do-tomo-primeiro/63",
+    "notas-do-tomo-primeiro/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "humboldt",
+   "label": "Humboldt",
+   "matchNames": [
+    "Humboldt"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/17",
+    "notas-do-tomo-segundo/19",
+    "notas-do-tomo-segundo/24"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "mem-de-sá",
+   "label": "Mem de Sá",
+   "matchNames": [
+    "Mem de Sá"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/3",
+    "primeira-parte-os-aventureiros/c2/6",
+    "primeira-parte-os-aventureiros/c2/10"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q2734857"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "nossa-senhora",
+   "label": "Nossa Senhora",
+   "matchNames": [
+    "Nossa Senhora"
+   ],
+   "units": [
+    "p2/c4/76",
+    "notas-do-tomo-primeiro/78",
+    "p4/c11/193"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ayres-do-casal",
+   "label": "Ayres do Casal",
+   "matchNames": [
+    "Ayres do Casal"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/23",
+    "notas-do-tomo-primeiro/91"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "b-da-silva-lisboa",
+   "label": "B. da Silva Lisboa",
+   "matchNames": [
+    "B. da Silva Lisboa"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/4",
+    "notas-do-tomo-primeiro/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "crispim-tenreiro",
+   "label": "Crispim Tenreiro",
+   "matchNames": [
+    "Crispim Tenreiro"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c1/25",
+    "notas-do-tomo-segundo/1"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-pedro-da-cunha",
+   "label": "D. Pedro da Cunha",
+   "matchNames": [
+    "D. Pedro da Cunha"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/9",
+    "notas-do-tomo-primeiro/10"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diogo",
+   "label": "Diogo",
+   "matchNames": [
+    "Diogo"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c7/32",
+    "p2/c9/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fr-diogo-do-rosario",
+   "label": "Fr. Diogo do Rosario",
+   "matchNames": [
+    "Fr. Diogo do Rosario"
+   ],
+   "units": [
+    "p2/c1/13",
+    "p2/c1/88"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fr-velloso",
+   "label": "Fr. Velloso",
+   "matchNames": [
+    "Fr. Velloso"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/29",
+    "notas-do-tomo-primeiro/47"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "frei-angelo-di-lucca",
+   "label": "Frei Angelo di Lucca",
+   "matchNames": [
+    "Frei Angelo di Lucca"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c4/33",
+    "p4/c5/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "g-soares",
+   "label": "G. Soares",
+   "matchNames": [
+    "G. Soares"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/71",
+    "notas-do-tomo-primeiro/84"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "g-soares-de-souza",
+   "label": "G. SOARES DE SOUZA",
+   "matchNames": [
+    "G. SOARES DE SOUZA"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/6",
+    "notas-do-tomo-segundo/13"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "noé",
+   "label": "Noé",
+   "matchNames": [
+    "Noé"
+   ],
+   "units": [
+    "p2/c14/57",
+    "notas-do-tomo-segundo/32"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "warnhagen",
+   "label": "Warnhagen",
+   "matchNames": [
+    "Warnhagen"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/11",
+    "notas-do-tomo-primeiro/57"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "a-virgem",
+   "label": "A Virgem",
+   "matchNames": [
+    "A Virgem"
+   ],
+   "units": [
+    "p2/c4/84"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "angelo-di-lucca",
+   "label": "Angelo di Lucca",
+   "matchNames": [
+    "Angelo di Lucca"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c2/95"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "antonio-mariz",
+   "label": "Antonio Mariz",
+   "matchNames": [
+    "Antonio Mariz"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c5/58"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "avaro",
+   "label": "Avaro",
+   "matchNames": [
+    "Avaro"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c10/74"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "belzebuth",
+   "label": "Belzebuth",
+   "matchNames": [
+    "Belzebuth"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c11/42"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "bernardim-ribeiro",
+   "label": "Bernardim Ribeiro",
+   "matchNames": [
+    "Bernardim Ribeiro"
+   ],
+   "units": [
+    "p2/c2/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q822857"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  },
+  {
+   "key": "briareo",
+   "label": "Briareo",
+   "matchNames": [
+    "Briareo"
+   ],
+   "units": [
+    "p4/c11/318"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "c-j-de-nyemer",
+   "label": "C. J. de Nyemer",
+   "matchNames": [
+    "C. J. de Nyemer"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cauan",
+   "label": "Cauan",
+   "matchNames": [
+    "Cauan"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/90"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-antonio-prior-do-crato",
+   "label": "D. Antonio, prior do Crato",
+   "matchNames": [
+    "D. Antonio, prior do Crato"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/9"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-filippe-ii",
+   "label": "D. Filippe II",
+   "matchNames": [
+    "D. Filippe II"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/8"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-francisco-de-souza",
+   "label": "D. Francisco de Souza",
+   "matchNames": [
+    "D. Francisco de Souza"
+   ],
+   "units": [
+    "p2/c1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "d-isabel-mariz",
+   "label": "D. Isabel Mariz",
+   "matchNames": [
+    "D. Isabel Mariz"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/2"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "de-la-condamine",
+   "label": "de la Condamine",
+   "matchNames": [
+    "de la Condamine"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "diogo-botelho",
+   "label": "Diogo Botelho",
+   "matchNames": [
+    "Diogo Botelho"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/40"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-sigaud",
+   "label": "Dr SIGAUD",
+   "matchNames": [
+    "Dr SIGAUD"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "dr-antonio-de-salema",
+   "label": "Dr.Antonio de Salema",
+   "matchNames": [
+    "Dr.Antonio de Salema"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "eva",
+   "label": "Eva",
+   "matchNames": [
+    "Eva"
+   ],
+   "units": [
+    "p2/c4/35"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "felippe-iii",
+   "label": "Felippe III",
+   "matchNames": [
+    "Felippe III"
+   ],
+   "units": [
+    "p2/c3/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "fr-pedro",
+   "label": "Fr. Pedro",
+   "matchNames": [
+    "Fr. Pedro"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "g-s-de-souza",
+   "label": "G.S. de SOUZA",
+   "matchNames": [
+    "G.S. de SOUZA"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/4"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gilly",
+   "label": "Gilly",
+   "matchNames": [
+    "Gilly"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "grumilha",
+   "label": "Grumilha",
+   "matchNames": [
+    "Grumilha"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/19"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "gumilha",
+   "label": "GUMILHA",
+   "matchNames": [
+    "GUMILHA"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/26"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "j-j-lisboa",
+   "label": "J. J. LISBOA",
+   "matchNames": [
+    "J. J. LISBOA"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/11"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "josé-adorno",
+   "label": "José Adorno",
+   "matchNames": [
+    "José Adorno"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/69"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lacerda",
+   "label": "Lacerda",
+   "matchNames": [
+    "Lacerda"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/22"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lamartinière",
+   "label": "Lamartinière",
+   "matchNames": [
+    "Lamartinière"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "lauriana-simoa",
+   "label": "Lauriana Simoa",
+   "matchNames": [
+    "Lauriana Simoa"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martim",
+   "label": "Martim",
+   "matchNames": [
+    "Martim"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c10/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "martim-de-sá",
+   "label": "Martim de Sá",
+   "matchNames": [
+    "Martim de Sá"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c1/25"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "nossa-senhora-do-monte-carmelo",
+   "label": "Nossa Senhora do Monte Carmelo",
+   "matchNames": [
+    "Nossa Senhora do Monte Carmelo"
+   ],
+   "units": [
+    "p2/c1/79"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pedro-de-góes",
+   "label": "Pedro de Góes",
+   "matchNames": [
+    "Pedro de Góes"
+   ],
+   "units": [
+    "p2/c4/5"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "philippe-ii",
+   "label": "Philippe II",
+   "matchNames": [
+    "Philippe II"
+   ],
+   "units": [
+    "p2/c1/50"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pimentel",
+   "label": "Pimentel",
+   "matchNames": [
+    "Pimentel"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/93"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "pison",
+   "label": "Pison",
+   "matchNames": [
+    "Pison"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/59"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-lisboa-e-ayres-do-casal",
+   "label": "S. Lisboa e Ayres do Casal",
+   "matchNames": [
+    "S. Lisboa e Ayres do Casal"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/60"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "saint-hilaire",
+   "label": "Saint-Hilaire",
+   "matchNames": [
+    "Saint-Hilaire"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/49"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "salvador-corrêa-de-sá",
+   "label": "Salvador Corrêa de Sá",
+   "matchNames": [
+    "Salvador Corrêa de Sá"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/64"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "simão-de-vasconcellos",
+   "label": "Simão de Vasconcellos",
+   "matchNames": [
+    "Simão de Vasconcellos"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/15"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tantalo",
+   "label": "Tantalo",
+   "matchNames": [
+    "Tantalo"
+   ],
+   "units": [
+    "p2/c13/43"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vasco-alphonso",
+   "label": "Vasco Alphonso",
+   "matchNames": [
+    "Vasco Alphonso"
+   ],
+   "units": [
+    "terceira-parte-os-aymores/c1/36"
+   ],
+   "kind": "person",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "vasco-fernandes-coutinho",
+   "label": "Vasco Fernandes Coutinho",
+   "matchNames": [
+    "Vasco Fernandes Coutinho"
+   ],
+   "units": [
+    "p2/c4/5"
+   ],
+   "kind": "person",
+   "identity": {
+    "qid": "Q3554892"
+   },
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this Wikidata person among those of the printed name"
+  }
+ ],
+ "places": [
+  {
+   "key": "rio-de-janeiro",
+   "label": "Rio de Janeiro",
+   "matchNames": [
+    "Rio de Janeiro",
+    "Janeiro"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/9",
+    "primeira-parte-os-aventureiros/c2/1",
+    "primeira-parte-os-aventureiros/c2/3",
+    "primeira-parte-os-aventureiros/c2/5",
+    "primeira-parte-os-aventureiros/c2/15",
+    "primeira-parte-os-aventureiros/c2/25",
+    "primeira-parte-os-aventureiros/c3/6",
+    "primeira-parte-os-aventureiros/c3/28",
+    "primeira-parte-os-aventureiros/c6/40",
+    "primeira-parte-os-aventureiros/c6/69",
+    "primeira-parte-os-aventureiros/c8/56",
+    "primeira-parte-os-aventureiros/c9/5",
+    "primeira-parte-os-aventureiros/c15/51",
+    "p2/c1/3",
+    "p2/c1/12",
+    "p2/c1/13",
+    "p2/c1/14",
+    "p2/c1/42",
+    "p2/c1/89",
+    "p2/c3/15",
+    "p2/c3/47",
+    "notas-do-tomo-primeiro/4",
+    "notas-do-tomo-primeiro/6",
+    "notas-do-tomo-primeiro/9",
+    "notas-do-tomo-primeiro/17",
+    "notas-do-tomo-primeiro/64",
+    "terceira-parte-os-aymores/c1/20",
+    "terceira-parte-os-aymores/c1/27",
+    "terceira-parte-os-aymores/c2/64",
+    "terceira-parte-os-aymores/c4/2",
+    "terceira-parte-os-aymores/c4/51",
+    "p4/c10/39",
+    "p4/c10/68",
+    "p4/c11/187",
+    "p4/c11/254",
+    "notas-do-tomo-segundo/2",
+    "notas-do-tomo-segundo/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q8678"
+   },
+   "point": {
+    "lon": -43.205555555555556,
+    "lat": -22.91111111111111,
+    "featureId": "wikidata:Q8678",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "paquequer",
+   "label": "Paquequer",
+   "matchNames": [
+    "Paquequer"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/2",
+    "primeira-parte-os-aventureiros/c1/5",
+    "primeira-parte-os-aventureiros/c2/21",
+    "primeira-parte-os-aventureiros/c3/59",
+    "primeira-parte-os-aventureiros/c3/67",
+    "primeira-parte-os-aventureiros/c5/2",
+    "primeira-parte-os-aventureiros/c7/31",
+    "primeira-parte-os-aventureiros/c10/63",
+    "primeira-parte-os-aventureiros/c14/5",
+    "primeira-parte-os-aventureiros/c14/34",
+    "primeira-parte-os-aventureiros/c15/124",
+    "p2/c2/1",
+    "p2/c6/61",
+    "p2/c10/61",
+    "notas-do-tomo-primeiro/3",
+    "notas-do-tomo-primeiro/4",
+    "terceira-parte-os-aymores/c2/70",
+    "terceira-parte-os-aymores/c4/44",
+    "terceira-parte-os-aymores/c5/22",
+    "p4/c10/65",
+    "p4/c10/82",
+    "p4/c11/1"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "matchNames": [
+    "Brazil"
+   ],
+   "units": [
+    "p2/c2/20",
+    "p2/c3/64",
+    "p2/c9/9",
+    "p2/c9/14",
+    "notas-do-tomo-primeiro/2",
+    "notas-do-tomo-primeiro/11",
+    "notas-do-tomo-primeiro/35",
+    "notas-do-tomo-primeiro/37",
+    "notas-do-tomo-primeiro/53",
+    "notas-do-tomo-primeiro/55",
+    "notas-do-tomo-primeiro/57",
+    "notas-do-tomo-primeiro/71",
+    "notas-do-tomo-primeiro/80",
+    "notas-do-tomo-primeiro/84",
+    "notas-do-tomo-primeiro/86",
+    "notas-do-tomo-primeiro/87",
+    "p4/c8/31",
+    "notas-do-tomo-segundo/4",
+    "notas-do-tomo-segundo/6",
+    "notas-do-tomo-segundo/13"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q155"
+   },
+   "point": {
+    "lon": -53,
+    "lat": -14,
+    "featureId": "wikidata:Q155",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "portugal",
+   "label": "Portugal",
+   "matchNames": [
+    "Portugal"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/31",
+    "primeira-parte-os-aventureiros/c2/3",
+    "primeira-parte-os-aventureiros/c2/8",
+    "primeira-parte-os-aventureiros/c2/10",
+    "primeira-parte-os-aventureiros/c2/11",
+    "primeira-parte-os-aventureiros/c2/15",
+    "primeira-parte-os-aventureiros/c2/27",
+    "primeira-parte-os-aventureiros/c4/7",
+    "primeira-parte-os-aventureiros/c6/40",
+    "primeira-parte-os-aventureiros/c6/69",
+    "terceira-parte-os-aymores/c7/37"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q45"
+   },
+   "point": {
+    "lon": -9.183333333333334,
+    "lat": 38.7,
+    "featureId": "wikidata:Q45",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "parahyba",
+   "label": "Parahyba",
+   "matchNames": [
+    "Parahyba"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/2",
+    "primeira-parte-os-aventureiros/c3/2",
+    "primeira-parte-os-aventureiros/c3/6",
+    "primeira-parte-os-aventureiros/c14/7",
+    "p4/c11/6",
+    "p4/c11/20",
+    "p4/c11/231",
+    "p4/c11/296",
+    "p4/c11/318",
+    "p4/c11/326"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-sebastião",
+   "label": "S. Sebastião",
+   "matchNames": [
+    "S. Sebastião"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c3/21",
+    "primeira-parte-os-aventureiros/c8/13",
+    "primeira-parte-os-aventureiros/c15/88",
+    "p2/c1/74",
+    "terceira-parte-os-aymores/c1/6",
+    "terceira-parte-os-aymores/c1/61",
+    "terceira-parte-os-aymores/c2/72"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "matchNames": [
+    "Brasil"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/31",
+    "primeira-parte-os-aventureiros/c2/8",
+    "primeira-parte-os-aventureiros/c2/9",
+    "primeira-parte-os-aventureiros/c3/6",
+    "primeira-parte-os-aventureiros/c4/7",
+    "primeira-parte-os-aventureiros/c4/32"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q155"
+   },
+   "point": {
+    "lon": -53,
+    "lat": -14,
+    "featureId": "wikidata:Q155",
+    "source": "wikidata"
+   },
+   "spatialRole": "country",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bahia",
+   "label": "Bahia",
+   "matchNames": [
+    "Bahia"
+   ],
+   "units": [
+    "p2/c1/45",
+    "p2/c1/60",
+    "p2/c3/63",
+    "notas-do-tomo-primeiro/66"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q40430"
+   },
+   "point": {
+    "lon": -41.69,
+    "lat": -12.52,
+    "featureId": "wikidata:Q40430",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "espirito-santo",
+   "label": "Espirito Santo",
+   "matchNames": [
+    "Espirito Santo"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/6",
+    "p2/c1/3",
+    "p2/c4/5",
+    "notas-do-tomo-primeiro/76"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q43233"
+   },
+   "point": {
+    "lon": -40.25,
+    "lat": -20.25,
+    "featureId": "wikidata:Q43233",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "lisboa",
+   "label": "Lisboa",
+   "matchNames": [
+    "Lisboa"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/25",
+    "p2/c1/13",
+    "p2/c1/45",
+    "notas-do-tomo-primeiro/17"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q597"
+   },
+   "point": {
+    "lon": -9.139016,
+    "lat": 38.708042,
+    "featureId": "wikidata:Q597",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "convento-do-carmo",
+   "label": "convento do Carmo",
+   "matchNames": [
+    "convento do Carmo"
+   ],
+   "units": [
+    "p2/c1/13",
+    "p2/c1/89",
+    "notas-do-tomo-primeiro/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "matchNames": [
+    "Europa"
+   ],
+   "units": [
+    "p2/c2/5",
+    "p2/c3/49",
+    "p2/c3/63"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q46"
+   },
+   "point": {
+    "lon": 9.14062,
+    "lat": 48.690959,
+    "featureId": "wikidata:Q46",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "hespanhas",
+   "label": "Hespanhas",
+   "matchNames": [
+    "Hespanhas"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/88",
+    "primeira-parte-os-aventureiros/c15/89",
+    "p2/c1/51"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "madrid",
+   "label": "Madrid",
+   "matchNames": [
+    "Madrid"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/93",
+    "primeira-parte-os-aventureiros/c15/104",
+    "p2/c1/50"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q2807"
+   },
+   "point": {
+    "lon": -3.703333333333333,
+    "lat": 40.41694444444445,
+    "featureId": "wikidata:Q2807",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "minas",
+   "label": "Minas",
+   "matchNames": [
+    "Minas"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/6",
+    "primeira-parte-os-aventureiros/c15/124",
+    "notas-do-tomo-primeiro/66"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-salvador",
+   "label": "S. Salvador",
+   "matchNames": [
+    "S. Salvador"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c6/57",
+    "primeira-parte-os-aventureiros/c15/86",
+    "p2/c1/74"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cabo-frio",
+   "label": "Cabo Frio",
+   "matchNames": [
+    "Cabo Frio"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/4",
+    "p2/c4/4"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q735025"
+   },
+   "point": {
+    "lon": -42.018888888889,
+    "lat": -22.878888888889,
+    "featureId": "wikidata:Q735025",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "colonia-da-victoria",
+   "label": "colonia da Victoria",
+   "matchNames": [
+    "colonia da Victoria"
+   ],
+   "units": [
+    "p2/c4/5",
+    "notas-do-tomo-primeiro/76"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "jacobina",
+   "label": "Jacobina",
+   "matchNames": [
+    "Jacobina"
+   ],
+   "units": [
+    "p2/c1/74",
+    "notas-do-tomo-primeiro/66"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1798719"
+   },
+   "point": {
+    "lon": -40.517777777778,
+    "lat": -11.180833333333,
+    "featureId": "wikidata:Q1798719",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "pará",
+   "label": "Pará",
+   "matchNames": [
+    "Pará"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/93",
+    "notas-do-tomo-segundo/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parabyba",
+   "label": "Parabyba",
+   "matchNames": [
+    "Parabyba"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c14/11",
+    "notas-do-tomo-primeiro/82"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "roma",
+   "label": "Roma",
+   "matchNames": [
+    "Roma"
+   ],
+   "units": [
+    "p2/c1/12",
+    "p2/c1/102"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q220"
+   },
+   "point": {
+    "lon": 12.482777777778,
+    "lat": 41.893055555556,
+    "featureId": "wikidata:Q220",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "veneza",
+   "label": "Veneza",
+   "matchNames": [
+    "Veneza"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/111",
+    "p2/c1/14"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q641"
+   },
+   "point": {
+    "lon": 12.331944444444,
+    "lat": 45.439722222222,
+    "featureId": "wikidata:Q641",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "america",
+   "label": "America",
+   "matchNames": [
+    "America"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/17"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q828"
+   },
+   "point": {
+    "lon": -96,
+    "lat": 19,
+    "featureId": "wikidata:Q828",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "bagdad",
+   "label": "Bagdad",
+   "matchNames": [
+    "Bagdad"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/111"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q1530"
+   },
+   "point": {
+    "lon": 44.36611111111111,
+    "lat": 33.31527777777778,
+    "featureId": "wikidata:Q1530",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "brésil",
+   "label": "Brésil",
+   "matchNames": [
+    "Brésil"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/19"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "cabo-de-s-thomé",
+   "label": "Cabo de S. Thomé",
+   "matchNames": [
+    "Cabo de S. Thomé"
+   ],
+   "units": [
+    "p2/c4/4"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "campo-dos-goytacazes",
+   "label": "campo dos Goytacazes",
+   "matchNames": [
+    "campo dos Goytacazes"
+   ],
+   "units": [
+    "p4/c11/57"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "caparica",
+   "label": "Caparica",
+   "matchNames": [
+    "Caparica"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c15/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "colonia-da-parahyba",
+   "label": "colonia da Parahyba",
+   "matchNames": [
+    "colonia da Parahyba"
+   ],
+   "units": [
+    "p2/c4/5"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "convento-do-carmo-2",
+   "label": "Convento do Carmo",
+   "matchNames": [
+    "Convento do Carmo"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/68"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "hespanha",
+   "label": "Hespanha",
+   "matchNames": [
+    "Hespanha"
+   ],
+   "units": [
+    "p2/c3/49"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "maranhão",
+   "label": "Maranhão",
+   "matchNames": [
+    "Maranhão"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/22"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q42362"
+   },
+   "point": {
+    "lon": -45.25,
+    "lat": -5.5,
+    "featureId": "wikidata:Q42362",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "matto-grosso",
+   "label": "Matto-Grosso",
+   "matchNames": [
+    "Matto-Grosso"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/93"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "miramolim",
+   "label": "Miramolim",
+   "matchNames": [
+    "Miramolim"
+   ],
+   "units": [
+    "p2/c1/52"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "orgãos",
+   "label": "Orgãos",
+   "matchNames": [
+    "Orgãos"
+   ],
+   "units": [
+    "p4/c11/281"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "parayba",
+   "label": "Parayba",
+   "matchNames": [
+    "Parayba"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c12/50"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rio-do-janeiro",
+   "label": "Rio do Janeiro",
+   "matchNames": [
+    "Rio do Janeiro"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/69"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "rua-dos-mercadores",
+   "label": "rua dos Mercadores",
+   "matchNames": [
+    "rua dos Mercadores"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c3/22"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "s-paulo",
+   "label": "S. Paulo",
+   "matchNames": [
+    "S. Paulo"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/15"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santa-maria-transpontina",
+   "label": "Santa Maria Transpontina",
+   "matchNames": [
+    "Santa Maria Transpontina"
+   ],
+   "units": [
+    "p2/c1/12"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "santos",
+   "label": "Santos",
+   "matchNames": [
+    "Santos"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/69"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q81882"
+   },
+   "point": {
+    "lon": -46.3286399,
+    "lat": -23.9335988,
+    "featureId": "wikidata:Q81882",
+    "source": "wikidata"
+   },
+   "spatialRole": "site",
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "serra-dos-orgãos",
+   "label": "Serra dos Orgãos",
+   "matchNames": [
+    "Serra dos Orgãos"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c14/6"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "serra-dos-órgãos",
+   "label": "Serra dos Órgãos",
+   "matchNames": [
+    "Serra dos Órgãos"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c1/1"
+   ],
+   "kind": "place",
+   "identity": {
+    "qid": "Q21288679"
+   },
+   "point": {
+    "lon": -42.75,
+    "lat": -22.41670036,
+    "featureId": "wikidata:Q21288679",
+    "source": "wikidata"
+   },
+   "spatialRole": "region",
+   "approximate": true,
+   "confidence": "medium",
+   "rule": "a model read excerpts from all over the book and chose this location among the places of the printed name"
+  },
+  {
+   "key": "victoria",
+   "label": "Victoria",
+   "matchNames": [
+    "Victoria"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/78"
+   ],
+   "kind": "place",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "events": [
+  {
+   "key": "alcacerquibir",
+   "label": "Alcacerquibir",
+   "matchNames": [
+    "Alcacerquibir"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c2/7"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "aljubarrota",
+   "label": "Aljubarrota",
+   "matchNames": [
+    "Aljubarrota"
+   ],
+   "units": [
+    "p2/c6/39"
+   ],
+   "kind": "event",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "groups": [
+  {
+   "key": "aymorés",
+   "label": "Aymorés",
+   "matchNames": [
+    "Os Aymorés",
+    "Aymorés"
+   ],
+   "units": [
+    "primeira-parte-os-aventureiros/c14/6",
+    "primeira-parte-os-aventureiros/c14/35",
+    "primeira-parte-os-aventureiros/c14/56",
+    "p2/c6/33",
+    "p2/c10/63",
+    "terceira-parte-os-aymores/c1/3",
+    "terceira-parte-os-aymores/c5/21",
+    "terceira-parte-os-aymores/c5/23",
+    "terceira-parte-os-aymores/c7/56",
+    "terceira-parte-os-aymores/c7/60",
+    "terceira-parte-os-aymores/c8/1",
+    "terceira-parte-os-aymores/c9/59",
+    "terceira-parte-os-aymores/c10/4",
+    "terceira-parte-os-aymores/c10/9",
+    "terceira-parte-os-aymores/c10/11",
+    "terceira-parte-os-aymores/c11/53",
+    "terceira-parte-os-aymores/c12/62",
+    "terceira-parte-os-aymores/c12/82",
+    "terceira-parte-os-aymores/c13/4",
+    "terceira-parte-os-aymores/c13/6",
+    "terceira-parte-os-aymores/c13/29",
+    "terceira-parte-os-aymores/c13/45",
+    "terceira-parte-os-aymores/c13/49",
+    "terceira-parte-os-aymores/c13/51",
+    "terceira-parte-os-aymores/c14/7",
+    "terceira-parte-os-aymores/c14/16",
+    "terceira-parte-os-aymores/c14/22",
+    "terceira-parte-os-aymores/c14/25",
+    "p4/c1/26",
+    "p4/c2/12",
+    "p4/c2/17",
+    "p4/c2/21",
+    "p4/c2/29",
+    "p4/c2/33",
+    "p4/c2/59",
+    "p4/c4/15",
+    "p4/c4/50",
+    "p4/c4/59",
+    "p4/c4/60",
+    "p4/c4/67",
+    "p4/c5/48",
+    "p4/c5/59",
+    "p4/c6/13",
+    "p4/c6/15",
+    "p4/c6/19",
+    "p4/c6/21",
+    "p4/c6/36",
+    "p4/c6/37",
+    "p4/c7/21",
+    "p4/c7/23",
+    "p4/c7/27",
+    "p4/c7/29",
+    "p4/c7/36",
+    "p4/c7/37",
+    "p4/c9/5",
+    "p4/c9/8",
+    "p4/c9/11",
+    "p4/c10/60",
+    "p4/c10/65",
+    "p4/c10/72",
+    "p4/c11/5",
+    "p4/c11/8",
+    "notas-do-tomo-segundo/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goytacazes",
+   "label": "Goytacazes",
+   "matchNames": [
+    "Goytacazes"
+   ],
+   "units": [
+    "p2/c2/40",
+    "p2/c2/45",
+    "p2/c2/47",
+    "notas-do-tomo-primeiro/82",
+    "p4/c10/6",
+    "p4/c11/186",
+    "p4/c11/188"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goytacaz",
+   "label": "Goytacaz",
+   "matchNames": [
+    "Goytacaz"
+   ],
+   "units": [
+    "p2/c2/27",
+    "p2/c2/80",
+    "p4/c2/44",
+    "p4/c2/52",
+    "p4/c2/55"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "guaranys",
+   "label": "Guaranys",
+   "matchNames": [
+    "Guaranys"
+   ],
+   "units": [
+    "p2/c4/55",
+    "notas-do-tomo-primeiro/80",
+    "terceira-parte-os-aymores/c13/54",
+    "terceira-parte-os-aymores/c14/7"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "indios",
+   "label": "Indios",
+   "matchNames": [
+    "Indios"
+   ],
+   "units": [
+    "p2/c4/3",
+    "notas-do-tomo-primeiro/89",
+    "notas-do-tomo-primeiro/93"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "marizes",
+   "label": "Marizes",
+   "matchNames": [
+    "Marizes"
+   ],
+   "units": [
+    "p2/c3/25",
+    "notas-do-tomo-primeiro/6"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tupinambás",
+   "label": "Tupinambás",
+   "matchNames": [
+    "Tupinambás"
+   ],
+   "units": [
+    "notas-do-tomo-segundo/4",
+    "notas-do-tomo-segundo/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "goytacazes-tupininquins",
+   "label": "Goytacazes Tupininquins",
+   "matchNames": [
+    "Goytacazes Tupininquins"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/76"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "novos-cyclopes",
+   "label": "Novos Cyclopes",
+   "matchNames": [
+    "Novos Cyclopes"
+   ],
+   "units": [
+    "p4/c11/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ordem-da-beatissima-virgem-do-monte-carmelo",
+   "label": "ordem da Beatissima Virgem do Monte Carmelo",
+   "matchNames": [
+    "ordem da Beatissima Virgem do Monte Carmelo"
+   ],
+   "units": [
+    "p2/c1/13"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "ordem-do-carmo",
+   "label": "ordem do Carmo",
+   "matchNames": [
+    "ordem do Carmo",
+    "Carmo"
+   ],
+   "units": [
+    "p2/c1/12"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "portuguezes",
+   "label": "Portuguezes",
+   "matchNames": [
+    "Portuguezes"
+   ],
+   "units": [
+    "p2/c4/3"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "reino",
+   "label": "Reino",
+   "matchNames": [
+    "Reino"
+   ],
+   "units": [
+    "p2/c3/15"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  },
+  {
+   "key": "tupi",
+   "label": "Tupi",
+   "matchNames": [
+    "Tupi"
+   ],
+   "units": [
+    "notas-do-tomo-primeiro/2"
+   ],
+   "kind": "group",
+   "confidence": "none",
+   "rule": "named in the text; a model read the passages and gave its kind"
+  }
+ ],
+ "removed": [
+  {
+   "label": "duque de Bragança",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Flora Fluminense",
+   "kind": "other"
+  },
+  {
+   "label": "Mestre de Aviz",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "S. João Baptista",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "São Braz",
+   "kind": "a title on its own"
+  },
+  {
+   "label": "Angelo di Luca",
+   "kind": "printed only inside a longer name"
+  },
+  {
+   "label": "Lauriana",
+   "kind": "printed only inside a longer name"
+  }
+ ],
+ "relations": [
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c2/3",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "mem-de-sá",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c2/3",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "dr-antonio-de-salema",
+   "place": "cabo-frio",
+   "unit": "primeira-parte-os-aventureiros/c2/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c2/5",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "espirito-santo",
+   "unit": "primeira-parte-os-aventureiros/c2/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "minas",
+   "unit": "primeira-parte-os-aventureiros/c2/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-filippe-ii",
+   "place": "brasil",
+   "unit": "primeira-parte-os-aventureiros/c2/8",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "portugal",
+   "unit": "primeira-parte-os-aventureiros/c2/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c2/15",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "paquequer",
+   "unit": "primeira-parte-os-aventureiros/c2/21",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "portugal",
+   "unit": "primeira-parte-os-aventureiros/c2/27",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alvaro-de-sá",
+   "place": "parahyba",
+   "unit": "primeira-parte-os-aventureiros/c3/2",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alvaro-de-sá",
+   "place": "brasil",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alvaro-de-sá",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "alvaro-de-sá",
+   "place": "parahyba",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "brasil",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "parahyba",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c3/6",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c3/28",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "paquequer",
+   "unit": "primeira-parte-os-aventureiros/c3/59",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "ararê",
+   "place": "brasil",
+   "unit": "primeira-parte-os-aventureiros/c4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "brasil",
+   "unit": "primeira-parte-os-aventureiros/c4/32",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cecilia",
+   "place": "paquequer",
+   "unit": "primeira-parte-os-aventureiros/c5/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-diogo-de-mariz",
+   "place": "portugal",
+   "unit": "primeira-parte-os-aventureiros/c6/40",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c9/5",
+   "role": "passes-through",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "paquequer",
+   "unit": "primeira-parte-os-aventureiros/c10/63",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "orgãos",
+   "unit": "primeira-parte-os-aventureiros/c14/6",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "serra-dos-orgãos",
+   "unit": "primeira-parte-os-aventureiros/c14/6",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "parahyba",
+   "unit": "primeira-parte-os-aventureiros/c14/7",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "parabyba",
+   "unit": "primeira-parte-os-aventureiros/c14/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "paquequer",
+   "unit": "primeira-parte-os-aventureiros/c14/34",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "garcia-ferreira",
+   "place": "rio-de-janeiro",
+   "unit": "primeira-parte-os-aventureiros/c15/51",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "caparica",
+   "unit": "primeira-parte-os-aventureiros/c15/69",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "s-sebastião",
+   "unit": "primeira-parte-os-aventureiros/c15/88",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "hespanha",
+   "unit": "primeira-parte-os-aventureiros/c15/88",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "hespanhas",
+   "unit": "primeira-parte-os-aventureiros/c15/88",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "felippe-ii",
+   "place": "madrid",
+   "unit": "primeira-parte-os-aventureiros/c15/93",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "madrid",
+   "unit": "primeira-parte-os-aventureiros/c15/93",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-angelo-di-luca",
+   "place": "roma",
+   "unit": "p2/c1/12",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-angelo-di-luca",
+   "place": "santa-maria-transpontina",
+   "unit": "p2/c1/12",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-angelo-di-luca",
+   "place": "rio-de-janeiro",
+   "unit": "p2/c1/12",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-diogo-do-rosario",
+   "place": "convento-do-carmo",
+   "unit": "p2/c1/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-diogo-do-rosario",
+   "place": "rio-de-janeiro",
+   "unit": "p2/c1/13",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-angelo-di-luca",
+   "place": "veneza",
+   "unit": "p2/c1/14",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-angelo-di-luca",
+   "place": "rio-de-janeiro",
+   "unit": "p2/c1/14",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "rio-de-janeiro",
+   "unit": "p2/c1/42",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "bahia",
+   "unit": "p2/c1/45",
+   "role": "origin-of",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-francisco-de-souza",
+   "place": "madrid",
+   "unit": "p2/c1/50",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "madrid",
+   "unit": "p2/c1/50",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "hespanha",
+   "unit": "p2/c1/51",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "hespanhas",
+   "unit": "p2/c1/51",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "jacobina",
+   "unit": "p2/c1/74",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "s-salvador",
+   "unit": "p2/c1/74",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "paquequer",
+   "unit": "p2/c2/1",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "loredano",
+   "place": "brazil",
+   "unit": "p2/c3/64",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "cabo-de-s-thomé",
+   "unit": "p2/c4/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "aymoré",
+   "place": "cabo-frio",
+   "unit": "p2/c4/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "pedro-de-góes",
+   "place": "colonia-da-parahyba",
+   "unit": "p2/c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pedro-de-góes",
+   "place": "parahyba",
+   "unit": "p2/c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "vasco-fernandes-coutinho",
+   "place": "colonia-da-victoria",
+   "unit": "p2/c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "vasco-fernandes-coutinho",
+   "place": "espirito-santo",
+   "unit": "p2/c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "vasco-fernandes-coutinho",
+   "place": "victoria",
+   "unit": "p2/c4/5",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "alvaro",
+   "place": "paquequer",
+   "unit": "p2/c6/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "brazil",
+   "unit": "p2/c9/9",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-antonio-de-mariz",
+   "place": "paquequer",
+   "unit": "p2/c10/61",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lauriana-simoa",
+   "place": "s-paulo",
+   "unit": "notas-do-tomo-primeiro/15",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-diogo-de-mariz",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-primeiro/17",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "garcia-ferreira",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-primeiro/64",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "salvador-corrêa-de-sá",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-primeiro/64",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "felippe-ii",
+   "place": "jacobina",
+   "unit": "notas-do-tomo-primeiro/66",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "felippe-ii",
+   "place": "minas",
+   "unit": "notas-do-tomo-primeiro/66",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "jacobina",
+   "unit": "notas-do-tomo-primeiro/66",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "roberio-dias",
+   "place": "minas",
+   "unit": "notas-do-tomo-primeiro/66",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-pedro",
+   "place": "santos",
+   "unit": "notas-do-tomo-primeiro/69",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-pedro",
+   "place": "rio-do-janeiro",
+   "unit": "notas-do-tomo-primeiro/69",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-pedro",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-primeiro/69",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 3,
+   "confidence": "medium"
+  },
+  {
+   "person": "fr-pedro",
+   "place": "convento-do-carmo",
+   "unit": "notas-do-tomo-primeiro/69",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 4,
+   "confidence": "medium"
+  },
+  {
+   "person": "g-soares",
+   "place": "brazil",
+   "unit": "notas-do-tomo-primeiro/84",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pimentel",
+   "place": "matto-grosso",
+   "unit": "notas-do-tomo-primeiro/93",
+   "role": "origin-of",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-diogo",
+   "place": "rio-de-janeiro",
+   "unit": "terceira-parte-os-aymores/c2/64",
+   "role": "arrived-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-diogo",
+   "place": "paquequer",
+   "unit": "terceira-parte-os-aymores/c2/70",
+   "role": "departed-from",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "d-diogo-de-mariz",
+   "place": "paquequer",
+   "unit": "terceira-parte-os-aymores/c4/44",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "paquequer",
+   "unit": "terceira-parte-os-aymores/c5/22",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "paquequer",
+   "unit": "p4/c10/65",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "paquequer",
+   "unit": "p4/c10/82",
+   "role": "passes-through",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cecilia",
+   "place": "parahyba",
+   "unit": "p4/c11/20",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "pery",
+   "place": "parahyba",
+   "unit": "p4/c11/231",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "cecilia",
+   "place": "rio-de-janeiro",
+   "unit": "p4/c11/254",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "crispim-tenreiro",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-segundo/2",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "g-s-de-souza",
+   "place": "brazil",
+   "unit": "notas-do-tomo-segundo/4",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "g-soares-de-souza",
+   "place": "brazil",
+   "unit": "notas-do-tomo-segundo/6",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "j-j-lisboa",
+   "place": "lisboa",
+   "unit": "notas-do-tomo-segundo/11",
+   "role": "located-at",
+   "frame": "current",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "c-j-de-nyemer",
+   "place": "pará",
+   "unit": "notas-do-tomo-segundo/22",
+   "role": "departed-from",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "c-j-de-nyemer",
+   "place": "rio-de-janeiro",
+   "unit": "notas-do-tomo-segundo/22",
+   "role": "arrived-at",
+   "frame": "flashback",
+   "seq": 2,
+   "confidence": "medium"
+  },
+  {
+   "person": "lacerda",
+   "place": "maranhão",
+   "unit": "notas-do-tomo-segundo/22",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  },
+  {
+   "person": "lacerda",
+   "place": "pará",
+   "unit": "notas-do-tomo-segundo/22",
+   "role": "located-at",
+   "frame": "flashback",
+   "seq": 1,
+   "confidence": "medium"
+  }
+ ]
+}

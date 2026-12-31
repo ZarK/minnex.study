@@ -1,0 +1,313 @@
+{
+  "format": "minnex.study-world/1",
+  "worldId": "helios-sector",
+  "version": "1.0.0",
+  "title": "Helios Sector",
+  "summary": "A multi-surface science-fiction universe linking a sector star chart, a spherical desert world, and a three-deck orbital transfer ring.",
+  "defaultSurfaceId": "sector-chart",
+  "entityNamespace": "world:helios-sector",
+  "trustTier": "publisher",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial": "allowed",
+    "limits": [],
+    "attribution": "Helios Sector Universe Atlas (CC BY 4.0).",
+    "acceptance": "none"
+  },
+  "calendar": {
+    "id": "helios-standard",
+    "label": "Helios Standard Cycles",
+    "unitLabel": "cycle",
+    "epochTick": 0,
+    "minTick": -300,
+    "maxTick": 800,
+    "defaultTick": 245,
+    "eras": [
+      {
+        "id": "pre-beacon",
+        "label": "Before First Beacon",
+        "shortLabel": "BFB",
+        "direction": "down",
+        "startTick": null,
+        "endTick": 0,
+        "displayOrigin": 1
+      },
+      {
+        "id": "compact-era",
+        "label": "First Compact",
+        "shortLabel": "FC",
+        "direction": "up",
+        "startTick": 1,
+        "endTick": 400,
+        "displayOrigin": 1
+      },
+      {
+        "id": "transit-era",
+        "label": "Free Transit Era",
+        "shortLabel": "FT",
+        "direction": "up",
+        "startTick": 401,
+        "endTick": null,
+        "displayOrigin": 1
+      }
+    ],
+    "scrubberMilestones": [
+      {
+        "tick": 1,
+        "label": "Helios Relay Lit",
+        "description": "First long-range beacon connects the inner systems.",
+        "surfaceId": "sector-chart"
+      },
+      {
+        "tick": 245,
+        "label": "Treaty of Kestrel Ring",
+        "description": "Free-port charter signed aboard Kestrel Orbital.",
+        "surfaceId": "kestrel-orbital"
+      },
+      {
+        "tick": 401,
+        "label": "Opening of the Outer Lanes",
+        "description": "Survey ships chart the rimward drift corridors.",
+        "surfaceId": "sector-chart"
+      }
+    ]
+  },
+  "surfaces": [
+    {
+      "surfaceId": "sector-chart",
+      "parentSurfaceId": null,
+      "title": "Helios Sector Star Chart",
+      "summary": "Galactic sector overview showing jump lanes, faction spheres, and star systems.",
+      "kind": "celestial-overview",
+      "spatial": {
+        "crs": "planar-bounds",
+        "bounds": [-500, -500, 500, 500],
+        "unitScaleKm": 9460730472580.8,
+        "origin": "center",
+        "defaultCenter": [0, 0],
+        "defaultZoom": 1,
+        "minZoom": 0,
+        "maxZoom": 7
+      },
+      "semanticLayers": {
+        "polities": {
+          "label": "Star leagues and compacts",
+          "sourceAsset": "galaxy/leagues.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true,
+          "defaultOpacity": 0.42,
+          "defaultBlend": "tint"
+        },
+        "settlements": {
+          "label": "Inhabited star systems",
+          "sourceAsset": "galaxy/systems.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true
+        },
+        "detail-network": {
+          "label": "Beacon transit lanes",
+          "sourceAsset": "galaxy/lanes.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true
+        },
+        "reference-frame": {
+          "label": "Sector coordinate grid",
+          "sourceFormat": "procedural",
+          "timeBehavior": "reference",
+          "defaultVisible": true
+        }
+      },
+      "craft": {
+        "waterLines": false,
+        "coastalRipples": false,
+        "periodShips": false,
+        "decals": false,
+        "graticule": true,
+        "compassRose": false
+      },
+      "portals": [
+        {
+          "portalId": "approach-kestrel-iv",
+          "label": "Approach Kestrel IV",
+          "fromPosition": [42, -18],
+          "targetSurfaceId": "kestrel-iv",
+          "targetPosition": [14.5, 22.0],
+          "targetZoom": 2,
+          "kind": "orbital-transfer"
+        }
+      ]
+    },
+    {
+      "surfaceId": "kestrel-iv",
+      "parentSurfaceId": "sector-chart",
+      "title": "Kestrel IV (Planetary Globe)",
+      "summary": "Arid rocky world with polar aquifers and equatorial canyon spaceports.",
+      "kind": "globe",
+      "spatial": {
+        "crs": "spherical-lonlat",
+        "radiusKm": 4820,
+        "bounds": [-180, -85, 180, 85],
+        "defaultCenter": [14.5, 22.0],
+        "defaultZoom": 2,
+        "minZoom": 0,
+        "maxZoom": 10
+      },
+      "semanticLayers": {
+        "polities": {
+          "label": "Basin charters",
+          "sourceAsset": "planets/kestrel-iv/charters.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true,
+          "defaultOpacity": 0.45,
+          "defaultBlend": "multiply"
+        },
+        "settlements": {
+          "label": "Spaceports and domes",
+          "sourceAsset": "planets/kestrel-iv/ports.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": true
+        },
+        "sites": {
+          "label": "Relay arrays and quarries",
+          "sourceAsset": "planets/kestrel-iv/sites.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        },
+        "relief": {
+          "label": "Orbital altimetry relief",
+          "sourceAsset": "planets/kestrel-iv/dem.pmtiles",
+          "sourceFormat": "pmtiles-dem",
+          "timeBehavior": "all-times",
+          "defaultVisible": true,
+          "defaultOpacity": 0.72,
+          "elevationEncoding": "terrarium",
+          "elevationRangeMeters": [-4200, 11800]
+        },
+        "imagery": {
+          "label": "Orbital albedo mosaic",
+          "sourceAsset": "planets/kestrel-iv/albedo.pmtiles",
+          "sourceFormat": "pmtiles-raster",
+          "timeBehavior": "all-times",
+          "defaultVisible": false
+        }
+      },
+      "craft": {
+        "waterLines": false,
+        "coastalRipples": false,
+        "periodShips": false,
+        "decals": false,
+        "graticule": true,
+        "compassRose": false
+      },
+      "portals": [
+        {
+          "portalId": "ascend-kestrel-orbital",
+          "label": "Dock at Kestrel Orbital Ring",
+          "fromPosition": [14.5, 22.0],
+          "targetSurfaceId": "kestrel-orbital",
+          "targetPosition": [150, 150],
+          "targetLevelId": "docking-ring",
+          "targetZoom": 3,
+          "kind": "orbital-transfer"
+        },
+        {
+          "portalId": "depart-to-sector",
+          "label": "Return to Helios Sector Chart",
+          "fromPosition": [0, 0],
+          "targetSurfaceId": "sector-chart",
+          "targetPosition": [42, -18],
+          "targetZoom": 3,
+          "kind": "warp-lane"
+        }
+      ]
+    },
+    {
+      "surfaceId": "kestrel-orbital",
+      "parentSurfaceId": "kestrel-iv",
+      "title": "Kestrel Orbital Station",
+      "summary": "Three-deck rotating free-port habitat in low synchronous orbit above Kestrel IV.",
+      "kind": "structure",
+      "levels": [
+        {
+          "levelId": "engineering-core",
+          "label": "Deck 1 · Reactor and thrusters",
+          "elevationOrder": 1,
+          "floorplanAsset": "stations/kestrel-orbital/deck-1.geojson"
+        },
+        {
+          "levelId": "docking-ring",
+          "label": "Deck 2 · Docking bays and customs concourse",
+          "elevationOrder": 2,
+          "default": true,
+          "floorplanAsset": "stations/kestrel-orbital/deck-2.geojson"
+        },
+        {
+          "levelId": "observation-spire",
+          "label": "Deck 3 · Traffic control and archive",
+          "elevationOrder": 3,
+          "floorplanAsset": "stations/kestrel-orbital/deck-3.geojson"
+        }
+      ],
+      "spatial": {
+        "crs": "planar-bounds",
+        "bounds": [0, 0, 300, 300],
+        "unitScaleKm": 0.002,
+        "origin": "bottom-left",
+        "defaultCenter": [150, 150],
+        "defaultZoom": 2,
+        "minZoom": 0,
+        "maxZoom": 6
+      },
+      "semanticLayers": {
+        "detail-network": {
+          "label": "Bulkheads and transit tubes",
+          "sourceAsset": "stations/kestrel-orbital/bulkheads.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        },
+        "sites": {
+          "label": "Bays, locks, and halls",
+          "sourceAsset": "stations/kestrel-orbital/compartments.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "all-times",
+          "defaultVisible": true
+        },
+        "traces": {
+          "label": "Sensor telemetry logs",
+          "sourceAsset": "stations/kestrel-orbital/telemetry.geojson",
+          "sourceFormat": "geojson",
+          "timeBehavior": "follows-tick",
+          "defaultVisible": false
+        }
+      },
+      "craft": {
+        "waterLines": false,
+        "coastalRipples": false,
+        "periodShips": false,
+        "decals": false,
+        "graticule": false,
+        "compassRose": false
+      },
+      "portals": [
+        {
+          "portalId": "shuttle-to-kestrel-iv",
+          "label": "Shuttle down to Kestrel IV",
+          "fromPosition": [150, 28],
+          "fromLevelId": "docking-ring",
+          "targetSurfaceId": "kestrel-iv",
+          "targetPosition": [14.5, 22.0],
+          "targetZoom": 5,
+          "kind": "landing-site"
+        }
+      ]
+    }
+  ]
+}

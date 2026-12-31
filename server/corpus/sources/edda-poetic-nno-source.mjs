@@ -1,0 +1,96 @@
+// Pinned heimskringla.no MediaWiki API revisions for Edda-Kvæde (Ivar Mortensson-Egnund, 2nd ed. 1928; translator died 1934 — public domain). Strictly excludes Erik Eggen's 1944 Atlemål (d. 1957).
+//
+// [asset id, url, bytes, sha256, immutable revision, wiki page title]
+const PINNED_FILES = [
+  ["voluspo","https://heimskringla.no/api.php?action=query&revids=60158&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",16556,"4e9ce28d5a1254abde720c93b2b61d3f8cb4ad64b43fb3a1e6eb361b0f31453f","60158","Voluspå"],
+  ["hovamol","https://heimskringla.no/api.php?action=query&revids=65515&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",32547,"7d7b82eba1c0abcef37d9d783e5bdeb87aa520a1d01c3365b83b2b59f6c795cb","65515","Håvamål"],
+  ["vafthruthnismol","https://heimskringla.no/api.php?action=query&revids=65550&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",13412,"0135e89c6200777424fcbf9f88c83c7da22d379c9275cf04a412e0fd0a81c514","65550","Vavtrudnesmål"],
+  ["grimnismol","https://heimskringla.no/api.php?action=query&revids=65577&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",14599,"9d66955994c6dbf1c62f7b02a3fca4d77aab338b121d17d4755a3b40a434f635","65577","Grimnesmål"],
+  ["skirnismol","https://heimskringla.no/api.php?action=query&revids=60772&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",11001,"7358b2488331b377099bb6e636d697f9276cb6996b7b43df9efb554095e2b960","60772","Skirnesmål"],
+  ["harbarthsljoth","https://heimskringla.no/api.php?action=query&revids=65609&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",9572,"0dfe5312488ad981949eab0dc7930839253b1272921a847c8bbb636b8a38def8","65609","Hårbardsljod"],
+  ["hymiskvitha","https://heimskringla.no/api.php?action=query&revids=65634&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",10325,"13c69dab75d231d9fe37b4432dbd7d33e1d37c622c2087b317dcdbfb8f485428","65634","Hymeskvæde"],
+  ["lokasenna","https://heimskringla.no/api.php?action=query&revids=50181&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",16735,"eca33b63e0ae19e66c1e805236ab648ad9671174ccdbd82ab211f02dafdcf98a","50181","Loketretta"],
+  ["thrymskvitha","https://heimskringla.no/api.php?action=query&revids=71190&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",9247,"29d910c1191b4d7b7c1890de468686a96096ec862a9b1ea6faf957c950355232","71190","Trymskvida"],
+  ["alvissmol","https://heimskringla.no/api.php?action=query&revids=65718&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",8904,"fa3f2699ee671b8b1d6d6942451ee91bc82eebc3ff8ff19c73f43bc3616ff370","65718","Allvismål"],
+  ["baldrs-draumar","https://heimskringla.no/api.php?action=query&revids=65693&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",5741,"c73bddd6f8e0f2c0feeb43d47b7d0a14b6902b0690133a4145984e92243b99bc","65693","Balders draumar"],
+  ["rigsthula","https://heimskringla.no/api.php?action=query&revids=60983&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",11063,"cdc2262717ac856a6e8ce22ae425ba176e7e5739ffd08794b3047f28b1e2d4e0","60983","Rigstula"],
+  ["hyndluljoth","https://heimskringla.no/api.php?action=query&revids=60960&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",12057,"1715980eefa4a98b89c5650ac63fd29d993266f8a69a826f84110c7976d42644","60960","Hyndleljod"],
+  ["svipdagsmol-1","https://heimskringla.no/api.php?action=query&revids=50212&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",4728,"650ed94c1479939e88e19a1dfb35be526da6febf5909363b876a189dd8f04460","50212","Svipdagsmål. I. Grogalder"],
+  ["svipdagsmol-2","https://heimskringla.no/api.php?action=query&revids=61026&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",11066,"cb434d54c1e7fe4e5161974c156d359a87472234362000b6223927346eda0e27","61026","Svipdagsmål. II. Fjolsvinnsmål"],
+  ["volundarkvitha","https://heimskringla.no/api.php?action=query&revids=65753&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",11416,"5dbb3d01688fe977efa521c5e73f3b3c8a25bfdf47ecfd457db7a6319156dd13","65753","Valundskvæde"],
+  ["helgakvitha-hjorvarthssonar","https://heimskringla.no/api.php?action=query&revids=65775&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",14911,"459611b817b5832468279c1edf3a52462ed5624aaeac4ffef1ed4a870af36cbe","65775","Kvædet um Helge Hjordvardsson"],
+  ["helgakvitha-hundingsbana-i","https://heimskringla.no/api.php?action=query&revids=65790&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",13374,"302bbf33ef409de074f7cc87f317aaadc253219bdf063e820c3dca69c2bea32d","65790","Fyrste kvædet um Helge Hundingsbane"],
+  ["helgakvitha-hundingsbana-ii","https://heimskringla.no/api.php?action=query&revids=65816&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",17460,"845eb84c913a5528acf1aedbae0eecfb0b515dfab7c390a7df4eb8b22a3644d9","65816","Det andre kvædet um Helge Hundingsbane"],
+  ["fra-dautha-sinfjotla","https://heimskringla.no/api.php?action=query&revids=57097&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",4098,"b9e7dbc24cf6958c26ee44d5aea555716dea32046c7472d2de973fef30fb51ed","57097","Um Sinfjotles daude"],
+  ["gripisspo","https://heimskringla.no/api.php?action=query&revids=65835&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",14247,"ed77141bcd444e1c5a3a85a38fa04d0ec72e538fbaf187485b867faec8ea8059","65835","Gripes spådom"],
+  ["reginsmol","https://heimskringla.no/api.php?action=query&revids=65858&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",10637,"01bf47a293fd5bb650216e1e01d6a3268b8cde12593a703894fb0fb3f7c4194f","65858","Reginsmål"],
+  ["fafnismol","https://heimskringla.no/api.php?action=query&revids=65873&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",12514,"f733d75c79a6690ac1c569f97796dbbd69be5779beeefd3e19725dc48d2ff19e","65873","Fåvnesmål"],
+  ["sigrdrifumol","https://heimskringla.no/api.php?action=query&revids=65149&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",10873,"cc030c03cb7a4bcfdea31884f417e4f9e29c223f9833decbaddc45b6639e5423","65149","Sigerdrivemål"],
+  ["brot","https://heimskringla.no/api.php?action=query&revids=65897&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",6661,"d31d26aa8a8e768c498a0dac62179e9f322fa9bfed70356e815b1a0159cfe2d6","65897","Brot av Sigurdskvida"],
+  ["guthrunarkvitha-i","https://heimskringla.no/api.php?action=query&revids=65914&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",8216,"099e17b8a8e924fd8c0b41ec5d64ddb9985a8c5c86d52683d887cfd366e8c70a","65914","Den fyrste Gudrunkvida"],
+  ["sigurtharkvitha-en-skamma","https://heimskringla.no/api.php?action=query&revids=69313&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",14137,"7806857fcc31cfdb38ad521be14eef70746e5d079a8cd6448c78c99d8f5a19e5","69313","Den stutte Sigurdskvida"],
+  ["helreith-brynhildar","https://heimskringla.no/api.php?action=query&revids=64958&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",5292,"4ebf803a216ff2a21afa9052485521f86803d51843df337edf845f711eefb66a","64958","Brynhild på helferd"],
+  ["drap-niflunga","https://heimskringla.no/api.php?action=query&revids=57051&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",3222,"612054650d9f0fd5dd30d2d20ad7f0ba659c988e279f0a9a7ca50e38cf969595","57051","Nivlungane vert drepne"],
+  ["guthrunarkvitha-ii","https://heimskringla.no/api.php?action=query&revids=65976&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",10195,"98324137230930de6bd66b174a9b1aa6eea8ac0d38f86997ca9e3010c700c802","65976","Den forne Gudrunkvida"],
+  ["guthrunarkvitha-iii","https://heimskringla.no/api.php?action=query&revids=65207&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",4355,"fd89f85c28e1ce3379ac550340ee0edfed9ce056a482673b019275460a9f58b1","65207","Den tridje Gudrunkvida"],
+  ["oddrunargratr","https://heimskringla.no/api.php?action=query&revids=68377&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",7531,"3268f44a43e1409d8b0fa31d30c039db650f57eb45265ea9d37c191c10c9dcff","68377","Oddrungråten"],
+  ["atlakvitha","https://heimskringla.no/api.php?action=query&revids=65995&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",10074,"9277b9e1a4cd2bd802d9657e368985d390778ad915cd876b75721f6d3425428c","65995","Atlekvida"],
+  ["guthrunarhvot","https://heimskringla.no/api.php?action=query&revids=65308&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",6438,"9cfc6ed4c39386c152549464334a0f72eb288ad02af1b990b0c36b27a2558e0d","65308","Gudrun eggjar"],
+  ["hamthesmol","https://heimskringla.no/api.php?action=query&revids=66049&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",7683,"d46ce5c3726d98440c4f73db01d23b9b9af929ad8e3ac801602ff92b569a2b60","66049","Hamdesmål"],
+  ["grottasongr","https://heimskringla.no/api.php?action=query&revids=66063&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",7026,"35de3a8b97461f070bec16d94a41724c22f2f52b3ec4b42ea40c6c33ab6e25e9","66063","Grottesongen"],
+]
+
+export const SOURCE_INDEX_URL = "https://heimskringla.no/wiki/Edda-Kv%C3%A6de"
+export const SOURCE_INDEX_REVISION = "51707"
+
+export const BOOK_SPECS = [
+  {"slug":"voluspo","title":"Voluspå","subtitle":"Vǫluspá","assetIds":["voluspo"]},
+  {"slug":"hovamol","title":"Håvamål","subtitle":"Hávamál","assetIds":["hovamol"]},
+  {"slug":"vafthruthnismol","title":"Vavtrudnesmål","subtitle":"Vafþrúðnismál","assetIds":["vafthruthnismol"]},
+  {"slug":"grimnismol","title":"Grimnesmål","subtitle":"Grímnismál","assetIds":["grimnismol"]},
+  {"slug":"skirnismol","title":"Skirnesmål","subtitle":"Skírnismál","assetIds":["skirnismol"]},
+  {"slug":"harbarthsljoth","title":"Hårbardsljod","subtitle":"Hárbarðsljóð","assetIds":["harbarthsljoth"]},
+  {"slug":"hymiskvitha","title":"Hymeskvæde","subtitle":"Hymiskviða","assetIds":["hymiskvitha"]},
+  {"slug":"lokasenna","title":"Loketretta","subtitle":"Lokasenna","assetIds":["lokasenna"]},
+  {"slug":"thrymskvitha","title":"Trymskvida","subtitle":"Þrymskviða","assetIds":["thrymskvitha"]},
+  {"slug":"alvissmol","title":"Allvismål","subtitle":"Alvíssmál","assetIds":["alvissmol"]},
+  {"slug":"baldrs-draumar","title":"Balders draumar","subtitle":"Baldrs draumar","assetIds":["baldrs-draumar"]},
+  {"slug":"rigsthula","title":"Rigstula","subtitle":"Rígsþula","assetIds":["rigsthula"]},
+  {"slug":"hyndluljoth","title":"Hyndleljod","subtitle":"Hyndluljóð","assetIds":["hyndluljoth"]},
+  {"slug":"svipdagsmol","title":"Svipdagsmål (Grogalder og Fjolsvinnsmål)","subtitle":"Svipdagsmál","assetIds":["svipdagsmol-1","svipdagsmol-2"],"stanzaOffsets":[0,16]},
+  {"slug":"volundarkvitha","title":"Valundskvæde","subtitle":"Vǫlundarkviða","assetIds":["volundarkvitha"]},
+  {"slug":"helgakvitha-hjorvarthssonar","title":"Kvædet um Helge Hjordvardsson","subtitle":"Helgakviða Hjǫrvarðssonar","assetIds":["helgakvitha-hjorvarthssonar"]},
+  {"slug":"helgakvitha-hundingsbana-i","title":"Fyrste kvædet um Helge Hundingsbane","subtitle":"Helgakviða Hundingsbana I","assetIds":["helgakvitha-hundingsbana-i"]},
+  {"slug":"helgakvitha-hundingsbana-ii","title":"Det andre kvædet um Helge Hundingsbane","subtitle":"Helgakviða Hundingsbana II","assetIds":["helgakvitha-hundingsbana-ii"]},
+  {"slug":"fra-dautha-sinfjotla","title":"Um Sinfjotles daude","subtitle":"Frá dauða Sinfjǫtla","assetIds":["fra-dautha-sinfjotla"]},
+  {"slug":"gripisspo","title":"Gripes spådom","subtitle":"Grípisspá","assetIds":["gripisspo"]},
+  {"slug":"reginsmol","title":"Reginsmål","subtitle":"Reginsmál","assetIds":["reginsmol"]},
+  {"slug":"fafnismol","title":"Fåvnesmål","subtitle":"Fáfnismál","assetIds":["fafnismol"]},
+  {"slug":"sigrdrifumol","title":"Sigerdrivemål","subtitle":"Sigrdrífumál","assetIds":["sigrdrifumol"]},
+  {"slug":"brot","title":"Brot av Sigurdskvida","subtitle":"Brot af Sigurðarkviðu","assetIds":["brot"]},
+  {"slug":"guthrunarkvitha-i","title":"Den fyrste Gudrunkvida","subtitle":"Guðrúnarkviða I","assetIds":["guthrunarkvitha-i"]},
+  {"slug":"sigurtharkvitha-en-skamma","title":"Den stutte Sigurdskvida","subtitle":"Sigurðarkviða in skamma","assetIds":["sigurtharkvitha-en-skamma"]},
+  {"slug":"helreith-brynhildar","title":"Brynhild på helferd","subtitle":"Helreið Brynhildar","assetIds":["helreith-brynhildar"]},
+  {"slug":"drap-niflunga","title":"Nivlungane vert drepne","subtitle":"Dráp Niflunga","assetIds":["drap-niflunga"]},
+  {"slug":"guthrunarkvitha-ii","title":"Den forne Gudrunkvida","subtitle":"Guðrúnarkviða II","assetIds":["guthrunarkvitha-ii"]},
+  {"slug":"guthrunarkvitha-iii","title":"Den tridje Gudrunkvida","subtitle":"Guðrúnarkviða III","assetIds":["guthrunarkvitha-iii"]},
+  {"slug":"oddrunargratr","title":"Oddrungråten","subtitle":"Oddrúnargrátr","assetIds":["oddrunargratr"]},
+  {"slug":"atlakvitha","title":"Atlekvida","subtitle":"Atlakviða","assetIds":["atlakvitha"]},
+  {"slug":"guthrunarhvot","title":"Gudrun eggjar","subtitle":"Guðrúnarhvǫt","assetIds":["guthrunarhvot"]},
+  {"slug":"hamthesmol","title":"Hamdesmål","subtitle":"Hamðismál","assetIds":["hamthesmol"]},
+  {"slug":"grottasongr","title":"Grottesongen","subtitle":"Grottasǫngr","assetIds":["grottasongr"]},
+]
+
+export const TEXT_ASSET_IDS = PINNED_FILES.map(([id]) => id)
+
+export const ASSETS = PINNED_FILES.map(([id, url, bytes, sha256, immutableRevision]) => ({
+  id,
+  name: `${id}.json`,
+  kind: 'download',
+  url,
+  bytes,
+  sha256,
+  immutableRevision,
+}))
+
+export const DOWNLOAD_BYTES = ASSETS.reduce((total, asset) => total + asset.bytes, 0)

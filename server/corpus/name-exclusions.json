@@ -1,0 +1,13 @@
+{
+ "format": "memex.name-exclusions/1",
+ "note": "Names a Work must not mark, kept as a SHA-256 of the printed form (NFC) so the list itself carries no name. A name pack and a rebuild both leave them out.",
+ "exclusions": [
+  {
+   "workId": "orkneyinga-saga",
+   "formSha256": [
+    "7d05b5d2cd3ab3377147f0fa6e8cc1b8eefe18f470bb724f9afbb60998a9adf3"
+   ],
+   "reason": "Reviewed: not a name to publish."
+  }
+ ]
+}

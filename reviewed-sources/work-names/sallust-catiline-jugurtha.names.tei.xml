@@ -1,0 +1,3575 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>People, places, events and groups named in Conspiracy of Catiline and the Jugurthine War</title>
+      </titleStmt>
+      <extent>
+        <measure unit="person" quantity="169"/>
+        <measure unit="place" quantity="65"/>
+        <measure unit="event" quantity="10"/>
+        <measure unit="group" quantity="39"/>
+        <measure unit="identified" quantity="43"/>
+        <measure unit="located" quantity="37"/>
+      </extent>
+      <publicationStmt>
+        <publisher>Minnex Study</publisher>
+        <idno type="workId">sallust-catiline-jugurtha</idno>
+        <idno type="editionId">watson-gutenberg-sallust</idno>
+        <idno type="release">names-2026-12-31</idno>
+        <idno type="URI">https://github.com/minnexapp/study-packs/releases/download/names-2026-12-31/sallust-catiline-jugurtha.names.tei.xml</idno>
+        <date when="2026-12-30"/>
+        <availability status="free">
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Prepared by Minnex from the text and holds no text of the book; its locations and identities come from Wikidata (CC0 1.0).</p>
+          <p>People and places: Wikidata contributors.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">
+          <title type="main">Conspiracy of Catiline and the Jugurthine War</title>
+          <title type="alt">Conspiracy of Catiline and The Jurgurthine War</title>
+          <author>Sallust</author>
+          <edition>eBook #7990, file 7990-8.txt, read on 2026-12-14</edition>
+          <publisher>Project Gutenberg</publisher>
+          <idno type="editionId">watson-gutenberg-sallust</idno>
+          <ref target="https://www.gutenberg.org/ebooks/7990">https://www.gutenberg.org/ebooks/7990</ref>
+          <note type="attribution">Sallust’s Conspiracy of Catiline and the Jugurthine War, literally translated with explanatory notes by the Rev. John Selby Watson (1852); electronic text from Project Gutenberg.</note>
+          <relatedItem type="file"><bibl><ref target="https://gutenberg.pglaf.org/7/9/9/7990/7990-8.txt">https://gutenberg.pglaf.org/7/9/9/7990/7990-8.txt</ref><idno type="sha256">3334196d3f83fd344ebde543d8af45baa2b1297cc925cf66a6194601b63f7659</idno><measure unit="byte" quantity="585518"/></bibl></relatedItem>
+        </bibl>
+        <listBibl type="data">
+          <bibl xml:id="data-wikidata">
+            <title>Wikidata</title>
+            <edition>items as read on or before 2026-12-30</edition>
+            <ref target="https://www.wikidata.org/">https://www.wikidata.org/</ref>
+            <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence></availability>
+            <note type="attribution">Wikidata contributors.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="minnex-work-names" version="3">
+          <label>Minnex names builder, format minnex.work-names/3</label>
+          <p>Names read by the model gemma-4-26b-a4b-it through Direct OpenAI-compatible HTTP.</p>
+        </application>
+      </appInfo>
+      <editorialDecl>
+        <interpretation>
+          <p>An independent reading of all 2 narrative chapters by gemma-4-26b-a4b-it via Direct OpenAI-compatible HTTP, which never saw the pack, listed every person and place they name; coverage is the share of those names the work prints three or more times that the pack holds, and correctness the share of the pack's entries in those chapters that gemma-4-26b-a4b-it judged right in kind and in identity or location on excerpts.</p>
+          <p>Chapters measured: <ref cRef="conspiracy-of-catiline"/> <ref cRef="jugurthine-war"/></p>
+          <p><measure type="coverage" quantity="1"/><measure type="correctness" quantity="0.9964"/><measure type="checkedEntries" quantity="283"/><measure type="referenceNames" quantity="234"/><measure type="referenceRecurring" quantity="97"/></p>
+        </interpretation>
+        <normalization>
+          <p>Each xml:id in the standOff is the key of the entry in the names pack; a character an XML name does not allow there, and _ itself, is written as _, its Unicode code point in hexadecimal, and _.</p>
+          <p>The printed forms are the names exactly as the edition prints them, a line-break hyphen included.</p>
+        </normalization>
+      </editorialDecl>
+      <refsDecl>
+        <p>An occurrence is given as a cRef of the form division/paragraph: the division path as Minnex Study divides the pinned files of the edition (#edition), then the number of the paragraph in that division, counting from 1. A cRef is not an address inside a source file.</p>
+      </refsDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q\d+)" replacementPattern="http://www.wikidata.org/entity/$1"><p>A Wikidata item.</p></prefixDef>
+      </listPrefixDef>
+      <geoDecl datum="WGS84">Each geo gives latitude, then longitude, in decimal degrees.</geoDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="en">The names are printed in the language of the edition (en).</language></langUsage>
+      <settingDesc>
+        <setting><date from="-0112" to="-0062">-112 to -62</date></setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <standOff>
+    <listPerson>
+      <person xml:id="jugurtha">
+        <persName type="main" xml:lang="en">Jugurtha</persName>
+        <persName type="printed" xml:lang="en">Jugurtha</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q156173</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/14"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/16"/>
+          <ptr cRef="jugurthine-war/17"/>
+          <ptr cRef="jugurthine-war/18"/>
+          <ptr cRef="jugurthine-war/19"/>
+          <ptr cRef="jugurthine-war/20"/>
+          <ptr cRef="jugurthine-war/21"/>
+          <ptr cRef="jugurthine-war/22"/>
+          <ptr cRef="jugurthine-war/23"/>
+          <ptr cRef="jugurthine-war/24"/>
+          <ptr cRef="jugurthine-war/26"/>
+          <ptr cRef="jugurthine-war/27"/>
+          <ptr cRef="jugurthine-war/28"/>
+          <ptr cRef="jugurthine-war/29"/>
+          <ptr cRef="jugurthine-war/30"/>
+          <ptr cRef="jugurthine-war/31"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/33"/>
+          <ptr cRef="jugurthine-war/34"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/36"/>
+          <ptr cRef="jugurthine-war/38"/>
+          <ptr cRef="jugurthine-war/39"/>
+          <ptr cRef="jugurthine-war/41"/>
+          <ptr cRef="jugurthine-war/44"/>
+          <ptr cRef="jugurthine-war/45"/>
+          <ptr cRef="jugurthine-war/46"/>
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/58"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/61"/>
+          <ptr cRef="jugurthine-war/64"/>
+          <ptr cRef="jugurthine-war/65"/>
+          <ptr cRef="jugurthine-war/66"/>
+          <ptr cRef="jugurthine-war/67"/>
+          <ptr cRef="jugurthine-war/68"/>
+          <ptr cRef="jugurthine-war/69"/>
+          <ptr cRef="jugurthine-war/70"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/72"/>
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/83"/>
+          <ptr cRef="jugurthine-war/87"/>
+          <ptr cRef="jugurthine-war/88"/>
+          <ptr cRef="jugurthine-war/89"/>
+          <ptr cRef="jugurthine-war/90"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/95"/>
+          <ptr cRef="jugurthine-war/96"/>
+          <ptr cRef="jugurthine-war/97"/>
+          <ptr cRef="jugurthine-war/98"/>
+          <ptr cRef="jugurthine-war/100"/>
+          <ptr cRef="jugurthine-war/101"/>
+          <ptr cRef="jugurthine-war/109"/>
+          <ptr cRef="jugurthine-war/110"/>
+          <ptr cRef="jugurthine-war/112"/>
+          <ptr cRef="jugurthine-war/114"/>
+          <ptr cRef="jugurthine-war/118"/>
+          <ptr cRef="jugurthine-war/119"/>
+          <ptr cRef="jugurthine-war/120"/>
+          <ptr cRef="jugurthine-war/121"/>
+          <ptr cRef="jugurthine-war/124"/>
+          <ptr cRef="jugurthine-war/125"/>
+          <ptr cRef="jugurthine-war/126"/>
+          <ptr cRef="jugurthine-war/127"/>
+          <ptr cRef="jugurthine-war/128"/>
+          <ptr cRef="jugurthine-war/129"/>
+          <ptr cRef="jugurthine-war/130"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/133"/>
+          <ptr cRef="jugurthine-war/134"/>
+          <ptr cRef="jugurthine-war/135"/>
+          <ptr cRef="jugurthine-war/136"/>
+          <ptr cRef="jugurthine-war/137"/>
+          <ptr cRef="jugurthine-war/138"/>
+          <ptr cRef="jugurthine-war/142"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/145"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/149"/>
+          <ptr cRef="jugurthine-war/150"/>
+          <ptr cRef="jugurthine-war/151"/>
+          <ptr cRef="jugurthine-war/152"/>
+          <ptr cRef="jugurthine-war/155"/>
+          <ptr cRef="jugurthine-war/156"/>
+          <ptr cRef="jugurthine-war/157"/>
+          <ptr cRef="jugurthine-war/158"/>
+          <ptr cRef="jugurthine-war/159"/>
+          <ptr cRef="jugurthine-war/160"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/168"/>
+          <ptr cRef="jugurthine-war/169"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/172"/>
+          <ptr cRef="jugurthine-war/173"/>
+          <ptr cRef="jugurthine-war/177"/>
+          <ptr cRef="jugurthine-war/186"/>
+          <ptr cRef="jugurthine-war/189"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/192"/>
+          <ptr cRef="jugurthine-war/196"/>
+          <ptr cRef="jugurthine-war/199"/>
+          <ptr cRef="jugurthine-war/203"/>
+          <ptr cRef="jugurthine-war/208"/>
+          <ptr cRef="jugurthine-war/214"/>
+          <ptr cRef="jugurthine-war/215"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/218"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/220"/>
+          <ptr cRef="jugurthine-war/223"/>
+          <ptr cRef="jugurthine-war/225"/>
+          <ptr cRef="jugurthine-war/226"/>
+          <ptr cRef="jugurthine-war/228"/>
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/233"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/235"/>
+          <ptr cRef="jugurthine-war/236"/>
+          <ptr cRef="jugurthine-war/237"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </person>
+      <person xml:id="marius">
+        <persName type="main" xml:lang="en">Marius</persName>
+        <persName type="printed" xml:lang="en">C. Marius</persName>
+        <persName type="printed" xml:lang="en">Marius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/117"/>
+          <ptr cRef="jugurthine-war/128"/>
+          <ptr cRef="jugurthine-war/130"/>
+          <ptr cRef="jugurthine-war/131"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/134"/>
+          <ptr cRef="jugurthine-war/141"/>
+          <ptr cRef="jugurthine-war/142"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/144"/>
+          <ptr cRef="jugurthine-war/154"/>
+          <ptr cRef="jugurthine-war/155"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/171"/>
+          <ptr cRef="jugurthine-war/174"/>
+          <ptr cRef="jugurthine-war/187"/>
+          <ptr cRef="jugurthine-war/188"/>
+          <ptr cRef="jugurthine-war/189"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/192"/>
+          <ptr cRef="jugurthine-war/197"/>
+          <ptr cRef="jugurthine-war/199"/>
+          <ptr cRef="jugurthine-war/200"/>
+          <ptr cRef="jugurthine-war/202"/>
+          <ptr cRef="jugurthine-war/203"/>
+          <ptr cRef="jugurthine-war/204"/>
+          <ptr cRef="jugurthine-war/206"/>
+          <ptr cRef="jugurthine-war/207"/>
+          <ptr cRef="jugurthine-war/209"/>
+          <ptr cRef="jugurthine-war/210"/>
+          <ptr cRef="jugurthine-war/211"/>
+          <ptr cRef="jugurthine-war/212"/>
+          <ptr cRef="jugurthine-war/213"/>
+          <ptr cRef="jugurthine-war/215"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/220"/>
+          <ptr cRef="jugurthine-war/221"/>
+          <ptr cRef="jugurthine-war/224"/>
+          <ptr cRef="jugurthine-war/235"/>
+          <ptr cRef="jugurthine-war/237"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </person>
+      <person xml:id="metellus">
+        <persName type="main" xml:lang="en">Metellus</persName>
+        <persName type="printed" xml:lang="en">Metellus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/106"/>
+          <ptr cRef="jugurthine-war/108"/>
+          <ptr cRef="jugurthine-war/109"/>
+          <ptr cRef="jugurthine-war/110"/>
+          <ptr cRef="jugurthine-war/111"/>
+          <ptr cRef="jugurthine-war/112"/>
+          <ptr cRef="jugurthine-war/115"/>
+          <ptr cRef="jugurthine-war/118"/>
+          <ptr cRef="jugurthine-war/119"/>
+          <ptr cRef="jugurthine-war/120"/>
+          <ptr cRef="jugurthine-war/123"/>
+          <ptr cRef="jugurthine-war/124"/>
+          <ptr cRef="jugurthine-war/125"/>
+          <ptr cRef="jugurthine-war/126"/>
+          <ptr cRef="jugurthine-war/127"/>
+          <ptr cRef="jugurthine-war/128"/>
+          <ptr cRef="jugurthine-war/131"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/135"/>
+          <ptr cRef="jugurthine-war/137"/>
+          <ptr cRef="jugurthine-war/139"/>
+          <ptr cRef="jugurthine-war/141"/>
+          <ptr cRef="jugurthine-war/142"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/144"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/148"/>
+          <ptr cRef="jugurthine-war/149"/>
+          <ptr cRef="jugurthine-war/151"/>
+          <ptr cRef="jugurthine-war/154"/>
+          <ptr cRef="jugurthine-war/155"/>
+          <ptr cRef="jugurthine-war/157"/>
+          <ptr cRef="jugurthine-war/158"/>
+          <ptr cRef="jugurthine-war/160"/>
+          <ptr cRef="jugurthine-war/161"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/169"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/173"/>
+          <ptr cRef="jugurthine-war/190"/>
+          <ptr cRef="jugurthine-war/192"/>
+        </listRef>
+      </person>
+      <person xml:id="catiline">
+        <persName type="main" xml:lang="en">Catiline</persName>
+        <persName type="printed" xml:lang="en">Catiline</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q75826</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/28"/>
+          <ptr cRef="conspiracy-of-catiline/29"/>
+          <ptr cRef="conspiracy-of-catiline/31"/>
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/34"/>
+          <ptr cRef="conspiracy-of-catiline/36"/>
+          <ptr cRef="conspiracy-of-catiline/42"/>
+          <ptr cRef="conspiracy-of-catiline/43"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/46"/>
+          <ptr cRef="conspiracy-of-catiline/47"/>
+          <ptr cRef="conspiracy-of-catiline/54"/>
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/62"/>
+          <ptr cRef="conspiracy-of-catiline/63"/>
+          <ptr cRef="conspiracy-of-catiline/65"/>
+          <ptr cRef="conspiracy-of-catiline/66"/>
+          <ptr cRef="conspiracy-of-catiline/67"/>
+          <ptr cRef="conspiracy-of-catiline/68"/>
+          <ptr cRef="conspiracy-of-catiline/72"/>
+          <ptr cRef="conspiracy-of-catiline/73"/>
+          <ptr cRef="conspiracy-of-catiline/76"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+          <ptr cRef="conspiracy-of-catiline/78"/>
+          <ptr cRef="conspiracy-of-catiline/81"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/87"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/104"/>
+          <ptr cRef="conspiracy-of-catiline/110"/>
+          <ptr cRef="conspiracy-of-catiline/114"/>
+          <ptr cRef="conspiracy-of-catiline/119"/>
+          <ptr cRef="conspiracy-of-catiline/120"/>
+          <ptr cRef="conspiracy-of-catiline/121"/>
+          <ptr cRef="conspiracy-of-catiline/122"/>
+          <ptr cRef="conspiracy-of-catiline/123"/>
+          <ptr cRef="conspiracy-of-catiline/130"/>
+          <ptr cRef="conspiracy-of-catiline/131"/>
+          <ptr cRef="conspiracy-of-catiline/132"/>
+        </listRef>
+      </person>
+      <person xml:id="sylla">
+        <persName type="main" xml:lang="en">Sylla</persName>
+        <persName type="printed" xml:lang="en">Sylla</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q483783</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/12"/>
+          <ptr cRef="conspiracy-of-catiline/23"/>
+          <ptr cRef="conspiracy-of-catiline/31"/>
+          <ptr cRef="conspiracy-of-catiline/42"/>
+          <ptr cRef="conspiracy-of-catiline/50"/>
+          <ptr cRef="conspiracy-of-catiline/69"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/102"/>
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/205"/>
+          <ptr cRef="jugurthine-war/206"/>
+          <ptr cRef="jugurthine-war/211"/>
+          <ptr cRef="jugurthine-war/213"/>
+          <ptr cRef="jugurthine-war/214"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/220"/>
+          <ptr cRef="jugurthine-war/221"/>
+          <ptr cRef="jugurthine-war/222"/>
+          <ptr cRef="jugurthine-war/224"/>
+          <ptr cRef="jugurthine-war/225"/>
+          <ptr cRef="jugurthine-war/226"/>
+          <ptr cRef="jugurthine-war/227"/>
+          <ptr cRef="jugurthine-war/228"/>
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/230"/>
+          <ptr cRef="jugurthine-war/231"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/235"/>
+          <ptr cRef="jugurthine-war/236"/>
+          <ptr cRef="jugurthine-war/237"/>
+        </listRef>
+      </person>
+      <person xml:id="bocchus">
+        <persName type="main" xml:lang="en">Bocchus</persName>
+        <persName type="printed" xml:lang="en">Bocchus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/137"/>
+          <ptr cRef="jugurthine-war/156"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/168"/>
+          <ptr cRef="jugurthine-war/169"/>
+          <ptr cRef="jugurthine-war/172"/>
+          <ptr cRef="jugurthine-war/173"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/199"/>
+          <ptr cRef="jugurthine-war/208"/>
+          <ptr cRef="jugurthine-war/215"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/218"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/220"/>
+          <ptr cRef="jugurthine-war/221"/>
+          <ptr cRef="jugurthine-war/222"/>
+          <ptr cRef="jugurthine-war/223"/>
+          <ptr cRef="jugurthine-war/224"/>
+          <ptr cRef="jugurthine-war/225"/>
+          <ptr cRef="jugurthine-war/227"/>
+          <ptr cRef="jugurthine-war/228"/>
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/230"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/235"/>
+          <ptr cRef="jugurthine-war/236"/>
+          <ptr cRef="jugurthine-war/237"/>
+        </listRef>
+      </person>
+      <person xml:id="adherbal">
+        <persName type="main" xml:lang="en">Adherbal</persName>
+        <persName type="printed" xml:lang="en">Adherbal</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q356616</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/23"/>
+          <ptr cRef="jugurthine-war/26"/>
+          <ptr cRef="jugurthine-war/28"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/34"/>
+          <ptr cRef="jugurthine-war/44"/>
+          <ptr cRef="jugurthine-war/45"/>
+          <ptr cRef="jugurthine-war/46"/>
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/58"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/62"/>
+          <ptr cRef="jugurthine-war/63"/>
+          <ptr cRef="jugurthine-war/67"/>
+          <ptr cRef="jugurthine-war/69"/>
+          <ptr cRef="jugurthine-war/70"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/113"/>
+        </listRef>
+      </person>
+      <person xml:id="cicero">
+        <persName type="main" xml:lang="en">Cicero</persName>
+        <persName type="printed" xml:lang="en">Cicero</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1541</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/43"/>
+          <ptr cRef="conspiracy-of-catiline/46"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/49"/>
+          <ptr cRef="conspiracy-of-catiline/51"/>
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/66"/>
+          <ptr cRef="conspiracy-of-catiline/75"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+          <ptr cRef="conspiracy-of-catiline/78"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/83"/>
+          <ptr cRef="conspiracy-of-catiline/87"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/89"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="lentulus">
+        <persName type="main" xml:lang="en">Lentulus</persName>
+        <persName type="printed" xml:lang="en">Lentulus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/56"/>
+          <ptr cRef="conspiracy-of-catiline/73"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/81"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/91"/>
+          <ptr cRef="conspiracy-of-catiline/96"/>
+          <ptr cRef="conspiracy-of-catiline/110"/>
+          <ptr cRef="conspiracy-of-catiline/113"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+          <ptr cRef="conspiracy-of-catiline/121"/>
+          <ptr cRef="conspiracy-of-catiline/125"/>
+        </listRef>
+      </person>
+      <person xml:id="micipsa">
+        <persName type="main" xml:lang="en">Micipsa</persName>
+        <persName type="printed" xml:lang="en">Micipsa</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q54223</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/17"/>
+          <ptr cRef="jugurthine-war/19"/>
+          <ptr cRef="jugurthine-war/21"/>
+          <ptr cRef="jugurthine-war/22"/>
+          <ptr cRef="jugurthine-war/27"/>
+          <ptr cRef="jugurthine-war/29"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/38"/>
+          <ptr cRef="jugurthine-war/46"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/64"/>
+          <ptr cRef="jugurthine-war/143"/>
+        </listRef>
+      </person>
+      <person xml:id="manlius">
+        <persName type="main" xml:lang="en">Manlius</persName>
+        <persName type="printed" xml:lang="en">Manlius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/50"/>
+          <ptr cRef="conspiracy-of-catiline/51"/>
+          <ptr cRef="conspiracy-of-catiline/56"/>
+          <ptr cRef="conspiracy-of-catiline/65"/>
+          <ptr cRef="conspiracy-of-catiline/66"/>
+          <ptr cRef="conspiracy-of-catiline/119"/>
+          <ptr cRef="conspiracy-of-catiline/131"/>
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/219"/>
+        </listRef>
+      </person>
+      <person xml:id="cethegus">
+        <persName type="main" xml:lang="en">Cethegus</persName>
+        <persName type="printed" xml:lang="en">Cethegus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/56"/>
+          <ptr cRef="conspiracy-of-catiline/78"/>
+          <ptr cRef="conspiracy-of-catiline/79"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/91"/>
+          <ptr cRef="conspiracy-of-catiline/113"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+          <ptr cRef="conspiracy-of-catiline/121"/>
+        </listRef>
+      </person>
+      <person xml:id="hiempsal">
+        <persName type="main" xml:lang="en">Hiempsal</persName>
+        <persName type="printed" xml:lang="en">Hiempsal</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q523301</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/23"/>
+          <ptr cRef="jugurthine-war/26"/>
+          <ptr cRef="jugurthine-war/28"/>
+          <ptr cRef="jugurthine-war/30"/>
+          <ptr cRef="jugurthine-war/31"/>
+          <ptr cRef="jugurthine-war/44"/>
+          <ptr cRef="jugurthine-war/45"/>
+          <ptr cRef="jugurthine-war/50"/>
+          <ptr cRef="jugurthine-war/65"/>
+          <ptr cRef="jugurthine-war/72"/>
+        </listRef>
+      </person>
+      <person xml:id="bomilcar">
+        <persName type="main" xml:lang="en">Bomilcar</persName>
+        <persName type="printed" xml:lang="en">Bomilcar</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q891961</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/114"/>
+          <ptr cRef="jugurthine-war/121"/>
+          <ptr cRef="jugurthine-war/136"/>
+          <ptr cRef="jugurthine-war/137"/>
+          <ptr cRef="jugurthine-war/150"/>
+          <ptr cRef="jugurthine-war/151"/>
+          <ptr cRef="jugurthine-war/152"/>
+          <ptr cRef="jugurthine-war/153"/>
+          <ptr cRef="jugurthine-war/154"/>
+        </listRef>
+      </person>
+      <person xml:id="albinus">
+        <persName type="main" xml:lang="en">Albinus</persName>
+        <persName type="printed" xml:lang="en">Albinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/94"/>
+          <ptr cRef="jugurthine-war/95"/>
+          <ptr cRef="jugurthine-war/96"/>
+          <ptr cRef="jugurthine-war/99"/>
+          <ptr cRef="jugurthine-war/107"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/179"/>
+        </listRef>
+      </person>
+      <person xml:id="aulus">
+        <persName type="main" xml:lang="en">Aulus</persName>
+        <persName type="printed" xml:lang="en">Aulus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/96"/>
+          <ptr cRef="jugurthine-war/97"/>
+          <ptr cRef="jugurthine-war/98"/>
+          <ptr cRef="jugurthine-war/99"/>
+          <ptr cRef="jugurthine-war/106"/>
+          <ptr cRef="jugurthine-war/107"/>
+          <ptr cRef="jugurthine-war/127"/>
+        </listRef>
+      </person>
+      <person xml:id="bestia">
+        <persName type="main" xml:lang="en">Bestia</persName>
+        <persName type="printed" xml:lang="en">Bestia</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q6587844</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/72"/>
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/76"/>
+          <ptr cRef="jugurthine-war/88"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/102"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/179"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-caesar">
+        <persName type="main" xml:lang="en">Caius Caesar</persName>
+        <persName type="printed" xml:lang="en">Caius Caesar</persName>
+        <persName type="printed" xml:lang="en">Caesar</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1048</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+          <ptr cRef="conspiracy-of-catiline/92"/>
+          <ptr cRef="conspiracy-of-catiline/105"/>
+          <ptr cRef="conspiracy-of-catiline/109"/>
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="conspiracy-of-catiline/117"/>
+        </listRef>
+      </person>
+      <person xml:id="gabinius">
+        <persName type="main" xml:lang="en">Gabinius</persName>
+        <persName type="printed" xml:lang="en">Gabinius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/78"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/113"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </person>
+      <person xml:id="masinissa">
+        <persName type="main" xml:lang="en">Masinissa</persName>
+        <persName type="printed" xml:lang="en">Masinissa</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q314685</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/21"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/41"/>
+          <ptr cRef="jugurthine-war/66"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/229"/>
+        </listRef>
+      </person>
+      <person xml:id="volturcius">
+        <persName type="main" xml:lang="en">Volturcius</persName>
+        <persName type="printed" xml:lang="en">Volturcius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/81"/>
+          <ptr cRef="conspiracy-of-catiline/83"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="antonius">
+        <persName type="main" xml:lang="en">Antonius</persName>
+        <persName type="printed" xml:lang="en">Antonius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/46"/>
+          <ptr cRef="conspiracy-of-catiline/66"/>
+          <ptr cRef="conspiracy-of-catiline/120"/>
+          <ptr cRef="conspiracy-of-catiline/122"/>
+          <ptr cRef="conspiracy-of-catiline/123"/>
+        </listRef>
+      </person>
+      <person xml:id="memmius">
+        <persName type="main" xml:lang="en">Memmius</persName>
+        <persName type="printed" xml:lang="en">Memmius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/76"/>
+          <ptr cRef="jugurthine-war/87"/>
+          <ptr cRef="jugurthine-war/89"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="scaurus">
+        <persName type="main" xml:lang="en">Scaurus</persName>
+        <persName type="printed" xml:lang="en">Scaurus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/69"/>
+          <ptr cRef="jugurthine-war/73"/>
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/76"/>
+          <ptr cRef="jugurthine-war/87"/>
+        </listRef>
+      </person>
+      <person xml:id="volux">
+        <persName type="main" xml:lang="en">Volux</persName>
+        <persName type="printed" xml:lang="en">Volux</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q11955055</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/215"/>
+          <ptr cRef="jugurthine-war/224"/>
+          <ptr cRef="jugurthine-war/225"/>
+          <ptr cRef="jugurthine-war/226"/>
+          <ptr cRef="jugurthine-war/227"/>
+          <ptr cRef="jugurthine-war/228"/>
+        </listRef>
+      </person>
+      <person xml:id="calpurnius">
+        <persName type="main" xml:lang="en">Calpurnius</persName>
+        <persName type="printed" xml:lang="en">Calpurnius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/73"/>
+          <ptr cRef="jugurthine-war/74"/>
+          <ptr cRef="jugurthine-war/75"/>
+        </listRef>
+      </person>
+      <person xml:id="coeparius">
+        <persName type="main" xml:lang="en">Coeparius</persName>
+        <persName type="printed" xml:lang="en">Coeparius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/113"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </person>
+      <person xml:id="piso">
+        <persName type="main" xml:lang="en">Piso</persName>
+        <persName type="printed" xml:lang="en">Piso</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/34"/>
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="conspiracy-of-catiline/42"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="statilius">
+        <persName type="main" xml:lang="en">Statilius</persName>
+        <persName type="printed" xml:lang="en">Statilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/78"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </person>
+      <person xml:id="aulus-manlius">
+        <persName type="main" xml:lang="en">Aulus Manlius</persName>
+        <persName type="printed" xml:lang="en">Aulus Manlius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/187"/>
+          <ptr cRef="jugurthine-war/193"/>
+          <ptr cRef="jugurthine-war/213"/>
+          <ptr cRef="jugurthine-war/217"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-manlius">
+        <persName type="main" xml:lang="en">Caius Manlius</persName>
+        <persName type="printed" xml:lang="en">Caius Manlius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/57"/>
+          <ptr cRef="conspiracy-of-catiline/128"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-marius">
+        <persName type="main" xml:lang="en">Caius Marius</persName>
+        <persName type="printed" xml:lang="en">Caius Marius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q177975</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/128"/>
+          <ptr cRef="jugurthine-war/110"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/140"/>
+        </listRef>
+      </person>
+      <person xml:id="cato">
+        <persName type="main" xml:lang="en">Cato</persName>
+        <persName type="printed" xml:lang="en">Cato</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/115"/>
+          <ptr cRef="conspiracy-of-catiline/117"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </person>
+      <person xml:id="crassus">
+        <persName type="main" xml:lang="en">Crassus</persName>
+        <persName type="printed" xml:lang="en">Crassus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q175121</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/89"/>
+        </listRef>
+      </person>
+      <person xml:id="fulvia">
+        <persName type="main" xml:lang="en">Fulvia</persName>
+        <persName type="printed" xml:lang="en">Fulvia</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/46"/>
+          <ptr cRef="conspiracy-of-catiline/49"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-tullius">
+        <persName type="main" xml:lang="en">Marcus Tullius</persName>
+        <persName type="printed" xml:lang="en">Marcus Tullius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/54"/>
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/103"/>
+        </listRef>
+      </person>
+      <person xml:id="massiva">
+        <persName type="main" xml:lang="en">Massiva</persName>
+        <persName type="printed" xml:lang="en">Massiva</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q11936129</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/136"/>
+        </listRef>
+      </person>
+      <person xml:id="nabdalsa">
+        <persName type="main" xml:lang="en">Nabdalsa</persName>
+        <persName type="printed" xml:lang="en">Nabdalsa</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/150"/>
+          <ptr cRef="jugurthine-war/151"/>
+          <ptr cRef="jugurthine-war/152"/>
+        </listRef>
+      </person>
+      <person xml:id="pompey">
+        <persName type="main" xml:lang="en">Pompey</persName>
+        <persName type="printed" xml:lang="en">Pompey</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q125414</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/31"/>
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="conspiracy-of-catiline/72"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-autronius">
+        <persName type="main" xml:lang="en">Publius Autronius</persName>
+        <persName type="printed" xml:lang="en">Publius Autronius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/34"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/89"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-scipio">
+        <persName type="main" xml:lang="en">Publius Scipio</persName>
+        <persName type="printed" xml:lang="en">Publius Scipio</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/11"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/18"/>
+          <ptr cRef="jugurthine-war/60"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-scipio-nasica">
+        <persName type="main" xml:lang="en">Publius Scipio Nasica</persName>
+        <persName type="printed" xml:lang="en">Publius Scipio Nasica</persName>
+        <persName type="printed" xml:lang="en">Scipio</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/20"/>
+          <ptr cRef="jugurthine-war/22"/>
+          <ptr cRef="jugurthine-war/71"/>
+        </listRef>
+      </person>
+      <person xml:id="turpilius">
+        <persName type="main" xml:lang="en">Turpilius</persName>
+        <persName type="printed" xml:lang="en">Turpilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/147"/>
+          <ptr cRef="jugurthine-war/149"/>
+        </listRef>
+      </person>
+      <person xml:id="aspar">
+        <persName type="main" xml:lang="en">Aspar</persName>
+        <persName type="printed" xml:lang="en">Aspar</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q11906919</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/230"/>
+          <ptr cRef="jugurthine-war/235"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-antonius">
+        <persName type="main" xml:lang="en">Caius Antonius</persName>
+        <persName type="printed" xml:lang="en">Caius Antonius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/42"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/129"/>
+        </listRef>
+      </person>
+      <person xml:id="cassius">
+        <persName type="main" xml:lang="en">Cassius</persName>
+        <persName type="printed" xml:lang="en">Cassius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q207370</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="jugurthine-war/89"/>
+          <ptr cRef="jugurthine-war/90"/>
+        </listRef>
+      </person>
+      <person xml:id="cneius-pompey">
+        <persName type="main" xml:lang="en">Cneius Pompey</persName>
+        <persName type="printed" xml:lang="en">Cneius Pompey</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="conspiracy-of-catiline/71"/>
+        </listRef>
+      </person>
+      <person xml:id="dabar">
+        <persName type="main" xml:lang="en">Dabar</persName>
+        <persName type="printed" xml:lang="en">Dabar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/230"/>
+          <ptr cRef="jugurthine-war/235"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-vargunteius">
+        <persName type="main" xml:lang="en">Lucius Vargunteius</persName>
+        <persName type="printed" xml:lang="en">Lucius Vargunteius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q11934176</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/49"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-crassus">
+        <persName type="main" xml:lang="en">Marcus Crassus</persName>
+        <persName type="printed" xml:lang="en">Marcus Crassus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/71"/>
+          <ptr cRef="conspiracy-of-catiline/86"/>
+          <ptr cRef="conspiracy-of-catiline/88"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-catulus">
+        <persName type="main" xml:lang="en">Quintus Catulus</persName>
+        <persName type="printed" xml:lang="en">Quintus Catulus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/63"/>
+          <ptr cRef="conspiracy-of-catiline/64"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-curius">
+        <persName type="main" xml:lang="en">Quintus Curius</persName>
+        <persName type="printed" xml:lang="en">Quintus Curius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q3655756</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/46"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-metellus-celer">
+        <persName type="main" xml:lang="en">Quintus Metellus Celer</persName>
+        <persName type="printed" xml:lang="en">Quintus Metellus Celer</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q505341</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/76"/>
+          <ptr cRef="conspiracy-of-catiline/122"/>
+        </listRef>
+      </person>
+      <person xml:id="rutilius">
+        <persName type="main" xml:lang="en">Rutilius</persName>
+        <persName type="printed" xml:lang="en">Rutilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/116"/>
+          <ptr cRef="jugurthine-war/121"/>
+        </listRef>
+      </person>
+      <person xml:id="sempronia">
+        <persName type="main" xml:lang="en">Sempronia</persName>
+        <persName type="printed" xml:lang="en">Sempronia</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q432130</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/45"/>
+          <ptr cRef="conspiracy-of-catiline/74"/>
+        </listRef>
+      </person>
+      <person xml:id="titus-volturcius">
+        <persName type="main" xml:lang="en">Titus Volturcius</persName>
+        <persName type="printed" xml:lang="en">Titus Volturcius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/81"/>
+          <ptr cRef="conspiracy-of-catiline/91"/>
+          <ptr cRef="conspiracy-of-catiline/114"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-baebius">
+        <persName type="main" xml:lang="en">Caius Baebius</persName>
+        <persName type="printed" xml:lang="en">Caius Baebius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/90"/>
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-cornelius">
+        <persName type="main" xml:lang="en">Caius Cornelius</persName>
+        <persName type="printed" xml:lang="en">Caius Cornelius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/49"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-gracchus">
+        <persName type="main" xml:lang="en">Caius Gracchus</persName>
+        <persName type="printed" xml:lang="en">Caius Gracchus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/46"/>
+          <ptr cRef="jugurthine-war/80"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-memmius">
+        <persName type="main" xml:lang="en">Caius Memmius</persName>
+        <persName type="printed" xml:lang="en">Caius Memmius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q2472899</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/76"/>
+        </listRef>
+      </person>
+      <person xml:id="catulus">
+        <persName type="main" xml:lang="en">Catulus</persName>
+        <persName type="printed" xml:lang="en">Catulus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="decimus-silanus">
+        <persName type="main" xml:lang="en">Decimus Silanus</persName>
+        <persName type="printed" xml:lang="en">Decimus Silanus</persName>
+        <persName type="printed" xml:lang="en">Silanus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/99"/>
+          <ptr cRef="conspiracy-of-catiline/100"/>
+        </listRef>
+      </person>
+      <person xml:id="gauda">
+        <persName type="main" xml:lang="en">Gauda</persName>
+        <persName type="printed" xml:lang="en">Gauda</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q340116</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/144"/>
+        </listRef>
+      </person>
+      <person xml:id="gulussa">
+        <persName type="main" xml:lang="en">Gulussa</persName>
+        <persName type="printed" xml:lang="en">Gulussa</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q376669</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="hercules">
+        <persName type="main" xml:lang="en">Hercules</persName>
+        <persName type="printed" xml:lang="en">Hercules</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/192"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-bestia">
+        <persName type="main" xml:lang="en">Lucius Bestia</persName>
+        <persName type="printed" xml:lang="en">Lucius Bestia</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-cassius">
+        <persName type="main" xml:lang="en">Lucius Cassius</persName>
+        <persName type="printed" xml:lang="en">Lucius Cassius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/92"/>
+          <ptr cRef="jugurthine-war/87"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-catiline">
+        <persName type="main" xml:lang="en">Lucius Catiline</persName>
+        <persName type="printed" xml:lang="en">Lucius Catiline</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/11"/>
+          <ptr cRef="conspiracy-of-catiline/64"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-sylla">
+        <persName type="main" xml:lang="en">Lucius Sylla</persName>
+        <persName type="printed" xml:lang="en">Lucius Sylla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/23"/>
+          <ptr cRef="jugurthine-war/204"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-tarquinius">
+        <persName type="main" xml:lang="en">Lucius Tarquinius</persName>
+        <persName type="printed" xml:lang="en">Lucius Tarquinius</persName>
+        <persName type="printed" xml:lang="en">Tarquinius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/88"/>
+          <ptr cRef="conspiracy-of-catiline/89"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-fulvius-flaccus">
+        <persName type="main" xml:lang="en">Marcus Fulvius Flaccus</persName>
+        <persName type="printed" xml:lang="en">Marcus Fulvius Flaccus</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q712202</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/46"/>
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-porcius-laeca">
+        <persName type="main" xml:lang="en">Marcus Porcius Laeca</persName>
+        <persName type="printed" xml:lang="en">Marcus Porcius Laeca</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-scaurus">
+        <persName type="main" xml:lang="en">Marcus Scaurus</persName>
+        <persName type="printed" xml:lang="en">Marcus Scaurus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/68"/>
+          <ptr cRef="jugurthine-war/102"/>
+        </listRef>
+      </person>
+      <person xml:id="mastanabal">
+        <persName type="main" xml:lang="en">Mastanabal</persName>
+        <persName type="printed" xml:lang="en">Mastanabal</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q94621</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/143"/>
+        </listRef>
+      </person>
+      <person xml:id="metullus">
+        <persName type="main" xml:lang="en">Metullus</persName>
+        <persName type="printed" xml:lang="en">Metullus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="jugurthine-war/187"/>
+        </listRef>
+      </person>
+      <person xml:id="perses">
+        <persName type="main" xml:lang="en">Perses</persName>
+        <persName type="printed" xml:lang="en">Perses</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/95"/>
+          <ptr cRef="jugurthine-war/168"/>
+        </listRef>
+      </person>
+      <person xml:id="petreius">
+        <persName type="main" xml:lang="en">Petreius</persName>
+        <persName type="printed" xml:lang="en">Petreius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/129"/>
+          <ptr cRef="conspiracy-of-catiline/131"/>
+        </listRef>
+      </person>
+      <person xml:id="philaeni">
+        <persName type="main" xml:lang="en">Philaeni</persName>
+        <persName type="printed" xml:lang="en">Philaeni</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/166"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-umbrenus">
+        <persName type="main" xml:lang="en">Publius Umbrenus</persName>
+        <persName type="printed" xml:lang="en">Publius Umbrenus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/92"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-annius">
+        <persName type="main" xml:lang="en">Quintus Annius</persName>
+        <persName type="printed" xml:lang="en">Quintus Annius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/92"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-marcius-rex">
+        <persName type="main" xml:lang="en">Quintus Marcius Rex</persName>
+        <persName type="printed" xml:lang="en">Quintus Marcius Rex</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q568498</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/57"/>
+        </listRef>
+      </person>
+      <person xml:id="servius-sylla">
+        <persName type="main" xml:lang="en">Servius Sylla</persName>
+        <persName type="printed" xml:lang="en">Servius Sylla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+        </listRef>
+      </person>
+      <person xml:id="syphax">
+        <persName type="main" xml:lang="en">Syphax</persName>
+        <persName type="printed" xml:lang="en">Syphax</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q353141</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/37"/>
+        </listRef>
+      </person>
+      <person xml:id="aemilius-scaurus">
+        <persName type="main" xml:lang="en">Aemilius Scaurus</persName>
+        <persName type="printed" xml:lang="en">Aemilius Scaurus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/45"/>
+        </listRef>
+      </person>
+      <person xml:id="aeneas">
+        <persName type="main" xml:lang="en">Aeneas</persName>
+        <persName type="printed" xml:lang="en">Aeneas</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/14"/>
+        </listRef>
+      </person>
+      <person xml:id="aulus-fulvius">
+        <persName type="main" xml:lang="en">Aulus Fulvius</persName>
+        <persName type="printed" xml:lang="en">Aulus Fulvius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/73"/>
+        </listRef>
+      </person>
+      <person xml:id="aurelia-orestilla">
+        <persName type="main" xml:lang="en">Aurelia Orestilla</persName>
+        <persName type="printed" xml:lang="en">Aurelia Orestilla</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q544988</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/29"/>
+        </listRef>
+      </person>
+      <person xml:id="brutus">
+        <persName type="main" xml:lang="en">Brutus</persName>
+        <persName type="printed" xml:lang="en">Brutus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+        </listRef>
+      </person>
+      <person xml:id="caius">
+        <persName type="main" xml:lang="en">Caius</persName>
+        <persName type="printed" xml:lang="en">Caius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-annius">
+        <persName type="main" xml:lang="en">Caius Annius</persName>
+        <persName type="printed" xml:lang="en">Caius Annius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/162"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-cethegus">
+        <persName type="main" xml:lang="en">Caius Cethegus</persName>
+        <persName type="printed" xml:lang="en">Caius Cethegus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-figulus">
+        <persName type="main" xml:lang="en">Caius Figulus</persName>
+        <persName type="printed" xml:lang="en">Caius Figulus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/32"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-flaminius-flamma">
+        <persName type="main" xml:lang="en">Caius Flaminius Flamma</persName>
+        <persName type="printed" xml:lang="en">Caius Flaminius Flamma</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/65"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-julius">
+        <persName type="main" xml:lang="en">Caius Julius</persName>
+        <persName type="printed" xml:lang="en">Caius Julius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/48"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-mamilius-limetanus">
+        <persName type="main" xml:lang="en">Caius Mamilius Limetanus</persName>
+        <persName type="printed" xml:lang="en">Caius Mamilius Limetanus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/101"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-muraena">
+        <persName type="main" xml:lang="en">Caius Muraena</persName>
+        <persName type="printed" xml:lang="en">Caius Muraena</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/76"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-piso">
+        <persName type="main" xml:lang="en">Caius Piso</persName>
+        <persName type="printed" xml:lang="en">Caius Piso</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </person>
+      <person xml:id="caius-pomtinus">
+        <persName type="main" xml:lang="en">Caius Pomtinus</persName>
+        <persName type="printed" xml:lang="en">Caius Pomtinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/83"/>
+        </listRef>
+      </person>
+      <person xml:id="cinna">
+        <persName type="main" xml:lang="en">Cinna</persName>
+        <persName type="printed" xml:lang="en">Cinna</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/85"/>
+        </listRef>
+      </person>
+      <person xml:id="cneius-piso">
+        <persName type="main" xml:lang="en">Cneius Piso</persName>
+        <persName type="printed" xml:lang="en">Cneius Piso</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="cneius-terentius">
+        <persName type="main" xml:lang="en">Cneius Terentius</persName>
+        <persName type="printed" xml:lang="en">Cneius Terentius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/86"/>
+        </listRef>
+      </person>
+      <person xml:id="cyrus">
+        <persName type="main" xml:lang="en">Cyrus</persName>
+        <persName type="printed" xml:lang="en">Cyrus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/6"/>
+        </listRef>
+      </person>
+      <person xml:id="damasippus">
+        <persName type="main" xml:lang="en">Damasippus</persName>
+        <persName type="printed" xml:lang="en">Damasippus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/102"/>
+        </listRef>
+      </person>
+      <person xml:id="decimus-brutus">
+        <persName type="main" xml:lang="en">Decimus Brutus</persName>
+        <persName type="printed" xml:lang="en">Decimus Brutus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+        </listRef>
+      </person>
+      <person xml:id="decimus-junius-silanus">
+        <persName type="main" xml:lang="en">Decimus Junius Silanus</persName>
+        <persName type="printed" xml:lang="en">Decimus Junius Silanus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q518928</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/92"/>
+        </listRef>
+      </person>
+      <person xml:id="hamilcar">
+        <persName type="main" xml:lang="en">Hamilcar</persName>
+        <persName type="printed" xml:lang="en">Hamilcar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/162"/>
+        </listRef>
+      </person>
+      <person xml:id="hannibal">
+        <persName type="main" xml:lang="en">Hannibal</persName>
+        <persName type="printed" xml:lang="en">Hannibal</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q36456</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/15"/>
+        </listRef>
+      </person>
+      <person xml:id="jupiter">
+        <persName type="main" xml:lang="en">Jupiter</persName>
+        <persName type="printed" xml:lang="en">Jupiter</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/227"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-annius">
+        <persName type="main" xml:lang="en">Lucius Annius</persName>
+        <persName type="printed" xml:lang="en">Lucius Annius</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11934034</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/97"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-bellienus">
+        <persName type="main" xml:lang="en">Lucius Bellienus</persName>
+        <persName type="printed" xml:lang="en">Lucius Bellienus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/221"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-bestia-calpurnius">
+        <persName type="main" xml:lang="en">Lucius Bestia Calpurnius</persName>
+        <persName type="printed" xml:lang="en">Lucius Bestia Calpurnius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/71"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-caesar">
+        <persName type="main" xml:lang="en">Lucius Caesar</persName>
+        <persName type="printed" xml:lang="en">Lucius Caesar</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/32"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-cassius-longinus">
+        <persName type="main" xml:lang="en">Lucius Cassius Longinus</persName>
+        <persName type="printed" xml:lang="en">Lucius Cassius Longinus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q553282</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-cotta">
+        <persName type="main" xml:lang="en">Lucius Cotta</persName>
+        <persName type="printed" xml:lang="en">Lucius Cotta</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-opimius">
+        <persName type="main" xml:lang="en">Lucius Opimius</persName>
+        <persName type="printed" xml:lang="en">Lucius Opimius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q921693</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/46"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-paullus">
+        <persName type="main" xml:lang="en">Lucius Paullus</persName>
+        <persName type="printed" xml:lang="en">Lucius Paullus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/54"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-saenius">
+        <persName type="main" xml:lang="en">Lucius Saenius</persName>
+        <persName type="printed" xml:lang="en">Lucius Saenius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-sisenna">
+        <persName type="main" xml:lang="en">Lucius Sisenna</persName>
+        <persName type="printed" xml:lang="en">Lucius Sisenna</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/205"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-statilius">
+        <persName type="main" xml:lang="en">Lucius Statilius</persName>
+        <persName type="printed" xml:lang="en">Lucius Statilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-torquatus">
+        <persName type="main" xml:lang="en">Lucius Torquatus</persName>
+        <persName type="printed" xml:lang="en">Lucius Torquatus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-tullus">
+        <persName type="main" xml:lang="en">Lucius Tullus</persName>
+        <persName type="printed" xml:lang="en">Lucius Tullus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="lucius-valerius-flaccus">
+        <persName type="main" xml:lang="en">Lucius Valerius Flaccus</persName>
+        <persName type="printed" xml:lang="en">Lucius Valerius Flaccus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1159623</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/83"/>
+        </listRef>
+      </person>
+      <person xml:id="mamilius">
+        <persName type="main" xml:lang="en">Mamilius</persName>
+        <persName type="printed" xml:lang="en">Mamilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/102"/>
+        </listRef>
+      </person>
+      <person xml:id="manilius-mancinus">
+        <persName type="main" xml:lang="en">Manilius Mancinus</persName>
+        <persName type="printed" xml:lang="en">Manilius Mancinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/155"/>
+        </listRef>
+      </person>
+      <person xml:id="marcius">
+        <persName type="main" xml:lang="en">Marcius</persName>
+        <persName type="printed" xml:lang="en">Marcius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+        </listRef>
+      </person>
+      <person xml:id="marcius-porcius-cato">
+        <persName type="main" xml:lang="en">Marcius Porcius Cato</persName>
+        <persName type="printed" xml:lang="en">Marcius Porcius Cato</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/105"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-cato">
+        <persName type="main" xml:lang="en">Marcus Cato</persName>
+        <persName type="printed" xml:lang="en">Marcus Cato</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/116"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-fulvius">
+        <persName type="main" xml:lang="en">Marcus Fulvius</persName>
+        <persName type="printed" xml:lang="en">Marcus Fulvius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/80"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-fulvius-nobilior">
+        <persName type="main" xml:lang="en">Marcus Fulvius Nobilior</persName>
+        <persName type="printed" xml:lang="en">Marcus Fulvius Nobilior</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-lepidus">
+        <persName type="main" xml:lang="en">Marcus Lepidus</persName>
+        <persName type="printed" xml:lang="en">Marcus Lepidus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-licinius-crassus">
+        <persName type="main" xml:lang="en">Marcus Licinius Crassus</persName>
+        <persName type="printed" xml:lang="en">Marcus Licinius Crassus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q175121</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-manlius">
+        <persName type="main" xml:lang="en">Marcus Manlius</persName>
+        <persName type="printed" xml:lang="en">Marcus Manlius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-petreius">
+        <persName type="main" xml:lang="en">Marcus Petreius</persName>
+        <persName type="printed" xml:lang="en">Marcus Petreius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q720798</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/129"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-silanus">
+        <persName type="main" xml:lang="en">Marcus Silanus</persName>
+        <persName type="printed" xml:lang="en">Marcus Silanus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/106"/>
+        </listRef>
+      </person>
+      <person xml:id="marcus-tullius-cicero">
+        <persName type="main" xml:lang="en">Marcus Tullius Cicero</persName>
+        <persName type="printed" xml:lang="en">Marcus Tullius Cicero</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1541</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/44"/>
+        </listRef>
+      </person>
+      <person xml:id="marina">
+        <persName type="main" xml:lang="en">Marina</persName>
+        <persName type="printed" xml:lang="en">Marina</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+        </listRef>
+      </person>
+      <person xml:id="minucius">
+        <persName type="main" xml:lang="en">Minucius</persName>
+        <persName type="printed" xml:lang="en">Minucius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="oneius-octavius-rufus">
+        <persName type="main" xml:lang="en">Oneius Octavius Rufus</persName>
+        <persName type="printed" xml:lang="en">Oneius Octavius Rufus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/222"/>
+        </listRef>
+      </person>
+      <person xml:id="orestilla">
+        <persName type="main" xml:lang="en">Orestilla</persName>
+        <persName type="printed" xml:lang="en">Orestilla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/64"/>
+        </listRef>
+      </person>
+      <person xml:id="publius">
+        <persName type="main" xml:lang="en">Publius</persName>
+        <persName type="printed" xml:lang="en">Publius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-furius">
+        <persName type="main" xml:lang="en">Publius Furius</persName>
+        <persName type="printed" xml:lang="en">Publius Furius</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q20101572</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/92"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-gabinius-capito">
+        <persName type="main" xml:lang="en">Publius Gabinius Capito</persName>
+        <persName type="printed" xml:lang="en">Publius Gabinius Capito</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q11037393</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-lentulus-spinther">
+        <persName type="main" xml:lang="en">Publius Lentulus Spinther</persName>
+        <persName type="printed" xml:lang="en">Publius Lentulus Spinther</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/86"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-lentulus-sura">
+        <persName type="main" xml:lang="en">Publius Lentulus Sura</persName>
+        <persName type="printed" xml:lang="en">Publius Lentulus Sura</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/33"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-lucullus">
+        <persName type="main" xml:lang="en">Publius Lucullus</persName>
+        <persName type="printed" xml:lang="en">Publius Lucullus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/97"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-rutilius">
+        <persName type="main" xml:lang="en">Publius Rutilius</persName>
+        <persName type="printed" xml:lang="en">Publius Rutilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/187"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-sittius-nucerinus">
+        <persName type="main" xml:lang="en">Publius Sittius Nucerinus</persName>
+        <persName type="printed" xml:lang="en">Publius Sittius Nucerinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/42"/>
+        </listRef>
+      </person>
+      <person xml:id="publius-sylla">
+        <persName type="main" xml:lang="en">Publius Sylla</persName>
+        <persName type="printed" xml:lang="en">Publius Sylla</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-caepio">
+        <persName type="main" xml:lang="en">Quintus Caepio</persName>
+        <persName type="printed" xml:lang="en">Quintus Caepio</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-coeparius">
+        <persName type="main" xml:lang="en">Quintus Coeparius</persName>
+        <persName type="printed" xml:lang="en">Quintus Coeparius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/84"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-cornificius">
+        <persName type="main" xml:lang="en">Quintus Cornificius</persName>
+        <persName type="printed" xml:lang="en">Quintus Cornificius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/86"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-fabius-sanga">
+        <persName type="main" xml:lang="en">Quintus Fabius Sanga</persName>
+        <persName type="printed" xml:lang="en">Quintus Fabius Sanga</persName>
+        <persName type="printed" xml:lang="en">Sanga</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/75"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-marcius">
+        <persName type="main" xml:lang="en">Quintus Marcius</persName>
+        <persName type="printed" xml:lang="en">Quintus Marcius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/61"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-maximus">
+        <persName type="main" xml:lang="en">Quintus Maximus</persName>
+        <persName type="printed" xml:lang="en">Quintus Maximus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/11"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-metellus">
+        <persName type="main" xml:lang="en">Quintus Metellus</persName>
+        <persName type="printed" xml:lang="en">Quintus Metellus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/106"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-metellus-creticus">
+        <persName type="main" xml:lang="en">Quintus Metellus Creticus</persName>
+        <persName type="printed" xml:lang="en">Quintus Metellus Creticus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-minucius-rufus">
+        <persName type="main" xml:lang="en">Quintus Minucius Rufus</persName>
+        <persName type="printed" xml:lang="en">Quintus Minucius Rufus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="quintus-pompeius-rufus">
+        <persName type="main" xml:lang="en">Quintus Pompeius Rufus</persName>
+        <persName type="printed" xml:lang="en">Quintus Pompeius Rufus</persName>
+        <idno type="URI" subtype="wikidata" cert="high">http://www.wikidata.org/entity/Q1399121</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+        </listRef>
+      </person>
+      <person xml:id="septimius">
+        <persName type="main" xml:lang="en">Septimius</persName>
+        <persName type="printed" xml:lang="en">Septimius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/48"/>
+        </listRef>
+      </person>
+      <person xml:id="sextus">
+        <persName type="main" xml:lang="en">Sextus</persName>
+        <persName type="printed" xml:lang="en">Sextus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/75"/>
+        </listRef>
+      </person>
+      <person xml:id="slatilius">
+        <persName type="main" xml:lang="en">Slatilius</persName>
+        <persName type="printed" xml:lang="en">Slatilius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/113"/>
+        </listRef>
+      </person>
+      <person xml:id="spurius-albinus">
+        <persName type="main" xml:lang="en">Spurius Albinus</persName>
+        <persName type="printed" xml:lang="en">Spurius Albinus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </person>
+      <person xml:id="tiberius">
+        <persName type="main" xml:lang="en">Tiberius</persName>
+        <persName type="printed" xml:lang="en">Tiberius</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </person>
+      <person xml:id="tiberius-and-caius-gracchus">
+        <persName type="main" xml:lang="en">Tiberius and Caius Gracchus</persName>
+        <persName type="printed" xml:lang="en">Tiberius and Caius Gracchus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </person>
+      <person xml:id="tiberius-gracchus">
+        <persName type="main" xml:lang="en">Tiberius Gracchus</persName>
+        <persName type="printed" xml:lang="en">Tiberius Gracchus</persName>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q212109</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this Wikidata person among those of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/80"/>
+        </listRef>
+      </person>
+      <person xml:id="tiberius-nero">
+        <persName type="main" xml:lang="en">Tiberius Nero</persName>
+        <persName type="printed" xml:lang="en">Tiberius Nero</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/92"/>
+        </listRef>
+      </person>
+      <person xml:id="titus-manlius-torquatus">
+        <persName type="main" xml:lang="en">Titus Manlius Torquatus</persName>
+        <persName type="printed" xml:lang="en">Titus Manlius Torquatus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/113"/>
+        </listRef>
+      </person>
+      <person xml:id="titus-turpilius-silanus">
+        <persName type="main" xml:lang="en">Titus Turpilius Silanus</persName>
+        <persName type="printed" xml:lang="en">Titus Turpilius Silanus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/146"/>
+        </listRef>
+      </person>
+      <person xml:id="valerius-flaccus">
+        <persName type="main" xml:lang="en">Valerius Flaccus</persName>
+        <persName type="printed" xml:lang="en">Valerius Flaccus</persName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/84"/>
+        </listRef>
+      </person>
+    </listPerson>
+    <listPlace>
+      <place xml:id="rome">
+        <placeName type="main" xml:lang="en">Rome</placeName>
+        <placeName type="printed" xml:lang="en">Rome</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q220" cert="medium"><geo>41.893055555556 12.482777777778</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q220</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/14"/>
+          <ptr cRef="conspiracy-of-catiline/21"/>
+          <ptr cRef="conspiracy-of-catiline/34"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/51"/>
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/57"/>
+          <ptr cRef="conspiracy-of-catiline/59"/>
+          <ptr cRef="conspiracy-of-catiline/61"/>
+          <ptr cRef="conspiracy-of-catiline/66"/>
+          <ptr cRef="conspiracy-of-catiline/67"/>
+          <ptr cRef="conspiracy-of-catiline/69"/>
+          <ptr cRef="conspiracy-of-catiline/73"/>
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/109"/>
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+          <ptr cRef="conspiracy-of-catiline/119"/>
+          <ptr cRef="conspiracy-of-catiline/120"/>
+          <ptr cRef="conspiracy-of-catiline/121"/>
+          <ptr cRef="conspiracy-of-catiline/126"/>
+          <ptr cRef="conspiracy-of-catiline/127"/>
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/19"/>
+          <ptr cRef="jugurthine-war/20"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/33"/>
+          <ptr cRef="jugurthine-war/34"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/40"/>
+          <ptr cRef="jugurthine-war/41"/>
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/62"/>
+          <ptr cRef="jugurthine-war/69"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/72"/>
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/76"/>
+          <ptr cRef="jugurthine-war/80"/>
+          <ptr cRef="jugurthine-war/84"/>
+          <ptr cRef="jugurthine-war/87"/>
+          <ptr cRef="jugurthine-war/88"/>
+          <ptr cRef="jugurthine-war/90"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/96"/>
+          <ptr cRef="jugurthine-war/99"/>
+          <ptr cRef="jugurthine-war/101"/>
+          <ptr cRef="jugurthine-war/103"/>
+          <ptr cRef="jugurthine-war/109"/>
+          <ptr cRef="jugurthine-war/127"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/136"/>
+          <ptr cRef="jugurthine-war/139"/>
+          <ptr cRef="jugurthine-war/144"/>
+          <ptr cRef="jugurthine-war/155"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/190"/>
+          <ptr cRef="jugurthine-war/204"/>
+          <ptr cRef="jugurthine-war/220"/>
+          <ptr cRef="jugurthine-war/221"/>
+          <ptr cRef="jugurthine-war/222"/>
+          <ptr cRef="jugurthine-war/223"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </place>
+      <place xml:id="numidia">
+        <placeName type="main" xml:lang="en">Numidia</placeName>
+        <placeName type="printed" xml:lang="en">Numidia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q102679" cert="medium">
+          <geo>35.5 7.3</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q102679</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/19"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/43"/>
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/53"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/66"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/74"/>
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/88"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/98"/>
+          <ptr cRef="jugurthine-war/100"/>
+          <ptr cRef="jugurthine-war/106"/>
+          <ptr cRef="jugurthine-war/110"/>
+          <ptr cRef="jugurthine-war/113"/>
+          <ptr cRef="jugurthine-war/125"/>
+          <ptr cRef="jugurthine-war/135"/>
+          <ptr cRef="jugurthine-war/137"/>
+          <ptr cRef="jugurthine-war/139"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/164"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/174"/>
+          <ptr cRef="jugurthine-war/186"/>
+          <ptr cRef="jugurthine-war/208"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </place>
+      <place xml:id="africa">
+        <placeName type="main" xml:lang="en">Africa</placeName>
+        <placeName type="printed" xml:lang="en">Africa</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q181238" cert="medium">
+          <geo>31.8 12.74</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q181238</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/48"/>
+          <ptr cRef="jugurthine-war/49"/>
+          <ptr cRef="jugurthine-war/50"/>
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/53"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/61"/>
+          <ptr cRef="jugurthine-war/67"/>
+          <ptr cRef="jugurthine-war/68"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/74"/>
+          <ptr cRef="jugurthine-war/76"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/94"/>
+          <ptr cRef="jugurthine-war/100"/>
+          <ptr cRef="jugurthine-war/107"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/155"/>
+          <ptr cRef="jugurthine-war/163"/>
+          <ptr cRef="jugurthine-war/166"/>
+          <ptr cRef="jugurthine-war/187"/>
+          <ptr cRef="jugurthine-war/192"/>
+          <ptr cRef="jugurthine-war/206"/>
+          <ptr cRef="jugurthine-war/208"/>
+          <ptr cRef="jugurthine-war/222"/>
+        </listRef>
+      </place>
+      <place xml:id="cirta">
+        <placeName type="main" xml:lang="en">Cirta</placeName>
+        <placeName type="printed" xml:lang="en">Cirta</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1093156" cert="medium"><geo>36.3675 6.61194444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1093156</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/58"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/61"/>
+          <ptr cRef="jugurthine-war/62"/>
+          <ptr cRef="jugurthine-war/69"/>
+          <ptr cRef="jugurthine-war/70"/>
+          <ptr cRef="jugurthine-war/92"/>
+          <ptr cRef="jugurthine-war/169"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/214"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/221"/>
+        </listRef>
+      </place>
+      <place xml:id="italy">
+        <placeName type="main" xml:lang="en">Italy</placeName>
+        <placeName type="printed" xml:lang="en">Italy</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q145694" cert="medium">
+          <geo>42 14</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q145694</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/31"/>
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/109"/>
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/14"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/71"/>
+          <ptr cRef="jugurthine-war/72"/>
+          <ptr cRef="jugurthine-war/74"/>
+          <ptr cRef="jugurthine-war/93"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </place>
+      <place xml:id="gaul">
+        <placeName type="main" xml:lang="en">Gaul</placeName>
+        <placeName type="printed" xml:lang="en">Gaul</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q38060" cert="medium">
+          <geo>46.5 2.9</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q38060</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/76"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+          <ptr cRef="conspiracy-of-catiline/120"/>
+          <ptr cRef="conspiracy-of-catiline/121"/>
+          <ptr cRef="conspiracy-of-catiline/122"/>
+          <ptr cRef="conspiracy-of-catiline/125"/>
+          <ptr cRef="conspiracy-of-catiline/126"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </place>
+      <place xml:id="carthage">
+        <placeName type="main" xml:lang="en">Carthage</placeName>
+        <placeName type="printed" xml:lang="en">Carthage</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2429397" cert="medium">
+          <geo>36.84391668 10.32644723</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2429397</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/21"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/53"/>
+          <ptr cRef="jugurthine-war/54"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/103"/>
+          <ptr cRef="jugurthine-war/166"/>
+        </listRef>
+      </place>
+      <place xml:id="numantia">
+        <placeName type="main" xml:lang="en">Numantia</placeName>
+        <placeName type="printed" xml:lang="en">Numantia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q623407" cert="medium"><geo>41.809392 -2.444447</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q623407</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/20"/>
+          <ptr cRef="jugurthine-war/21"/>
+          <ptr cRef="jugurthine-war/24"/>
+          <ptr cRef="jugurthine-war/44"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/215"/>
+        </listRef>
+      </place>
+      <place xml:id="thala">
+        <placeName type="main" xml:lang="en">Thala</placeName>
+        <placeName type="printed" xml:lang="en">Thala</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q136368801" cert="medium"><geo>35.57553581905642 8.669901697357455</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q136368801</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/158"/>
+          <ptr cRef="jugurthine-war/159"/>
+          <ptr cRef="jugurthine-war/161"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/192"/>
+        </listRef>
+      </place>
+      <place xml:id="capsa">
+        <placeName type="main" xml:lang="en">Capsa</placeName>
+        <placeName type="printed" xml:lang="en">Capsa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/192"/>
+          <ptr cRef="jugurthine-war/195"/>
+          <ptr cRef="jugurthine-war/198"/>
+          <ptr cRef="jugurthine-war/199"/>
+          <ptr cRef="jugurthine-war/208"/>
+        </listRef>
+      </place>
+      <place xml:id="zama">
+        <placeName type="main" xml:lang="en">Zama</placeName>
+        <placeName type="printed" xml:lang="en">Zama</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1892445" cert="medium"><geo>36.115 9.284444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1892445</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/129"/>
+          <ptr cRef="jugurthine-war/131"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/134"/>
+          <ptr cRef="jugurthine-war/135"/>
+        </listRef>
+      </place>
+      <place xml:id="faesulae">
+        <placeName type="main" xml:lang="en">Faesulae</placeName>
+        <placeName type="printed" xml:lang="en">Faesulae</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11921497" cert="medium"><geo>43.808431 11.2929</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11921497</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/44"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/77"/>
+          <ptr cRef="conspiracy-of-catiline/128"/>
+        </listRef>
+      </place>
+      <place xml:id="leptis">
+        <placeName type="main" xml:lang="en">Leptis</placeName>
+        <placeName type="printed" xml:lang="en">Leptis</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/54"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/162"/>
+          <ptr cRef="jugurthine-war/165"/>
+        </listRef>
+      </place>
+      <place xml:id="spain">
+        <placeName type="main" xml:lang="en">Spain</placeName>
+        <placeName type="printed" xml:lang="en">Spain</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/18"/>
+          <ptr cRef="jugurthine-war/24"/>
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/52"/>
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </place>
+      <place xml:id="utica">
+        <placeName type="main" xml:lang="en">Utica</placeName>
+        <placeName type="printed" xml:lang="en">Utica</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q166523" cert="medium"><geo>37.056527777778 10.062258333333</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q166523</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/68"/>
+          <ptr cRef="jugurthine-war/140"/>
+          <ptr cRef="jugurthine-war/142"/>
+          <ptr cRef="jugurthine-war/187"/>
+          <ptr cRef="jugurthine-war/221"/>
+        </listRef>
+      </place>
+      <place xml:id="apulia">
+        <placeName type="main" xml:lang="en">Apulia</placeName>
+        <placeName type="printed" xml:lang="en">Apulia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1447" cert="medium">
+          <geo>41.008611111111 16.512777777778</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1447</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/76"/>
+          <ptr cRef="conspiracy-of-catiline/84"/>
+        </listRef>
+      </place>
+      <place xml:id="vacca">
+        <placeName type="main" xml:lang="en">Vacca</placeName>
+        <placeName type="printed" xml:lang="en">Vacca</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q814982" cert="medium"><geo>36.725555555556 9.1816666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q814982</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/148"/>
+          <ptr cRef="jugurthine-war/149"/>
+        </listRef>
+      </place>
+      <place xml:id="asia">
+        <placeName type="main" xml:lang="en">Asia</placeName>
+        <placeName type="printed" xml:lang="en">Asia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q210718" cert="medium">
+          <geo>38.4 28.3</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q210718</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/6"/>
+          <ptr cRef="conspiracy-of-catiline/23"/>
+          <ptr cRef="jugurthine-war/49"/>
+        </listRef>
+      </place>
+      <place xml:id="etruria">
+        <placeName type="main" xml:lang="en">Etruria</placeName>
+        <placeName type="printed" xml:lang="en">Etruria</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q206730" cert="medium">
+          <geo>42.227871 11.838912</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q206730</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/48"/>
+          <ptr cRef="conspiracy-of-catiline/50"/>
+        </listRef>
+      </place>
+      <place xml:id="mauretania">
+        <placeName type="main" xml:lang="en">Mauretania</placeName>
+        <placeName type="printed" xml:lang="en">Mauretania</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q309272" cert="medium">
+          <geo>32.06 -6.59179688</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q309272</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/47"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/137"/>
+        </listRef>
+      </place>
+      <place xml:id="suthul">
+        <placeName type="main" xml:lang="en">Suthul</placeName>
+        <placeName type="printed" xml:lang="en">Suthul</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/97"/>
+          <ptr cRef="jugurthine-war/98"/>
+        </listRef>
+      </place>
+      <place xml:id="capitol">
+        <placeName type="main" xml:lang="en">Capitol</placeName>
+        <placeName type="printed" xml:lang="en">Capitol</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q34925" cert="medium"><geo>41.893333333333 12.483055555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q34925</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+        </listRef>
+      </place>
+      <place xml:id="catabathmos">
+        <placeName type="main" xml:lang="en">Catabathmos</placeName>
+        <placeName type="printed" xml:lang="en">Catabathmos</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/49"/>
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </place>
+      <place xml:id="greece">
+        <placeName type="main" xml:lang="en">Greece</placeName>
+        <placeName type="printed" xml:lang="en">Greece</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q11772" cert="medium">
+          <geo>38.5 23</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q11772</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/6"/>
+          <ptr cRef="conspiracy-of-catiline/104"/>
+        </listRef>
+      </place>
+      <place xml:id="hither-spain">
+        <placeName type="main" xml:lang="en">Hither Spain</placeName>
+        <placeName type="printed" xml:lang="en">Hither Spain</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="conspiracy-of-catiline/42"/>
+        </listRef>
+      </place>
+      <place xml:id="latium">
+        <placeName type="main" xml:lang="en">Latium</placeName>
+        <placeName type="printed" xml:lang="en">Latium</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1282" cert="medium">
+          <geo>41.9 12.716666666667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1282</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/149"/>
+          <ptr cRef="jugurthine-war/174"/>
+        </listRef>
+      </place>
+      <place xml:id="mauritania">
+        <placeName type="main" xml:lang="en">Mauritania</placeName>
+        <placeName type="printed" xml:lang="en">Mauritania</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q309272" cert="medium">
+          <geo>32.06 -6.59179688</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q309272</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/42"/>
+          <ptr cRef="jugurthine-war/2"/>
+        </listRef>
+      </place>
+      <place xml:id="mulucha">
+        <placeName type="main" xml:lang="en">Mulucha</placeName>
+        <placeName type="printed" xml:lang="en">Mulucha</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/199"/>
+        </listRef>
+      </place>
+      <place xml:id="picenum">
+        <placeName type="main" xml:lang="en">Picenum</placeName>
+        <placeName type="printed" xml:lang="en">Picenum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+          <ptr cRef="conspiracy-of-catiline/122"/>
+        </listRef>
+      </place>
+      <place xml:id="sicca">
+        <placeName type="main" xml:lang="en">Sicca</placeName>
+        <placeName type="printed" xml:lang="en">Sicca</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q2281073" cert="medium"><geo>36.173611 8.704167</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q2281073</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/130"/>
+        </listRef>
+      </place>
+      <place xml:id="syrtes">
+        <placeName type="main" xml:lang="en">Syrtes</placeName>
+        <placeName type="printed" xml:lang="en">Syrtes</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/163"/>
+        </listRef>
+      </place>
+      <place xml:id="temple-of-concord">
+        <placeName type="main" xml:lang="en">Temple of Concord</placeName>
+        <placeName type="printed" xml:lang="en">Temple of Concord</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q828143" cert="medium"><geo>41.892930555556 12.484244444444</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q828143</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/84"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+        </listRef>
+      </place>
+      <place xml:id="vaga">
+        <placeName type="main" xml:lang="en">Vaga</placeName>
+        <placeName type="printed" xml:lang="en">Vaga</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q814982" cert="medium"><geo>36.725555555556 9.1816666666667</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q814982</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/75"/>
+          <ptr cRef="jugurthine-war/111"/>
+        </listRef>
+      </place>
+      <place xml:id="adrumetum">
+        <placeName type="main" xml:lang="en">Adrumetum</placeName>
+        <placeName type="printed" xml:lang="en">Adrumetum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/54"/>
+        </listRef>
+      </place>
+      <place xml:id="altars-of-the-philaeni">
+        <placeName type="main" xml:lang="en">Altars of the Philaeni</placeName>
+        <placeName type="printed" xml:lang="en">Altars of the Philaeni</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </place>
+      <place xml:id="arpinum">
+        <placeName type="main" xml:lang="en">Arpinum</placeName>
+        <placeName type="printed" xml:lang="en">Arpinum</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3914222" cert="medium"><geo>41.65 13.6167</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3914222</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/140"/>
+        </listRef>
+      </place>
+      <place xml:id="arretium">
+        <placeName type="main" xml:lang="en">Arretium</placeName>
+        <placeName type="printed" xml:lang="en">Arretium</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q13378" cert="medium"><geo>43.463055555556 11.878055555556</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q13378</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/65"/>
+        </listRef>
+      </place>
+      <place xml:id="capua">
+        <placeName type="main" xml:lang="en">Capua</placeName>
+        <placeName type="printed" xml:lang="en">Capua</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3136685" cert="medium"><geo>41.083333333333336 14.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3136685</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/52"/>
+        </listRef>
+      </place>
+      <place xml:id="carinum">
+        <placeName type="main" xml:lang="en">Carinum</placeName>
+        <placeName type="printed" xml:lang="en">Carinum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/48"/>
+        </listRef>
+      </place>
+      <place xml:id="crotona">
+        <placeName type="main" xml:lang="en">Crotona</placeName>
+        <placeName type="printed" xml:lang="en">Crotona</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/81"/>
+        </listRef>
+      </place>
+      <place xml:id="cyrene">
+        <placeName type="main" xml:lang="en">Cyrene</placeName>
+        <placeName type="printed" xml:lang="en">Cyrene</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q44112" cert="medium"><geo>32.816666666667 21.85</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q44112</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </place>
+      <place xml:id="egypt">
+        <placeName type="main" xml:lang="en">Egypt</placeName>
+        <placeName type="printed" xml:lang="en">Egypt</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q79" cert="medium">
+          <geo>27 29</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q79</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </place>
+      <place xml:id="europe">
+        <placeName type="main" xml:lang="en">Europe</placeName>
+        <placeName type="printed" xml:lang="en">Europe</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q46" cert="medium">
+          <geo>48.690959 9.14062</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q46</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/49"/>
+        </listRef>
+      </place>
+      <place xml:id="forum">
+        <placeName type="main" xml:lang="en">Forum</placeName>
+        <placeName type="printed" xml:lang="en">Forum</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+        </listRef>
+      </place>
+      <place xml:id="hippo">
+        <placeName type="main" xml:lang="en">Hippo</placeName>
+        <placeName type="printed" xml:lang="en">Hippo</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/54"/>
+        </listRef>
+      </place>
+      <place xml:id="hither-and-further-gaul">
+        <placeName type="main" xml:lang="en">Hither and Further Gaul</placeName>
+        <placeName type="printed" xml:lang="en">Hither and Further Gaul</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/76"/>
+        </listRef>
+      </place>
+      <place xml:id="lares">
+        <placeName type="main" xml:lang="en">Lares</placeName>
+        <placeName type="printed" xml:lang="en">Lares</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/193"/>
+        </listRef>
+      </place>
+      <place xml:id="macedonia">
+        <placeName type="main" xml:lang="en">Macedonia</placeName>
+        <placeName type="printed" xml:lang="en">Macedonia</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q103251" cert="medium">
+          <geo>41.32925475068105 22.5086210752146</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q103251</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/92"/>
+        </listRef>
+      </place>
+      <place xml:id="malucha">
+        <placeName type="main" xml:lang="en">Malucha</placeName>
+        <placeName type="printed" xml:lang="en">Malucha</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/233"/>
+        </listRef>
+      </place>
+      <place xml:id="marseilles">
+        <placeName type="main" xml:lang="en">Marseilles</placeName>
+        <placeName type="printed" xml:lang="en">Marseilles</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/62"/>
+        </listRef>
+      </place>
+      <place xml:id="milvian-bridge">
+        <placeName type="main" xml:lang="en">Milvian Bridge</placeName>
+        <placeName type="printed" xml:lang="en">Milvian Bridge</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q1127325" cert="medium">
+          <geo>41.935555555556 12.466944444444</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q1127325</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/83"/>
+        </listRef>
+      </place>
+      <place xml:id="miscipsa">
+        <placeName type="main" xml:lang="en">Miscipsa</placeName>
+        <placeName type="printed" xml:lang="en">Miscipsa</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/233"/>
+        </listRef>
+      </place>
+      <place xml:id="mount-aventine">
+        <placeName type="main" xml:lang="en">Mount Aventine</placeName>
+        <placeName type="printed" xml:lang="en">Mount Aventine</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/82"/>
+        </listRef>
+      </place>
+      <place xml:id="muthul">
+        <placeName type="main" xml:lang="en">Muthul</placeName>
+        <placeName type="printed" xml:lang="en">Muthul</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/113"/>
+        </listRef>
+      </place>
+      <place xml:id="picenian-and-bruttian-territories">
+        <placeName type="main" xml:lang="en">Picenian and Bruttian territories</placeName>
+        <placeName type="printed" xml:lang="en">Picenian and Bruttian territories</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/76"/>
+        </listRef>
+      </place>
+      <place xml:id="pistoria">
+        <placeName type="main" xml:lang="en">Pistoria</placeName>
+        <placeName type="printed" xml:lang="en">Pistoria</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q134350654" cert="medium"><geo>43.9327 10.91824</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q134350654</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/121"/>
+        </listRef>
+      </place>
+      <place xml:id="rhegium">
+        <placeName type="main" xml:lang="en">Rhegium</placeName>
+        <placeName type="printed" xml:lang="en">Rhegium</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q3429952" cert="medium"><geo>38.109279 15.64393</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q3429952</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/74"/>
+        </listRef>
+      </place>
+      <place xml:id="rhodes">
+        <placeName type="main" xml:lang="en">Rhodes</placeName>
+        <placeName type="printed" xml:lang="en">Rhodes</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q43048" cert="medium">
+          <geo>36.17 27.92</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q43048</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/95"/>
+        </listRef>
+      </place>
+      <place xml:id="sicily">
+        <placeName type="main" xml:lang="en">Sicily</placeName>
+        <placeName type="printed" xml:lang="en">Sicily</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q4951156" cert="medium">
+          <geo>37.566666666667 14.266666666667</geo>
+          <note>A point in the middle of the country, not a boundary.</note>
+        </location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q4951156</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/74"/>
+        </listRef>
+      </place>
+      <place xml:id="tana">
+        <placeName type="main" xml:lang="en">Tana</placeName>
+        <placeName type="printed" xml:lang="en">Tana</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/193"/>
+        </listRef>
+      </place>
+      <place xml:id="terracina">
+        <placeName type="main" xml:lang="en">Terracina</placeName>
+        <placeName type="printed" xml:lang="en">Terracina</placeName>
+        <location source="#data-wikidata" corresp="wikidata:Q128226" cert="medium"><geo>41.283333333333 13.25</geo></location>
+        <idno type="URI" subtype="wikidata" cert="medium">http://www.wikidata.org/entity/Q128226</idno>
+        <note type="rule">a model read excerpts from all over the book and chose this location among the places of the printed name</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/84"/>
+        </listRef>
+      </place>
+      <place xml:id="the-two-spains">
+        <placeName type="main" xml:lang="en">the two Spains</placeName>
+        <placeName type="printed" xml:lang="en">the two Spains</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/34"/>
+        </listRef>
+      </place>
+      <place xml:id="thirmida">
+        <placeName type="main" xml:lang="en">Thirmida</placeName>
+        <placeName type="printed" xml:lang="en">Thirmida</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/31"/>
+        </listRef>
+      </place>
+      <place xml:id="tisidium">
+        <placeName type="main" xml:lang="en">Tisidium</placeName>
+        <placeName type="printed" xml:lang="en">Tisidium</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/138"/>
+        </listRef>
+      </place>
+      <place xml:id="tullian-dungeon">
+        <placeName type="main" xml:lang="en">Tullian dungeon</placeName>
+        <placeName type="printed" xml:lang="en">Tullian dungeon</placeName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </place>
+    </listPlace>
+    <listEvent>
+      <event xml:id="jugurthine-war">
+        <eventName type="main" xml:lang="en">Jugurthine war</eventName>
+        <eventName type="printed" xml:lang="en">Jugurthine war</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/56"/>
+        </listRef>
+      </event>
+      <event xml:id="punic-war">
+        <eventName type="main" xml:lang="en">Punic war</eventName>
+        <eventName type="printed" xml:lang="en">Punic war</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/95"/>
+          <ptr cRef="jugurthine-war/15"/>
+        </listRef>
+      </event>
+      <event xml:id="catiline-s-conspiracy">
+        <eventName type="main" xml:lang="en">Catiline's conspiracy</eventName>
+        <eventName type="printed" xml:lang="en">Catiline's conspiracy</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/44"/>
+        </listRef>
+      </event>
+      <event xml:id="cimbrian-war">
+        <eventName type="main" xml:lang="en">Cimbrian war</eventName>
+        <eventName type="printed" xml:lang="en">Cimbrian war</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/128"/>
+        </listRef>
+      </event>
+      <event xml:id="conspiracy-of-catiline">
+        <eventName type="main" xml:lang="en">Conspiracy of Catiline</eventName>
+        <eventName type="printed" xml:lang="en">Conspiracy of Catiline</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/10"/>
+        </listRef>
+      </event>
+      <event xml:id="macedonian-war">
+        <eventName type="main" xml:lang="en">Macedonian war</eventName>
+        <eventName type="printed" xml:lang="en">Macedonian war</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/95"/>
+        </listRef>
+      </event>
+      <event xml:id="mamilian-law">
+        <eventName type="main" xml:lang="en">Mamilian law</eventName>
+        <eventName type="printed" xml:lang="en">Mamilian law</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/144"/>
+        </listRef>
+      </event>
+      <event xml:id="mithridatic-wars">
+        <eventName type="main" xml:lang="en">Mithridatic wars</eventName>
+        <eventName type="printed" xml:lang="en">Mithridatic wars</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/72"/>
+        </listRef>
+      </event>
+      <event xml:id="numantine-war">
+        <eventName type="main" xml:lang="en">Numantine war</eventName>
+        <eventName type="printed" xml:lang="en">Numantine war</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/18"/>
+        </listRef>
+      </event>
+      <event xml:id="punic-and-other-wars">
+        <eventName type="main" xml:lang="en">Punic and other wars</eventName>
+        <eventName type="printed" xml:lang="en">Punic and other wars</eventName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </event>
+    </listEvent>
+    <listOrg>
+      <org xml:id="romans">
+        <orgName type="main" xml:lang="en">Romans</orgName>
+        <orgName type="printed" xml:lang="en">Romans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/14"/>
+          <ptr cRef="conspiracy-of-catiline/18"/>
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/18"/>
+          <ptr cRef="jugurthine-war/20"/>
+          <ptr cRef="jugurthine-war/24"/>
+          <ptr cRef="jugurthine-war/36"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/58"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/60"/>
+          <ptr cRef="jugurthine-war/86"/>
+          <ptr cRef="jugurthine-war/89"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/109"/>
+          <ptr cRef="jugurthine-war/114"/>
+          <ptr cRef="jugurthine-war/118"/>
+          <ptr cRef="jugurthine-war/120"/>
+          <ptr cRef="jugurthine-war/122"/>
+          <ptr cRef="jugurthine-war/123"/>
+          <ptr cRef="jugurthine-war/125"/>
+          <ptr cRef="jugurthine-war/130"/>
+          <ptr cRef="jugurthine-war/131"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/136"/>
+          <ptr cRef="jugurthine-war/145"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/150"/>
+          <ptr cRef="jugurthine-war/156"/>
+          <ptr cRef="jugurthine-war/157"/>
+          <ptr cRef="jugurthine-war/161"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/168"/>
+          <ptr cRef="jugurthine-war/172"/>
+          <ptr cRef="jugurthine-war/203"/>
+          <ptr cRef="jugurthine-war/208"/>
+          <ptr cRef="jugurthine-war/209"/>
+          <ptr cRef="jugurthine-war/211"/>
+          <ptr cRef="jugurthine-war/214"/>
+          <ptr cRef="jugurthine-war/215"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/219"/>
+          <ptr cRef="jugurthine-war/229"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </org>
+      <org xml:id="numidians">
+        <orgName type="main" xml:lang="en">Numidians</orgName>
+        <orgName type="printed" xml:lang="en">Numidians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/14"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/17"/>
+          <ptr cRef="jugurthine-war/18"/>
+          <ptr cRef="jugurthine-war/28"/>
+          <ptr cRef="jugurthine-war/31"/>
+          <ptr cRef="jugurthine-war/32"/>
+          <ptr cRef="jugurthine-war/44"/>
+          <ptr cRef="jugurthine-war/53"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/57"/>
+          <ptr cRef="jugurthine-war/63"/>
+          <ptr cRef="jugurthine-war/65"/>
+          <ptr cRef="jugurthine-war/68"/>
+          <ptr cRef="jugurthine-war/70"/>
+          <ptr cRef="jugurthine-war/72"/>
+          <ptr cRef="jugurthine-war/98"/>
+          <ptr cRef="jugurthine-war/109"/>
+          <ptr cRef="jugurthine-war/110"/>
+          <ptr cRef="jugurthine-war/111"/>
+          <ptr cRef="jugurthine-war/115"/>
+          <ptr cRef="jugurthine-war/116"/>
+          <ptr cRef="jugurthine-war/118"/>
+          <ptr cRef="jugurthine-war/119"/>
+          <ptr cRef="jugurthine-war/120"/>
+          <ptr cRef="jugurthine-war/122"/>
+          <ptr cRef="jugurthine-war/123"/>
+          <ptr cRef="jugurthine-war/125"/>
+          <ptr cRef="jugurthine-war/126"/>
+          <ptr cRef="jugurthine-war/130"/>
+          <ptr cRef="jugurthine-war/131"/>
+          <ptr cRef="jugurthine-war/132"/>
+          <ptr cRef="jugurthine-war/133"/>
+          <ptr cRef="jugurthine-war/146"/>
+          <ptr cRef="jugurthine-war/147"/>
+          <ptr cRef="jugurthine-war/157"/>
+          <ptr cRef="jugurthine-war/158"/>
+          <ptr cRef="jugurthine-war/159"/>
+          <ptr cRef="jugurthine-war/164"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/193"/>
+          <ptr cRef="jugurthine-war/195"/>
+          <ptr cRef="jugurthine-war/196"/>
+          <ptr cRef="jugurthine-war/197"/>
+          <ptr cRef="jugurthine-war/200"/>
+          <ptr cRef="jugurthine-war/202"/>
+          <ptr cRef="jugurthine-war/203"/>
+        </listRef>
+      </org>
+      <org xml:id="roman-people">
+        <orgName type="main" xml:lang="en">Roman people</orgName>
+        <orgName type="printed" xml:lang="en">Roman people</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/10"/>
+          <ptr cRef="conspiracy-of-catiline/16"/>
+          <ptr cRef="conspiracy-of-catiline/23"/>
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/95"/>
+          <ptr cRef="conspiracy-of-catiline/107"/>
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="conspiracy-of-catiline/133"/>
+          <ptr cRef="jugurthine-war/14"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/33"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/43"/>
+          <ptr cRef="jugurthine-war/64"/>
+          <ptr cRef="jugurthine-war/91"/>
+          <ptr cRef="jugurthine-war/141"/>
+          <ptr cRef="jugurthine-war/143"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/217"/>
+          <ptr cRef="jugurthine-war/218"/>
+          <ptr cRef="jugurthine-war/233"/>
+        </listRef>
+      </org>
+      <org xml:id="conscript-fathers">
+        <orgName type="main" xml:lang="en">Conscript Fathers</orgName>
+        <orgName type="printed" xml:lang="en">Conscript Fathers</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/55"/>
+          <ptr cRef="conspiracy-of-catiline/93"/>
+          <ptr cRef="conspiracy-of-catiline/94"/>
+          <ptr cRef="conspiracy-of-catiline/96"/>
+          <ptr cRef="conspiracy-of-catiline/98"/>
+          <ptr cRef="conspiracy-of-catiline/99"/>
+          <ptr cRef="conspiracy-of-catiline/101"/>
+          <ptr cRef="conspiracy-of-catiline/104"/>
+          <ptr cRef="conspiracy-of-catiline/106"/>
+          <ptr cRef="conspiracy-of-catiline/107"/>
+          <ptr cRef="conspiracy-of-catiline/114"/>
+          <ptr cRef="jugurthine-war/35"/>
+          <ptr cRef="jugurthine-war/36"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/39"/>
+          <ptr cRef="jugurthine-war/41"/>
+          <ptr cRef="jugurthine-war/43"/>
+          <ptr cRef="jugurthine-war/64"/>
+        </listRef>
+      </org>
+      <org xml:id="moors">
+        <orgName type="main" xml:lang="en">Moors</orgName>
+        <orgName type="printed" xml:lang="en">Moors</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/52"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/170"/>
+          <ptr cRef="jugurthine-war/212"/>
+          <ptr cRef="jugurthine-war/214"/>
+          <ptr cRef="jugurthine-war/216"/>
+          <ptr cRef="jugurthine-war/222"/>
+          <ptr cRef="jugurthine-war/228"/>
+        </listRef>
+      </org>
+      <org xml:id="getulians">
+        <orgName type="main" xml:lang="en">Getulians</orgName>
+        <orgName type="printed" xml:lang="en">Getulians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/52"/>
+          <ptr cRef="jugurthine-war/53"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/56"/>
+          <ptr cRef="jugurthine-war/167"/>
+          <ptr cRef="jugurthine-war/191"/>
+          <ptr cRef="jugurthine-war/212"/>
+        </listRef>
+      </org>
+      <org xml:id="allobroges">
+        <orgName type="main" xml:lang="en">Allobroges</orgName>
+        <orgName type="printed" xml:lang="en">Allobroges</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/2"/>
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/75"/>
+          <ptr cRef="conspiracy-of-catiline/80"/>
+          <ptr cRef="conspiracy-of-catiline/81"/>
+          <ptr cRef="conspiracy-of-catiline/83"/>
+          <ptr cRef="conspiracy-of-catiline/90"/>
+          <ptr cRef="conspiracy-of-catiline/114"/>
+        </listRef>
+      </org>
+      <org xml:id="carthaginians">
+        <orgName type="main" xml:lang="en">Carthaginians</orgName>
+        <orgName type="printed" xml:lang="en">Carthaginians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/95"/>
+          <ptr cRef="jugurthine-war/15"/>
+          <ptr cRef="jugurthine-war/37"/>
+          <ptr cRef="jugurthine-war/38"/>
+          <ptr cRef="jugurthine-war/55"/>
+          <ptr cRef="jugurthine-war/165"/>
+          <ptr cRef="jugurthine-war/166"/>
+          <ptr cRef="jugurthine-war/168"/>
+        </listRef>
+      </org>
+      <org xml:id="gauls">
+        <orgName type="main" xml:lang="en">Gauls</orgName>
+        <orgName type="printed" xml:lang="en">Gauls</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/74"/>
+          <ptr cRef="conspiracy-of-catiline/83"/>
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/112"/>
+          <ptr cRef="conspiracy-of-catiline/113"/>
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="jugurthine-war/238"/>
+        </listRef>
+      </org>
+      <org xml:id="latins">
+        <orgName type="main" xml:lang="en">Latins</orgName>
+        <orgName type="printed" xml:lang="en">Latins</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/99"/>
+          <ptr cRef="jugurthine-war/101"/>
+          <ptr cRef="jugurthine-war/104"/>
+          <ptr cRef="jugurthine-war/106"/>
+          <ptr cRef="jugurthine-war/204"/>
+        </listRef>
+      </org>
+      <org xml:id="senate-and-people-of-rome">
+        <orgName type="main" xml:lang="en">senate and people of Rome</orgName>
+        <orgName type="printed" xml:lang="en">senate and people of Rome</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/21"/>
+          <ptr cRef="jugurthine-war/59"/>
+          <ptr cRef="jugurthine-war/223"/>
+          <ptr cRef="jugurthine-war/234"/>
+          <ptr cRef="jugurthine-war/235"/>
+        </listRef>
+      </org>
+      <org xml:id="athenians">
+        <orgName type="main" xml:lang="en">Athenians</orgName>
+        <orgName type="printed" xml:lang="en">Athenians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/6"/>
+          <ptr cRef="conspiracy-of-catiline/17"/>
+          <ptr cRef="conspiracy-of-catiline/101"/>
+        </listRef>
+      </org>
+      <org xml:id="armenians">
+        <orgName type="main" xml:lang="en">Armenians</orgName>
+        <orgName type="printed" xml:lang="en">Armenians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/52"/>
+        </listRef>
+      </org>
+      <org xml:id="cornelii">
+        <orgName type="main" xml:lang="en">Cornelii</orgName>
+        <orgName type="printed" xml:lang="en">Cornelii</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/85"/>
+          <ptr cRef="conspiracy-of-catiline/118"/>
+        </listRef>
+      </org>
+      <org xml:id="greeks">
+        <orgName type="main" xml:lang="en">Greeks</orgName>
+        <orgName type="printed" xml:lang="en">Greeks</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/116"/>
+          <ptr cRef="jugurthine-war/177"/>
+        </listRef>
+      </org>
+      <org xml:id="italians">
+        <orgName type="main" xml:lang="en">Italians</orgName>
+        <orgName type="printed" xml:lang="en">Italians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/70"/>
+          <ptr cRef="jugurthine-war/147"/>
+        </listRef>
+      </org>
+      <org xml:id="lacedaemonians">
+        <orgName type="main" xml:lang="en">Lacedaemonians</orgName>
+        <orgName type="printed" xml:lang="en">Lacedaemonians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/6"/>
+          <ptr cRef="conspiracy-of-catiline/101"/>
+        </listRef>
+      </org>
+      <org xml:id="libyans">
+        <orgName type="main" xml:lang="en">Libyans</orgName>
+        <orgName type="printed" xml:lang="en">Libyans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/52"/>
+        </listRef>
+      </org>
+      <org xml:id="ligurians">
+        <orgName type="main" xml:lang="en">Ligurians</orgName>
+        <orgName type="printed" xml:lang="en">Ligurians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/98"/>
+          <ptr cRef="jugurthine-war/162"/>
+        </listRef>
+      </org>
+      <org xml:id="medes">
+        <orgName type="main" xml:lang="en">Medes</orgName>
+        <orgName type="printed" xml:lang="en">Medes</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/52"/>
+        </listRef>
+      </org>
+      <org xml:id="persians">
+        <orgName type="main" xml:lang="en">Persians</orgName>
+        <orgName type="printed" xml:lang="en">Persians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+          <ptr cRef="jugurthine-war/53"/>
+        </listRef>
+      </org>
+      <org xml:id="spaniards">
+        <orgName type="main" xml:lang="en">Spaniards</orgName>
+        <orgName type="printed" xml:lang="en">Spaniards</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/35"/>
+          <ptr cRef="jugurthine-war/51"/>
+        </listRef>
+      </org>
+      <org xml:id="aborigines">
+        <orgName type="main" xml:lang="en">Aborigines</orgName>
+        <orgName type="printed" xml:lang="en">Aborigines</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/14"/>
+        </listRef>
+      </org>
+      <org xml:id="balearic-slingers">
+        <orgName type="main" xml:lang="en">Balearic slingers</orgName>
+        <orgName type="printed" xml:lang="en">Balearic slingers</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/224"/>
+        </listRef>
+      </org>
+      <org xml:id="cyrenians">
+        <orgName type="main" xml:lang="en">Cyrenians</orgName>
+        <orgName type="printed" xml:lang="en">Cyrenians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/166"/>
+        </listRef>
+      </org>
+      <org xml:id="ethiopians">
+        <orgName type="main" xml:lang="en">Ethiopians</orgName>
+        <orgName type="printed" xml:lang="en">Ethiopians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </org>
+      <org xml:id="etrurians">
+        <orgName type="main" xml:lang="en">Etrurians</orgName>
+        <orgName type="printed" xml:lang="en">Etrurians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/104"/>
+        </listRef>
+      </org>
+      <org xml:id="gracchi">
+        <orgName type="main" xml:lang="en">Gracchi</orgName>
+        <orgName type="printed" xml:lang="en">Gracchi</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/104"/>
+        </listRef>
+      </org>
+      <org xml:id="lybians">
+        <orgName type="main" xml:lang="en">Lybians</orgName>
+        <orgName type="printed" xml:lang="en">Lybians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/53"/>
+        </listRef>
+      </org>
+      <org xml:id="numidians-2">
+        <orgName type="main" xml:lang="en">NUMIDIANS</orgName>
+        <orgName type="printed" xml:lang="en">NUMIDIANS</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/51"/>
+        </listRef>
+      </org>
+      <org xml:id="patricians">
+        <orgName type="main" xml:lang="en">Patricians</orgName>
+        <orgName type="printed" xml:lang="en">Patricians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/80"/>
+        </listRef>
+      </org>
+      <org xml:id="pelignian-cohort">
+        <orgName type="main" xml:lang="en">Pelignian cohort</orgName>
+        <orgName type="printed" xml:lang="en">Pelignian cohort</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/224"/>
+        </listRef>
+      </org>
+      <org xml:id="phoenicians">
+        <orgName type="main" xml:lang="en">Phoenicians</orgName>
+        <orgName type="printed" xml:lang="en">Phoenicians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/54"/>
+        </listRef>
+      </org>
+      <org xml:id="samnites">
+        <orgName type="main" xml:lang="en">Samnites</orgName>
+        <orgName type="printed" xml:lang="en">Samnites</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/104"/>
+        </listRef>
+      </org>
+      <org xml:id="sidonians">
+        <orgName type="main" xml:lang="en">Sidonians</orgName>
+        <orgName type="printed" xml:lang="en">Sidonians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/163"/>
+        </listRef>
+      </org>
+      <org xml:id="theraeans">
+        <orgName type="main" xml:lang="en">Theraeans</orgName>
+        <orgName type="printed" xml:lang="en">Theraeans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/55"/>
+        </listRef>
+      </org>
+      <org xml:id="trojans">
+        <orgName type="main" xml:lang="en">Trojans</orgName>
+        <orgName type="printed" xml:lang="en">Trojans</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="conspiracy-of-catiline/14"/>
+        </listRef>
+      </org>
+      <org xml:id="vaccians">
+        <orgName type="main" xml:lang="en">Vaccians</orgName>
+        <orgName type="printed" xml:lang="en">Vaccians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/2"/>
+        </listRef>
+      </org>
+      <org xml:id="zamians">
+        <orgName type="main" xml:lang="en">Zamians</orgName>
+        <orgName type="printed" xml:lang="en">Zamians</orgName>
+        <note type="rule">named in the text; a model read the passages and gave its kind</note>
+        <listRef type="occurrences">
+          <ptr cRef="jugurthine-war/131"/>
+        </listRef>
+      </org>
+    </listOrg>
+  </standOff>
+</TEI>
