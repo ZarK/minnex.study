@@ -247,6 +247,7 @@ import {
   type AtlasRouteSelection,
   type MapPadding,
 } from './atlas-map-context'
+import { formatBytes, formatDownloadAndDiskSize, formatFailureMessage } from './library-shelf'
 import { readViewState, writeViewState } from './view-state'
 import type { WorkspaceProperties } from './workspace-contract'
 
@@ -1660,9 +1661,13 @@ export function AtlasWorkspace({ route, onNavigate }: WorkspaceProperties) {
   // the map then shows it waits for what that takes to know (see layerToShow below).
   const layerRequest = route.layer
   const [layerToShow, setLayerToShow] = useState<{ request: AtlasLayerRequest; camera: WorldMapCamera; year: number } | null>(null)
+  const [liveOverlayRequested, setLiveOverlayRequested] = useState(() => route.layer === 'live')
   // While the ancient places' lands and years are being worked out (the gazetteer's first read
   // after a restart takes a few seconds), the map says so instead of sitting still.
   const [findingAncientPlaces, setFindingAncientPlaces] = useState(false)
+  useEffect(() => {
+    if (route.layer === 'live') setLiveOverlayRequested(true)
+  }, [route.layer])
   useEffect(() => {
     if (!viewHydrated || !layerRequest) return
     const worldLayer = requestedWorldLayer(layerRequest)
@@ -1677,6 +1682,7 @@ export function AtlasWorkspace({ route, onNavigate }: WorkspaceProperties) {
         ? current
         : { ...current, [DEFAULT_TERRAIN_SOURCE_ID]: DEFAULT_TERRAIN_OPACITY }))
     } else if (layerRequest === 'live') {
+      setLiveOverlayRequested(true)
       setLayerVisibility((current) => ({ ...current, [OHM_LAYER_ID]: true }))
     } else if (worldLayer) {
       setWorldLayerVisibility((current) => ({ ...current, [worldLayer]: true }))
@@ -4720,8 +4726,12 @@ export function AtlasWorkspace({ route, onNavigate }: WorkspaceProperties) {
   } else if (!worldReady) {
     notReady = (
       <AtlasEmptyState
-        onInstalled={() => worldStatusState.refresh()}
-        onOpenLibrary={(item) => shell.openRoute(item ? { view: 'library', libraryItem: item } : { view: 'library' })}
+        requestedLiveOverlay={liveOverlayRequested}
+        onInstalled={() => {
+          setLiveOverlayRequested(false)
+          worldStatusState.refresh()
+        }}
+        onOpenLibrary={(item) => shell.openRoute(item ? { view: 'library', libraryItem: item } : { view: 'library', libraryTab: 'get' })}
       />
     )
   }
@@ -5457,10 +5467,13 @@ function AtlasPreparingState({ worldStatus, onOpenLibrary }: {
 
 // One calm centered card when the World history map is not installed yet: displays unified
 // starter-bundle progress when a download batch is running (synchronized with the rail), or
-// offers direct download / jumping to Library without overlapping cards.
-function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
+// offers direct download / jumping to Library without overlapping cards. When opened from
+// Library's online OpenHistoricalMap ("Show on atlas"), clearly explains that OpenHistoricalMap
+// overlays roads and towns on top of the World history map and offers 1-click download & open.
+function AtlasEmptyState({ onInstalled, onOpenLibrary, requestedLiveOverlay = false }: {
   onInstalled: () => void
   onOpenLibrary: (item?: string) => void
+  requestedLiveOverlay?: boolean
 }) {
   const library = useResourceLibrary()
   const railActivity = useRailActivity()
@@ -5468,6 +5481,8 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
   const [downloadProblem, setDownloadProblem] = useState<string | null>(null)
   const entry = library.entries.find((item) => item.resource.id === 'world-history-atlas') ?? null
   const status = entry?.state.status
+  const downloadSize = formatBytes(entry?.resource.estimatedDownloadBytes ?? null)
+  const fullSize = formatDownloadAndDiskSize(entry?.resource.estimatedDownloadBytes ?? null, entry?.resource.requiredDiskBytes)
   const hero = deriveAtlasHeroProgress(library.entries, railActivity, null)
   const inFlight = starting || hero !== null || (status !== undefined && ATLAS_INSTALLING_STATUSES.has(status))
   const installed = status === 'installed' || status === 'update-available'
@@ -5476,6 +5491,7 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
     ? Math.min(100, Math.round((progress.completedBytes / progress.totalBytes) * 100))
     : null
   const percent = hero ? hero.percent : fallbackPercent
+  const visibleProblem = downloadProblem ?? (entry?.state.status === 'error' ? formatFailureMessage(entry, false) : null)
 
   const notifiedInstalled = useRef(false)
   useEffect(() => {
@@ -5495,8 +5511,8 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
     try {
       const action = status === 'paused' || status === 'error' ? 'retry' : 'acquire'
       const result = await library.runAction('world-history-atlas', action)
-      if (result.payload.failure?.message) {
-        setDownloadProblem(result.payload.failure.message)
+      if (result.payload.failure) {
+        setDownloadProblem(formatFailureMessage({ ...entry, state: { ...entry.state, failure: result.payload.failure } }, false))
       }
     } catch {
       onOpenLibrary('world-history-atlas')
@@ -5505,17 +5521,27 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
     }
   }
 
+  const idleHeading = requestedLiveOverlay ? 'OpenHistoricalMap needs the base map' : 'No map packs downloaded yet'
+  const idleDescription = requestedLiveOverlay
+    ? `OpenHistoricalMap adds online historical roads, rivers, and towns on top of the World history map${fullSize ? ` (${fullSize})` : ''}. Download the base map to open it.`
+    : `Atlas is empty until you download the World history map${fullSize ? ` (${fullSize})` : ''} for offline borders, realms, and places across time.`
+  const primaryButtonLabel = requestedLiveOverlay
+    ? (downloadSize ? `Download World history map & open · ${downloadSize}` : 'Download World history map & open')
+    : (downloadSize ? `Download World history map · ${downloadSize}` : 'Download World history map')
+
   return (
     <section aria-labelledby="atlas-empty-heading" className="grid w-full max-w-md gap-4 rounded-2xl bg-study-surface p-6 text-center shadow-sm inset-ring inset-ring-study-ink/10 sm:p-8">
       <GlobeAltIcon aria-hidden="true" className="mx-auto size-9 fill-study-dim" />
       <div className="grid gap-1.5">
         <h2 id="atlas-empty-heading" className="text-reading text-balance text-2xl/8 font-medium text-study-ink">
-          {inFlight ? (hero?.heading ?? 'Setting up World History Atlas') : 'World history atlas'}
+          {inFlight ? (hero?.heading ?? 'Setting up World History Atlas') : idleHeading}
         </h2>
         <p className="text-pretty text-style-body text-study-muted">
           {inFlight
-            ? (hero?.description ?? 'Downloading borders, coastlines, places, and rulers for offline use.')
-            : 'Download the World history map to explore borders, cities, and places across time.'}
+            ? (hero?.description ?? (requestedLiveOverlay
+              ? 'Downloading the World history map so OpenHistoricalMap roads and towns can open on top of it.'
+              : 'Downloading borders, coastlines, places, and rulers for offline use.'))
+            : idleDescription}
         </p>
       </div>
       {inFlight ? (
@@ -5540,12 +5566,12 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary }: {
         </div>
       ) : (
         <div className="grid gap-3 pt-1">
-          {downloadProblem ? (
-            <p role="alert" className="text-pretty text-style-meta text-study-danger-text">{downloadProblem}</p>
+          {visibleProblem ? (
+            <p role="alert" className="text-pretty text-style-meta text-study-danger-text">{visibleProblem}</p>
           ) : null}
           <div className="flex flex-wrap items-center justify-center gap-2">
             <Button tone="primary" onClick={() => void handleDownload()}>
-              Download World history map
+              {primaryButtonLabel}
             </Button>
             <Button tone="secondary" onClick={() => onOpenLibrary()}>
               Browse Library

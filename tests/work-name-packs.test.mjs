@@ -179,7 +179,7 @@ test('a pack is refused before activation when it does not fit the text, the cat
 
 // --- download and reading ---------------------------------------------------------------------
 
-test('while the public host does not answer, the pack is taken from the reviewed copy, held to the same pin', async (context) => {
+test('shipped work-names copy directly from reviewedSource without network calls, and network-first assets fall back when the host fails', async (context) => {
   const root = await realpath(await mkdtemp(join(tmpdir(), 'memex-study-names-')))
   context.after(() => rm(root, { recursive: true, force: true }))
   const requested = []
@@ -197,8 +197,16 @@ test('while the public host does not answer, the pack is taken from the reviewed
   await mkdir(directory, { recursive: true })
   const assetPath = join(directory, asset.name)
   await store.acquireDownload(resource, asset, assetPath, new AbortController().signal)
-  assert.deepEqual(requested, [asset.url])
+  assert.deepEqual(requested, [])
   assert.deepEqual(await readFile(assetPath), reviewedBytes('mhudi'))
+
+  // Without preferReviewedSource, an unavailable public host still falls back to the reviewed copy.
+  const fallbackDir = join(root, 'attempts', 'mhudi-b2345678-1234-4234-9234-123456789abc')
+  await mkdir(fallbackDir, { recursive: true })
+  const fallbackPath = join(fallbackDir, asset.name)
+  await store.acquireDownload(resource, { ...asset, preferReviewedSource: false }, fallbackPath, new AbortController().signal)
+  assert.deepEqual(requested, [asset.url])
+  assert.deepEqual(await readFile(fallbackPath), reviewedBytes('mhudi'))
 })
 
 function storeWith(files, manifestAssets) {
