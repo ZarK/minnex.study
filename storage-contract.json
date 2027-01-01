@@ -1,0 +1,22 @@
+{
+  "format": "minnex.storage-contract/1",
+  "app": "study",
+  "dataSchemaVersion": 1,
+  "sqliteDatabases": [],
+  "noteFormatVersion": 2,
+  "backupGlobs": [
+    "library/**",
+    "preferences.json",
+    "map-areas/**",
+    "local-packs/**",
+    "catalog-sources.json",
+    "license-acceptances.json"
+  ],
+  "excludeGlobs": [
+    ".backups/**",
+    "logs/**",
+    "library/.lock/**",
+    "library/.trash/**",
+    "library/notebook/.trash/**"
+  ]
+}

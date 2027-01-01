@@ -15,6 +15,7 @@ import {
 } from '../desktop/src/application-home.mjs'
 import {
   EXCLUDED_REVIEWED_SOURCE_PATTERNS,
+  STARTER_BUNDLED_WORK_NAME_FILES,
   packagedLayoutHasRequiredResources,
   reviewedSourcesExcludesUnusedStandards,
 } from '../desktop/src/packaged-layout.mjs'
@@ -230,12 +231,20 @@ test('packaged configs include self-contained server runtime and exclude 41 MB o
   assert.equal(config.builder.productName, 'Minnex Study')
   assert.equal(config.builder.license, 'AGPL-3.0-or-later')
   assert.equal(config.builder.electronVersion, '45.6.1')
-  assert.deepEqual(resolveDesktopUpdatesConfig({ MINNEX_RELEASE_STAGE: '1' }), { owner: 'ZarK', repo: 'minnex.study' })
+  assert.deepEqual(resolveDesktopUpdatesConfig({ MINNEX_RELEASE_STAGE: '1' }), { url: 'https://minnex.app/updates/study' })
+  assert.deepEqual(
+    resolveDesktopUpdatesConfig({ MINNEX_RELEASE_STAGE: '1', MINNEX_UPDATE_PROVIDER: 'github' }),
+    { owner: 'ZarK', repo: 'minnex.study' },
+  )
   assert.equal(packagedLayoutHasRequiredResources(config.builder.extraResources), true)
   assert.equal(reviewedSourcesExcludesUnusedStandards(config.builder.extraResources), true)
   assert.deepEqual(
     config.builder.extraResources.find((entry) => entry.to === 'reviewed-sources')?.filter,
     ['**/*', ...EXCLUDED_REVIEWED_SOURCE_PATTERNS],
+  )
+  assert.deepEqual(
+    config.builder.extraResources.find((entry) => entry.to === 'reviewed-sources/work-names')?.filter,
+    [...STARTER_BUNDLED_WORK_NAME_FILES],
   )
 })
 
@@ -358,13 +367,18 @@ test('staged packaged server boots cleanly in an isolated scratch directory with
   })
   assert.deepEqual(bundle.requiredPackages, [...REQUIRED_STAGED_PACKAGES])
 
-  // Verify TEI/LPF/decisions files were excluded while runtime reviewed-sources remain intact.
+  // Verify TEI/LPF/decisions and non-starter work-names files were excluded while starter work-names & runtime reviewed-sources remain intact.
   const reviewedFiles = await walkRelativeFiles(bundle.reviewedSourcesDir)
   assert.equal(reviewedFiles.some((f) => f.endsWith('.names.tei.xml')), false)
   assert.equal(reviewedFiles.some((f) => f.endsWith('.places.lpf.json')), false)
   assert.equal(reviewedFiles.some((f) => f === 'decisions.jsonl' || f.endsWith('/decisions.jsonl')), false)
-  assert.equal(reviewedFiles.some((f) => f.endsWith('.names.json')), true)
+  const bundledWorkNames = reviewedFiles
+    .filter((f) => f.startsWith('work-names/') && f.endsWith('.names.json'))
+    .map((f) => f.slice('work-names/'.length))
+    .sort()
+  assert.deepEqual(bundledWorkNames, [...STARTER_BUNDLED_WORK_NAME_FILES].sort())
   assert.equal(reviewedFiles.includes('produced-texts/kransen/kransen.txt'), true)
+  await access(join(stagedDir, 'storage-contract.json'))
 
   // Spawn the staged server from outside the repository so Node cannot fall back to repo node_modules.
   const env = studyEnv(scratchHome, { PORT: '0' })

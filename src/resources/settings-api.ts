@@ -91,12 +91,33 @@ export interface StorageSizes {
   totalBytes: number
 }
 
+export interface StorageMigrationBackupsSummary {
+  count: number
+  totalBytes: number
+  deletableCount: number
+  deletableBytes: number
+}
+
 export interface StorageInfo {
   dataDir: string
   packsDir: string
   cacheDir: string
   warnings: readonly StorageLocationWarning[]
   sizes: StorageSizes
+  migrationBackups?: StorageMigrationBackupsSummary
+}
+
+export interface DeleteMigrationBackupsResult {
+  deleted: readonly string[]
+  freedBytes: number
+  keptActive?: readonly string[]
+}
+
+export interface SaveStorageLocationsResult {
+  locationsFile: string
+  dataDir: string | null
+  packsDir: string | null
+  restartRequired: boolean
 }
 
 export interface ClearTileCacheResult {
@@ -526,12 +547,24 @@ export async function fetchStorageInfo(options?: ApiRequestOptions): Promise<Sto
             item !== null && typeof item === 'object' && typeof (item as StorageLocationWarning).text === 'string',
         )
       : []
+    const migrationBackupsRaw =
+      body.migrationBackups && typeof body.migrationBackups === 'object' ? body.migrationBackups : null
     return {
       dataDir: typeof body.dataDir === 'string' ? body.dataDir : '',
       packsDir: typeof body.packsDir === 'string' ? body.packsDir : '',
       cacheDir: typeof body.cacheDir === 'string' ? body.cacheDir : '',
       warnings,
       sizes: { dataBytes, packsBytes, tileCacheBytes, totalBytes },
+      ...(migrationBackupsRaw
+        ? {
+            migrationBackups: {
+              count: normalizeNumber(migrationBackupsRaw.count),
+              totalBytes: normalizeNumber(migrationBackupsRaw.totalBytes),
+              deletableCount: normalizeNumber(migrationBackupsRaw.deletableCount),
+              deletableBytes: normalizeNumber(migrationBackupsRaw.deletableBytes),
+            },
+          }
+        : {}),
     }
   } catch (error) {
     throw friendlyNetworkError(error, 'Could not load storage details.')
@@ -555,6 +588,69 @@ export async function clearTileCache(options?: ApiRequestOptions): Promise<Clear
   }
 }
 
+export async function deleteMigrationBackups(options?: ApiRequestOptions): Promise<DeleteMigrationBackupsResult> {
+  const fetcher = resolveFetch(options)
+  try {
+    const response = await fetcher(apiUrl('/api/storage/delete-migration-backups'), {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({}),
+      signal: options?.signal,
+    })
+    if (!response.ok) throw new Error(await readErrorMessage(response, 'Could not delete migration backups'))
+    const body = (await response.json()) as { deleted?: unknown; freedBytes?: unknown; keptActive?: unknown }
+    return {
+      deleted: Array.isArray(body.deleted) ? body.deleted.filter((item): item is string => typeof item === 'string') : [],
+      freedBytes: normalizeNumber(body.freedBytes),
+      keptActive: Array.isArray(body.keptActive) ? body.keptActive.filter((item): item is string => typeof item === 'string') : [],
+    }
+  } catch (error) {
+    throw friendlyNetworkError(error, 'Could not delete migration backups.')
+  }
+}
+
+export async function saveStorageLocations(
+  patch: { dataDir?: string | null; packsDir?: string | null },
+  options?: ApiRequestOptions,
+): Promise<SaveStorageLocationsResult> {
+  const fetcher = resolveFetch(options)
+  try {
+    const response = await fetcher(apiUrl('/api/storage/locations'), {
+      method: 'PUT',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(patch),
+      signal: options?.signal,
+    })
+    if (!response.ok) throw new Error(await readErrorMessage(response, 'Could not update storage folders'))
+    const body = (await response.json()) as Partial<SaveStorageLocationsResult>
+    return {
+      locationsFile: typeof body.locationsFile === 'string' ? body.locationsFile : '',
+      dataDir: typeof body.dataDir === 'string' ? body.dataDir : null,
+      packsDir: typeof body.packsDir === 'string' ? body.packsDir : null,
+      restartRequired: body.restartRequired !== false,
+    }
+  } catch (error) {
+    throw friendlyNetworkError(error, 'Could not update storage folders.')
+  }
+}
+
+export async function pickDesktopFolder(title?: string): Promise<string | null> {
+  try {
+    const bridge = (window as unknown as {
+      minnexDesktop?: { pickFolder?: (opts?: { title?: string }) => Promise<{ path?: string | null; canceled?: boolean } | string | null> }
+    }).minnexDesktop
+    if (!bridge || typeof bridge.pickFolder !== 'function') return null
+    const result = await bridge.pickFolder(title ? { title } : undefined)
+    if (typeof result === 'string' && result.trim()) return result.trim()
+    if (result && typeof result === 'object' && !result.canceled && typeof result.path === 'string' && result.path.trim()) {
+      return result.path.trim()
+    }
+    return null
+  } catch {
+    return null
+  }
+}
+
 export async function fetchAboutInfo(options?: ApiRequestOptions): Promise<AboutInfo> {
   const fetcher = resolveFetch(options)
   try {
@@ -563,7 +659,7 @@ export async function fetchAboutInfo(options?: ApiRequestOptions): Promise<About
     const body = (await response.json()) as Partial<AboutInfo>
     return {
       name: typeof body.name === 'string' && body.name.trim().length > 0 ? body.name : 'Minnex Study',
-      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.1',
+      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.2',
       license: typeof body.license === 'string' && body.license.trim().length > 0 ? body.license : 'AGPL-3.0-or-later',
       notices: typeof body.notices === 'string' ? body.notices : '',
     }

@@ -19,6 +19,7 @@ import {
   fetchNetworkStatus,
   formatCountdown,
   formatDeviceTimestamp,
+  formatTransportSecurityLine,
   hasTailscaleSupport,
   remainingPairingSeconds,
   renamePairedDevice,
@@ -29,12 +30,23 @@ import {
   type NetworkStatus,
   type PairingAddressOption,
 } from '../resources/network-api'
+import {
+  checkForAppUpdates,
+  fetchAppUpdateStatus,
+  formatAppUpdateCategoryLabel,
+  installAppUpdate,
+  restorePreviousAppVersion,
+  saveAppUpdateSettings,
+  type AppUpdateChannel,
+  type AppUpdateStatus,
+} from '../resources/app-updates-api'
 import type { useResourceLibrary } from '../resources/resource-api'
 import {
   MCP_COMMAND_SNIPPET,
   PERMISSION_GROUP_OPTIONS,
   STUDY_PERMISSION_GROUPS,
   clearTileCache,
+  deleteMigrationBackups,
   fetchAboutInfo,
   fetchPreferences,
   fetchStorageInfo,
@@ -82,10 +94,15 @@ const PANEL_SIDE_OPTIONS: readonly { label: string; value: PanelSide }[] = [
 
 const DEFAULT_ABOUT: AboutInfo = {
   name: 'Minnex Study',
-  version: '0.9.1',
+  version: '0.9.2',
   license: 'AGPL-3.0-or-later',
   notices: '',
 }
+
+const UPDATE_CHANNEL_OPTIONS: readonly { label: string; value: AppUpdateChannel }[] = [
+  { label: 'Stable', value: 'latest' },
+  { label: 'Beta', value: 'beta' },
+]
 
 function safeExternalUrl(raw: string): string | null {
   try {
@@ -586,6 +603,7 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
     ? activeOption?.studyPairUrl || activePairing?.studyPairUrl || ''
     : ''
   const nameUnchanged = computerNameDraft.trim() === status.computerName
+  const transportSecurityLine = formatTransportSecurityLine(status)
 
   return (
     <div className="grid gap-3.5">
@@ -631,6 +649,11 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
                 </Chip>
               ))}
             </div>
+          ) : null}
+          {transportSecurityLine ? (
+            <p data-testid="node-transport-security" className="text-style-meta text-pretty text-study-muted">
+              Connection security: <span className="font-mono text-xs text-study-text">{transportSecurityLine}</span>
+            </p>
           ) : null}
         </form>
 
@@ -981,6 +1004,8 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
   const [confirmClearCache, setConfirmClearCache] = useState(false)
   const [clearingCache, setClearingCache] = useState(false)
   const [cacheMessage, setCacheMessage] = useState<string | null>(null)
+  const [deletingBackups, setDeletingBackups] = useState(false)
+  const [backupMessage, setBackupMessage] = useState<string | null>(null)
 
   // Preferences
   const [prefs, setPrefs] = useState<StudyPreferences>(() => readCachedStudyPreferences())
@@ -993,7 +1018,14 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
   const [copiedMcpCommand, setCopiedMcpCommand] = useState(false)
   const copiedMcpTimerRef = useRef<number | null>(null)
 
-  // Manual update check
+  // Application updates (hybrid-PQC 5-category + .prev rollback)
+  const [appUpdates, setAppUpdates] = useState<AppUpdateStatus | null>(null)
+  const [appUpdatesBusy, setAppUpdatesBusy] = useState<string | null>(null)
+  const [appUpdatesMessage, setAppUpdatesMessage] = useState<string | null>(null)
+  const [appUpdatesError, setAppUpdatesError] = useState<string | null>(null)
+  const [copiedManualCmd, setCopiedManualCmd] = useState(false)
+
+  // Manual pack update check
   const [checkingUpdates, setCheckingUpdates] = useState(false)
   const [updateStatus, setUpdateStatus] = useState<string | null>(null)
 
@@ -1050,6 +1082,12 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
         if (controller.signal.aborted) return
         setAboutError(error instanceof Error ? error.message : 'Could not load notices.')
       })
+    fetchAppUpdateStatus({ signal: controller.signal })
+      .then((info) => {
+        setAppUpdates(info)
+        setAppUpdatesError(null)
+      })
+      .catch(() => undefined)
     return () => {
       unsubscribe()
       unsubscribeSurfaces()
@@ -1140,6 +1178,118 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
       setCacheMessage(error instanceof Error ? error.message : 'Could not clear the map tile cache.')
     } finally {
       setClearingCache(false)
+    }
+  }
+
+  const handleDeleteMigrationBackups = async () => {
+    if (deletingBackups) return
+    setDeletingBackups(true)
+    setBackupMessage(null)
+    try {
+      const result = await deleteMigrationBackups()
+      const message =
+        result.freedBytes > 0
+          ? `Deleted ${result.deleted.length} old migration ${result.deleted.length === 1 ? 'backup' : 'backups'} (${formatStorageBytes(result.freedBytes)} freed).`
+          : 'No old migration backups to delete.'
+      setBackupMessage(message)
+      showToast({ message })
+      await loadStorage()
+    } catch (error) {
+      setBackupMessage(error instanceof Error ? error.message : 'Could not delete old migration backups.')
+    } finally {
+      setDeletingBackups(false)
+    }
+  }
+
+  const handleAppUpdateSettings = async (patch: { enabled?: boolean; channel?: AppUpdateChannel }) => {
+    if (appUpdatesBusy) return
+    setAppUpdatesBusy('settings')
+    setAppUpdatesError(null)
+    try {
+      const next = await saveAppUpdateSettings(patch)
+      setAppUpdates(next)
+    } catch (error) {
+      setAppUpdatesError(error instanceof Error ? error.message : 'Could not save app update settings.')
+    } finally {
+      setAppUpdatesBusy(null)
+    }
+  }
+
+  const handleCheckAppUpdates = async () => {
+    if (appUpdatesBusy) return
+    if (prefs.offlineOnly) {
+      setAppUpdatesMessage('Offline-only mode is on. Turn it off in Online & privacy to check for updates.')
+      return
+    }
+    setAppUpdatesBusy('check')
+    setAppUpdatesError(null)
+    setAppUpdatesMessage(null)
+    try {
+      const next = await checkForAppUpdates()
+      setAppUpdates(next)
+      if (next.lastError) {
+        setAppUpdatesError(next.lastError)
+      } else if (next.plan?.action === 'update_available') {
+        setAppUpdatesMessage(
+          `${formatAppUpdateCategoryLabel(next.plan.effectiveCategory)} ${next.plan.targetVersion} is available.`,
+        )
+      } else if (next.plan?.action === 'deferred_for_host') {
+        setAppUpdatesMessage(next.plan.message)
+      } else if (next.plan?.action === 'suppressed_rolled_back') {
+        setAppUpdatesMessage(
+          `Update ${next.plan.rolledBackVersion} was previously rolled back and will be skipped until a newer release ships.`,
+        )
+      } else {
+        setAppUpdatesMessage(`Minnex Study ${next.currentVersion} is up to date.`)
+      }
+    } catch (error) {
+      setAppUpdatesError(error instanceof Error ? error.message : 'Could not check for application updates.')
+    } finally {
+      setAppUpdatesBusy(null)
+    }
+  }
+
+  const handleInstallAppUpdate = async () => {
+    if (appUpdatesBusy) return
+    setAppUpdatesBusy('install')
+    setAppUpdatesError(null)
+    try {
+      const result = await installAppUpdate()
+      if (result.manual && result.downloadUrl) {
+        window.open(result.downloadUrl, '_blank', 'noopener,noreferrer')
+        setAppUpdatesMessage(result.manualReason ?? 'Opened the download page for the latest installer.')
+      } else if (result.installed) {
+        setAppUpdatesMessage('Restarting Minnex Study to finish updating.')
+      }
+    } catch (error) {
+      setAppUpdatesError(error instanceof Error ? error.message : 'Could not start update installation.')
+    } finally {
+      setAppUpdatesBusy(null)
+    }
+  }
+
+  const handleRestorePreviousVersion = async () => {
+    if (appUpdatesBusy) return
+    setAppUpdatesBusy('restore')
+    setAppUpdatesError(null)
+    try {
+      await restorePreviousAppVersion()
+      setAppUpdatesMessage('Restoring previous version and restarting Minnex Study.')
+    } catch (error) {
+      setAppUpdatesError(error instanceof Error ? error.message : 'Could not restore previous version.')
+    } finally {
+      setAppUpdatesBusy(null)
+    }
+  }
+
+  const handleCopyManualCommand = async (command: string) => {
+    try {
+      await navigator.clipboard?.writeText(command)
+      setCopiedManualCmd(true)
+      showToast({ message: 'Upgrade command copied' })
+      window.setTimeout(() => setCopiedManualCmd(false), 2_000)
+    } catch {
+      setAppUpdatesError('Select and copy the package upgrade command shown above.')
     }
   }
 
@@ -1406,10 +1556,36 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
                   )}
                 </div>
               </div>
+              {storage?.migrationBackups && storage.migrationBackups.deletableCount > 0 ? (
+                <div className="flex flex-col gap-3 border-t panel-divider px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="min-w-0">
+                    <p className="text-style-body font-medium text-study-ink">Old migration backups</p>
+                    <p className="text-style-meta text-pretty">
+                      Automatic safety snapshots kept after completed library upgrades.
+                    </p>
+                  </div>
+                  <Button
+                    tone="secondary"
+                    size="compact"
+                    disabled={deletingBackups}
+                    onClick={() => void handleDeleteMigrationBackups()}
+                  >
+                    <TrashIcon aria-hidden="true" className="size-3.5 fill-current" />
+                    {deletingBackups
+                      ? 'Deleting\u2026'
+                      : `Delete old migration backups (${formatStorageBytes(storage.migrationBackups.deletableBytes)})`}
+                  </Button>
+                </div>
+              ) : null}
             </div>
             {cacheMessage ? (
               <output className="block text-style-meta text-study-text">
                 {cacheMessage}
+              </output>
+            ) : null}
+            {backupMessage ? (
+              <output className="block text-style-meta text-study-text">
+                {backupMessage}
               </output>
             ) : null}
           </div>
@@ -1489,7 +1665,179 @@ export function SettingsWorkspace({ library, onNavigate, route }: SettingsWorksp
           hidden={activeTab !== 'updates'}
           className="grid gap-4"
         >
-          <div className="grid gap-1">
+          {/* Application updates (5-category PQC-verified feed + .prev rollback) */}
+          <div className="grid gap-3" data-testid="settings-app-updates">
+            <div className="grid gap-1">
+              <h2 className="text-reading text-[1.25rem] leading-[1.2] font-medium text-study-ink">
+                Updates
+              </h2>
+              <p className="text-style-meta text-pretty">
+                Application updates are dual-signed and verified locally before installation.
+              </p>
+            </div>
+
+            <div className="divide-y divide-study-border overflow-hidden rounded-xl bg-study-surface inset-ring inset-ring-study-ink/10">
+              <div className="flex flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="grid gap-0.5">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p className="text-style-body font-medium text-study-ink">
+                      Minnex Study v{appUpdates?.currentVersion ?? about.version}
+                    </p>
+                    <Badge tone="neutral">
+                      {(appUpdates?.channel ?? 'latest') === 'beta' ? 'Beta channel' : 'Stable channel'}
+                    </Badge>
+                  </div>
+                  <p className="text-style-meta text-pretty">
+                    {prefs.offlineOnly
+                      ? 'Update checks are paused while Offline-only mode is on.'
+                      : appUpdates?.checkedAt
+                        ? `Last checked ${formatDeviceTimestamp(appUpdates.checkedAt)}.`
+                        : 'Checks once a day when automatic updates are enabled.'}
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button
+                    tone="secondary"
+                    size="compact"
+                    disabled={appUpdatesBusy !== null || prefs.offlineOnly}
+                    data-testid="app-updates-check-button"
+                    onClick={() => void handleCheckAppUpdates()}
+                  >
+                    <ArrowPathIcon
+                      aria-hidden="true"
+                      className={mergeClassNames('size-3.5 fill-current', appUpdatesBusy === 'check' && 'animate-spin')}
+                    />
+                    {appUpdatesBusy === 'check' ? 'Checking\u2026' : 'Check for updates'}
+                  </Button>
+                </div>
+              </div>
+
+              <div className="px-4 py-4">
+                <Toggle
+                  name="autoAppUpdates"
+                  label="Automatic app updates"
+                  description="Check minnex.app once a day for app and security updates (sends app version and OS only; no device ID or IP logging)."
+                  checked={!prefs.offlineOnly && (appUpdates?.enabled ?? true)}
+                  className={prefs.offlineOnly || appUpdatesBusy !== null ? 'pointer-events-none opacity-65' : undefined}
+                  onChange={(checked) => void handleAppUpdateSettings({ enabled: checked })}
+                />
+              </div>
+
+              <div className="flex flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="grid gap-0.5">
+                  <p className="text-style-body font-medium text-study-ink">Release channel</p>
+                  <p className="text-style-meta text-pretty">
+                    Stable receives vetted releases. Beta includes release candidates.
+                  </p>
+                </div>
+                <SegmentedControl
+                  label="Update channel"
+                  options={UPDATE_CHANNEL_OPTIONS}
+                  value={appUpdates?.channel ?? 'latest'}
+                  onChange={(channel) => void handleAppUpdateSettings({ channel })}
+                />
+              </div>
+
+              {appUpdates?.plan?.action === 'update_available' ? (
+                <div className="grid gap-2.5 bg-study-elevated/50 px-4 py-4" data-testid="app-updates-plan-card">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p className="text-style-body font-medium text-study-ink">
+                      {formatAppUpdateCategoryLabel(appUpdates.plan.effectiveCategory)} {appUpdates.plan.targetVersion}
+                    </p>
+                    <Badge tone={appUpdates.plan.effectiveCategory === 'security' || appUpdates.plan.effectiveCategory === 'manual' ? 'warning' : 'accent'}>
+                      {appUpdates.plan.effectiveCategory}
+                    </Badge>
+                  </div>
+                  <p className="text-style-meta text-pretty text-study-text">
+                    {appUpdates.plan.effectiveCategory === 'manual'
+                      ? appUpdates.plan.manualReason ?? `Version ${appUpdates.plan.targetVersion} requires installing a fresh package.`
+                      : appUpdates.plan.applicableReleases.at(-1)?.summary ?? `Version ${appUpdates.plan.targetVersion} is available.`}
+                  </p>
+                  {appUpdates.plan.requiresMigrationSnapshot ? (
+                    <p className="text-style-meta text-pretty text-study-muted">
+                      An automatic backup snapshot of your library is created before updating, and your previous version is retained until verification completes.
+                    </p>
+                  ) : null}
+                  {appUpdates.plan.manualCommand ? (() => {
+                    const manualCmd = appUpdates.plan.manualCommand
+                    return (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <code className="rounded bg-study-base px-2.5 py-1.5 font-mono text-xs text-study-text inset-ring inset-ring-study-ink/10 select-all">
+                          {manualCmd}
+                        </code>
+                        <Button
+                          tone="secondary"
+                          size="compact"
+                          onClick={() => void handleCopyManualCommand(manualCmd)}
+                        >
+                          {copiedManualCmd ? 'Copied' : 'Copy command'}
+                        </Button>
+                      </div>
+                    )
+                  })() : null}
+                  <div className="flex flex-wrap items-center gap-2">
+                    {appUpdates.plan.effectiveCategory === 'manual' ? (
+                      <Button
+                        tone="primary"
+                        size="compact"
+                        onClick={() => window.open(appUpdates.downloadUrl || 'https://minnex.app/download', '_blank', 'noopener,noreferrer')}
+                      >
+                        Download installer
+                      </Button>
+                    ) : (
+                      <Button
+                        tone="primary"
+                        size="compact"
+                        disabled={appUpdatesBusy !== null}
+                        onClick={() => void handleInstallAppUpdate()}
+                      >
+                        {appUpdatesBusy === 'install'
+                          ? 'Starting\u2026'
+                          : appUpdates.plan.requiresMigrationSnapshot
+                            ? 'Back up & update now'
+                            : appUpdates.plan.effectiveCategory === 'security'
+                              ? 'Update & restart now'
+                              : 'Restart to update'}
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              ) : null}
+
+              {appUpdates?.canRestorePreviousVersion ? (
+                <div
+                  className="flex flex-col gap-3 bg-study-warning/8 px-4 py-4 sm:flex-row sm:items-center sm:justify-between"
+                  data-testid="app-updates-restore-prev"
+                >
+                  <div className="grid gap-0.5">
+                    <p className="text-style-body font-medium text-study-ink">
+                      Previous version retained{appUpdates.previousVersion ? ` (${appUpdates.previousVersion})` : ''}
+                    </p>
+                    <p className="text-style-meta text-pretty">
+                      Restore the prior application binary offline without re-downloading.
+                    </p>
+                  </div>
+                  <Button
+                    tone="secondary"
+                    size="compact"
+                    disabled={appUpdatesBusy !== null}
+                    onClick={() => void handleRestorePreviousVersion()}
+                  >
+                    {appUpdatesBusy === 'restore' ? 'Restoring\u2026' : 'Restore previous version'}
+                  </Button>
+                </div>
+              ) : null}
+            </div>
+
+            {appUpdatesMessage ? (
+              <output className="block text-style-meta text-study-text">{appUpdatesMessage}</output>
+            ) : null}
+            {appUpdatesError ? (
+              <p role="alert" className="text-style-meta text-study-danger-text">{appUpdatesError}</p>
+            ) : null}
+          </div>
+
+          <div className="grid gap-1 pt-2">
             <h2 className="text-reading text-[1.25rem] leading-[1.2] font-medium text-study-ink">
               Packs &amp; updates
             </h2>

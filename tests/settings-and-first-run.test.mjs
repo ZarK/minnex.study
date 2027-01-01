@@ -499,18 +499,25 @@ test('deriveRailActivity stays idle when nothing is running and tracks download,
 
 // --- UI screen & shell wiring contracts -------------------------------------------------
 
-test('FirstRunSetupWorkspace includes calm welcome copy, storage summary, 3 starter choices, loading guard, and one Skip button', async () => {
+test('FirstRunSetupWorkspace uses Bold Defaults Collapsed Advanced layout fitting above the fold with Customize setup disclosure', async () => {
   const setup = await read('src/screens/FirstRunSetupWorkspace.tsx')
   assert.match(setup, /Welcome to Minnex Study/)
   assert.match(setup, /Read classic works, explore history on offline maps, and keep your notes local\./)
+  assert.match(setup, /Reader & World Atlas/)
+  assert.match(setup, /Get started/)
+  assert.match(setup, /Customize setup/)
+  assert.match(setup, /const \[customizeOpen, setCustomizeOpen\] = useState\(false\)/)
+  assert.match(setup, /aria-expanded=\{customizeOpen\}/)
+  assert.match(setup, /Terrain detail/)
+  assert.match(setup, /Books only/)
+  assert.match(setup, /Start empty/)
   assert.match(setup, /storage\.dataDir/)
   assert.match(setup, /storage\.packsDir/)
   assert.match(setup, /storage\.warnings\.length > 0/)
-  assert.equal(setup.match(/Skip for now/g)?.length, 1, 'keep exactly one Skip for now button in the footer')
+  assert.equal(setup.match(/Skip for now/g)?.length, 1, 'keep exactly one Skip for now button')
   assert.match(setup, /const waitingForCatalog = selected !== 'start-empty' && library\.loading/)
   assert.match(setup, /Checking catalog\\u2026/)
   assert.match(setup, /disabled=\{submitting \|\| waitingForCatalog/)
-  assert.match(setup, /Download & open Study/)
   assert.match(setup, /Open Study/)
   assert.match(setup, /STARTER_LICENSE_SUMMARY/)
   assert.equal(

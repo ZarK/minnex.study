@@ -1,24 +1,25 @@
-# This project runs with `ignore-scripts=true` (.npmrc): dependency install/build scripts are
-# never executed as a supply-chain precaution. @parcel/watcher (a transitive dependency of vite)
-# ships a prebuilt native binary (@parcel/watcher-win32-x64 and friends), so its own build script
-# is not needed for the file watcher to work. Recorded as `false` so pnpm does not run it and does
-# not block `pnpm run <script>` on an undecided build.
+# This project runs with `ignore-scripts=true` (.npmrc) and `strictDepBuilds: true`:
+# dependency install/build scripts are never executed by default as a supply-chain precaution.
+# @parcel/watcher (a transitive dependency of vite) ships prebuilt native binaries, so its own
+# build script is disabled. Recorded as explicit booleans so pnpm never runs unreviewed scripts.
 packages:
+  - '.'
   - desktop
+saveExact: true
+ignoreScripts: true
+minimumReleaseAge: 10080
+minimumReleaseAgeStrict: true
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+strictDepBuilds: true
+verifyDepsBeforeRun: error
+minimumReleaseAgeExclude:
+  - '@tjalve/*'
 allowBuilds:
   '@biomejs/biome': false
   '@parcel/watcher': false
   electron: true
   electron-winstaller: false
-minimumReleaseAge: 20160
-minimumReleaseAgeExclude:
-  - '@tjalve/minnex-desktop'
-  - '@tjalve/minnex-node-client'
-  - '@tjalve/minnex-packs'
-  - '@tjalve/minnex-storage'
-  - '@tjalve/minnex-surfaces'
-  # Security patch (matches ZarK/minnex.core@f28e9a7).
-  - 'hono@4.13.26'
 # The Minnex libraries come from minnex.core as packed files in vendor/ until they are published.
 overrides:
   '@tjalve/minnex-desktop': file:vendor/tjalve-minnex-desktop-0.1.0.tgz
@@ -38,6 +39,7 @@ overrides:
   'postcss@^8': 8.5.35
   'qs@^6': 6.17.2
   # Transitive security patches for desktop/ packaging dependencies (all >= 14 days old).
+  '@peculiar/asn1-schema@^2': 2.11.1
   '@xmldom/xmldom@^0.8': 0.8.15
   'brace-expansion@^1': 1.1.22
   'brace-expansion@^2': 2.1.8

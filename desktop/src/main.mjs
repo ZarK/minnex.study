@@ -1,21 +1,41 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, statSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { app, BrowserWindow, dialog, ipcMain, Menu, nativeTheme, protocol, session, shell, utilityProcess } from 'electron'
-import { markCacheFolder } from '@tjalve/minnex-storage'
+import { markCacheFolder, migrationJournalPath, readMigrationJournal } from '@tjalve/minnex-storage'
 import {
   ABOUT_URL,
+  COMPILED_COLD_ROOT_KEYS,
   CRASH_URL,
+  DEFAULT_REVOCATIONS_URL,
   FOLDER_PICKER_CHANNEL,
   SHELL_SCHEME,
+  UpdateController,
   aboutPageHtml,
   assertOutsideInstall,
+  clearPendingMigrationUpdate,
   crashPageHtml,
+  defaultSignedFeedManifestUrl,
+  defaultUpdateFeed,
   handlePickFolderRequest,
   isAllowedAppUrl,
   isAllowedExternalUrl,
+  macPrevFallbackPath,
   packagedInstallDirectory,
   parseNotices,
+  prevBinaryPath,
+  prunePrevBinary,
+  readPendingMigrationUpdate,
+  readUpdateStateFile,
+  resolveEffectiveUpdatePlan,
+  restorePrevBinary,
+  retainPrevBinary,
+  updateSupport,
+  verifyFeed,
+  verifyRevocationList,
+  writePendingMigrationUpdate,
+  writeUpdateStateFile,
 } from '@tjalve/minnex-desktop'
 import {
   installServices,
@@ -23,6 +43,7 @@ import {
   uninstallServices,
 } from '@tjalve/minnex-desktop/build'
 
+import { createDesktopUpdateManager } from './app-updates-manager.mjs'
 import { buildServerEnvironment, studyElectronPaths, studyFolders } from './application-home.mjs'
 import { createReadyLineReader } from './ready-line.mjs'
 import {
@@ -242,6 +263,100 @@ function bootDesktopShell() {
   let aboutHtml = ''
   let lastTail = []
   let restarting = null
+  let updateManager = null
+  let prevPruneTimer = null
+
+  const desktopUpdateApi = {
+    COMPILED_COLD_ROOT_KEYS,
+    DEFAULT_REVOCATIONS_URL,
+    UpdateController,
+    clearPendingMigrationUpdate,
+    defaultSignedFeedManifestUrl,
+    defaultUpdateFeed,
+    macPrevFallbackPath,
+    prevBinaryPath,
+    prunePrevBinary,
+    readPendingMigrationUpdate,
+    readUpdateStateFile,
+    resolveEffectiveUpdatePlan,
+    restorePrevBinary,
+    retainPrevBinary,
+    updateSupport,
+    verifyFeed,
+    verifyRevocationList,
+    writePendingMigrationUpdate,
+    writeUpdateStateFile,
+  }
+
+  function detectMacDeveloperIdSigned() {
+    if (process.platform !== 'darwin' || !app.isPackaged) return false
+    try {
+      const exe = app.getPath('exe')
+      const bundle = /^(.*\.app)\/Contents\/MacOS\/[^/]+$/u.exec(exe)?.[1] ?? exe
+      const out = execFileSync('codesign', ['-dv', bundle], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+      return /^Authority=Developer ID Application:/mu.test(out)
+    } catch (error) {
+      const stderr = typeof error?.stderr === 'string' ? error.stderr : ''
+      return /^Authority=Developer ID Application:/mu.test(stderr)
+    }
+  }
+
+  async function initUpdateManager() {
+    let updater = null
+    if (app.isPackaged && !smoke) {
+      try {
+        const mod = await import('electron-updater')
+        updater = mod.autoUpdater ?? mod.default?.autoUpdater ?? null
+      } catch (error) {
+        log(`electron-updater unavailable: ${error instanceof Error ? error.message : String(error)}`)
+      }
+    }
+    updateManager = createDesktopUpdateManager({
+      desktopApi: desktopUpdateApi,
+      updater,
+      stateDir: folders.state,
+      currentVersion: app.getVersion(),
+      packaged: app.isPackaged,
+      platform: process.platform,
+      arch: process.arch,
+      exePath: app.getPath('exe'),
+      env: process.env,
+      macSigned: detectMacDeveloperIdSigned(),
+      beforeInstall: async () => {
+        shuttingDown = true
+        await stopServer()
+      },
+      relaunchPrevious: () => {
+        app.relaunch()
+        app.quit()
+      },
+      log: (line) => log(`updates: ${line}`),
+      onStateChange: (snapshot) => {
+        try {
+          serverProcess?.postMessage({ type: 'app-updates:state', snapshot })
+        } catch {
+          // Server may not be attached yet.
+        }
+      },
+    })
+    updateManager.start()
+
+    // Prune retained `.prev` binary cleanly after 30 s of healthy uptime once migration-journal.json hits committed.
+    prevPruneTimer = setTimeout(() => {
+      prevPruneTimer = null
+      void readMigrationJournal(migrationJournalPath(folders.state))
+        .then((journal) => {
+          if (journal?.phase === 'committed' && journal.prevBinaryPath) {
+            if (prunePrevBinary(journal.prevBinaryPath)) {
+              log(`Pruned retained previous binary after committed migration: ${journal.prevBinaryPath}`)
+            }
+            clearPendingMigrationUpdate(folders.state)
+          }
+        })
+        .catch(() => undefined)
+    }, 30_000)
+    prevPruneTimer.unref?.()
+  }
 
   const isShellPage = (url) => typeof url === 'string' && url.startsWith(`${SHELL_SCHEME}://app/`)
   const windowBackgroundColor = () => (nativeTheme.shouldUseDarkColors ? '#1e1b18' : '#faf8f3')
@@ -283,6 +398,11 @@ function bootDesktopShell() {
 
   app.on('before-quit', (event) => {
     shuttingDown = true
+    if (prevPruneTimer) {
+      clearTimeout(prevPruneTimer)
+      prevPruneTimer = null
+    }
+    updateManager?.stop()
     if (quitReady || !serverProcess) return
     event.preventDefault()
     log('Stopping the study server.')
@@ -603,9 +723,55 @@ function bootDesktopShell() {
       }
       child.once('exit', onExit)
       child.on('message', (message) => {
-        if (message?.type !== 'page-cookie' || typeof message.name !== 'string' || typeof message.value !== 'string') return
-        cookie = { name: message.name, value: message.value }
-        if (ready) announce()
+        if (!message || typeof message !== 'object') return
+        if (message.type === 'page-cookie' && typeof message.name === 'string' && typeof message.value === 'string') {
+          cookie = { name: message.name, value: message.value }
+          if (ready) announce()
+          return
+        }
+        if (message.type === 'app-updates:set-offline-only') {
+          updateManager?.setOfflineOnly(Boolean(message.offlineOnly))
+          return
+        }
+        if (message.type === 'app-updates:request' && typeof message.requestId === 'string') {
+          const reply = (payload) => {
+            try {
+              child.postMessage({ type: 'app-updates:response', requestId: message.requestId, ...payload })
+            } catch {
+              // Child may have exited.
+            }
+          }
+          if (!updateManager) {
+            reply({ ok: false, status: 503, code: 'updater-unavailable', error: 'Desktop updater is still initializing.' })
+            return
+          }
+          const runAction = async () => {
+            switch (message.action) {
+              case 'status':
+                if (typeof message.payload?.offlineOnly === 'boolean') {
+                  updateManager.setOfflineOnly(message.payload.offlineOnly)
+                }
+                return updateManager.getSnapshot()
+              case 'set-settings':
+                return updateManager.setSettings(message.payload ?? {})
+              case 'check':
+                if (typeof message.payload?.offlineOnly === 'boolean') {
+                  updateManager.setOfflineOnly(message.payload.offlineOnly)
+                }
+                return updateManager.checkNow()
+              case 'install':
+                return updateManager.installUpdate()
+              case 'restore-prev':
+                return updateManager.restorePreviousVersion()
+              default:
+                throw new Error(`Unknown update action: ${String(message.action)}`)
+            }
+          }
+          runAction().then(
+            (result) => reply({ ok: true, result }),
+            (error) => reply({ ok: false, status: 400, code: 'update-error', error: error instanceof Error ? error.message : String(error) }),
+          )
+        }
       })
       child.stdout?.on('data', (chunk) => {
         const line = reader.push(chunk)
@@ -728,6 +894,7 @@ function bootDesktopShell() {
     buildMenu()
     mainWindow = createMainWindow()
     await mainWindow.loadURL(STARTING_URL)
+    await initUpdateManager()
     await ensureCarriedServices()
     try {
       await launchServer()

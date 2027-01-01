@@ -30,6 +30,15 @@ extraResources:
       - '!**/*.names.tei.xml'
       - '!**/*.places.lpf.json'
       - '!**/decisions.jsonl'
+      - '!work-names/**'
+  - from: ../reviewed-sources/work-names
+    to: reviewed-sources/work-names
+    filter:
+      - arrian-anabasis-of-alexander.names.json
+      - beowulf.names.json
+      - eiriks-saga-rauda.names.json
+      - three-musketeers.names.json
+      - travels-of-marco-polo-yule.names.json
   - from: build/server-runtime/node_modules
     to: node_modules
     filter:
@@ -39,6 +48,7 @@ extraResources:
     filter:
       - package.json
       - THIRD-PARTY-NOTICES.md
+      - storage-contract.json
 win:
   icon: icons/icon.ico
   signAndEditExecutable: false

@@ -95,6 +95,13 @@ import { CustomWorldService } from './atlas/custom-world-service.mjs'
 import { handleCustomWorldRoutes } from './atlas/custom-world-routes.mjs'
 import { isShowcaseResourceId, syncInstalledShowcaseCorpora } from './showcases/showcase-installer.mjs'
 import { handleShowcaseRoutes } from './showcases/showcase-routes.mjs'
+import { AppUpdatesService, recordRolledBackVersion } from './app-updates-service.mjs'
+import {
+  deleteStudyMigrationBackups,
+  prepareStudyStorageOnBoot,
+  summarizeStudyMigrationBackups,
+  updateStudyStorageLocations,
+} from './storage-migration.mjs'
 
 const repositoryRoot = resolve(fileURLToPath(new URL('..', import.meta.url)))
 const PACKAGE = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
@@ -169,6 +176,25 @@ const graphService = new GraphService(store, {
 // A long book's graph is kept in the app's index folder, so the next start does not read the book again.
 useWorkGraphFolder(join(paths.indexes, 'work-graphs'))
 const corpusService = new CorpusService(store, graphService.corpusReadingLookups())
+// Run pre-migration crash recovery and guarded snapshot hook BEFORE opening user stores.
+const storageBoot = await prepareStudyStorageOnBoot({
+  paths,
+  repositoryRoot,
+  version: PACKAGE.version,
+  logger: studyLogger,
+  onRolledBack: async (rollback) => {
+    if (rollback?.toVersion) {
+      recordRolledBackVersion(paths.state, rollback.toVersion, {
+        fromVersion: rollback.fromVersion,
+        reason: rollback.reason,
+      })
+    }
+  },
+  migrate: async () => {
+    await migrateWorkAddresses(paths)
+  },
+})
+
 // Saved references move to the Work contract before any store reads them.
 await migrateWorkAddresses(paths)
 const libraryStore = new LibraryStore(paths.library)
@@ -188,6 +214,15 @@ const lineageService = new LineageService(store, graphService)
 const linkResolver = new LinkResolver(notesStore, corpusService, graphService)
 const atlasService = new AtlasService(store)
 const preferencesStore = new PreferencesStore(paths.preferences)
+const appUpdatesService = new AppUpdatesService({
+  stateDir: paths.state,
+  currentVersion: PACKAGE.version,
+  getOfflineOnly: async () => (await readNetworkPreferences()).offlineOnly,
+  initialRollback: storageBoot.rollback,
+})
+void readNetworkPreferences()
+  .then(({ offlineOnly }) => appUpdatesService.notifyOfflineOnly(offlineOnly))
+  .catch(() => undefined)
 
 function readBooleanPreference(values, key, defaultValue) {
   const raw = values?.[key]
@@ -767,11 +802,12 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
       return
     }
     const emptySize = { bytes: 0, files: 0, complete: true, stoppedBy: null, skipped: 0 }
-    const [warnings, dataSize, packsSize, tileCacheSize] = await Promise.all([
+    const [warnings, dataSize, packsSize, tileCacheSize, migrationBackups] = await Promise.all([
       locationWarnings(paths, { platform: process.platform, env: storageEnv, home: homedir() }).catch(() => []),
       folderSize(paths.data).catch(() => emptySize),
       folderSize(packStoreRoot).catch(() => emptySize),
       folderSize(paths.tiles).catch(() => emptySize),
+      summarizeStudyMigrationBackups(paths),
     ])
     const dataBytes = dataSize.bytes
     const packsBytes = packsSize.bytes
@@ -781,6 +817,7 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
       packsDir: packStoreRoot,
       cacheDir: paths.cache,
       warnings,
+      migrationBackups,
       sizes: {
         dataBytes,
         packsBytes,
@@ -799,6 +836,101 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
     await readJsonBody(request, validateLibraryBody)
     const clearedBytes = await backgroundMapService.clearTileCache()
     sendJson(response, 200, { clearedBytes })
+    return
+  }
+
+  if (url.pathname === '/api/storage/delete-migration-backups') {
+    if (request.method !== 'POST') {
+      sendProblem(response, 405, 'method-not-allowed', 'Deleting migration backups requires POST.')
+      return
+    }
+    if (gateway.remoteViewer) {
+      sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+      return
+    }
+    await readJsonBody(request, validateLibraryBody)
+    const result = await deleteStudyMigrationBackups(paths)
+    sendJson(response, 200, result)
+    return
+  }
+
+  if (url.pathname === '/api/storage/locations') {
+    if (request.method !== 'PUT') {
+      sendProblem(response, 405, 'method-not-allowed', 'Updating storage folders requires PUT.')
+      return
+    }
+    if (gateway.remoteViewer) {
+      sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+      return
+    }
+    try {
+      const body = await readJsonBody(request, validateLibraryBody)
+      const saved = await updateStudyStorageLocations({
+        dataDir: body.dataDir,
+        packsDir: body.packsDir,
+        env: storageEnv,
+      })
+      sendJson(response, 200, saved)
+    } catch (error) {
+      respondServiceError(response, error)
+    }
+    return
+  }
+
+  if (url.pathname === '/api/app-updates' || url.pathname.startsWith('/api/app-updates/')) {
+    try {
+      if (url.pathname === '/api/app-updates/status') {
+        if (request.method !== 'GET') {
+          sendProblem(response, 405, 'method-not-allowed', 'App update status only accepts GET.')
+          return
+        }
+        sendJson(response, 200, await appUpdatesService.getStatus())
+        return
+      }
+      if (gateway.remoteViewer) {
+        sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+        return
+      }
+      if (url.pathname === '/api/app-updates/settings') {
+        if (request.method !== 'PUT') {
+          sendProblem(response, 405, 'method-not-allowed', 'App update settings require PUT.')
+          return
+        }
+        const body = await readJsonBody(request, validateLibraryBody)
+        sendJson(response, 200, await appUpdatesService.updateSettings(body))
+        return
+      }
+      if (url.pathname === '/api/app-updates/check') {
+        if (request.method !== 'POST') {
+          sendProblem(response, 405, 'method-not-allowed', 'Checking for app updates requires POST.')
+          return
+        }
+        await readJsonBody(request, validateLibraryBody)
+        sendJson(response, 200, await appUpdatesService.checkForUpdates())
+        return
+      }
+      if (url.pathname === '/api/app-updates/install') {
+        if (request.method !== 'POST') {
+          sendProblem(response, 405, 'method-not-allowed', 'Installing an app update requires POST.')
+          return
+        }
+        await readJsonBody(request, validateLibraryBody)
+        sendJson(response, 200, await appUpdatesService.installUpdate())
+        return
+      }
+      if (url.pathname === '/api/app-updates/restore-previous') {
+        if (request.method !== 'POST') {
+          sendProblem(response, 405, 'method-not-allowed', 'Restoring a previous version requires POST.')
+          return
+        }
+        await readJsonBody(request, validateLibraryBody)
+        sendJson(response, 200, await appUpdatesService.restorePreviousVersion())
+        return
+      }
+      sendProblem(response, 404, 'not-found', 'Unknown app updates endpoint.')
+    } catch (error) {
+      respondServiceError(response, error)
+    }
     return
   }
 
@@ -836,6 +968,9 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
         const values = Object.keys(normalized ?? {}).length > 0
           ? await preferencesStore.update(normalized)
           : await preferencesStore.read()
+        if (normalized && Object.hasOwn(normalized, 'offlineOnly')) {
+          appUpdatesService.notifyOfflineOnly(readBooleanPreference(values, 'offlineOnly', false))
+        }
         sendJson(response, 200, { values })
       } else sendProblem(response, 405, 'method-not-allowed', 'Preferences accept GET and PUT.')
     } catch (error) {
@@ -851,6 +986,7 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
           preferencesStore.read(),
           preferencesStore.getSurfacesPermissions(),
         ])
+        appUpdatesService.notifyOfflineOnly(readBooleanPreference(values, 'offlineOnly', false))
         sendJson(response, 200, { values, surfaces })
       } else if (request.method === 'PUT') {
         if (gateway.remoteViewer) {
@@ -871,6 +1007,7 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
           preferencesStore.read(),
           preferencesStore.getSurfacesPermissions(),
         ])
+        appUpdatesService.notifyOfflineOnly(readBooleanPreference(values, 'offlineOnly', false))
         sendJson(response, 200, { values, surfaces })
       } else {
         sendProblem(response, 405, 'method-not-allowed', 'Settings accept GET and PUT.')
