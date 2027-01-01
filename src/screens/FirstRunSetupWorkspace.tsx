@@ -1,9 +1,11 @@
-import { CheckIcon, ExclamationTriangleIcon, FolderIcon } from '@heroicons/react/16/solid'
+import { CheckIcon, ChevronDownIcon, ExclamationTriangleIcon, FolderIcon } from '@heroicons/react/16/solid'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 
 import { MinnexAppSwitcher } from '../components/layout/MinnexAppSwitcher'
+import { showToast } from '../components/layout/toast-channel'
 import { mergeClassNames } from '../components/merge-class-names'
-import { Badge, Button } from '../components/primitives'
+import { Badge, Button, Toggle } from '../components/primitives'
+import { fetchAppUpdateStatus, saveAppUpdateSettings } from '../resources/app-updates-api'
 import type { useResourceLibrary } from '../resources/resource-api'
 import {
   SETTLEMENT_ART_RESOURCE_ID,
@@ -14,7 +16,9 @@ import {
   fetchStorageInfo,
   formatStorageBytes,
   orderStarterQueue,
+  pickDesktopFolder,
   savePreferences,
+  saveStorageLocations,
   summarizeStarterCollection,
   writeSetupCompletedFastPath,
   type StarterAtlasScope,
@@ -35,18 +39,29 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
   const [atlasScope, setAtlasScope] = useState<StarterAtlasScope>('full')
   const [terrainTier, setTerrainTier] = useState<StarterTerrainOption>('default')
   const [includeSettlementArt, setIncludeSettlementArt] = useState(true)
+  const [customizeOpen, setCustomizeOpen] = useState(false)
   const [storage, setStorage] = useState<StorageInfo | null>(null)
   const [storageLoading, setStorageLoading] = useState(true)
   const [storageError, setStorageError] = useState<string | null>(null)
+  const [dataDirDraft, setDataDirDraft] = useState('')
+  const [packsDirDraft, setPacksDirDraft] = useState('')
+  const [savingFolders, setSavingFolders] = useState(false)
+  const [folderStatus, setFolderStatus] = useState<string | null>(null)
+  const [autoAppUpdates, setAutoAppUpdates] = useState(true)
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
   const optionButtons = useRef<Partial<Record<StarterCollectionId, HTMLButtonElement | null>>>({})
+  const hasDesktopPicker =
+    typeof window !== 'undefined'
+    && typeof (window as unknown as { minnexDesktop?: { pickFolder?: unknown } }).minnexDesktop?.pickFolder === 'function'
 
   useEffect(() => {
     const controller = new AbortController()
     fetchStorageInfo({ signal: controller.signal })
       .then((info) => {
         setStorage(info)
+        setDataDirDraft(info.dataDir)
+        setPacksDirDraft(info.packsDir)
         setStorageError(null)
       })
       .catch((error) => {
@@ -56,6 +71,9 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
       .finally(() => {
         if (!controller.signal.aborted) setStorageLoading(false)
       })
+    fetchAppUpdateStatus({ signal: controller.signal })
+      .then((info) => setAutoAppUpdates(info.enabled))
+      .catch(() => undefined)
     return () => controller.abort()
   }, [])
 
@@ -94,17 +112,44 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
   }, [library.entries])
 
   const selectedSummary = summaries.find((item) => item.definition.id === selected) ?? summaries[0]
-
   const waitingForCatalog = selected !== 'start-empty' && library.loading
 
   const activeChoiceNeedsDownload =
-    selected !== 'start-empty' &&
-    selectedSummary.entries.some(
+    selected !== 'start-empty'
+    && selectedSummary.entries.some(
       (entry) =>
-        entry.state.status === 'available' ||
-        entry.state.status === 'paused' ||
-        entry.state.status === 'error',
+        entry.state.status === 'available'
+        || entry.state.status === 'paused'
+        || entry.state.status === 'error',
     )
+
+  const handleSaveFolderOverrides = async () => {
+    if (savingFolders) return
+    const patch: { dataDir?: string; packsDir?: string } = {}
+    const trimmedData = dataDirDraft.trim()
+    const trimmedPacks = packsDirDraft.trim()
+    if (trimmedData && trimmedData !== storage?.dataDir) patch.dataDir = trimmedData
+    if (trimmedPacks && trimmedPacks !== storage?.packsDir) patch.packsDir = trimmedPacks
+    if (Object.keys(patch).length === 0) return
+    setSavingFolders(true)
+    setFolderStatus(null)
+    try {
+      await saveStorageLocations(patch)
+      setFolderStatus('Saved folder location override. It takes effect the next time Study restarts.')
+      showToast({ message: 'Folder preference saved for next restart' })
+    } catch (error) {
+      setFolderStatus(error instanceof Error ? error.message : 'Could not update folder locations.')
+    } finally {
+      setSavingFolders(false)
+    }
+  }
+
+  const handleChooseFolder = async (target: 'data' | 'packs') => {
+    const picked = await pickDesktopFolder(target === 'data' ? 'Choose Minnex Study data folder' : 'Choose Minnex pack store folder')
+    if (!picked) return
+    if (target === 'data') setDataDirDraft(picked)
+    else setPacksDirDraft(picked)
+  }
 
   const finishSetup = async (mode: 'selected' | 'skip') => {
     if (submitting || (mode === 'selected' && waitingForCatalog)) return
@@ -117,6 +162,11 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
     } catch {
       // Fast-path is already set; never block entering Study if preferences cannot be written now.
     }
+    try {
+      await saveAppUpdateSettings({ enabled: autoAppUpdates })
+    } catch {
+      // Best-effort sync of update check preference.
+    }
 
     if (mode === 'skip' || selected === 'start-empty') {
       const destination: AppRoute = mode === 'skip' ? { view: 'atlas' } : { view: 'library', libraryTab: 'get' }
@@ -127,16 +177,13 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
     const toQueue = orderStarterQueue(
       selectedSummary.entries.filter(
         (entry) =>
-          entry.state.status === 'available' ||
-          entry.state.status === 'paused' ||
-          entry.state.status === 'error',
+          entry.state.status === 'available'
+          || entry.state.status === 'paused'
+          || entry.state.status === 'error',
       ),
     )
     const queuedIds: string[] = []
     try {
-      // Enqueue sequentially in priority order so ResourceStore's FIFO worker queue
-      // finishes lightweight core borders, rulers, settlements, landmarks, and the
-      // prebuilt index before heavy 278 MB terrain relief archives.
       for (const entry of toQueue) {
         const action = entry.state.status === 'error' ? 'retry' : 'acquire'
         try {
@@ -168,25 +215,28 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
     optionButtons.current[nextId]?.focus()
   }
 
-  const primaryLabel =
-    selected === 'start-empty'
-      ? 'Open Study'
-      : submitting
-        ? 'Starting\u2026'
-        : waitingForCatalog
-          ? 'Checking catalog\u2026'
-          : activeChoiceNeedsDownload
-            ? 'Download & open Study'
-            : 'Open Study'
+  const primaryLabel = submitting
+    ? 'Starting\u2026'
+    : waitingForCatalog
+      ? 'Checking catalog\u2026'
+      : selected === 'start-empty'
+        ? 'Open Study'
+        : 'Get started'
 
-  const selectionSummaryLine =
+  const summarySizePart =
     selected === 'start-empty'
-      ? 'No downloads selected'
+      ? 'No downloads selected; browse packs anytime in Library.'
       : selectedSummary.entries.length > 0
-        ? `${selectedSummary.entries.length} offline packs \u00b7 ${formatStorageBytes(selectedSummary.downloadBytes)} download \u00b7 ${formatStorageBytes(selectedSummary.diskBytes)} on disk`
+        ? `${selectedSummary.entries.length} offline packs (${formatStorageBytes(selectedSummary.downloadBytes)} download, ${formatStorageBytes(selectedSummary.diskBytes)} on disk). Downloads run in the background.`
         : library.loading
-          ? 'Calculating pack sizes\u2026'
-          : 'Starter packs ready in Library'
+          ? 'Checking starter pack sizes\u2026'
+          : 'Downloads run in the background so you can start reading right away.'
+
+  const foldersChanged = Boolean(
+    storage
+    && ((dataDirDraft.trim() && dataDirDraft.trim() !== storage.dataDir)
+      || (packsDirDraft.trim() && packsDirDraft.trim() !== storage.packsDir)),
+  )
 
   return (
     <div
@@ -194,8 +244,8 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
       className="fixed inset-0 flex flex-col overflow-y-auto overscroll-contain bg-study-base text-study-ink"
     >
       <MinnexAppSwitcher placement="setup" hideSharingLink />
-      <main className="mx-auto flex min-h-full w-full max-w-[52rem] flex-col justify-center gap-2.5 px-5 pt-12 pb-2.5 sm:px-8 md:py-3">
-        <header className="flex flex-col gap-1.5">
+      <main className="mx-auto flex min-h-full w-full max-w-[42rem] flex-col justify-center gap-5 px-5 py-10 sm:px-8">
+        <header className="grid gap-2">
           <p className="text-reading flex items-baseline text-[1rem] leading-none font-medium tracking-[-0.01em] text-study-ink select-none">
             <span>minnex</span>
             <span
@@ -205,55 +255,40 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
             <span className="sr-only"> </span>
             <span>study</span>
           </p>
-          <div className="grid gap-0.5">
-            <h1 className="text-reading text-[1.5rem] leading-[1.15] font-medium tracking-[-0.015em] text-balance text-study-ink">
+          <div className="grid gap-1">
+            <h1 className="text-reading text-[1.75rem] leading-[1.15] font-medium tracking-[-0.015em] text-balance text-study-ink">
               Welcome to Minnex Study
             </h1>
-            <p className="text-style-meta max-w-[44rem] text-pretty text-study-muted">
+            <p className="text-style-body max-w-[38rem] text-pretty text-study-muted">
               Read classic works, explore history on offline maps, and keep your notes local.
             </p>
           </div>
         </header>
 
-        <section aria-labelledby="setup-storage-heading" className="grid gap-1.5">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
-            <h2 id="setup-storage-heading" className="text-reading text-[1rem] leading-[1.2] font-medium text-study-ink">
-              Where Study keeps your files
-            </h2>
-            <p className="text-style-meta text-pretty text-study-muted">
-              Your books, maps, highlights, and notes stay in plain folders on this device.
+        {/* Bold Default Summary Card (fits comfortably above the fold in 1280x720 with zero scroll) */}
+        <section
+          aria-labelledby="setup-default-summary-heading"
+          className="grid gap-3 rounded-2xl bg-study-surface p-5 inset-ring inset-ring-study-ink/10"
+        >
+          <div className="grid gap-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2
+                id="setup-default-summary-heading"
+                className="text-reading text-[1.125rem] leading-[1.2] font-medium text-study-ink"
+              >
+                {selectedSummary.definition.title}
+              </h2>
+              {selectedSummary.definition.badge ? (
+                <Badge tone="accent">{selectedSummary.definition.badge}</Badge>
+              ) : null}
+            </div>
+            <p data-testid="setup-summary-line" className="text-style-meta text-pretty text-study-muted">
+              {selected === 'reader-and-atlas'
+                ? `Sets up Reader & World Atlas with offline historical maps and classic books. ${summarySizePart}`
+                : selected === 'books-only'
+                  ? `Sets up classic books only for offline reading with indexed people and places. ${summarySizePart}`
+                  : summarySizePart}
             </p>
-          </div>
-
-          <div className="overflow-hidden rounded-xl bg-study-surface inset-ring inset-ring-study-ink/10">
-            {storageLoading ? (
-              <p className="px-3.5 py-2 text-style-meta text-study-muted">Checking local folders&hellip;</p>
-            ) : storage ? (
-              <div className="grid divide-y divide-study-border sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] sm:divide-x sm:divide-y-0">
-                <div className="grid min-w-0 gap-0.5 px-3.5 py-2">
-                  <div className="flex items-center gap-1.5 text-style-meta font-medium text-study-ink">
-                    <FolderIcon aria-hidden="true" className="size-3.5 shrink-0 fill-study-muted" />
-                    <span>Data folder</span>
-                  </div>
-                  <p title={storage.dataDir} className="truncate font-mono text-[11.5px] leading-snug text-study-text select-all">
-                    {storage.dataDir}
-                  </p>
-                </div>
-                <div className="grid min-w-0 gap-0.5 px-3.5 py-2">
-                  <div className="flex items-center gap-1.5 text-style-meta font-medium text-study-ink">
-                    <FolderIcon aria-hidden="true" className="size-3.5 shrink-0 fill-study-muted" />
-                    <span>Pack store</span>
-                  </div>
-                  <p title={storage.packsDir} className="truncate font-mono text-[11.5px] leading-snug text-study-text select-all">
-                    {storage.packsDir}
-                  </p>
-                </div>
-              </div>
-            ) : (
-              <p className="px-3.5 py-2 text-style-meta text-study-muted">
-                {storageError ?? 'Storage folders are managed locally on this device.'}
-              </p>
-            )}
           </div>
 
           {storage && storage.warnings.length > 0 ? (
@@ -272,179 +307,6 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
               ))}
             </div>
           ) : null}
-        </section>
-
-        <section aria-labelledby="setup-collection-heading" className="grid gap-1.5">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
-            <h2 id="setup-collection-heading" className="text-reading text-[1rem] leading-[1.2] font-medium text-study-ink">
-              Choose a starter collection
-            </h2>
-            <p className="text-style-meta text-pretty text-study-muted">
-              Downloads run in the background so you can open Study right away. Add or remove packs anytime in Library.
-            </p>
-          </div>
-
-          <div role="radiogroup" aria-labelledby="setup-collection-heading" className="grid gap-2">
-            {summaries.map((item, index) => {
-              const isSelected = selected === item.definition.id
-              const isEmptyChoice = item.definition.id === 'start-empty'
-              const sizeText = isEmptyChoice
-                ? 'No downloads'
-                : item.entries.length > 0
-                  ? `${formatStorageBytes(item.downloadBytes)} download \u00b7 ${formatStorageBytes(item.diskBytes)} on disk`
-                  : library.loading
-                    ? 'Checking sizes\u2026'
-                    : null
-              const showTerrainToggle = isSelected && item.definition.id === 'reader-and-atlas'
-
-              return (
-                <div
-                  key={item.definition.id}
-                  className={mergeClassNames(
-                    'overflow-hidden rounded-xl bg-study-surface transition-colors',
-                    isSelected
-                      ? 'ring-2 ring-study-accent'
-                      : 'inset-ring inset-ring-study-ink/12 hover:bg-study-overlay hover:inset-ring-study-ink/25',
-                  )}
-                >
-                  <button
-                    ref={(node) => {
-                      optionButtons.current[item.definition.id] = node
-                    }}
-                    type="button"
-                    role="radio"
-                    aria-checked={isSelected}
-                    tabIndex={isSelected ? 0 : -1}
-                    onClick={() => setSelected(item.definition.id)}
-                    onKeyDown={(event) => handleRadioKeyDown(event, index)}
-                    className="flex w-full items-start gap-3 px-3.5 py-2.5 text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-study-accent"
-                  >
-                    <span
-                      aria-hidden="true"
-                      className={mergeClassNames(
-                        'mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full border transition-colors',
-                        isSelected
-                          ? 'border-study-accent bg-study-accent text-study-accent-ink'
-                          : 'border-study-ink/25 bg-study-base',
-                      )}
-                    >
-                      {isSelected ? <CheckIcon className="size-3 fill-current" /> : null}
-                    </span>
-                    <span className="grid min-w-0 flex-1 gap-0.5">
-                      <span className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="flex flex-wrap items-center gap-1.5">
-                          <span className="text-style-section leading-snug text-study-ink">{item.definition.title}</span>
-                          {item.definition.badge ? (
-                            <Badge tone="accent">
-                              {item.definition.badge}
-                            </Badge>
-                          ) : null}
-                        </span>
-                        {sizeText ? (
-                          <span className="text-style-meta font-medium tabular-nums text-study-muted">{sizeText}</span>
-                        ) : null}
-                      </span>
-                      <span className="text-[12.5px] leading-[1.35] text-pretty text-study-muted">{item.definition.description}</span>
-                      {!isEmptyChoice && item.installedCount > 0 ? (
-                        <span className="text-style-meta text-study-success-text">
-                          {item.installedCount} of {item.entries.length} already on this device
-                        </span>
-                      ) : null}
-                    </span>
-                  </button>
-                  {showTerrainToggle ? (
-                    <div
-                      role="group"
-                      aria-label="Customize starter atlas and optional packs"
-                      className="grid gap-1.5 border-t border-study-ink/8 bg-study-elevated/70 px-3.5 py-2 sm:pl-10"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="text-style-meta font-medium text-study-text">Size</span>
-                          <button
-                            type="button"
-                            aria-pressed={atlasScope === 'full'}
-                            onClick={() => {
-                              setAtlasScope('full')
-                              setTerrainTier('default')
-                              setIncludeSettlementArt(true)
-                            }}
-                            className={mergeClassNames(
-                              'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
-                              atlasScope === 'full'
-                                ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
-                                : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
-                            )}
-                          >
-                            {optionalSizes.fullBytes ? `Complete · ${formatStorageBytes(optionalSizes.fullBytes)}` : 'Complete'}
-                          </button>
-                          <button
-                            type="button"
-                            aria-pressed={atlasScope === 'core'}
-                            onClick={() => {
-                              setAtlasScope('core')
-                              setTerrainTier('off')
-                              setIncludeSettlementArt(false)
-                            }}
-                            className={mergeClassNames(
-                              'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
-                              atlasScope === 'core'
-                                ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
-                                : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
-                            )}
-                          >
-                            {optionalSizes.coreBytes ? `Core Atlas & Books · ${formatStorageBytes(optionalSizes.coreBytes)}` : 'Core Atlas & Books'}
-                          </button>
-                        </div>
-                        <button
-                          type="button"
-                          aria-pressed={includeSettlementArt}
-                          onClick={() => setIncludeSettlementArt((current) => !current)}
-                          className={mergeClassNames(
-                            'inline-flex min-h-6 items-center gap-1 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
-                            includeSettlementArt
-                              ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
-                              : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
-                          )}
-                        >
-                          {includeSettlementArt ? <CheckIcon aria-hidden="true" className="size-3 fill-current" /> : null}
-                          {optionalSizes.settlementArt ? `City illustrations · ${formatStorageBytes(optionalSizes.settlementArt)}` : 'City illustrations'}
-                        </button>
-                      </div>
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="text-style-meta font-medium text-study-text">Terrain relief</span>
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          {([
-                            { id: 'default' as const, label: 'Sharp', bytes: optionalSizes.terrainDefault },
-                            { id: 'low' as const, label: 'Compact', bytes: optionalSizes.terrainLow },
-                            { id: 'off' as const, label: 'Off', bytes: null },
-                          ]).map((option) => {
-                            const active = terrainTier === option.id
-                            return (
-                              <button
-                                key={option.id}
-                                type="button"
-                                aria-pressed={active}
-                                onClick={() => setTerrainTier(option.id)}
-                                className={mergeClassNames(
-                                  'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
-                                  active
-                                    ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
-                                    : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
-                                )}
-                              >
-                                {option.bytes ? `${option.label} · ${formatStorageBytes(option.bytes)}` : option.label}
-                              </button>
-                            )
-                          })}
-                        </div>
-                      </div>
-                    </div>
-                  ) : null}
-                </div>
-              )
-            })}
-          </div>
 
           {!library.online && selected !== 'start-empty' ? (
             <p role="status" className="text-style-meta text-pretty text-study-warning-text">
@@ -452,36 +314,309 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
             </p>
           ) : null}
 
-          <p className="text-[11.5px] leading-snug text-pretty text-study-faint">{STARTER_LICENSE_SUMMARY}</p>
-        </section>
-
-        <footer className="sticky bottom-0 z-10 -mx-5 flex flex-col gap-2.5 border-t panel-divider bg-study-base/95 px-5 py-2.5 backdrop-blur-xs sm:-mx-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
-          <p className="text-style-meta tabular-nums text-study-muted">{selectionSummaryLine}</p>
-          <div className="flex flex-wrap items-center gap-2 sm:justify-end">
-            <Button
-              tone="ghost"
-              disabled={submitting}
-              onClick={() => void finishSetup('skip')}
-              className="max-sm:flex-1"
-            >
-              Skip for now
-            </Button>
+          <div className="flex flex-wrap items-center gap-2.5 pt-1">
             <Button
               tone="primary"
               disabled={submitting || waitingForCatalog || (!library.online && selected !== 'start-empty' && activeChoiceNeedsDownload)}
               onClick={() => void finishSetup('selected')}
-              className="max-sm:flex-1"
+              data-testid="setup-primary-cta"
             >
               {primaryLabel}
             </Button>
+            <Button
+              tone="ghost"
+              disabled={submitting}
+              onClick={() => void finishSetup('skip')}
+            >
+              Skip for now
+            </Button>
           </div>
-        </footer>
 
-        {submitError ? (
-          <p role="alert" className="text-style-meta text-study-danger-text">
-            {submitError}
-          </p>
-        ) : null}
+          {submitError ? (
+            <p role="alert" className="text-style-meta text-study-danger-text">
+              {submitError}
+            </p>
+          ) : null}
+        </section>
+
+        {/* Collapsed Advanced Disclosure */}
+        <section className="overflow-hidden rounded-xl bg-study-surface inset-ring inset-ring-study-ink/10">
+          <button
+            type="button"
+            aria-expanded={customizeOpen}
+            aria-controls="setup-customize-panel"
+            data-testid="setup-customize-toggle"
+            onClick={() => setCustomizeOpen((current) => !current)}
+            className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left text-style-body font-medium text-study-ink transition-colors hover:bg-study-overlay focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-study-accent"
+          >
+            <span>Customize setup</span>
+            <ChevronDownIcon
+              aria-hidden="true"
+              className={mergeClassNames(
+                'size-4 shrink-0 fill-study-muted transition-transform duration-150',
+                customizeOpen && 'rotate-180',
+              )}
+            />
+          </button>
+
+          {customizeOpen ? (
+            <div
+              id="setup-customize-panel"
+              data-testid="setup-customize-panel"
+              className="grid gap-4 border-t border-study-border px-4 py-4"
+            >
+              {/* Starter collection choices (Books only / Start empty / Reader & World Atlas) */}
+              <div className="grid gap-2">
+                <p id="setup-collection-heading" className="text-style-meta font-medium text-study-ink">
+                  Starter collection
+                </p>
+                <div role="radiogroup" aria-labelledby="setup-collection-heading" className="grid gap-2">
+                  {summaries.map((item, index) => {
+                    const isSelected = selected === item.definition.id
+                    const isEmptyChoice = item.definition.id === 'start-empty'
+                    const sizeText = isEmptyChoice
+                      ? 'No downloads'
+                      : item.entries.length > 0
+                        ? `${formatStorageBytes(item.downloadBytes)} download, ${formatStorageBytes(item.diskBytes)} on disk`
+                        : library.loading
+                          ? 'Checking sizes\u2026'
+                          : null
+                    const showTerrainToggle = isSelected && item.definition.id === 'reader-and-atlas'
+
+                    return (
+                      <div
+                        key={item.definition.id}
+                        className={mergeClassNames(
+                          'overflow-hidden rounded-xl bg-study-base transition-colors',
+                          isSelected
+                            ? 'ring-2 ring-study-accent'
+                            : 'inset-ring inset-ring-study-ink/12 hover:bg-study-overlay',
+                        )}
+                      >
+                        <button
+                          ref={(node) => {
+                            optionButtons.current[item.definition.id] = node
+                          }}
+                          type="button"
+                          role="radio"
+                          aria-checked={isSelected}
+                          tabIndex={isSelected ? 0 : -1}
+                          onClick={() => setSelected(item.definition.id)}
+                          onKeyDown={(event) => handleRadioKeyDown(event, index)}
+                          className="flex w-full items-start gap-3 px-3.5 py-2.5 text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-study-accent"
+                        >
+                          <span
+                            aria-hidden="true"
+                            className={mergeClassNames(
+                              'mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full border transition-colors',
+                              isSelected
+                                ? 'border-study-accent bg-study-accent text-study-accent-ink'
+                                : 'border-study-ink/25 bg-study-surface',
+                            )}
+                          >
+                            {isSelected ? <CheckIcon className="size-3 fill-current" /> : null}
+                          </span>
+                          <span className="grid min-w-0 flex-1 gap-0.5">
+                            <span className="flex flex-wrap items-center justify-between gap-2">
+                              <span className="text-style-section leading-snug text-study-ink">
+                                {item.definition.id === 'books-only' ? 'Books only' : item.definition.title}
+                              </span>
+                              {sizeText ? (
+                                <span className="text-style-meta font-medium tabular-nums text-study-muted">{sizeText}</span>
+                              ) : null}
+                            </span>
+                            <span className="text-[12.5px] leading-[1.35] text-pretty text-study-muted">
+                              {item.definition.description}
+                            </span>
+                          </span>
+                        </button>
+
+                        {showTerrainToggle ? (
+                          <div
+                            role="group"
+                            aria-label="Terrain detail and atlas options"
+                            className="grid gap-2 border-t border-study-ink/8 bg-study-elevated/70 px-3.5 py-2.5 sm:pl-10"
+                          >
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <span className="text-style-meta font-medium text-study-text">Atlas size</span>
+                                <button
+                                  type="button"
+                                  aria-pressed={atlasScope === 'full'}
+                                  onClick={() => {
+                                    setAtlasScope('full')
+                                    setTerrainTier('default')
+                                    setIncludeSettlementArt(true)
+                                  }}
+                                  className={mergeClassNames(
+                                    'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors',
+                                    atlasScope === 'full'
+                                      ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                      : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                                  )}
+                                >
+                                  {optionalSizes.fullBytes ? `Complete (${formatStorageBytes(optionalSizes.fullBytes)})` : 'Complete'}
+                                </button>
+                                <button
+                                  type="button"
+                                  aria-pressed={atlasScope === 'core'}
+                                  onClick={() => {
+                                    setAtlasScope('core')
+                                    setTerrainTier('off')
+                                    setIncludeSettlementArt(false)
+                                  }}
+                                  className={mergeClassNames(
+                                    'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors',
+                                    atlasScope === 'core'
+                                      ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                      : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                                  )}
+                                >
+                                  {optionalSizes.coreBytes ? `Core (${formatStorageBytes(optionalSizes.coreBytes)})` : 'Core'}
+                                </button>
+                              </div>
+                              <button
+                                type="button"
+                                aria-pressed={includeSettlementArt}
+                                onClick={() => setIncludeSettlementArt((current) => !current)}
+                                className={mergeClassNames(
+                                  'inline-flex min-h-6 items-center gap-1 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors',
+                                  includeSettlementArt
+                                    ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                    : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                                )}
+                              >
+                                {includeSettlementArt ? <CheckIcon aria-hidden="true" className="size-3 fill-current" /> : null}
+                                {optionalSizes.settlementArt ? `City illustrations (${formatStorageBytes(optionalSizes.settlementArt)})` : 'City illustrations'}
+                              </button>
+                            </div>
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <span className="text-style-meta font-medium text-study-text">Terrain detail</span>
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                {([
+                                  { id: 'default' as const, label: 'Sharp', bytes: optionalSizes.terrainDefault },
+                                  { id: 'low' as const, label: 'Compact', bytes: optionalSizes.terrainLow },
+                                  { id: 'off' as const, label: 'Off', bytes: null },
+                                ]).map((option) => {
+                                  const active = terrainTier === option.id
+                                  return (
+                                    <button
+                                      key={option.id}
+                                      type="button"
+                                      aria-pressed={active}
+                                      onClick={() => setTerrainTier(option.id)}
+                                      className={mergeClassNames(
+                                        'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors',
+                                        active
+                                          ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                          : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                                      )}
+                                    >
+                                      {option.bytes ? `${option.label} (${formatStorageBytes(option.bytes)})` : option.label}
+                                    </button>
+                                  )
+                                })}
+                              </div>
+                            </div>
+                          </div>
+                        ) : null}
+                      </div>
+                    )
+                  })}
+                </div>
+              </div>
+
+              {/* Storage folder overrides */}
+              <div className="grid gap-2 border-t border-study-border pt-3">
+                <p className="text-style-meta font-medium text-study-ink">Storage folders</p>
+                {storageLoading ? (
+                  <p className="text-style-meta text-study-muted">Checking local folders&hellip;</p>
+                ) : storage ? (
+                  <div className="grid gap-2.5">
+                    <div className="grid gap-1">
+                      <label htmlFor="setup-data-folder" className="flex items-center gap-1.5 text-style-meta font-medium text-study-text">
+                        <FolderIcon aria-hidden="true" className="size-3.5 shrink-0 fill-study-muted" />
+                        <span>Data folder</span>
+                      </label>
+                      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center">
+                        <input
+                          id="setup-data-folder"
+                          type="text"
+                          value={dataDirDraft}
+                          onChange={(event) => setDataDirDraft(event.target.value)}
+                          placeholder={storage.dataDir}
+                          className="min-h-8 min-w-0 flex-1 rounded-lg bg-study-base px-2.5 py-1 font-mono text-xs text-study-ink inset-ring inset-ring-study-ink/15 focus:outline-2 focus:outline-study-accent"
+                        />
+                        {hasDesktopPicker ? (
+                          <Button tone="secondary" size="compact" onClick={() => void handleChooseFolder('data')}>
+                            Choose
+                          </Button>
+                        ) : null}
+                      </div>
+                    </div>
+
+                    <div className="grid gap-1">
+                      <label htmlFor="setup-packs-folder" className="flex items-center gap-1.5 text-style-meta font-medium text-study-text">
+                        <FolderIcon aria-hidden="true" className="size-3.5 shrink-0 fill-study-muted" />
+                        <span>Pack store</span>
+                      </label>
+                      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center">
+                        <input
+                          id="setup-packs-folder"
+                          type="text"
+                          value={packsDirDraft}
+                          onChange={(event) => setPacksDirDraft(event.target.value)}
+                          placeholder={storage.packsDir}
+                          className="min-h-8 min-w-0 flex-1 rounded-lg bg-study-base px-2.5 py-1 font-mono text-xs text-study-ink inset-ring inset-ring-study-ink/15 focus:outline-2 focus:outline-study-accent"
+                        />
+                        {hasDesktopPicker ? (
+                          <Button tone="secondary" size="compact" onClick={() => void handleChooseFolder('packs')}>
+                            Choose
+                          </Button>
+                        ) : null}
+                      </div>
+                    </div>
+
+                    {foldersChanged ? (
+                      <div>
+                        <Button
+                          tone="secondary"
+                          size="compact"
+                          disabled={savingFolders}
+                          onClick={() => void handleSaveFolderOverrides()}
+                        >
+                          {savingFolders ? 'Saving\u2026' : 'Save folder changes'}
+                        </Button>
+                      </div>
+                    ) : null}
+                    {folderStatus ? (
+                      <p role="status" className="text-style-meta text-study-muted">
+                        {folderStatus}
+                      </p>
+                    ) : null}
+                  </div>
+                ) : (
+                  <p className="text-style-meta text-study-muted">
+                    {storageError ?? 'Storage folders are managed locally on this device.'}
+                  </p>
+                )}
+              </div>
+
+              {/* Automatic update checks toggle */}
+              <div className="border-t border-study-border pt-3">
+                <Toggle
+                  name="setupAutoAppUpdates"
+                  label="Check for app and security updates"
+                  description="Check minnex.app once a day for app and security updates (sends app version and OS only; no device ID or IP logging)."
+                  checked={autoAppUpdates}
+                  onChange={setAutoAppUpdates}
+                />
+              </div>
+            </div>
+          ) : null}
+        </section>
+
+        <p className="text-[11.5px] leading-snug text-pretty text-study-faint">{STARTER_LICENSE_SUMMARY}</p>
       </main>
     </div>
   )

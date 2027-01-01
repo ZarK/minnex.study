@@ -7,6 +7,7 @@ import { clearRailActivity, setRailActivity } from './components/layout/rail-act
 import { openGlobalSearch } from './components/layout/search-opener'
 import { ShellContext, type OpenOptions, type ShellContextValue, type ShellOrigin, type ShellPlace } from './components/layout/shell-context'
 import { ShellToasts } from './components/layout/ShellToasts'
+import { AppUpdateBanner } from './components/layout/AppUpdateBanner'
 import { showToast } from './components/layout/toast-channel'
 import { NotePane, type NotePaneHandle } from './components/notes/NotePane'
 import { formatOriginLabel, friendlyReferenceLabel } from './components/study/address-display'
@@ -970,6 +971,11 @@ export function StudyApplication() {
     <ShellContext.Provider value={shellValue}>
       {place}
       {dockedNote}
+      {route.view !== 'setup' ? (
+        <AppUpdateBanner
+          onOpenUpdatesSettings={() => stable.openRoute({ view: 'settings', settingsTab: 'updates' })}
+        />
+      ) : null}
       <ShellToasts />
     </ShellContext.Provider>
   )

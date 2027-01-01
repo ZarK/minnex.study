@@ -3,7 +3,10 @@ import { existsSync, lstatSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { DESKTOP_TARGETS, SERVICES_PINS_FORMAT, readServicesPins, serviceTarget } from '@tjalve/minnex-desktop/build'
-import { EXCLUDED_REVIEWED_SOURCE_PATTERNS } from './src/packaged-layout.mjs'
+import {
+  EXCLUDED_REVIEWED_SOURCE_PATTERNS,
+  STARTER_BUNDLED_WORK_NAME_FILES,
+} from './src/packaged-layout.mjs'
 
 export { DESKTOP_TARGETS, SERVICES_PINS_FORMAT, readServicesPins, serviceTarget }
 
@@ -36,19 +39,24 @@ function readPinnedElectronVersion() {
   }
 }
 
+export const DEFAULT_STUDY_UPDATES_FEED_URL = 'https://minnex.app/updates/study'
+
 /**
  * Resolves Stage 0 vs. Stage 1 auto-update configuration for @tjalve/minnex-desktop.
  * Stage 0 evaluation builds set `updates: null` (zero background update requests).
- * Stage 1 public releases enable GitHub / generic feed updates.
+ * Stage 1 public releases enable the signed hybrid-PQC feed at `https://minnex.app/updates/study`.
  */
 export function resolveDesktopUpdatesConfig(env = process.env) {
   const stage = String(env.MINNEX_RELEASE_STAGE ?? '0').trim()
   const feedUrl = String(env.MINNEX_UPDATE_FEED_URL ?? '').trim()
   if (stage !== '1' && !feedUrl) return null
   if (feedUrl) return { url: feedUrl }
-  const owner = String(env.MINNEX_UPDATE_REPO_OWNER ?? 'ZarK').trim() || 'ZarK'
-  const repo = String(env.MINNEX_UPDATE_REPO_NAME ?? 'minnex.study').trim() || 'minnex.study'
-  return { owner, repo }
+  if (String(env.MINNEX_UPDATE_PROVIDER ?? '').trim().toLowerCase() === 'github') {
+    const owner = String(env.MINNEX_UPDATE_REPO_OWNER ?? 'ZarK').trim() || 'ZarK'
+    const repo = String(env.MINNEX_UPDATE_REPO_NAME ?? 'minnex.study').trim() || 'minnex.study'
+    return { owner, repo }
+  }
+  return { url: DEFAULT_STUDY_UPDATES_FEED_URL }
 }
 
 /**
@@ -218,6 +226,11 @@ export function studyExtraResources() {
       filter: ['**/*', ...EXCLUDED_REVIEWED_SOURCE_PATTERNS],
     },
     {
+      from: '../reviewed-sources/work-names',
+      to: 'reviewed-sources/work-names',
+      filter: [...STARTER_BUNDLED_WORK_NAME_FILES],
+    },
+    {
       from: 'build/server-runtime/node_modules',
       to: 'node_modules',
       filter: ['**/*'],
@@ -225,7 +238,7 @@ export function studyExtraResources() {
     {
       from: 'build/server-runtime',
       to: '.',
-      filter: ['package.json', 'THIRD-PARTY-NOTICES.md'],
+      filter: ['package.json', 'THIRD-PARTY-NOTICES.md', 'storage-contract.json'],
     },
   ]
 }
@@ -265,6 +278,7 @@ export function createDesktopReleaseConfig(
     asar: {
       required: [
         'src/main.mjs',
+        'src/app-updates-manager.mjs',
         'src/application-home.mjs',
         'src/ready-line.mjs',
         'node_modules/@tjalve/minnex-desktop/assets/shell-preload.cjs',

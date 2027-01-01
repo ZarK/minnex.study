@@ -4,16 +4,22 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    # The same 14-day age as .npmrc and pnpm-workspace.yaml. The Minnex packages are exempt.
+    # 7-day cooldown paired with ignore-scripts=true + strictDepBuilds: true; minnex-desktop dep-check enforces 14d on high-risk packages.
     cooldown:
-      default-days: 14
+      default-days: 7
       exclude:
         - "@tjalve/*"
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
     # The Node types follow the oldest Node the program supports (engines), not the newest Node.
     ignore:
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 5
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -23,4 +29,8 @@ updates:
       default-days: 14
       exclude:
         - "ZarK/minnex.core"
+    groups:
+      actions:
+        patterns:
+          - "*"
     open-pull-requests-limit: 5

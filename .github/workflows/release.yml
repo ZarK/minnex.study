@@ -60,7 +60,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "24"
       - id: plan
         env:
           INPUT_RUNNER_PROFILE: ${{ inputs.runner-profile }}
@@ -132,16 +132,22 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: f28e9a755ea95571eeebcda981fd888febc5e0d8
+          ref: b68f263cf090a02c93e8c09350697e2d7f82add7
           path: .minnex-core
           persist-credentials: false
-      - name: Install, typecheck, build, and enforce @tjalve/minnex-licenses check
+      - name: Install, typecheck, build, and enforce governance & license gates
         env:
           MINNEX_CORE_DIR: ${{ github.workspace }}/.minnex-core
+          RELEASE_TAG: ${{ needs.plan.outputs.tag }}
+          IS_TAG_RELEASE: ${{ needs.plan.outputs.is-tag-release }}
         run: |
           set -euo pipefail
           (cd .minnex-core && pnpm install --frozen-lockfile --ignore-scripts && pnpm --filter "@tjalve/minnex-licenses..." --filter "@tjalve/minnex-desktop..." build)
           pnpm install --frozen-lockfile --ignore-scripts
+          node "$MINNEX_CORE_DIR/packages/desktop/dist/bin.js" dep-check --repo .
+          if [ -f "releases/${RELEASE_TAG}.json" ] || [ "$IS_TAG_RELEASE" = "true" ]; then
+            node "$MINNEX_CORE_DIR/packages/desktop/dist/bin.js" release-check --tag "$RELEASE_TAG" --repo . --app-dir desktop
+          fi
           (cd desktop && node "$MINNEX_CORE_DIR/packages/desktop/dist/bin.js" fetch-electron)
           pnpm typecheck
           pnpm run desktop:typecheck
@@ -222,7 +228,7 @@ jobs:
           version: "11.13.1"
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "24"
       - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         env:
           # A folder of its own, so newer preinstalled runner SDKs cannot override 10.0.405.
@@ -233,21 +239,21 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: f28e9a755ea95571eeebcda981fd888febc5e0d8
+          ref: b68f263cf090a02c93e8c09350697e2d7f82add7
           path: .minnex-core
           persist-credentials: false
       - name: Checkout minnex.node for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.node
-          ref: bd8ea4c765d048d7c951056d09984697c492a78d
+          ref: 88f0506ab8a0de8f79baa64406cbf29f179872ea
           path: .minnex-node
           persist-credentials: false
       - name: Checkout minnex.user for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.user
-          ref: bb05d21b40105b21f44e31fd4e700a4b843ba621
+          ref: de5eda7dbe483df53af39ca2e3666fc41ed2df8a
           path: .minnex-user
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop and @tjalve/minnex-licenses tools
@@ -431,12 +437,12 @@ jobs:
           version: "11.13.1"
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "24"
       - name: Checkout minnex.core smoke runner (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: f28e9a755ea95571eeebcda981fd888febc5e0d8
+          ref: b68f263cf090a02c93e8c09350697e2d7f82add7
           path: .minnex-core
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop smoke runner
@@ -632,7 +638,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "24"
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           path: collected-artifacts

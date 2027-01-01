@@ -44,13 +44,24 @@ export const REQUIRED_STAGED_PACKAGES = Object.freeze([
   '@tjalve/minnex-node-client',
 ])
 
+import { STARTER_BUNDLED_WORK_NAME_FILES } from '../../desktop/src/packaged-layout.mjs'
+
+const STARTER_WORK_NAME_SET = new Set(STARTER_BUNDLED_WORK_NAME_FILES)
+
 function isExcludedReviewedSource(relativePosixPath) {
-  return (
+  if (
     relativePosixPath.endsWith('.names.tei.xml')
     || relativePosixPath.endsWith('.places.lpf.json')
     || relativePosixPath === 'decisions.jsonl'
     || relativePosixPath.endsWith('/decisions.jsonl')
-  )
+  ) {
+    return true
+  }
+  if (relativePosixPath.startsWith('work-names/') && relativePosixPath.endsWith('.names.json')) {
+    const fileName = relativePosixPath.slice('work-names/'.length)
+    return !STARTER_WORK_NAME_SET.has(fileName)
+  }
+  return false
 }
 
 function findPackageDir(fromDir, packageName) {
@@ -242,6 +253,10 @@ export function stageServerRuntime({
   if (existsSync(noticesSrc)) {
     copyFileSync(noticesSrc, path.join(resolvedOut, 'THIRD-PARTY-NOTICES.md'))
   }
+  const storageContractSrc = path.join(resolvedRepo, 'storage-contract.json')
+  if (existsSync(storageContractSrc)) {
+    copyFileSync(storageContractSrc, path.join(resolvedOut, 'storage-contract.json'))
+  }
 
   assertNoSymlinks(nodeModulesDir)
   for (const required of REQUIRED_STAGED_PACKAGES) {
@@ -284,6 +299,10 @@ export function stageIsolatedServerBundle({
   const noticesSrc = path.join(resolvedRepo, 'THIRD-PARTY-NOTICES.md')
   if (existsSync(noticesSrc)) {
     copyFileSync(noticesSrc, path.join(resolvedOut, 'THIRD-PARTY-NOTICES.md'))
+  }
+  const storageContractSrc = path.join(resolvedRepo, 'storage-contract.json')
+  if (existsSync(storageContractSrc)) {
+    copyFileSync(storageContractSrc, path.join(resolvedOut, 'storage-contract.json'))
   }
 
   const distSrc = path.join(resolvedRepo, 'dist')

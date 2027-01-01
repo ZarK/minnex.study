@@ -168,6 +168,9 @@ export function isHostAdminMutation(method, pathname) {
   if (pathname === '/api/network/pair') return true
   if (pathname.startsWith('/api/network/devices/')) return true
   if (pathname === '/api/storage/clear-tile-cache') return true
+  if (pathname === '/api/storage/delete-migration-backups') return true
+  if (pathname === '/api/storage/locations') return true
+  if (pathname === '/api/app-updates' || pathname.startsWith('/api/app-updates/')) return true
   if (/^\/api\/apps\/[^/]+\/open$/u.test(pathname)) return true
   return false
 }

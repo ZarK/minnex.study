@@ -53,6 +53,10 @@ export interface NetworkStatus {
   enabled: boolean
   gatewayUrl: string | null
   tlsMode: string
+  tlsProtocol: string | null
+  tlsKeyExchangeGroup: string | null
+  postQuantumTlsActive: boolean
+  pairingProtocol: string | null
   trustedByDefault: boolean
   tailscaleEnabled: boolean
   tailscaleOnly: boolean
@@ -184,6 +188,33 @@ export function formatDeviceTimestamp(iso: string | null | undefined): string {
   } catch {
     return iso.slice(0, 16).replace('T', ' ')
   }
+}
+
+/**
+ * Formats a concise, factual transport and pairing security summary from Minnex Node's
+ * `/v1/network/status` fields (for example `TLS 1.3 (X25519MLKEM768), Pairing v2 (SPAKE2 + ML-KEM-768)`).
+ */
+export function formatTransportSecurityLine(status: Pick<
+  NetworkStatus,
+  'tlsProtocol' | 'tlsKeyExchangeGroup' | 'postQuantumTlsActive' | 'pairingProtocol'
+>): string | null {
+  const parts: string[] = []
+  if (status.tlsProtocol) {
+    const tlsLabel = status.tlsProtocol.replace(/^TLSv/i, 'TLS ')
+    parts.push(status.tlsKeyExchangeGroup ? `${tlsLabel} (${status.tlsKeyExchangeGroup})` : tlsLabel)
+  } else if (status.tlsKeyExchangeGroup) {
+    parts.push(`TLS 1.3 (${status.tlsKeyExchangeGroup})`)
+  }
+
+  if (status.pairingProtocol === 'minnex-pair-v2') {
+    parts.push('Pairing v2 (SPAKE2 + ML-KEM-768)')
+  } else if (status.pairingProtocol === 'minnex-pair-v1') {
+    parts.push('Pairing v1 (SPAKE2)')
+  } else if (status.pairingProtocol) {
+    parts.push(`Pairing ${status.pairingProtocol}`)
+  }
+
+  return parts.length > 0 ? parts.join(', ') : null
 }
 
 // --- normalizers ------------------------------------------------------------------------
@@ -319,6 +350,10 @@ export function normalizeNetworkStatus(raw: unknown): NetworkStatus {
     enabled: source.enabled === true || source.allowNetworkAccess === true,
     gatewayUrl: readOptionalString(source.gatewayUrl),
     tlsMode,
+    tlsProtocol: readOptionalString(source.tlsProtocol),
+    tlsKeyExchangeGroup: readOptionalString(source.tlsKeyExchangeGroup),
+    postQuantumTlsActive: source.postQuantumTlsActive === true,
+    pairingProtocol: readOptionalString(source.pairingProtocol),
     trustedByDefault: source.trustedByDefault === true,
     tailscaleEnabled,
     tailscaleOnly,

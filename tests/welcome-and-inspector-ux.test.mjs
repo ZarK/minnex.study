@@ -1,6 +1,6 @@
 // Regression & contract tests for:
-// 1. Above-the-fold FirstRunSetupWorkspace layout (compact 2-column storage strip, integrated terrain
-//    relief selector, sticky-bottom CTA safety net).
+// 1. Above-the-fold FirstRunSetupWorkspace layout ("Bold Defaults, Collapsed Advanced": summary card,
+//    primary Get started button, collapsed Customize setup disclosure with storage folders & terrain).
 // 2. Compact right-pane realm inspector (3-line clamped Wikipedia lead, unified Through time section
 //    combining inline key facts + Borders shown stepper + timeline bar + Follow toggle, single-row
 //    RecordedRulers actions without duplicate footer when active rulers exist).
@@ -55,13 +55,19 @@ function insertTerritory(database, row) {
     .run(row.id, row.min_lon, row.max_lon, row.min_lat, row.max_lat)
 }
 
-test('FirstRunSetupWorkspace uses a compact 2-column storage bar, integrated terrain strip, and sticky CTA footer', async () => {
+test('FirstRunSetupWorkspace uses Bold Defaults above the fold with a collapsed Customize setup disclosure', async () => {
   const setup = await readRepo('src/screens/FirstRunSetupWorkspace.tsx')
-  assert.match(setup, /sm:grid-cols-\[minmax\(0,0\.8fr\)_minmax\(0,1\.2fr\)\]/)
+  assert.match(setup, /Welcome to Minnex Study/)
+  assert.match(setup, /Reader & World Atlas/)
+  assert.match(setup, /'Get started'/)
+  assert.match(setup, /const \[customizeOpen, setCustomizeOpen\] = useState\(false\)/)
+  assert.match(setup, /aria-expanded=\{customizeOpen\}/)
+  assert.match(setup, /Customize setup/)
   assert.match(setup, /Data folder/)
   assert.match(setup, /Pack store/)
+  assert.match(setup, /Terrain detail/)
+  assert.match(setup, /Books only/)
   assert.match(setup, /border-t border-study-ink\/8 bg-study-elevated\/70/)
-  assert.match(setup, /sticky bottom-0/)
   assert.match(setup, /role="radiogroup"/)
   assert.match(setup, /role="radio"/)
 })
