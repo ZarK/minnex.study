@@ -1878,7 +1878,8 @@ function FirstUseEmptyState({ onInstalled, onOpenLibrary }: { onInstalled: () =>
     <EmptyViewPackPrompt
       icon={<BookOpenIcon aria-hidden="true" className="size-9 fill-current" />}
       heading="No books downloaded yet"
-      explanation="Reading is empty because no books are on this device yet. Download a classic work right here or browse the full catalog in Library."
+      explanation="No books on this device yet. Download books from Library to read offline."
+      libraryLabel="Browse Library"
       suggestedPacks={[
         { id: 'arrian-anabasis-of-alexander', note: 'Arrian — Alexander’s campaign, with indexed people, places, and routes' },
         { id: 'odyssey-editions', note: 'Homer — Greek original and two English translations side by side' },

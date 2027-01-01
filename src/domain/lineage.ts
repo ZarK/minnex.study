@@ -113,6 +113,8 @@ export interface LineagePersonRef {
   label: string
   // The source itself calls this relation debated.
   disputed?: boolean
+  // True when this parent-child link is an adoption rather than biological parentage.
+  adopted?: boolean
   // When a Wikidata relative also exists in an installed book, points directly to that Study entity.
   bookEntityId?: string
   workId?: string
@@ -319,6 +321,7 @@ export interface FamilyEdge {
   kind: 'parent-of' | 'partner-of'
   subject: string
   object: string
+  adopted?: boolean
 }
 
 export interface FamilyGraph {
@@ -343,6 +346,7 @@ export interface PlacedPerson extends FamilyPerson {
 export interface FamilyLine {
   key: string
   kind: FamilyEdge['kind']
+  adopted?: boolean
   from: { x: number; y: number }
   to: { x: number; y: number }
 }
@@ -367,16 +371,18 @@ interface Kin {
   parents: Map<string, string[]>
   children: Map<string, string[]>
   partners: Map<string, string[]>
+  adoptedParentPairs: Set<string>
 }
 
 function kinOf(edges: readonly FamilyEdge[], shown: ReadonlySet<string>): Kin {
-  const kin: Kin = { parents: new Map(), children: new Map(), partners: new Map() }
+  const kin: Kin = { parents: new Map(), children: new Map(), partners: new Map(), adoptedParentPairs: new Set() }
   const add = (map: Map<string, string[]>, key: string, value: string) => map.set(key, [...(map.get(key) ?? []), value])
-  for (const { kind, subject, object } of edges) {
+  for (const { kind, subject, object, adopted } of edges) {
     if (!shown.has(subject) || !shown.has(object)) continue
     if (kind === 'parent-of') {
       add(kin.children, subject, object)
       add(kin.parents, object, subject)
+      if (adopted) kin.adoptedParentPairs.add(`${subject}\u0000${object}`)
     } else {
       add(kin.partners, subject, object)
       add(kin.partners, object, subject)
@@ -483,13 +489,14 @@ function generations(people: readonly FamilyPerson[], kin: Kin): Map<string, num
     }
   }
 
-  // Recorded partners plus exact-two-parent co-parents (excluding same-sex adoptive/foster pairs).
+  // Recorded partners plus exact-two-parent biological co-parents (excluding same-sex or adoptive pairs).
   const personById = new Map(people.map((person) => [person.id, person]))
   const matePeers = new Map<string, Set<string>>(people.map((person) => [person.id, new Set(kin.partners.get(person.id) ?? [])]))
-  for (const parents of dagParents.values()) {
-    if (parents.length === 2 && !areSameRecordedSex(personById.get(parents[0])?.sex, personById.get(parents[1])?.sex)) {
-      matePeers.get(parents[0])!.add(parents[1])
-      matePeers.get(parents[1])!.add(parents[0])
+  for (const [childId, parents] of dagParents) {
+    const bioParents = parents.filter((parentId) => !kin.adoptedParentPairs.has(`${parentId}\u0000${childId}`))
+    if (bioParents.length === 2 && !areSameRecordedSex(personById.get(bioParents[0])?.sex, personById.get(bioParents[1])?.sex)) {
+      matePeers.get(bioParents[0])!.add(bioParents[1])
+      matePeers.get(bioParents[1])!.add(bioParents[0])
     }
   }
 

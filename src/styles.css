@@ -512,6 +512,18 @@
   font-optical-sizing: auto;
 }
 
+/* Polytonic and monotonic Greek uppercase vowels in Literata Variable draw leading breathings
+   and accents to the left of x=0 (negative left sidebearing), colliding into the preceding word
+   space (e.g. Odyssey 1.8 "βοῦς Ὑπερίονος Ἠελίοιο"). Compensate via CSS margin with zero extra
+   characters so DOM selection offsets, highlights, entity spans, and copy text remain exact. */
+.grc-leading-mark {
+  margin-inline-start: 0.2em;
+}
+
+.grc-leading-mark-wide {
+  margin-inline-start: 0.34em;
+}
+
 @utility panel-divider {
   border-color: var(--study-divider);
 }

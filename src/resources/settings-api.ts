@@ -563,7 +563,7 @@ export async function fetchAboutInfo(options?: ApiRequestOptions): Promise<About
     const body = (await response.json()) as Partial<AboutInfo>
     return {
       name: typeof body.name === 'string' && body.name.trim().length > 0 ? body.name : 'Minnex Study',
-      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.0',
+      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.1',
       license: typeof body.license === 'string' && body.license.trim().length > 0 ? body.license : 'AGPL-3.0-or-later',
       notices: typeof body.notices === 'string' ? body.notices : '',
     }

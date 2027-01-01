@@ -91,7 +91,7 @@ export function EmptyViewPackPrompt({
       <div className="grid w-full max-w-lg gap-4 rounded-2xl bg-study-surface p-6 text-center shadow-sm inset-ring inset-ring-study-ink/10 sm:p-8">
         {icon ? <div className="mx-auto text-study-dim">{icon}</div> : null}
         <div className="grid gap-1.5">
-          <h2 className="font-serif text-balance text-2xl/8 font-medium text-study-ink">{heading}</h2>
+          <h2 className="text-reading text-balance text-2xl/8 font-medium text-study-ink">{heading}</h2>
           <p className="text-pretty text-style-body text-study-muted">{explanation}</p>
         </div>
 

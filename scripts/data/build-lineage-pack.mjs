@@ -210,6 +210,37 @@ export const NON_PARENTAL_KINSHIP_QIDS = new Set([
   'Q2395679',  // godchild
 ])
 
+// Adoptive kinship qualifiers (P1039 / P3831 / P2868) on Wikidata P22/P25/P40 statements.
+// Kept as parent-of edges with `adopted: true` and listed in the child's `adoptedParentIds`
+// so historical dynastic adoptions (Julius Caesar -> Augustus, Augustus -> Tiberius, etc.)
+// remain clearly distinguished from biological birth.
+export const ADOPTIVE_KINSHIP_QIDS = new Set([
+  'Q61740757',  // adoptive father
+  'Q61740758',  // adoptive mother
+  'Q20746742',  // adoptive parent
+  'Q20746725',  // adopted son
+  'Q20746728',  // adopted daughter
+  'Q25858158',  // adopted child
+  'Q130320631', // adopted stepson
+  'Q130320665', // adopted stepdaughter
+  'Q130320689', // adopted stepchild
+  'Q24175614',  // adopted son-in-law
+  'Q180472',    // adoption
+  'Q6933584',   // mukoyōshi
+  'Q93835610',  // testamentary adoption
+  'Q250358',    // adoption in ancient Rome
+  'Q2317111',   // adoptio
+  'Q3605835',   // adrogatio
+  'Q9160304',   // arrogatio
+  'Q15907733',  // Chinese adoption of children from near relatives
+  'Q17050042',  // Japanese adult adoption
+  'Q4685912',   // adult adoption
+  'Q5965051',   // hānai
+  'Q211346',    // adoptive parent (legacy/alias)
+  'Q29051412',  // adopted child (legacy/alias)
+  'Q11932752',  // adoption qualifier (legacy/alias)
+])
+
 const SEX_MALE_QID = 'Q6581097'
 const SEX_FEMALE_QID = 'Q6581072'
 
@@ -263,23 +294,42 @@ export function digest(entity) {
   }
   const hasNonParentalKinship = (statement) => (statement.qualifiers?.P1039 ?? [])
     .some((snak) => NON_PARENTAL_KINSHIP_QIDS.has(itemOf(snak)))
+  const hasAdoptiveKinship = (statement) => ['P1039', 'P3831', 'P2868'].some((prop) => (
+    (statement.qualifiers?.[prop] ?? []).some((snak) => ADOPTIVE_KINSHIP_QIDS.has(itemOf(snak)))
+  ))
+  const bestRankedTime = (property) => {
+    const times = ranked(property)
+      .map((statement) => timeOf(statement.mainsnak))
+      .filter((value) => year(value) !== null)
+    if (times.length === 0) return null
+    return times.sort((left, right) => right.precision - left.precision)[0]
+  }
   const coord = ranked('P625').map((statement) => statement.mainsnak?.datavalue?.value).find(isEarthPoint)
   const point = coord ? [coord.longitude, coord.latitude] : null
   const sex = compactSexFromP21(ranked('P21').map((statement) => itemOf(statement.mainsnak)).filter(Boolean))
+  const fatherStatements = statements('P22').filter((statement) => !hasNonParentalKinship(statement))
+  const motherStatements = statements('P25').filter((statement) => !hasNonParentalKinship(statement))
+  const childStatements = statements('P40').filter((statement) => !hasNonParentalKinship(statement))
+  const adoptedFathers = fatherStatements.filter(hasAdoptiveKinship).map((statement) => itemOf(statement.mainsnak)).filter(Boolean)
+  const adoptedMothers = motherStatements.filter(hasAdoptiveKinship).map((statement) => itemOf(statement.mainsnak)).filter(Boolean)
+  const adoptedChildren = childStatements.filter(hasAdoptiveKinship).map((statement) => itemOf(statement.mainsnak)).filter(Boolean)
   return {
     revision: entity.lastrevid,
     label: pickLabel(entity.labels, entity.sitelinks),
     enwiki: entity.sitelinks?.enwiki?.title ?? null,
     human: statements('P31').some((statement) => itemOf(statement.mainsnak) === 'Q5'),
     ...(sex ? { sex } : {}),
-    born: statements('P569').map((statement) => timeOf(statement.mainsnak))[0] ?? null,
-    died: statements('P570').map((statement) => timeOf(statement.mainsnak))[0] ?? null,
+    born: bestRankedTime('P569'),
+    died: bestRankedTime('P570'),
     birthplace: ranked('P19').map((statement) => itemOf(statement.mainsnak)).filter(Boolean)[0] ?? null,
     deathplace: ranked('P20').map((statement) => itemOf(statement.mainsnak)).filter(Boolean)[0] ?? null,
     ...(point ? { point } : {}),
-    fathers: statements('P22').filter((statement) => !hasNonParentalKinship(statement)).map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
-    mothers: statements('P25').filter((statement) => !hasNonParentalKinship(statement)).map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
-    children: statements('P40').filter((statement) => !hasNonParentalKinship(statement)).map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
+    fathers: fatherStatements.map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
+    mothers: motherStatements.map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
+    children: childStatements.map((statement) => itemOf(statement.mainsnak)).filter(Boolean),
+    ...(adoptedFathers.length ? { adoptedFathers } : {}),
+    ...(adoptedMothers.length ? { adoptedMothers } : {}),
+    ...(adoptedChildren.length ? { adoptedChildren } : {}),
     spouses: statements('P26').map((statement) => ({
       id: itemOf(statement.mainsnak),
       start: timeOf(qualifier(statement, 'P580')),
@@ -448,6 +498,7 @@ export function applyPackHygiene(basePack, { officeLabels = {}, personPlaces = {
       ...(deathplace ? { deathplace } : {}),
       ...(person.houses?.length ? { houses: person.houses } : {}),
       ...(person.citizenOf?.length ? { citizenOf: person.citizenOf } : {}),
+      ...(person.adoptedParentIds?.length ? { adoptedParentIds: [...new Set(person.adoptedParentIds)].sort() } : {}),
     }
     people[id] = record
   }
@@ -462,10 +513,15 @@ export function applyPackHygiene(basePack, { officeLabels = {}, personPlaces = {
       return next
     })
   const validEdges = edges.filter((e) => Boolean(people[e.subject] && people[e.object]))
-  for (const person of Object.values(people)) {
+  const validEdgeKeys = new Set(validEdges.filter((e) => e.kind === 'parent-of').map((e) => `${e.subject}|${e.object}`))
+  for (const [id, person] of Object.entries(people)) {
     if (person.houses) {
       person.houses = person.houses.filter((h) => Boolean(houses[h]))
       if (person.houses.length === 0) delete person.houses
+    }
+    if (person.adoptedParentIds) {
+      person.adoptedParentIds = person.adoptedParentIds.filter((pid) => validEdgeKeys.has(`${pid}|${id}`))
+      if (person.adoptedParentIds.length === 0) delete person.adoptedParentIds
     }
   }
 
@@ -490,6 +546,471 @@ export function applyPackHygiene(basePack, { officeLabels = {}, personPlaces = {
     people,
     tenures: validTenures,
     edges: validEdges,
+  }
+}
+
+/** Coarse astronomical year interval covered by a Wikidata date precision. */
+export function coarseDateBounds(date) {
+  if (!date || typeof date.year !== 'number') return null
+  const { year: y, precision } = date
+  if (precision === 8) {
+    if (y > 0) {
+      const decade = Math.floor(y / 10) * 10
+      return { min: decade, max: decade + 9 }
+    }
+    const bce = 1 - y
+    const decade = Math.floor(bce / 10) * 10
+    return { min: 1 - (decade + 9), max: Math.min(0, 1 - decade) }
+  }
+  if (precision === 7) {
+    if (y > 0) {
+      const century = Math.ceil(y / 100)
+      return { min: (century - 1) * 100 + 1, max: century * 100 }
+    }
+    const century = Math.ceil((1 - y) / 100)
+    return { min: 1 - century * 100, max: -((century - 1) * 100) || 0 }
+  }
+  return { min: y, max: y }
+}
+
+/** True when birth and death cannot overlap chronologically or exhibit a >200-year BCE/CE sign flip. */
+export function isStrictImpossibleLife(born, died) {
+  if (!born || !died) return false
+  const b = coarseDateBounds(born)
+  const d = coarseDateBounds(died)
+  return d.max < b.min || d.min - b.max > 200
+}
+
+/**
+ * Checks biological chronological plausibility of a non-adopted parent -> child pair.
+ * Returns violation tags (empty when chronologically plausible):
+ * - 'under13': parent under 13 at child's recorded birth year
+ * - 'motherOver55': female parent over 55 at child's recorded birth year
+ * - 'fatherOver85': male/unknown parent over 85 at child's recorded birth year
+ * - 'afterMotherDeath': child born after female parent's recorded death year
+ * - 'afterFatherDeath': child born >1 year after male/unknown parent's recorded death year
+ */
+export function parentChildChronologyViolations(parent, child) {
+  if (!parent || !child) return []
+  const violations = []
+  if (parent.born && child.born) {
+    const age = child.born.year - parent.born.year
+    if (age < 13) violations.push('under13')
+    if (parent.sex === 'f' && age > 55) violations.push('motherOver55')
+    if (parent.sex !== 'f' && age > 85) violations.push('fatherOver85')
+  }
+  if (parent.died && child.born) {
+    if (parent.sex === 'f' && child.born.year > parent.died.year) violations.push('afterMotherDeath')
+    if (parent.sex !== 'f' && child.born.year > parent.died.year + 1) violations.push('afterFatherDeath')
+  }
+  return violations
+}
+
+function parseWikidataAuditTime(statement) {
+  if (!statement?.time || !Number.isFinite(statement.precision) || statement.precision < 7) return null
+  const match = String(statement.time).match(/^([+-]?)(\d+)-/u)
+  if (!match) return null
+  const rawY = (match[1] === '-' ? -1 : 1) * Number(match[2])
+  // wbgetentities JSON encodes BCE without year 0 (-0063 = 63 BCE = astro -62) and carries `circa`.
+  // Blazegraph SPARQL encodes precision >= 9 in ISO-8601 astro years (-0118 = 119 BCE) and precision 7/8 raw.
+  const fromWb = 'circa' in statement
+  const astroY = fromWb ? (rawY < 0 ? rawY + 1 : rawY) : (rawY < 0 && statement.precision < 9 ? rawY + 1 : rawY)
+  return {
+    year: astroY,
+    precision: statement.precision,
+    rank: statement.rank ?? 'normal',
+    uncertain: Boolean(statement.earliest || statement.latest || (statement.circa?.length ?? 0) > 0),
+  }
+}
+
+/**
+ * Reconciles adoptive parentage and global biological parent-child chronological plausibility
+ * across an entire lineage pack:
+ * - Stage 0: Marks adoptive parent-of edges (`edge.adopted = true`, `person.adoptedParentIds`) and drops non-parental edges.
+ * - Stage 1: Reconciles multi-statement / preferred-rank Wikidata P569/P570 dates and fixes strictly impossible lifespans.
+ * - Stage 2: Prunes clearly bogus / reversed high-confidence biological parent-of edges (deprecated statements,
+ *            severe duplicate same-sex contradictions, exact reversed generations, exact post-mortem births).
+ * - Stage 3: Precision- and conflict-weighted clearing of remaining irreconcilable coarse/conflicting biological dates
+ *            until zero biological parent-child chronology anomalies remain.
+ */
+export function reconcileLineagePack(basePack, { adoptiveParentChildEdges = new Set(), droppedParentChildEdges = new Set(), wikidataClaims = {} } = {}) {
+  const adoptSet = adoptiveParentChildEdges instanceof Set ? adoptiveParentChildEdges : new Set(adoptiveParentChildEdges)
+  const dropSet = droppedParentChildEdges instanceof Set ? droppedParentChildEdges : new Set(droppedParentChildEdges)
+
+  // Deep-clone mutable people & edges.
+  const people = {}
+  for (const [id, person] of Object.entries(basePack.people ?? {})) {
+    people[id] = {
+      ...person,
+      ...(person.born ? { born: { ...person.born } } : {}),
+      ...(person.died ? { died: { ...person.died } } : {}),
+    }
+    delete people[id].adoptedParentIds
+  }
+
+  // Also absorb any adoptive P1039/P3831/P2868 markers present in wikidataClaims.
+  for (const [qid, claim] of Object.entries(wikidataClaims)) {
+    for (const st of [...(claim?.p22 ?? []), ...(claim?.p25 ?? [])]) {
+      const qualifiers = [...(st.p1039 ?? []), ...(st.p3831 ?? []), ...(st.p2868 ?? [])]
+      if (qualifiers.some((q) => ADOPTIVE_KINSHIP_QIDS.has(q))) adoptSet.add(`${st.id}|${qid}`)
+      if ((st.p1039 ?? []).some((q) => NON_PARENTAL_KINSHIP_QIDS.has(q))) dropSet.add(`${st.id}|${qid}`)
+    }
+    for (const st of (claim?.p40 ?? [])) {
+      const qualifiers = [...(st.p1039 ?? []), ...(st.p3831 ?? []), ...(st.p2868 ?? [])]
+      if (qualifiers.some((q) => ADOPTIVE_KINSHIP_QIDS.has(q))) adoptSet.add(`${qid}|${st.id}`)
+      if ((st.p1039 ?? []).some((q) => NON_PARENTAL_KINSHIP_QIDS.has(q))) dropSet.add(`${qid}|${st.id}`)
+    }
+  }
+
+  const edges = []
+  for (const edge of basePack.edges ?? []) {
+    if (edge.kind === 'parent-of') {
+      const key = `${edge.subject}|${edge.object}`
+      if (dropSet.has(key)) continue
+      const isAdopted = Boolean(edge.adopted || adoptSet.has(key))
+      edges.push(isAdopted ? { ...edge, adopted: true } : { kind: edge.kind, subject: edge.subject, object: edge.object })
+    } else {
+      edges.push({ ...edge })
+    }
+  }
+
+  const parentEdges = edges.filter((e) => e.kind === 'parent-of')
+  const droppedMask = new WeakSet()
+
+  const tenuresByPerson = new Map()
+  for (const t of basePack.tenures ?? []) {
+    if (!tenuresByPerson.has(t.person)) tenuresByPerson.set(t.person, [])
+    tenuresByPerson.get(t.person).push(t)
+  }
+
+  const bioParentsOf = new Map()
+  const bioChildrenOf = new Map()
+  const rebuildBioAdj = () => {
+    bioParentsOf.clear()
+    bioChildrenOf.clear()
+    for (const e of parentEdges) {
+      if (e.adopted || droppedMask.has(e)) continue
+      if (!bioParentsOf.has(e.object)) bioParentsOf.set(e.object, [])
+      bioParentsOf.get(e.object).push(e.subject)
+      if (!bioChildrenOf.has(e.subject)) bioChildrenOf.set(e.subject, [])
+      bioChildrenOf.get(e.subject).push(e.object)
+    }
+  }
+  rebuildBioAdj()
+
+  // Measure baseline anomalies (after Stage 0 adoption tagging).
+  const baseline = {
+    adoptiveEdges: parentEdges.filter((e) => e.adopted).length,
+    strictImpossibleLives: 0,
+    bioViolatingEdges: 0,
+    under13: 0,
+    motherOver55: 0,
+    fatherOver85: 0,
+    afterMotherDeath: 0,
+    afterFatherDeath: 0,
+  }
+  for (const p of Object.values(people)) {
+    if (isStrictImpossibleLife(p.born, p.died)) baseline.strictImpossibleLives += 1
+  }
+  for (const e of parentEdges) {
+    if (e.adopted) continue
+    const v = parentChildChronologyViolations(people[e.subject], people[e.object])
+    if (v.length > 0) {
+      baseline.bioViolatingEdges += 1
+      for (const tag of v) baseline[tag] += 1
+    }
+  }
+
+  const personConflictScore = (id, born, died) => {
+    const probe = { ...people[id], born, died }
+    let score = 0
+    if (isStrictImpossibleLife(born, died)) score += 10
+    for (const t of (tenuresByPerson.get(id) ?? [])) {
+      if (born && t.start && born.year > t.start.year) score += 4
+      if (died && t.start && died.year < t.start.year - 1) score += 4
+      if (died && t.end && died.year < t.end.year - 1) score += 3
+    }
+    for (const pid of (bioParentsOf.get(id) ?? [])) score += parentChildChronologyViolations(people[pid], probe).length * 2
+    for (const cid of (bioChildrenOf.get(id) ?? [])) score += parentChildChronologyViolations(probe, people[cid]).length * 2
+    return score
+  }
+
+  // Stage 1: Reconcile multi-statement / preferred-rank P569 & P570 from Wikidata claims.
+  let reconciledBorn = 0
+  let reconciledDied = 0
+  let preferredUpgraded = 0
+  for (let pass = 0; pass < 3; pass += 1) {
+    let changed = 0
+    for (const [id, ent] of Object.entries(wikidataClaims)) {
+      const p = people[id]
+      if (!p) continue
+      for (const [prop, field] of [['p569', 'born'], ['p570', 'died']]) {
+        const candidates = (ent?.[prop] ?? []).map(parseWikidataAuditTime).filter(Boolean)
+        if (candidates.length === 0) continue
+        const curScore = personConflictScore(id, p.born, p.died)
+        let best = null
+        let bestScore = curScore
+        for (const cand of candidates) {
+          const cur = p[field]
+          if (cur && cur.year === cand.year && cur.precision === cand.precision) continue
+          const nextBorn = field === 'born' ? { year: cand.year, precision: cand.precision } : p.born
+          const nextDied = field === 'died' ? { year: cand.year, precision: cand.precision } : p.died
+          const s = personConflictScore(id, nextBorn, nextDied)
+          if (s < bestScore) {
+            bestScore = s
+            best = cand
+          } else if (s === bestScore && s === 0 && cand.rank === 'preferred' && (!cur || cand.precision > cur.precision)) {
+            if (!best || cand.precision > best.precision) best = cand
+          }
+        }
+        if (best) {
+          p[field] = { year: best.year, precision: best.precision }
+          if (curScore === 0) preferredUpgraded += 1
+          else if (field === 'born') reconciledBorn += 1
+          else reconciledDied += 1
+          changed += 1
+        }
+      }
+    }
+    if (changed === 0) break
+  }
+
+  // Stage 1b: Resolve strictly impossible individual lifespans (born > died beyond precision bounds, or >200y sign flips).
+  let fixedImpossibleLives = 0
+  for (const [id, p] of Object.entries(people)) {
+    if (!isStrictImpossibleLife(p.born, p.died)) continue
+    const dropBornScore = personConflictScore(id, undefined, p.died)
+    const dropDiedScore = personConflictScore(id, p.born, undefined)
+    // A BCE/CE sign flip on ancient rulers typically leaves `born` in BCE and `died` accidentally positive CE.
+    const likelySignFlipDied = p.born.year < -500 && p.died.year > 500
+    if (likelySignFlipDied) {
+      delete p.died
+    } else if (p.born.precision < p.died.precision) {
+      delete p.born
+    } else if (p.died.precision < p.born.precision) {
+      delete p.died
+    } else if (dropBornScore <= dropDiedScore) {
+      delete p.born
+    } else {
+      delete p.died
+    }
+    fixedImpossibleLives += 1
+  }
+
+  const hasUncertainDate = (id, prop) => {
+    const ent = wikidataClaims[id]
+    if (!ent) return false
+    const field = prop === 'p569' ? people[id]?.born : people[id]?.died
+    if (!field) return false
+    return (ent[prop] ?? []).some((st) => {
+      const parsed = parseWikidataAuditTime(st)
+      return parsed && parsed.year === field.year && parsed.uncertain
+    })
+  }
+
+  const fieldConflictCount = (id, field) => {
+    const p = people[id]
+    let count = 0
+    if (field === 'born') {
+      for (const pid of (bioParentsOf.get(id) ?? [])) {
+        if (parentChildChronologyViolations(people[pid], p).length > 0) count += 1
+      }
+      for (const cid of (bioChildrenOf.get(id) ?? [])) {
+        const v = parentChildChronologyViolations(p, people[cid])
+        if (v.includes('under13') || v.includes('motherOver55') || v.includes('fatherOver85')) count += 1
+      }
+    } else {
+      for (const cid of (bioChildrenOf.get(id) ?? [])) {
+        const v = parentChildChronologyViolations(p, people[cid])
+        if (v.includes('afterMotherDeath') || v.includes('afterFatherDeath')) count += 1
+      }
+    }
+    return count
+  }
+
+  // Stage 2: Prune verified bogus / reversed high-confidence biological parent-of edges.
+  const prunedBogusEdges = []
+  for (const e of parentEdges) {
+    if (e.adopted || droppedMask.has(e)) continue
+    const par = people[e.subject]
+    const chi = people[e.object]
+    const v = parentChildChronologyViolations(par, chi)
+    if (v.length === 0) continue
+
+    const chiEnt = wikidataClaims[e.object]
+    const parentProp = par.sex === 'f' ? 'p25' : 'p22'
+    const stForEdge = (chiEnt?.[parentProp] ?? []).find((s) => s.id === e.subject)
+    const isDeprecatedParent = stForEdge?.rank === 'deprecated'
+
+    const sameSexPeers = (bioParentsOf.get(e.object) ?? []).filter((pid) => pid !== e.subject && par.sex && people[pid]?.sex === par.sex)
+    const hasValidSameSexPeer = sameSexPeers.some((pid) => people[pid]?.born && chi.born && parentChildChronologyViolations(people[pid], chi).length === 0)
+    const severeP9Duplicate = hasValidSameSexPeer && (
+      (par.born?.precision >= 9 && chi.born?.precision >= 9 && (chi.born.year - par.born.year < 5 || chi.born.year - par.born.year > 95))
+      || (par.died?.precision >= 9 && chi.born?.precision >= 9 && chi.born.year > par.died.year + 3)
+    )
+
+    const parBornV = fieldConflictCount(e.subject, 'born')
+    const parDiedV = fieldConflictCount(e.subject, 'died')
+    const chiBornV = fieldConflictCount(e.object, 'born')
+
+    let reason = null
+    if (isDeprecatedParent) {
+      reason = 'deprecated-parent-statement'
+    } else if (severeP9Duplicate) {
+      reason = 'duplicate-same-sex-contradiction'
+    } else {
+      const reversedExact = par.born?.precision >= 10 && chi.born?.precision >= 10
+        && chi.born.year < par.born.year
+        && parBornV === 1 && chiBornV === 1
+        && !hasUncertainDate(e.subject, 'p569') && !hasUncertainDate(e.object, 'p569')
+      const bothFullExactUnder10 = par.born?.precision >= 10 && par.died?.precision >= 10
+        && chi.born?.precision >= 10 && chi.died?.precision >= 10
+        && chi.born.year - par.born.year < 10
+        && parBornV === 1 && chiBornV === 1
+        && !hasUncertainDate(e.subject, 'p569') && !hasUncertainDate(e.object, 'p569')
+      const exactPostMortem = par.died?.precision >= 10 && chi.born?.precision >= 10
+        && chi.born.year > par.died.year + 3
+        && parDiedV === 1 && chiBornV === 1
+        && ((par.born?.precision >= 9 && chi.died?.precision >= 10) || par.sex === 'f')
+        && !hasUncertainDate(e.subject, 'p570') && !hasUncertainDate(e.object, 'p569')
+      if (reversedExact) reason = 'exact-reversed-generation'
+      else if (bothFullExactUnder10) reason = 'exact-full-lifespan-under10'
+      else if (exactPostMortem) reason = 'exact-post-mortem'
+    }
+
+    if (reason) {
+      droppedMask.add(e)
+      prunedBogusEdges.push({ reason, subject: e.subject, object: e.object })
+    }
+  }
+  rebuildBioAdj()
+
+  // Stage 3: Fast incremental precision- & conflict-weighted clearing until 0 biological violations remain.
+  const validCorroborations = (id, field) => {
+    const p = people[id]
+    let ok = 0
+    if (field === 'born') {
+      for (const pid of (bioParentsOf.get(id) ?? [])) {
+        if (people[pid]?.born && p.born && parentChildChronologyViolations(people[pid], p).length === 0) ok += 1
+      }
+      for (const cid of (bioChildrenOf.get(id) ?? [])) {
+        if (people[cid]?.born && p.born && parentChildChronologyViolations(p, people[cid]).length === 0) ok += 1
+      }
+      for (const t of (tenuresByPerson.get(id) ?? [])) {
+        if (t.start && p.born && t.start.year >= p.born.year + 10 && t.start.year <= p.born.year + 95) ok += 2
+      }
+    } else {
+      for (const cid of (bioChildrenOf.get(id) ?? [])) {
+        if (people[cid]?.born && p.died && parentChildChronologyViolations(p, people[cid]).length === 0) ok += 1
+      }
+      for (const t of (tenuresByPerson.get(id) ?? [])) {
+        if (t.end && p.died && Math.abs(p.died.year - t.end.year) <= 50 && p.died.year >= t.end.year - 1) ok += 2
+      }
+    }
+    return ok
+  }
+
+  const clearPriority = (id, field) => {
+    const p = people[id]
+    const d = p?.[field]
+    if (!d) return -1e9
+    const conflicts = fieldConflictCount(id, field)
+    if (conflicts === 0) return -1e9
+    const precBonus = d.precision === 7 ? 1000 : d.precision === 8 ? 600 : d.precision === 9 ? 200 : d.precision === 10 ? 50 : 0
+    const uncertainBonus = hasUncertainDate(id, field === 'born' ? 'p569' : 'p570') ? 80 : 0
+    const corrob = validCorroborations(id, field)
+    const rulerPenalty = (tenuresByPerson.get(id)?.length ?? 0) > 0 ? -60 : 0
+    return precBonus + uncertainBonus + conflicts * 120 - corrob * 35 + rulerPenalty
+  }
+
+  // Track active violating edges incrementally so each iteration is fast O(violating) instead of O(94k).
+  let activeViolating = parentEdges.filter((e) => !e.adopted && !droppedMask.has(e) && parentChildChronologyViolations(people[e.subject], people[e.object]).length > 0)
+  let clearedBorn = 0
+  let clearedDied = 0
+  const clearedByPrecision = {}
+
+  while (activeViolating.length > 0) {
+    const candidates = new Set()
+    for (const e of activeViolating) {
+      const v = parentChildChronologyViolations(people[e.subject], people[e.object])
+      if (v.includes('under13') || v.includes('motherOver55') || v.includes('fatherOver85')) {
+        candidates.add(`${e.subject}|born`)
+        candidates.add(`${e.object}|born`)
+      }
+      if (v.includes('afterMotherDeath') || v.includes('afterFatherDeath')) {
+        candidates.add(`${e.subject}|died`)
+        candidates.add(`${e.object}|born`)
+      }
+    }
+    let bestKey = null
+    let bestPri = -1e9
+    for (const key of candidates) {
+      const [id, field] = key.split('|')
+      const pri = clearPriority(id, field)
+      if (pri > bestPri || (pri === bestPri && key < bestKey)) {
+        bestPri = pri
+        bestKey = key
+      }
+    }
+    if (!bestKey) break
+    const [id, field] = bestKey.split('|')
+    const old = people[id][field]
+    const pKey = `${field}_p${old.precision}`
+    clearedByPrecision[pKey] = (clearedByPrecision[pKey] ?? 0) + 1
+    delete people[id][field]
+    if (field === 'born') clearedBorn += 1
+    else clearedDied += 1
+    activeViolating = activeViolating.filter((e) => parentChildChronologyViolations(people[e.subject], people[e.object]).length > 0)
+  }
+
+  // Finalize edges and attach sorted `adoptedParentIds` on every adopted child record.
+  const finalEdges = edges.filter((e) => !droppedMask.has(e))
+  const adoptedParentsByChild = new Map()
+  for (const e of finalEdges) {
+    if (e.kind === 'parent-of' && e.adopted) {
+      if (!adoptedParentsByChild.has(e.object)) adoptedParentsByChild.set(e.object, new Set())
+      adoptedParentsByChild.get(e.object).add(e.subject)
+    }
+  }
+  for (const [childId, parentSet] of adoptedParentsByChild) {
+    if (people[childId]) people[childId].adoptedParentIds = [...parentSet].sort()
+  }
+
+  let remainingBioViolations = 0
+  for (const e of finalEdges) {
+    if (e.kind !== 'parent-of' || e.adopted) continue
+    if (parentChildChronologyViolations(people[e.subject], people[e.object]).length > 0) remainingBioViolations += 1
+  }
+  let remainingImpossibleLives = 0
+  for (const p of Object.values(people)) {
+    if (isStrictImpossibleLife(p.born, p.died)) remainingImpossibleLives += 1
+  }
+
+  const nextPack = {
+    ...basePack,
+    builtAt: new Date().toISOString(),
+    people,
+    edges: finalEdges.sort((left, right) => `${left.kind}${left.subject}${left.object}`.localeCompare(`${right.kind}${right.subject}${right.object}`)),
+  }
+
+  return {
+    pack: nextPack,
+    report: {
+      baseline,
+      adoptiveEdgesMarked: finalEdges.filter((e) => e.kind === 'parent-of' && e.adopted).length,
+      adoptedChildrenTagged: adoptedParentsByChild.size,
+      reconciledBorn,
+      reconciledDied,
+      preferredUpgraded,
+      fixedImpossibleLives,
+      prunedBogusEdgesCount: prunedBogusEdges.length,
+      prunedBogusEdges,
+      clearedBorn,
+      clearedDied,
+      clearedByPrecision,
+      remainingBioViolations,
+      remainingImpossibleLives,
+    },
   }
 }
 
@@ -1710,12 +2231,19 @@ const tenureKey = new Set()
 
 for (const id of [...people].sort()) {
   const person = cache.entities[id]
-  for (const parent of [...person.fathers, ...person.mothers]) addEdge('parent-of', parent, id)
+  const adoptedParentSet = new Set([...(person.adoptedFathers ?? []), ...(person.adoptedMothers ?? [])])
+  const adoptedChildSet = new Set(person.adoptedChildren ?? [])
+  for (const parent of [...person.fathers, ...person.mothers]) {
+    addEdge('parent-of', parent, id, adoptedParentSet.has(parent) ? { adopted: true } : {})
+  }
   // A person's own father and mother outrank a parent's list of children, which can name someone
   // else's child: Harald Grenske's lists Harald Hardrada, whose own record says Sigurd Syr.
   for (const child of person.children) {
     const own = cache.entities[child]
-    if (!(own?.fathers.length > 0 && own?.mothers.length > 0) || [...own.fathers, ...own.mothers].includes(id)) addEdge('parent-of', id, child)
+    if (!(own?.fathers.length > 0 && own?.mothers.length > 0) || [...own.fathers, ...own.mothers].includes(id)) {
+      const childAdoptedParents = new Set([...(own?.adoptedFathers ?? []), ...(own?.adoptedMothers ?? [])])
+      addEdge('parent-of', id, child, (adoptedChildSet.has(child) || childAdoptedParents.has(id)) ? { adopted: true } : {})
+    }
   }
   for (const spouse of person.spouses) {
     const [left, right] = [id, spouse.id].sort()
@@ -1805,7 +2333,7 @@ for (const id of [...people].sort()) {
   peopleRecords[id] = buildPersonRecord(person, { houses, places, citizenOf: citizenOf(id) })
 }
 
-const pack = {
+const rawPack = {
   schemaVersion: 1,
   source: 'Wikidata',
   license: 'CC0-1.0',
@@ -1819,8 +2347,9 @@ const pack = {
   tenures: keptTenures,
   edges: edges.sort((left, right) => `${left.kind}${left.subject}${left.object}`.localeCompare(`${right.kind}${right.subject}${right.object}`)),
 }
+const { pack } = reconcileLineagePack(rawPack)
 fs.writeFileSync(outputPath, gzipSync(`${JSON.stringify(pack)}\n`, { level: 9 }))
-console.log(`${Object.keys(offices).length} offices, ${Object.keys(peopleRecords).length} people, ${Object.keys(places).length} places, ${keptTenures.length} tenures, ${edges.length} edges`)
+console.log(`${Object.keys(offices).length} offices, ${Object.keys(peopleRecords).length} people, ${Object.keys(places).length} places, ${keptTenures.length} tenures, ${pack.edges.length} edges`)
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {

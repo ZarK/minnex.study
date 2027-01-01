@@ -5521,10 +5521,10 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary, requestedLiveOverlay = fa
     }
   }
 
-  const idleHeading = requestedLiveOverlay ? 'OpenHistoricalMap needs the base map' : 'No map packs downloaded yet'
+  const idleHeading = requestedLiveOverlay ? 'OpenHistoricalMap needs the base map' : 'World history atlas'
   const idleDescription = requestedLiveOverlay
     ? `OpenHistoricalMap adds online historical roads, rivers, and towns on top of the World history map${fullSize ? ` (${fullSize})` : ''}. Download the base map to open it.`
-    : `Atlas is empty until you download the World history map${fullSize ? ` (${fullSize})` : ''} for offline borders, realms, and places across time.`
+    : `Download the World history map to explore borders, cities, and places across time.${fullSize ? ` (${fullSize})` : ''}`
   const primaryButtonLabel = requestedLiveOverlay
     ? (downloadSize ? `Download World history map & open · ${downloadSize}` : 'Download World history map & open')
     : (downloadSize ? `Download World history map · ${downloadSize}` : 'Download World history map')
