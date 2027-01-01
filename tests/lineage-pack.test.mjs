@@ -28,7 +28,7 @@ import { validateLineagePack } from '../server/validators.mjs'
 const resource = releaseResourceCatalog.find((candidate) => candidate.id === 'lineage')
 const bytes = readFileSync(new URL(`../${resource.assets[0].reviewedSource}`, import.meta.url))
 const pack = JSON.parse(gunzipSync(bytes).toString('utf8'))
-const REBUILT_PACK_URL = new URL('../reviewed-sources/lineage/wikidata-lineage-2026-12-31.json.gz', import.meta.url)
+const REBUILT_PACK_URL = new URL('../reviewed-sources/lineage/wikidata-lineage-2027-01-01.json.gz', import.meta.url)
 
 const line = (office, from, to) => officeSuccession(pack, office, { from, to }).holders
 

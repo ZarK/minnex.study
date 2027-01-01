@@ -1,4 +1,4 @@
-import { BookOpenIcon, GlobeAltIcon } from '@heroicons/react/16/solid'
+import { BookOpenIcon, GlobeAltIcon, UsersIcon } from '@heroicons/react/16/solid'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react'
 
 import { appendAll } from '../../domain/array-safe.ts'
@@ -9,6 +9,7 @@ import { nodeInitials, nodeKindStyle } from '../../components/graph/relationship
 import { ApplicationShell, WorkspaceHeader } from '../../components/layout'
 import { useShell } from '../../components/layout/shell-context'
 import { useTextScale } from '../../components/layout/text-scale'
+import { EmptyViewPackPrompt } from '../../components/library/EmptyViewPackPrompt'
 import { mergeClassNames } from '../../components/merge-class-names'
 import { Button, Medallion, SearchField } from '../../components/primitives'
 import { friendlyReferenceLabel } from '../../components/study/address-display'
@@ -530,15 +531,22 @@ export function PeopleHome({ onNavigate, onRequestApplied, onShowOnMap, requeste
   if (nothingInstalled) {
     return (
       <ApplicationShell header={header} inspector={null}>
-        <section className="grid min-h-full place-items-center px-6 py-12 text-center">
-          <div className="grid max-w-md justify-items-center gap-4">
-            <h2 className="font-serif text-balance text-xl font-medium text-study-ink">No people or places yet</h2>
-            <p className="text-pretty text-style-body text-study-muted">
-              Download books with indexed names or the Rulers and families pack from Library.
-            </p>
-            <Button tone="primary" onClick={() => shell.navigate('library')}>Browse Library</Button>
-          </div>
-        </section>
+        <EmptyViewPackPrompt
+          icon={<UsersIcon aria-hidden="true" className="size-9 fill-current" />}
+          heading="No people or places yet"
+          explanation="People & places lists everyone named in your downloaded books. Download books with indexed names or the Rulers and families pack from Library."
+          libraryLabel="Browse Library"
+          suggestedPacks={[
+            { id: 'arrian-anabasis-of-alexander' },
+            { id: 'odyssey-editions' },
+            { id: 'lineage' },
+          ]}
+          onInstalled={() => {
+            void corpora.reload()
+            setAttempt((value) => value + 1)
+          }}
+          onOpenLibrary={(item) => shell.openRoute(item ? { view: 'library', libraryItem: item } : { view: 'library', libraryTab: 'get' })}
+        />
       </ApplicationShell>
     )
   }

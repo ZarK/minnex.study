@@ -916,8 +916,8 @@ function HourglassCanvas({
         : mark !== null
           ? houseEdgeColour(mark)
           : 'color-mix(in srgb, var(--color-study-ink) 40%, transparent)'
-      const dashed = link.debated || link.secondaryPartner || link.kind === 'partner-rail' || link.kind === 'sibling-rail'
-      const label = link.debated ? 'debated' : undefined
+      const dashed = link.debated || link.adopted || link.secondaryPartner || link.kind === 'partner-rail' || link.kind === 'sibling-rail'
+      const label = link.debated && link.adopted ? 'adopted · debated' : link.adopted ? 'adopted' : link.debated ? 'debated' : undefined
 
       return {
         id: link.id,
@@ -933,13 +933,15 @@ function HourglassCanvas({
           ? {
               label,
               labelStyle: { fontSize: 10, fill: 'var(--color-study-muted)' },
-              labelBgStyle: { fill: 'var(--color-study-elevated)' },
+              labelBgStyle: { fill: 'var(--color-study-elevated)', fillOpacity: 0.92 },
+              labelBgPadding: [4, 2] as [number, number],
+              labelBgBorderRadius: 4,
             }
           : {}),
         style: {
           stroke,
           strokeWidth: isFocalCouple ? 2 : mark !== null ? 1.85 : 1.5,
-          ...(dashed ? { strokeDasharray: link.debated ? '5 4' : '3 3' } : {}),
+          ...(dashed ? { strokeDasharray: link.adopted ? '6 4' : link.debated ? '5 4' : '3 3' } : {}),
           opacity: edgeDimmed(link) ? 0.38 : 1,
         },
       }

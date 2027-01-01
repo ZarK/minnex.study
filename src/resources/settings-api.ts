@@ -146,6 +146,38 @@ export const TERRAIN_RELIEF_TIER_IDS = {
 } as const
 
 export type TerrainReliefTier = keyof typeof TERRAIN_RELIEF_TIER_IDS
+export type StarterTerrainOption = TerrainReliefTier | 'off'
+export type StarterAtlasScope = 'full' | 'core'
+
+export interface StarterAtlasOptions {
+  scope: StarterAtlasScope
+  terrainTier: StarterTerrainOption
+  includeSettlementArt: boolean
+}
+
+export const SETTLEMENT_ART_RESOURCE_ID = 'world-settlement-art'
+
+// Lightweight ~160 MB Core Atlas + Rulers + Instant Index + Classic Books subset so new
+// readers who skip the 1.1 GB full starter set still get an instant offline map, rulers &
+// family trees, cities, and classic books right away.
+export const CORE_ATLAS_PACK_IDS = [
+  'world-history-atlas',
+  'wikidata-realms',
+  'world-settlements',
+  'lineage',
+  'world-atlas-index',
+] as const
+
+export const CORE_STARTER_BOOK_PACK_IDS = [
+  'arrian-anabasis-of-alexander',
+  'beowulf',
+  'beowulf-ang',
+  'eiriks-saga-rauda',
+  'eiriks-saga-rauda-nob',
+  'eiriks-saga-rauda-non',
+  'travels-of-marco-polo-yule',
+  'three-musketeers',
+] as const
 
 // Ordered so lightweight core historical border, realm, settlement, ruler, landmark,
 // and pre-built index packs finish FIRST (enabling the globe in seconds) before heavy
@@ -531,7 +563,7 @@ export async function fetchAboutInfo(options?: ApiRequestOptions): Promise<About
     const body = (await response.json()) as Partial<AboutInfo>
     return {
       name: typeof body.name === 'string' && body.name.trim().length > 0 ? body.name : 'Minnex Study',
-      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.0',
+      version: typeof body.version === 'string' && body.version.trim().length > 0 ? body.version : '0.9.1',
       license: typeof body.license === 'string' && body.license.trim().length > 0 ? body.license : 'AGPL-3.0-or-later',
       notices: typeof body.notices === 'string' ? body.notices : '',
     }
@@ -635,6 +667,29 @@ export function starterCollectionWithTerrainTier(
     resourceIds: definition.resourceIds.map((id) => (
       id === TERRAIN_RELIEF_TIER_IDS.default || id === TERRAIN_RELIEF_TIER_IDS.low ? targetId : id
     )),
+  }
+}
+
+export function applyStarterAtlasOptions(
+  definition: StarterCollectionDefinition,
+  options: StarterAtlasOptions,
+): StarterCollectionDefinition {
+  if (definition.id !== 'reader-and-atlas') return definition
+  const baseIds = options.scope === 'core'
+    ? [...CORE_ATLAS_PACK_IDS, ...CORE_STARTER_BOOK_PACK_IDS]
+    : definition.resourceIds.filter(
+        (id) =>
+          id !== TERRAIN_RELIEF_TIER_IDS.default
+          && id !== TERRAIN_RELIEF_TIER_IDS.low
+          && id !== SETTLEMENT_ART_RESOURCE_ID,
+      )
+  const extras: string[] = []
+  if (options.terrainTier === 'default') extras.push(TERRAIN_RELIEF_TIER_IDS.default)
+  else if (options.terrainTier === 'low') extras.push(TERRAIN_RELIEF_TIER_IDS.low)
+  if (options.includeSettlementArt) extras.push(SETTLEMENT_ART_RESOURCE_ID)
+  return {
+    ...definition,
+    resourceIds: [...baseIds, ...extras],
   }
 }
 

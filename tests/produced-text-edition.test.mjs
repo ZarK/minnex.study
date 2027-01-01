@@ -104,7 +104,7 @@ test('the text is served from the public release and the copy in the repository 
   assert.ok(asset)
   assert.equal(resource.assets.length, namesAsset ? 2 : 1)
   assert.equal(asset.url, 'https://github.com/minnexapp/study-packs/releases/download/texts-2026-12-15/kransen.txt')
-  assert.deepEqual(asset.allowedRedirectHosts, ['objects.githubusercontent.com', 'release-assets.githubusercontent.com'])
+  assert.deepEqual(asset.allowedRedirectHosts, ['objects.githubusercontent.com', 'release-assets.githubusercontent.com', '*.githubusercontent.com'])
   assert.equal(asset.reviewedSource, 'reviewed-sources/produced-texts/kransen/kransen.txt')
   const bytes = readFileSync(new URL(`../${asset.reviewedSource}`, import.meta.url))
   assert.equal(bytes.length, asset.bytes)

@@ -12,6 +12,11 @@ import {
   partitionTestFiles,
   selectShard,
 } from '../scripts/release/run-test-shard.mjs'
+import { WORK_NAME_PINS } from '../server/corpus/work-name-pins.mjs'
+import {
+  STANDARDS_SHARD_COUNT,
+  partitionWorkNamePins,
+} from './helpers/work-names-standards-shard.mjs'
 
 const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -68,7 +73,24 @@ test('4-way sharding is deterministic and separates heavy suites onto distinct s
   const standardsShard = shardOf('tests/work-names-standards.test.mjs')
   assert.ok(standardsShard >= 1 && standardsShard <= 4)
 
-  // The TEI/LPF standards suite must not share a shard with other major heavy suites.
+  // The four TEI/LPF standards shard files must each land on a distinct CI shard (1..4).
+  const standardsShardFiles = [
+    'tests/work-names-standards.test.mjs',
+    'tests/work-names-standards-shard-2.test.mjs',
+    'tests/work-names-standards-shard-3.test.mjs',
+    'tests/work-names-standards-shard-4.test.mjs',
+  ]
+  const assignedStandardsShards = new Set(standardsShardFiles.map(shardOf))
+  assert.equal(assignedStandardsShards.size, 4, 'All 4 work-names-standards shard files must run on separate CI shards')
+
+  // The union of the 4 work-names-standards pack shards must equal 100% of WORK_NAME_PINS.
+  const packShards = partitionWorkNamePins(STANDARDS_SHARD_COUNT)
+  assert.equal(packShards.length, 4)
+  const packUnion = packShards.flatMap((bucket) => bucket.workIds)
+  assert.equal(new Set(packUnion).size, packUnion.length)
+  assert.deepEqual(packUnion.sort(), Object.keys(WORK_NAME_PINS).sort())
+
+  // The primary TEI/LPF standards suite must not share a shard with other major heavy suites.
   for (const heavy of [
     'tests/resource-acquisition.test.mjs',
     'tests/study-surfaces.test.mjs',

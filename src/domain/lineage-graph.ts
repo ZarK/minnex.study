@@ -33,6 +33,8 @@ export interface TreeRecord {
   houses: readonly TreeHouse[]
   ruled: boolean
   parents: readonly string[]
+  // Subset of `parents` whose parent-child link is adoptive rather than biological.
+  adoptedParents?: readonly string[]
   children: readonly string[]
   partners: readonly string[]
   // Brothers and sisters as a source records them, shared parents or not (the books give them).
@@ -86,6 +88,8 @@ export interface GraphLink {
   kind: 'couple' | 'descent' | 'sibling'
   // The source calls this tie debated.
   debated: boolean
+  // True when this descent link represents adoption rather than biological parentage.
+  adopted?: boolean
   // A descent line runs down to this height, along, and down to the child: one channel per parent or
   // couple, so lines of different families do not share a stretch.
   channelY?: number
@@ -287,16 +291,18 @@ export function extractGraphTopology(
   const partnerPairs = new Set<string>()
   const descent = new Set<string>()
   for (const record of records.values()) {
+    const adoptedSet = new Set(record.adoptedParents ?? [])
     for (const parent of record.parents) {
       if (loaded.has(parent) && !descent.has(`${parent}${SEPARATOR}${record.id}`)) {
         descent.add(`${parent}${SEPARATOR}${record.id}`)
-        allEdges.push({ kind: 'parent-of', subject: parent, object: record.id })
+        allEdges.push({ kind: 'parent-of', subject: parent, object: record.id, ...(adoptedSet.has(parent) ? { adopted: true } : {}) })
       }
     }
     for (const child of record.children) {
       if (loaded.has(child) && !descent.has(`${record.id}${SEPARATOR}${child}`)) {
         descent.add(`${record.id}${SEPARATOR}${child}`)
-        allEdges.push({ kind: 'parent-of', subject: record.id, object: child })
+        const childAdopted = Boolean(records.get(child)?.adoptedParents?.includes(record.id))
+        allEdges.push({ kind: 'parent-of', subject: record.id, object: child, ...(childAdopted ? { adopted: true } : {}) })
       }
     }
     for (const partner of record.partners) {
@@ -339,22 +345,28 @@ export function extractGraphTopology(
   const singleParentChildren = new Map<string, string[]>()
   const rawSingleParentLinks: { parent: string; child: string }[] = []
 
+  const isAdopted = (parentId: string, childId: string) => Boolean(records.get(childId)?.adoptedParents?.includes(parentId))
+
   for (const [child, parentSet] of parentsOf) {
     const parents = [...parentSet].sort()
-    if (parents.length === 1) {
-      rawSingleParentLinks.push({ parent: parents[0], child })
-      singleParentChildren.set(parents[0], [...(singleParentChildren.get(parents[0]) ?? []), child])
-      continue
+    const bioParents = parents.filter((parentId) => !isAdopted(parentId, child))
+    const adoptiveParents = parents.filter((parentId) => isAdopted(parentId, child))
+
+    // Never merge an adoptive parent with a biological parent into a shared solid couple-descent
+    // line (e.g. Augustus [adoptive] + Livia [biological] -> Tiberius): keep biological couples
+    // separate from adoptive parent-child links so adoption always renders clearly dashed.
+    let couple: readonly [string, string] | undefined
+    if (bioParents.length >= 2) {
+      const recordedBio = bioParents.flatMap((one, index) => bioParents.slice(index + 1).filter((other) => partnerPairs.has(pairKey(one, other))).map((other) => [one, other] as const))[0]
+      const inferredBio = !recordedBio && bioParents.length === 2
+        && areOppositeRecordedSex(records.get(bioParents[0])?.sex, records.get(bioParents[1])?.sex)
+        ? ([bioParents[0], bioParents[1]] as const)
+        : undefined
+      couple = recordedBio ?? inferredBio
+    } else if (bioParents.length === 0 && adoptiveParents.length >= 2) {
+      couple = adoptiveParents.flatMap((one, index) => adoptiveParents.slice(index + 1).filter((other) => partnerPairs.has(pairKey(one, other))).map((other) => [one, other] as const))[0]
     }
-    const recorded = parents.flatMap((one, index) => parents.slice(index + 1).filter((other) => partnerPairs.has(pairKey(one, other))).map((other) => [one, other] as const))[0]
-    // Only infer an unrecorded co-parent couple union when a child has exactly 2 parents of
-    // opposite recorded sex (male + female) — never pair two kings, biological + adoptive fathers,
-    // or unknown-sex unrecorded co-parents into a marriage ring.
-    const inferred = !recorded && parents.length === 2
-      && areOppositeRecordedSex(records.get(parents[0])?.sex, records.get(parents[1])?.sex)
-      ? ([parents[0], parents[1]] as const)
-      : undefined
-    const couple = recorded ?? inferred
+
     if (!couple) {
       for (const parent of parents) {
         rawSingleParentLinks.push({ parent, child })
@@ -981,9 +993,12 @@ export function finalizePlacedGraph(
     }
   }
 
+  const isAdoptedLink = (parentId: string, childId: string) => Boolean(records.get(childId)?.adoptedParents?.includes(parentId))
+
   for (const { parent, child } of topology.singleParentLinks) {
     if (!placed.has(parent) || !placed.has(child)) continue
-    links.push(attachRoute({ id: joinIds('d', parent, child), from: parent, to: child, kind: 'descent', debated: debated(parent, child) }))
+    const adopted = isAdoptedLink(parent, child)
+    links.push(attachRoute({ id: joinIds('d', parent, child), from: parent, to: child, kind: 'descent', debated: debated(parent, child), ...(adopted ? { adopted: true } : {}) }))
   }
 
   const unions: GraphUnion[] = []
@@ -1001,7 +1016,8 @@ export function finalizePlacedGraph(
     )
     for (const child of topology.unionChildren.get(key) ?? []) {
       if (!placed.has(child)) continue
-      links.push(attachRoute({ id: joinIds('d', id, child), from: id, to: child, kind: 'descent', debated: debated(one, child) || debated(other, child) }))
+      const adopted = isAdoptedLink(one, child) && isAdoptedLink(other, child)
+      links.push(attachRoute({ id: joinIds('d', id, child), from: id, to: child, kind: 'descent', debated: debated(one, child) || debated(other, child), ...(adopted ? { adopted: true } : {}) }))
     }
   }
 
@@ -1116,11 +1132,17 @@ export async function loadUnseenRelatives(
 }
 
 /** A person's relatives of one kind for a list: the names that are loaded, and how many are not. */
-export function namedRelatives(record: TreeRecord, relation: Relation, records: ReadonlyMap<string, TreeRecord>): { named: { id: string; label: string; debated: boolean }[]; unnamed: number } {
+export function namedRelatives(record: TreeRecord, relation: Relation, records: ReadonlyMap<string, TreeRecord>): { named: { id: string; label: string; debated: boolean; adopted?: boolean }[]; unnamed: number } {
   const ids = relativesOf(record, relation)
   const named = ids.flatMap((id) => {
     const found = records.get(id)
-    return found ? [{ id, label: found.label, debated: Boolean(record.disputed?.includes(id) || found.disputed?.includes(record.id)) }] : []
+    if (!found) return []
+    const adopted = relation === 'parents'
+      ? Boolean(record.adoptedParents?.includes(id))
+      : relation === 'children'
+        ? Boolean(found.adoptedParents?.includes(record.id))
+        : false
+    return [{ id, label: found.label, debated: Boolean(record.disputed?.includes(id) || found.disputed?.includes(record.id)), ...(adopted ? { adopted: true } : {}) }]
   })
   return { named, unnamed: ids.length - named.length }
 }

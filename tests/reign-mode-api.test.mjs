@@ -732,8 +732,14 @@ test('installed predecessor lineage and wikidata-realms packs verify cleanly aga
   assert.ok(prev30Contract, '2026-12-30 lineage asset contract must be accepted as predecessor')
   assert.equal(prev30Contract.lineagePredecessorMatch, true)
 
+  // 0.9.0 predecessor (2026-12-31 -> 2027-01-01)
+  const prev31Assets = [{ id: 'wikidata-lineage', kind: 'download', name: 'wikidata-lineage-2026-12-31.json.gz' }]
+  const prev31Contract = classifyInstalledAssetContract(resource, prev31Assets, '2026-12-31')
+  assert.ok(prev31Contract, '2026-12-31 lineage asset contract must be accepted as predecessor')
+  assert.equal(prev31Contract.lineagePredecessorMatch, true)
+
   // Current published version must NOT match predecessor path (enforces exact catalog hash)
-  const currentAssets = [{ id: 'wikidata-lineage', kind: 'download', name: 'wikidata-lineage-2026-12-31.json.gz' }]
+  const currentAssets = [{ id: 'wikidata-lineage', kind: 'download', name: 'wikidata-lineage-2027-01-01.json.gz' }]
   const currentContract = classifyInstalledAssetContract(resource, currentAssets, resource.publishedVersion)
   assert.ok(currentContract)
   assert.equal(currentContract.lineagePredecessorMatch, undefined)

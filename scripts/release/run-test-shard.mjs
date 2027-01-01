@@ -25,7 +25,10 @@ export const PER_FILE_BASE_WEIGHT = 15_000
  * Keeps corpus/WASM/live-server suites balanced across separate shards.
  */
 export const SLOW_SUITE_WEIGHTS = Object.freeze({
-  'tests/work-names-standards.test.mjs': 8_000_000,
+  'tests/work-names-standards.test.mjs': 10_000_000,
+  'tests/work-names-standards-shard-2.test.mjs': 2_500_000,
+  'tests/work-names-standards-shard-3.test.mjs': 2_500_000,
+  'tests/work-names-standards-shard-4.test.mjs': 2_500_000,
   'tests/resource-acquisition.test.mjs': 1_500_000,
   'tests/study-surfaces.test.mjs': 1_500_000,
   'tests/lineage-reign-umbrella.test.mjs': 900_000,

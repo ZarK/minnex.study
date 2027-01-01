@@ -2767,3 +2767,73 @@ test('Exact anchor hijack guard: Planchet’s St. Omer is never hijacked by dist
     { title: 'Euphrates', subtitle: 'Euphrates · Tigris' },
   )
 })
+
+test('Chronology guards: Stage 1 never hijacked by post-departure return (Thermopylae after Thrace) and isolated early spikes defer to primary campaign presence (Ephesus before Cappadocia)', () => {
+  const PELOPONNESUS = place('chr-pelop', 'Peloponnesus', 'approximate', [22.3, 37.4], { spatialRole: 'region', containerKeys: ['greece'] })
+  const THRACE = place('chr-thrace', 'Thrace', 'approximate', [26.0, 42.0], { spatialRole: 'region', containerKeys: ['thrace'] })
+  const THERMOPYLAE = place('chr-thermopylae', 'Thermopylae', 'exact', [22.54, 38.80], { spatialRole: 'site', containerKeys: ['greece'] })
+  const EPHESUS = place('chr-ephesus', 'Ephesus', 'exact', [27.34, 37.94], { spatialRole: 'site', containerKeys: ['turkey'] })
+  const HALICARNASSUS = place('chr-hali', 'Halicarnassus', 'exact', [27.42, 37.04], { spatialRole: 'site', containerKeys: ['turkey'] })
+  const CAPPADOCIA = place('chr-cappadocia', 'Cappadocia', 'approximate', [34.84, 38.67], { spatialRole: 'region', containerKeys: ['turkey'] })
+  const TYRE = place('chr-tyre', 'Tyre', 'exact', [35.2, 33.3], { spatialRole: 'site', containerKeys: ['lebanon'] })
+  const ALEXANDRIA = place('chr-alexandria', 'Alexandria', 'exact', [29.9, 31.2], { spatialRole: 'site', containerKeys: ['egypt'] })
+  const LIBYA = place('chr-libya', 'Libya', 'approximate', [17.0, 27.0], { spatialRole: 'country', containerKeys: ['libya'] })
+  const BABYLON = place('chr-babylon', 'Babylon', 'exact', [44.42, 32.54], { spatialRole: 'site', containerKeys: ['iraq'] })
+  const BACTRA = place('chr-bactra', 'Bactra', 'exact', [66.9, 36.77], { spatialRole: 'site', containerKeys: ['afghanistan'] })
+  const INDUS = place('chr-indus', 'Indus', 'approximate', [71.2, 31.8], { spatialRole: 'river', containerKeys: ['india'] })
+
+  // 1) Peloponnesus (1.1.2) -> Thrace (1.1.3) -> Thermopylae (1.7.3) -> isolated early Cappadocia spike (1.16.2)
+  //    -> Ephesus (1.17) -> Halicarnassus (1.20) -> Cappadocia primary arrival (2.4) -> Tyre -> Alexandria -> Libya -> Babylon -> Bactra -> Indus.
+  const campaign = makeEntityView([
+    { place: PELOPONNESUS, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: THRACE, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: THERMOPYLAE, bookId: 'ARRIAN', relationRole: 'passes-through' },
+    { place: THRACE, bookId: 'ARRIAN', relationRole: 'located-at' },
+    { place: CAPPADOCIA, bookId: 'ARRIAN', relationRole: 'located-at' }, // isolated early spike!
+    { place: EPHESUS, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: HALICARNASSUS, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: EPHESUS, bookId: 'ARRIAN', relationRole: 'located-at' },
+    { place: CAPPADOCIA, bookId: 'ARRIAN', relationRole: 'arrived-at' }, // true campaign arrival!
+    { place: CAPPADOCIA, bookId: 'ARRIAN', relationRole: 'located-at' },
+    { place: TYRE, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: ALEXANDRIA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: LIBYA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: BABYLON, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: BACTRA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: INDUS, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+  ], { title: 'Alexander' })
+
+  const g = simplifyJourneyGraph(campaign)
+  const names = g.nodes.map((n) => n.anchorPlace.name)
+  assert.equal(names[0], 'Peloponnesus', 'Stage 1 must remain Peloponnesus (never hijacked by post-departure Thermopylae)')
+  assert.equal(names.includes('Thermopylae'), false, 'Post-departure Thermopylae folds under Stage 1 rather than inverting before Thrace')
+  assert.ok(names.indexOf('Thrace') > names.indexOf('Peloponnesus'), 'Thrace follows Peloponnesus')
+  const ephesusIdx = names.indexOf('Ephesus')
+  const cappadociaIdx = names.indexOf('Cappadocia')
+  assert.ok(ephesusIdx >= 0 && cappadociaIdx >= 0, `Both Ephesus and Cappadocia must be primary stages, got ${JSON.stringify(names)}`)
+  assert.ok(ephesusIdx < cappadociaIdx, `Ephesus (${ephesusIdx + 1}) must precede Cappadocia (${cappadociaIdx + 1}), got ${JSON.stringify(names)}`)
+  assert.ok(cappadociaIdx < names.indexOf('Tyre'), 'Cappadocia must precede Tyre')
+  assertStrictSingleBookLinearChain(g, 'alexander-chronology')
+  assertArrivalZoomClean(campaign, 'alexander-chronology')
+  assertZeroReciprocalAndLinearAtAllZooms(campaign, [null, 1, 5])
+
+  // 2) Rule 4b border-river crossing: bare country followed by a border river and then a finer
+  //    site/river inside that country (`Bactra -> India -> Indus(river) -> Hydaspes(in India)`)
+  //    folds the phantom country centroid onto Hydaspes without jumping over foreign countries.
+  const INDIA = place('chr-india', 'India', 'approximate', [84.59, 25.56], { spatialRole: 'country', containerKeys: ['india'] })
+  const INDUS_DELTA = place('chr-indus-delta', 'Indus', 'approximate', [67.43, 23.99], { spatialRole: 'river', containerKeys: ['pakistan'] })
+  const HYDASPES = place('chr-hydaspes', 'Hydaspes', 'approximate', [75.25, 33.53], { spatialRole: 'river', containerKeys: ['india'] })
+  const riverBorder = makeEntityView([
+    { place: PELOPONNESUS, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: BABYLON, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: BACTRA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: INDIA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: INDUS_DELTA, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+    { place: HYDASPES, bookId: 'ARRIAN', relationRole: 'arrived-at' },
+  ], { title: 'Alexander border river' })
+  const rg = simplifyJourneyGraph(riverBorder)
+  const rNames = rg.nodes.map((n) => n.anchorPlace.name)
+  assert.equal(rNames.includes('India'), false, `Phantom bare-country India must fold into Hydaspes across border river Indus, got ${JSON.stringify(rNames)}`)
+  assert.ok(rNames.includes('Indus') && rNames.includes('Hydaspes'))
+  assertStrictSingleBookLinearChain(rg, 'alexander-border-river')
+})

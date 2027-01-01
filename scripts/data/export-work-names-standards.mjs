@@ -107,13 +107,11 @@ export async function validateTei(standards, documents) {
     ? rawBuckets
     : rawBuckets > maxWorkers
       ? Math.ceil(rawBuckets / maxWorkers) * maxWorkers
-      : totalBytes > 32 * 1024 * 1024
-        ? Math.min(documents.length, maxWorkers * 2)
-        : rawBuckets
+      : rawBuckets
   const bucketCount = Math.min(alignedBuckets, documents.length)
   const docCost = (doc) => {
     const mb = doc.xml.length / (1024 * 1024)
-    return (mb ** 4) + 0.5 * mb
+    return 0.11 * (mb ** 4) + 0.5 * mb
   }
   const maxBucketBytes = 32 * 1024 * 1024
   const buckets = Array.from({ length: bucketCount }, () => ({ cost: 0, bytes: 0, docs: [] }))

@@ -341,8 +341,13 @@ test('staged packaged server boots cleanly in an isolated scratch directory with
   const scratchRoot = await mkdtemp(join(tmpdir(), 'minnex-study-isolated-'))
   const stagedDir = join(scratchRoot, 'resources')
   const scratchHome = join(scratchRoot, 'home')
+  let child = null
   context.after(async () => {
-    await rm(scratchRoot, { recursive: true, force: true })
+    try {
+      if (child) await stopChildCleanly(child)
+    } finally {
+      await rm(scratchRoot, { recursive: true, force: true })
+    }
   })
 
   const bundle = stageIsolatedServerBundle({
@@ -363,14 +368,11 @@ test('staged packaged server boots cleanly in an isolated scratch directory with
 
   // Spawn the staged server from outside the repository so Node cannot fall back to repo node_modules.
   const env = studyEnv(scratchHome, { PORT: '0' })
-  const child = spawn(process.execPath, [bundle.serverEntry], {
+  child = spawn(process.execPath, [bundle.serverEntry], {
     cwd: stagedDir,
     env,
     stdio: ['ignore', 'pipe', 'pipe'],
     windowsHide: true,
-  })
-  context.after(async () => {
-    await stopChildCleanly(child)
   })
 
   const ready = await waitForReady(child)
@@ -423,18 +425,21 @@ function waitForReady(child, timeoutMs = 15_000) {
 }
 
 async function stopChildCleanly(child) {
-  if (child.exitCode !== null || child.signalCode !== null) return
-  await new Promise((resolveExit) => {
-    const timer = setTimeout(() => {
-      try { child.kill('SIGKILL') } catch { /* ignore */ }
-      resolveExit()
-    }, 5_000)
-    child.once('exit', () => {
-      clearTimeout(timer)
-      resolveExit()
+  if (child.exitCode === null && child.signalCode === null) {
+    await new Promise((resolveExit) => {
+      const timer = setTimeout(() => {
+        try { child.kill('SIGKILL') } catch { /* ignore */ }
+        resolveExit()
+      }, 5_000)
+      child.once('exit', () => {
+        clearTimeout(timer)
+        resolveExit()
+      })
+      try { child.kill('SIGTERM') } catch { resolveExit() }
     })
-    try { child.kill('SIGTERM') } catch { resolveExit() }
-  })
+  }
+  child.stdout?.destroy()
+  child.stderr?.destroy()
 }
 
 async function walkRelativeFiles(rootDir, base = '') {

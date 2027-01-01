@@ -35,6 +35,7 @@ const {
   hasTag,
   noteHasPlaceOnMap,
   noteMatchesFilter,
+  notesCountLabel,
   originLines,
   readEntries,
   sameShelf,
@@ -199,4 +200,13 @@ test('the retired note views and collected-link controls are gone', async () => 
   const editor = await read('components/notes/NoteEditor.tsx')
   assert.match(editor, /registerOpenNoteEditor\(/, 'the editor takes lines added from elsewhere')
   assert.doesNotMatch(editor, /insertLink:/, 'no insert-at-the-end entry point')
+})
+
+test('notesCountLabel keeps the Notes list counter consistent with an open unsaved draft row', () => {
+  assert.equal(notesCountLabel(0, true), '1 draft')
+  assert.equal(notesCountLabel(1, true), '1 note · 1 draft')
+  assert.equal(notesCountLabel(3, true), '3 notes · 1 draft')
+  assert.equal(notesCountLabel(0, false), '0 notes')
+  assert.equal(notesCountLabel(1, false), '1 note')
+  assert.equal(notesCountLabel(12, false), '12 notes')
 })

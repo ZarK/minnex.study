@@ -246,6 +246,10 @@ const GEO_CONTAINER_OF_RE = /\b(?:in|at|to|into|unto|vnto|from|on|upon|near|neer
 // Bare "of <Place>" immediately before the place span (epithets, titles, possessives).
 const PLAIN_OF_RE = /\bof\s+(?:the\s+)?$/iu
 
+// Office-holder / origin epithets ("governor of Cappadocia", "viceroy of Lydia", "satrap of Phrygia")
+// naming someone else's domain rather than asserting the subject's physical presence in that place.
+const OFFICE_TITLE_EPITHET_OF_RE = /\b(?:viceroy|satrap|governor|king|queen|emperor|empress|prince|princess|duke|duchess|marquis|marquess|count|countess|earl|baron|lord|lady|bishop|archbishop|patriarch|ruler|tyrant|monarch|sovereign|chief|chieftain|commander|general|admiral|envoy|ambassador|delegate|exile|exiles|native|natives|citizen|citizens|inhabitant|inhabitants|mercenary|mercenaries)\s+of\s+(?:the\s+)?$/iu
+
 // Superlatives & idioms that mention a region without asserting presence ("in all Egypt").
 const SUPERLATIVE_IN_RE = /\bin\s+all\s+(?:the\s+)?$/iu
 
@@ -505,10 +509,26 @@ export function scoreEntityPlaceInUnit(input) {
   const maxChars = input.maxExcerptChars ?? 240
 
   // 1. Pre-processed v3 / Bible relation pack wins with zero runtime LLM cost.
+  //    Guard against noisy non-high-confidence `located-at` claims where EVERY mention of the
+  //    place in the paragraph is strictly an office-holder or origin epithet (e.g. "Mithrobuzanes,
+  //    governor of Cappadocia" at the Battle of the Granicus), never the subject's physical site.
   if (input.relation && ALL_RELATION_ROLES.has(input.relation.role)) {
-    const role = input.relation.role
+    let role = input.relation.role
     const frame = input.relation.frame ?? 'current'
     const seq = Number.isInteger(input.relation.seq) && input.relation.seq >= 1 ? input.relation.seq : null
+    if (
+      role === 'located-at'
+      && input.relation.confidence !== 'high'
+      && text.length > 0
+      && placeSpans.length > 0
+      && placeSpans.every((span) => {
+        const sent = sentenceForOffset(sentences, span.start)
+        const before = text.slice(Math.max(sent?.start ?? 0, span.start - 48), span.start)
+        return OFFICE_TITLE_EPITHET_OF_RE.test(before) && !GEO_CONTAINER_OF_RE.test(before)
+      })
+    ) {
+      role = 'mentioned-with'
+    }
     const isPhysical = PHYSICAL_RELATION_ROLES.has(role)
     const isPresent = isPhysical && (frame === 'current' || (frame === 'flashback' && Boolean(input.promoteFlashback)))
     const presenceTier = isPresent ? 'present' : 'mentioned'

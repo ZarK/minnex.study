@@ -67,6 +67,8 @@ export function studyLayout(paths) {
   return {
     ...paths,
     library: join(paths.data, 'library'),
+    studyLogs: join(paths.data, 'logs'),
+    studyLogFile: join(paths.data, 'logs', 'study.log'),
     preferences: join(paths.data, 'preferences.json'),
     mapAreas: join(paths.data, 'map-areas'),
     localPacks: join(paths.data, 'local-packs'),
