@@ -25,6 +25,7 @@ const {
   addLabel,
   buildLibraryGroups,
   buildVersionDetailRows,
+  collapseTierGroupItems,
   companionBookId,
   companionWorkStatus,
   corpusForResource,
@@ -34,6 +35,7 @@ const {
   formatBytes,
   formatDownloadAndDiskSize,
   formatFailureMessage,
+  groupMapShelfItems,
   hasDeviceUpdate,
   hasLargerDiskSize,
   inLibraryTab,
@@ -43,6 +45,7 @@ const {
   languagePreview,
   libraryAtlasLayer,
   libraryBadge,
+  libraryMapPurpose,
   LIVE_UNREACHABLE_NOTE,
   libraryMetaLine,
   libraryReadTarget,
@@ -52,6 +55,7 @@ const {
   manualRecoveryHref,
   matchesLibraryFilter,
   matchesLibraryText,
+  remainingStarterEntries,
   workCompanions,
   removalConsequence,
   removalConsequenceIn,
@@ -646,4 +650,97 @@ test('ResourceLibraryWorkspace hides companion fetch rows, renders inline work c
   assert.match(source, /if \(checkingUpdates \|\| checkingUpdatesRef\.current\) return/)
   assert.match(source, /Could not update \$\{failures\[0\]\.title\}: \$\{failures\[0\]\.reason\}/)
   assert.doesNotMatch(source, /catch\s*\{\s*\/\/ It stays in the list/, 'updateAll must surface failures calmly instead of silently swallowing errors')
+})
+
+test('failed starter packs are never subtracted from the starter banner remaining size', () => {
+  const starters = fullCatalog
+    .filter((resource) => resource.starter)
+    .map((resource) => ({ resource: { ...resource, delivery: resource.delivery ?? 'download' }, state: state(resource.id) }))
+  const baselineSummary = starterSetSizeSummary(remainingStarterEntries(starters))
+  assert.equal(baselineSummary, '1.1 GB download · 3.7 GB on disk')
+
+  // Simulate World history map (79 MB / 900 MB disk) and Rulers and families failing with error status.
+  const withFailures = starters.map((entry) => (
+    entry.resource.id === 'world-history-atlas' || entry.resource.id === 'lineage'
+      ? { ...entry, state: { ...entry.state, status: 'error', failure: { code: 'incompatible', message: 'Failed' } } }
+      : entry
+  ))
+  const afterFailure = remainingStarterEntries(withFailures)
+  assert.equal(afterFailure.length, starters.length)
+  assert.equal(starterSetSizeSummary(afterFailure), baselineSummary)
+
+  // An installed starter pack IS subtracted cleanly.
+  const withInstalled = starters.map((entry) => (
+    entry.resource.id === 'world-history-atlas'
+      ? { ...entry, state: { ...entry.state, status: 'installed', activeVersion: '2026-12-28' } }
+      : entry
+  ))
+  assert.equal(remainingStarterEntries(withInstalled).length, starters.length - 1)
+})
+
+test('multi-tier map packs collapse into one row with variants and carry clear purpose badges and subgroups', () => {
+  const mapEntries = fullCatalog
+    .filter((resource) => !resource.held && resource.category === 'maps')
+    .map((resource) => ({
+      resource: publicResource(resource),
+      state: state(resource.id, resource.delivery === 'live' ? { status: 'online' } : {}),
+    }))
+  const [mapsGroup] = buildLibraryGroups(mapEntries)
+  const storedItems = mapsGroup.sections[0].items
+  const collapsed = collapseTierGroupItems(storedItems)
+
+  // World terrain relief (Default 278 MB + Compact 82 MB) collapses into ONE row!
+  const terrainRows = collapsed.filter((item) => item.kind === 'tier-group' && item.tierGroup === 'terrain-relief')
+  assert.equal(terrainRows.length, 1)
+  assert.deepEqual(terrainRows[0].variants.map((v) => v.resource.id), ['world-terrain-relief', 'world-terrain-relief-low'])
+  assert.equal(terrainRows[0].primary.resource.id, 'world-terrain-relief')
+  assert.equal(collapsed.some((item) => item.kind === 'resource' && item.entry.resource.tierGroup === 'terrain-relief'), false)
+
+  // OpenHistoricalMap (offline) (Full 429 MB + Dated borders 189 MB) also collapses into ONE row!
+  const ohmRows = collapsed.filter((item) => item.kind === 'tier-group' && item.tierGroup === 'ohm-offline')
+  assert.equal(ohmRows.length, 1)
+  assert.deepEqual(ohmRows[0].variants.map((v) => v.resource.id), ['ohm-offline', 'ohm-boundaries'])
+
+  // Clear purpose badges & sub-groups make Rulers & Lineage and Core map unmistakable
+  assert.equal(libraryMapPurpose(byId('lineage'))?.badge, 'Rulers & Lineage')
+  assert.equal(libraryMapPurpose(byId('world-history-atlas'))?.badge, 'Core map')
+  assert.equal(libraryMapPurpose(byId('world-terrain-relief'))?.badge, 'Terrain shading')
+  assert.equal(libraryMapPurpose(byId('open-historical-map'))?.badge, 'Online overlay')
+
+  const subgroups = groupMapShelfItems(collapsed)
+  assert.deepEqual(subgroups.map((group) => group.label), [
+    'Core atlas & rulers',
+    'Places & cities',
+    'Terrain & illustrations',
+    'Detailed offline maps',
+  ])
+  assert.ok(subgroups[0].items.some((item) => item.kind === 'resource' && item.entry.resource.id === 'lineage'))
+  assert.ok(subgroups[0].items.some((item) => item.kind === 'resource' && item.entry.resource.id === 'world-history-atlas'))
+})
+
+test('formatFailureMessage gives clear, distinct explanations for DNS, redirects, proxies, folder checks, and checksum errors', () => {
+  const dnsBlocked = available('lineage', {
+    status: 'error',
+    failure: { code: 'incompatible', message: 'The reviewed source resolved to a non-public network address.', details: { reason: 'non-public-dns' } },
+  })
+  assert.match(formatFailureMessage(dnsBlocked, false), /private or blocked network address/i)
+  assert.match(formatFailureMessage(dnsBlocked, false), /logs\/study\.log/)
+
+  const redirectBlocked = available('lineage', {
+    status: 'error',
+    failure: { code: 'incompatible', message: 'The reviewed source attempted an unapproved redirect.', details: { location: 'https://evil.example/' } },
+  })
+  assert.match(formatFailureMessage(redirectBlocked, false), /redirected to an unexpected address/i)
+
+  const proxyBlocked = available('world-history-atlas', {
+    status: 'error',
+    failure: { code: 'source-unreachable', message: 'Proxy refused connection to github.com (HTTP 407).', details: { proxyHost: 'proxy.corp' } },
+  })
+  assert.match(formatFailureMessage(proxyBlocked, false), /network proxy blocked/i)
+
+  const corrupt = available('world-history-atlas', {
+    status: 'error',
+    failure: { code: 'corrupt', message: 'Checksum mismatch' },
+  })
+  assert.match(formatFailureMessage(corrupt, false), /checksum verification/i)
 })

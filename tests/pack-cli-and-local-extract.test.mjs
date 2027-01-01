@@ -602,7 +602,9 @@ test('llm-discovery validates loopback/LAN URLs and discovers running Minnex Nod
   const root = await scratchDir(context)
   const appsDir = join(root, 'apps')
   await mkdir(appsDir, { recursive: true })
-  const socketPath = join(root, 'mock-node.sock')
+  const socketPath = process.platform === 'win32'
+    ? `\\\\.\\pipe\\minnex-study-mock-node-${process.pid}-${Date.now()}`
+    : join(root, 'mock-node.sock')
 
   const mockNode = createServer((req, res) => {
     if (req.url === '/v1/backends') {
@@ -625,7 +627,10 @@ test('llm-discovery validates loopback/LAN URLs and discovers running Minnex Nod
     res.writeHead(404)
     res.end()
   })
-  await new Promise((resolveListen) => mockNode.listen(socketPath, resolveListen))
+  await new Promise((resolveListen, rejectListen) => {
+    mockNode.once('error', rejectListen)
+    mockNode.listen(socketPath, resolveListen)
+  })
   context.after(async () => {
     await new Promise((resolveClose) => mockNode.close(resolveClose))
   })

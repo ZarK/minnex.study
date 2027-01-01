@@ -14,7 +14,7 @@
     "stage:server": "node ../scripts/desktop/stage-server-runtime.mjs",
     "build": "node ../scripts/desktop/stage-server-runtime.mjs && minnex-desktop pack --dir",
     "pack": "node ../scripts/desktop/stage-server-runtime.mjs && minnex-desktop pack",
-    "typecheck": "node --check src/main.mjs && node --check src/smoke.mjs && node --check src/application-home.mjs && node --check src/packaged-layout.mjs && node --check src/ready-line.mjs && node --check scripts/launch.mjs && node --check minnex-desktop.config.mjs && node --check ../scripts/release/release-version.mjs && node --check ../scripts/release/runner-profiles.mjs && node --check ../scripts/release/merge-checksums.mjs && node --check ../scripts/release/generate-pkgbuilds.mjs"
+    "typecheck": "node --check src/main.mjs && node --check src/smoke.mjs && node --check src/application-home.mjs && node --check src/packaged-layout.mjs && node --check src/ready-line.mjs && node --check scripts/launch.mjs && node --check minnex-desktop.config.mjs && node --check ../scripts/release/release-version.mjs && node --check ../scripts/release/runner-profiles.mjs && node --check ../scripts/release/merge-checksums.mjs && node --check ../scripts/release/generate-pkgbuilds.mjs && node --check ../scripts/release/run-test-shard.mjs"
   },
   "devDependencies": {
     "electron": "45.6.1",

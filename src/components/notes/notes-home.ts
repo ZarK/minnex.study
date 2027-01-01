@@ -189,6 +189,16 @@ const SURFACE_NAMES: Record<Extract<NoteOrigin, { kind: 'context' }>['surface'],
   notes: 'Notes',
 }
 
+// Consistent count line above the Notes list so an open unsaved draft row never sits beneath "0 notes".
+export function notesCountLabel(savedCount: number, hasVisibleDraft: boolean): string {
+  const safeCount = Math.max(0, Math.floor(savedCount))
+  if (hasVisibleDraft) {
+    if (safeCount === 0) return '1 draft'
+    return `${safeCount.toLocaleString('en-US')} note${safeCount === 1 ? '' : 's'} · 1 draft`
+  }
+  return `${safeCount.toLocaleString('en-US')} note${safeCount === 1 ? '' : 's'}`
+}
+
 // The lines of ⋯ Details: where the note came from, in plain words. `formatDate` turns an
 // ISO time into the reader's date.
 export function originLines(origin: NoteOrigin | null, createdAt: string, formatDate: (iso: string) => string): string[] {

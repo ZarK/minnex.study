@@ -1142,3 +1142,63 @@ test('createEntityJourneyService injects pronoun-resolved prose P10 units from a
   assert.match(journey.stops[1].excerpt, /Sais/u)
   assert.match(journey.stops[2].excerpt, /Memphis/u)
 })
+
+test('non-high-confidence pack located-at claims demote office-title epithets (governor of Cappadocia) while preserving genuine arrivals and excluding author-preface/life-and-writings paratext', () => {
+  const CAPPADOCIA = { id: 'arrian-anabasis-of-alexander:place:cappadocia', kind: 'place', label: 'Cappadocia', spatialRole: 'region', geometry: { kind: 'approximate', coordinates: [34.84, 38.67] } }
+  const EPHESUS = { id: 'arrian-anabasis-of-alexander:place:ephesus', kind: 'place', label: 'Ephesus', spatialRole: 'site', geometry: { kind: 'point', coordinates: [27.34, 37.94] } }
+
+  const addrBio = 'historical-literature:prose:arrian-anabasis-of-alexander/life-and-writings-of-arrian/u2'
+  const addrAuthorPreface = 'historical-literature:prose:arrian-anabasis-of-alexander/arrian-s-preface/u1'
+  const addrGranicus = 'historical-literature:prose:arrian-anabasis-of-alexander/b1/c16/u2'
+  const addrEphesus = 'historical-literature:prose:arrian-anabasis-of-alexander/b1/c17/u3'
+  const addrCappadocia = 'historical-literature:prose:arrian-anabasis-of-alexander/b2/c4/u2'
+
+  const relationsIndex = personPlaceRelationsOf({
+    relations: [
+      { person: 'alexander', place: 'cappadocia', unit: 'b1/c16/2', role: 'located-at', frame: 'current', seq: 1, confidence: 'medium' },
+      { person: 'alexander', place: 'ephesus', unit: 'b1/c17/3', role: 'arrived-at', frame: 'current', seq: 1, confidence: 'medium' },
+      { person: 'alexander', place: 'cappadocia', unit: 'b2/c4/2', role: 'arrived-at', frame: 'current', seq: 2, confidence: 'medium' },
+    ],
+  })
+
+  const journey = assembleEntityJourney({
+    entity: {
+      id: 'arrian-anabasis-of-alexander:person:alexander',
+      label: 'Alexander',
+      kind: 'person',
+      corpusId: 'historical-literature',
+      workId: 'arrian-anabasis-of-alexander',
+    },
+    references: [
+      { address: addrBio, displayAddress: 'Life and Writings of Arrian, paragraph 2' },
+      { address: addrAuthorPreface, displayAddress: 'Arrian’s Preface, paragraph 1' },
+      { address: addrGranicus, displayAddress: 'Book 1, Chapter 16, paragraph 2' },
+      { address: addrEphesus, displayAddress: 'Book 1, Chapter 17, paragraph 3' },
+      { address: addrCappadocia, displayAddress: 'Book 2, Chapter 4, paragraph 2' },
+    ],
+    placesByAddress: new Map([
+      [addrBio, [CAPPADOCIA]],
+      [addrAuthorPreface, [EPHESUS]],
+      [addrGranicus, [CAPPADOCIA]],
+      [addrEphesus, [EPHESUS]],
+      [addrCappadocia, [CAPPADOCIA]],
+    ]),
+    unitsByAddress: new Map([
+      [addrBio, { address: addrBio, book: 'life-and-writings-of-arrian', unit: '2', paratext: false, text: 'Arrian was appointed Governor of Cappadocia by Hadrian.', spans: [] }],
+      [addrAuthorPreface, { address: addrAuthorPreface, book: 'arrian-s-preface', unit: '1', paratext: false, text: 'I have admitted into my narrative statements relating to Alexander.', spans: [] }],
+      [addrGranicus, { address: addrGranicus, book: 'b1/c16', unit: '2', paratext: false, text: 'The following leaders of the Persians fell in the battle: Mithrobuzanes, governor of Cappadocia.', spans: [] }],
+      [addrEphesus, { address: addrEphesus, book: 'b1/c17', unit: '3', paratext: false, text: 'Alexander marched to Ephesus and restored the democracy.', spans: [] }],
+      [addrCappadocia, { address: addrCappadocia, book: 'b2/c4', unit: '2', paratext: false, text: 'Then he marched into Cappadocia and subdued all the country on this side the river Halys.', spans: [] }],
+    ]),
+    relationsIndex,
+    includeParatext: false,
+  })
+
+  assert.equal(journey.paratextSkipped, 2, 'life-and-writings-of-arrian and arrian-s-preface must be excluded as paratext')
+  const granicus = journey.stops.find((s) => s.address === addrGranicus)
+  const ephesus = journey.stops.find((s) => s.address === addrEphesus)
+  const cappadocia = journey.stops.find((s) => s.address === addrCappadocia)
+  assert.equal(granicus.presenceTier, 'mentioned', 'governor of Cappadocia epithet at Granicus must not mark Alexander present in Cappadocia')
+  assert.equal(ephesus.presenceTier, 'present')
+  assert.equal(cappadocia.presenceTier, 'present')
+})

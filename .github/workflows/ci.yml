@@ -17,6 +17,8 @@ concurrency:
 jobs:
   ci:
     # The Minnex CI from minnex.core, pinned by commit SHA; its tools come from the same commit.
+    # Static checks (gitleaks, license checks, build, typecheck, minnex-surfaces) run here while
+    # the full unit test suite runs in parallel across 4 deterministic shards in `test` below.
     uses: ZarK/minnex.core/.github/workflows/reusable-ci.yml@f28e9a755ea95571eeebcda981fd888febc5e0d8
     permissions:
       contents: read
@@ -24,9 +26,49 @@ jobs:
       license: AGPL-3.0-or-later
       stack: pnpm
       build: pnpm build
-      typecheck: pnpm typecheck
-      test: pnpm test
+      typecheck: pnpm typecheck && pnpm run desktop:typecheck
       licenses-electron: desktop
       surfaces-app: study
       surfaces-start: node server/study-server.mjs
       surfaces-cli: minnex-study=bin/minnex-study.mjs
+
+  test:
+    name: Unit tests (Node 24, ${{ matrix.os }}, shard ${{ matrix.shard }}/4)
+    runs-on: ${{ matrix.os }}
+    permissions:
+      contents: read
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON(github.event.repository.private == false && '["ubuntu-24.04", "windows-2025", "macos-15"]' || '["ubuntu-24.04"]') }}
+        shard: [1, 2, 3, 4]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Scratch folders (never a real data folder)
+        run: |
+          set -euo pipefail
+          s="$RUNNER_TEMP/scratch"
+          mkdir -p "$s"
+          for v in MINNEX_HOME MINNEX_ARCHIVE_HOME MINNEX_APPS_DIR MINNEX_PHOTOS_HOME MINNEX_PACKS_DIR; do
+            echo "$v=$s/$v" >> "$GITHUB_ENV"
+          done
+      - name: Set up pnpm (the version in package.json)
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - name: Set up Node 24
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install (frozen lockfile, no install scripts)
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Build
+        run: pnpm build
+      - name: Run deterministic unit test shard ${{ matrix.shard }}/4
+        run: node scripts/release/run-test-shard.mjs --shard ${{ matrix.shard }} --total 4

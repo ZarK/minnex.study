@@ -25,7 +25,7 @@ import { placeGraph } from '../src/domain/lineage-graph.ts'
 import { parseAppRoute, serializeAppRoute } from '../src/screens/app-routes.ts'
 
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const LINEAGE_PACK_PATH = join(REPO_ROOT, 'reviewed-sources', 'lineage', 'wikidata-lineage-2026-12-31.json.gz')
+const LINEAGE_PACK_PATH = join(REPO_ROOT, 'reviewed-sources', 'lineage', 'wikidata-lineage-2027-01-01.json.gz')
 
 const person = (id, label, extra = {}) => ({ id, kind: 'person', label, corpusId: 'bible', ...extra })
 const edge = (kind, from, to) => ({ kind, from, to })

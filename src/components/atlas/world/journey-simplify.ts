@@ -604,7 +604,11 @@ function findExistingNode(
     for (let index = 0; index < nodes.length; index += 1) {
       const candidate = nodes[index]
       if (!finitePoint(candidate.anchorPlace.point)) continue
-      const limit = (place.precision === 'approximate' || candidate.anchorPlace.precision === 'approximate')
+      // Expand the proximity merge radius by 1.1x when the incoming stop is approximate
+      // (absorbing a loose regional mention into a nearby hub), while keeping exact cities
+      // distinct whenever they already sit >= minDiscPx (46 px, guaranteed collision-free)
+      // from an approximate stage (e.g. Ephesus in Anatolia vs Peloponnesus in Greece).
+      const limit = place.precision === 'approximate'
         ? minDiscPx * APPROX_DISC_FACTOR
         : minDiscPx
       const distance = screenDistPx(place.point, candidate.anchorPlace.point, arrZoom)
@@ -754,6 +758,72 @@ function isAnchorPointClear(
   return true
 }
 
+// True when a single-passage `located-at` / `passes-through` stop creates a sharp out-and-back
+// spatial spike away from the active trajectory AND that place/region reappears later in the same
+// book segment as a genuine primary presence (`arrived-at`/`travels-to`/multi-stop or contiguous
+// non-spike passage). Deferring premature primary minting keeps chronological order anchored to
+// the traveler's actual presence in that region rather than an isolated early passing mention.
+function isDeferredEarlySpike(
+  view: EnrichedJourneyView,
+  stops: readonly EnrichedJourneyStop[],
+  index: number,
+  place: JourneyPlace,
+  prevPoint: readonly [number, number],
+  nodes: readonly MutablePrimaryNode[],
+  arrZoom: number,
+  minDiscPx: number,
+): boolean {
+  if (minDiscPx <= 0 || !finitePoint(place.point) || !finitePoint(prevPoint)) return false
+  const stop = stops[index]
+  if (!stop || (stop.itemIndices?.length ?? 1) !== 1) return false
+  if (stop.relationRole !== 'located-at' && stop.relationRole !== 'passes-through') return false
+
+  // Find the immediately following stop in the same book segment at a different place.
+  let nextIdx = -1
+  let nextPlace: JourneyPlace | null = null
+  for (let j = index + 1; j < stops.length; j += 1) {
+    if (crossesBookBoundary(view, stops[j - 1], stops[j])) break
+    const candidate = stops[j].place ?? pickSimplifiedClusterPlace(stops[j].cluster, nodes, arrZoom, minDiscPx)
+    if (!candidate || !finitePoint(candidate.point)) continue
+    if (candidate.id === place.id) return false // consecutive stay at this place, not an isolated spike
+    nextIdx = j
+    nextPlace = candidate
+    break
+  }
+  if (!nextPlace || nextIdx < 0) return false
+
+  // Must be a sharp out-and-back spatial spike off the local trajectory.
+  if (screenDistPx(prevPoint, place.point, arrZoom) <= minDiscPx) return false
+  if (screenDistPx(place.point, nextPlace.point, arrZoom) <= minDiscPx) return false
+  const dPrevToP = greatCircleDistanceKm(prevPoint, place.point)
+  const dPToNext = greatCircleDistanceKm(place.point, nextPlace.point)
+  const dPrevToNext = greatCircleDistanceKm(prevPoint, nextPlace.point)
+  if (dPrevToP + dPToNext < Math.max(250, 2.2 * Math.max(dPrevToNext, 1))) return false
+  if (cosBendAtB(prevPoint, place.point, nextPlace.point) < 0.5) return false
+
+  // Confirm that this place/region has a genuine later narrative presence in the same book segment.
+  const placeNameKey = normalizeContainerKey(place.name || place.label)
+  let laterRegionHits = 0
+  for (let k = nextIdx + 1; k < stops.length; k += 1) {
+    if (crossesBookBoundary(view, stops[k - 1], stops[k])) break
+    const laterStop = stops[k]
+    const laterPlace = laterStop.place ?? pickSimplifiedClusterPlace(laterStop.cluster, nodes, arrZoom, minDiscPx)
+    if (!laterPlace || !finitePoint(laterPlace.point)) continue
+    const sameSpot = laterPlace.id === place.id
+      || (placeNameKey !== '' && normalizeContainerKey(laterPlace.name || laterPlace.label) === placeNameKey)
+      || isContainedIn(laterPlace, place)
+      || screenDistPx(place.point, laterPlace.point, arrZoom) <= minDiscPx
+    if (!sameSpot) continue
+    laterRegionHits += 1
+    const strongRole = laterStop.relationRole === 'arrived-at'
+      || laterStop.relationRole === 'travels-to'
+      || laterStop.relationRole === 'departed-from'
+    const multiPassage = (laterStop.itemIndices?.length ?? 1) >= 2
+    if (strongRole || multiPassage || laterRegionHits >= 2) return true
+  }
+  return false
+}
+
 // True when a stop is a single-passage approximate transit mention eligible for transit
 // suppression when sandwiched between already-visited hubs in the same book segment.
 // NEVER matches arrived-at, travels-to, departed-from, exact places, or multi-verse stays.
@@ -824,14 +894,23 @@ function pruneShadowedBareCountries(
 
       // Prefer the immediately next primary node when it carries a contained finer place
       // (generalizing Rule 2 snap-forward when an adjacent hub absorbs the finer site, e.g.
-      // `India -> Indus` where `Indus` carries `Hydaspes` inside `India`).
+      // `India -> Indus` where `Indus` carries `Hydaspes` inside `India`). Allow stepping
+      // past immediately intervening waterway crossings (`river` / `sea`, e.g. crossing a
+      // border river like the Indus into India/Hydaspes), while never jumping over a foreign
+      // country, region, or city (`France -> England -> Paris`).
       let targetNode: MutablePrimaryNode | null = null
       let cCameAfterP = false
-      const nextNode = segmentNodes[cIdx + 1]
-      if (nextNode && nodeHasContainedPlaceInSegment(nextNode, countryNode.anchorPlace, segStart, segEnd, assignmentByIndex)) {
-        targetNode = nextNode
-        cCameAfterP = false
-      } else {
+      for (let fIdx = cIdx + 1; fIdx < segmentNodes.length; fIdx += 1) {
+        const forwardNode = segmentNodes[fIdx]
+        if (nodeHasContainedPlaceInSegment(forwardNode, countryNode.anchorPlace, segStart, segEnd, assignmentByIndex)) {
+          targetNode = forwardNode
+          cCameAfterP = false
+          break
+        }
+        const role = forwardNode.anchorPlace.spatialRole
+        if (role !== 'river' && role !== 'sea') break
+      }
+      if (!targetNode) {
         // Otherwise check earlier primary nodes in the same segment (most recent first),
         // generalizing Rule 3 return when the contained site arrived after `C` and folded
         // onto an earlier hub `P`.
@@ -1076,9 +1155,13 @@ function upgradeStageAnchors(
         .sort((left, right) => left.firstStopNumber - right.firstStopNumber)
 
       if (node.initialPlace.precision === 'approximate') {
-        const firstExact = exactEntries[0] ?? null
+        // Only upgrade an approximate Stage 1 anchor using exact sites visited during the
+        // initial stay — NEVER let a later post-departure return (e.g. Thermopylae in Book 1.7
+        // after Thrace in Book 1.1) hijack Stage 1 and invert campaign chronology.
+        const initialExactEntries = exactEntries.filter((entry) => entry.inInitialStay)
+        const firstExact = initialExactEntries[0] ?? null
         const nearbyExacts = firstExact
-          ? exactEntries.filter((entry) => (
+          ? initialExactEntries.filter((entry) => (
             entry.place.id === firstExact.place.id
             || greatCircleDistanceKm(firstExact.place.point, entry.place.point) <= STAGE1_ANCHOR_MAX_SHIFT_KM
           ))
@@ -1326,11 +1409,12 @@ export function simplifyJourneyGraph(view: EnrichedJourneyView): SimplifiedJourn
         containerFolded: false,
       })
       // Opening stage (Stage 1) departure anchor: if Stage 1 started approximate (e.g.
-      // Peloponnesus / Macedonia / Egypt) and the first exact site arrives inside Stage 1,
-      // upgrade ONCE to that exact site immediately so subsequent distant sites don't pull
-      // Stage 1 away from its true departure point.
+      // Peloponnesus / Macedonia / Egypt) and the first exact site arrives DURING THE INITIAL
+      // STAY (before departing for Stage 2), upgrade ONCE to that exact site immediately so
+      // subsequent distant sites or post-departure returns never hijack Stage 1 chronology.
       if (
         node.primaryNumber === 1
+        && inInitialStay
         && node.anchorPlace.precision === 'approximate'
         && place.precision === 'exact'
         && isAnchorPointClear(place.point, nodes, existing.index, arrZoom, minDiscPx)
@@ -1429,6 +1513,36 @@ export function simplifyJourneyGraph(view: EnrichedJourneyView): SimplifiedJourn
           continue
         }
       }
+    }
+
+    // Isolated early passing-mention spike deferral: if a single-passage `located-at` /
+    // `passes-through` stop spikes far off the current trajectory and immediately snaps back,
+    // while that region has a genuine later arrival/cluster in the same book segment, fold the
+    // early isolated mention into the active hub so the region mints at its true chronological stage.
+    if (
+      lastActiveNode >= 0
+      && isDeferredEarlySpike(view, stops, i, place, nodes[lastActiveNode].anchorPlace.point, nodes, arrZoom, minDiscPx)
+    ) {
+      const hostNode = nodes[lastActiveNode]
+      hostNode.memberStopNumbers.push(stop.number)
+      hostNode.members.push({
+        stopNumber: stop.number,
+        place,
+        inInitialStay: false,
+        transitSuppressed: true,
+        containerFolded: false,
+      })
+      assignmentByIndex.set(i, {
+        stopNumber: stop.number,
+        node: hostNode,
+        place,
+        isPrimary: false,
+        transitSuppressed: true,
+        containerSubReason: null,
+        matchedContainerName: null,
+      })
+      attachDeferredToNode(i, lastActiveNode, true)
+      continue
     }
 
     // Mint the next continuous primary stage 1..M (including Containment Rule 4 honest

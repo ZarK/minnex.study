@@ -357,6 +357,7 @@ test('.github/workflows/release.yml wires six-arch builds, carried services, smo
     'scripts/release/stage-carried-services.mjs',
     'scripts/release/merge-checksums.mjs',
     'scripts/release/generate-pkgbuilds.mjs',
+    'scripts/release/run-test-shard.mjs',
     'scripts/desktop/stage-server-runtime.mjs',
     'pnpm run licenses:check',
     'mac-keychain setup',
@@ -367,6 +368,11 @@ test('.github/workflows/release.yml wires six-arch builds, carried services, smo
     'gh attestation verify <installer-filename> -R ZarK/minnex.study',
     'event_type=study-release-published',
     'repos/Minnexapp/minnex.app/dispatches',
+    'static-gates:',
+    'test-shards:',
+    'shard: [1, 2, 3, 4]',
+    'needs: [plan, static-gates]',
+    'needs: [plan, static-gates, test-shards, build-desktop, smoke-test]',
   ]) {
     assert.ok(workflow.includes(needle), `release.yml must include ${needle}`)
   }

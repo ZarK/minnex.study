@@ -1,13 +1,14 @@
-# gitleaks with its default rules. Two kinds of files hold names that the generic-api-key rule takes for keys:
-# the provenance of the generated design art (art keys such as "e2.tropical-conifer...") and the atlas tests (map
-# file names). Every other file and rule is still checked.
+# gitleaks with its default rules. Reviewed catalog/work-names data and atlas tests hold
+# SHA-256 compatibility keys, place slugs, and map filenames that the generic-api-key rule
+# mistakes for secrets. Every other file and rule is still checked.
 [extend]
 useDefault = true
 
 [[allowlists]]
-description = "Art keys and map file names, not secrets"
+description = "Catalog compatibility hashes, reviewed work-names keys, and atlas test filenames, not secrets"
 targetRules = ["generic-api-key"]
 paths = [
-  '''^design/art/generated/PROVENANCE\.json$''',
+  '''^reviewed-sources/work-names/.*\.names\.json$''',
+  '''^server/resource-catalog\.mjs$''',
   '''^tests/world-atlas-settlement(s|-production)\.test\.mjs$''',
 ]
