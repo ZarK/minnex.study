@@ -51,7 +51,7 @@ import {
 } from './request-boundary.mjs'
 import { NodeNetworkService } from './node-network-service.mjs'
 import { InstalledAppsService } from './installed-apps-service.mjs'
-import { ResourceStore } from './resource-store.mjs'
+import { ResourceStore, verifyOpenedManagedFile } from './resource-store.mjs'
 import { CorpusService } from './corpus/corpus-service.mjs'
 import { LibraryStore } from './library-store.mjs'
 import { SearchService } from './search/search-service.mjs'
@@ -85,6 +85,7 @@ import { LineageService } from './lineage/lineage-service.mjs'
 import { migrateLegacyLibrary } from './notes/legacy-migration.mjs'
 import { migrateWorkAddresses } from './notes/work-address-migration.mjs'
 import { PreferencesStore } from './preferences-store.mjs'
+import { createStudyLogger, describeProxyEnv } from './study-logger.mjs'
 import { currentStudyPaths, effectiveStorageEnv, openStudyFolders, retiredVariableWarnings, STUDY_APP_ID } from './study-paths.mjs'
 import { createStudyRegistry } from './surfaces/capabilities.mjs'
 import { createStudyBackend } from './surfaces/study-backend.mjs'
@@ -141,7 +142,19 @@ const catalogRegistry = new CatalogRegistry({
   licenseAcceptancesPath: paths.licenseAcceptances,
 })
 await catalogRegistry.initialize()
-const store = new ResourceStore(paths.resources, { catalogRegistry, reviewedSourceRoot: repositoryRoot, packStoreRoot })
+const studyLogger = createStudyLogger({ logFile: paths.studyLogFile, mirrorErrorsToStderr: true })
+studyLogger.info('server', 'starting', {
+  version: PACKAGE.version,
+  platform: process.platform,
+  arch: process.arch,
+  node: process.version,
+  dataDir: paths.data,
+  cacheDir: paths.cache,
+  packStoreRoot,
+  reviewedSourceRoot: repositoryRoot,
+  proxy: describeProxyEnv(process.env),
+})
+const store = new ResourceStore(paths.resources, { catalogRegistry, reviewedSourceRoot: repositoryRoot, packStoreRoot, logger: studyLogger })
 await store.initialize({ deferInstalledValidation: true, deferLifecycleProcessing: true })
 await syncInstalledShowcaseCorpora(store, catalogRegistry)
 // graphService is constructed before corpusService so its already-parsed graph data can be
@@ -363,6 +376,7 @@ const registry = createStudyRegistry(createStudyBackend({
   cookie: () => `${PAGE_COOKIE}=${pageToken}`,
   installAllowed: () => !forOneCall,
   idempotencyFile: paths.idempotency,
+  logFile: () => paths.studyLogFile,
 }))
 const nodeNetworkService = new NodeNetworkService({ appsDir: paths.apps })
 const installedAppsService = new InstalledAppsService({
@@ -635,6 +649,7 @@ await writeAppRecord({
 }, { apps: paths.apps })
 process.stdout.write(`Minnex Study ${developmentMode ? 'development' : 'local'} server: ${serverUrl}\n`)
 process.stdout.write(`Data folder: ${String(paths.data).replace(/[\r\n]+/g, ' ')}\n`)
+studyLogger.info('server', 'listening', { url: serverUrl, port, logFile: paths.studyLogFile })
 // The books' graphs are made while the reader is still choosing a book, so the first one opens at once. A failure
 // here is told again to whoever asks for the graph.
 setTimeout(() => { graphService.corpusGraph(HISTORICAL_LITERATURE_CORPUS_ID).catch(() => undefined) }, 1500).unref()
@@ -1088,25 +1103,13 @@ async function serveInstalledAsset(request, response, resource, assetId) {
     sendProblem(response, 404, 'not-installed', 'This resource has no active installed version.')
     return
   }
-  const filePath = resolve(manifest.directory, asset.name)
-  const directory = resolve(manifest.directory) + sep
-  if (!filePath.startsWith(directory)) {
-    sendProblem(response, 400, 'invalid-path', 'The requested asset path is invalid.')
-    return
-  }
-  const pathStatus = await lstat(filePath)
-  const resolvedFile = await realpath(filePath)
-  if (!pathStatus.isFile() || pathStatus.isSymbolicLink() || !resolvedFile.startsWith(directory)) {
-    sendProblem(response, 400, 'invalid-path', 'The installed asset is not a managed regular file.')
-    return
-  }
-  const handle = await open(filePath, fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0))
-  const file = await handle.stat()
-  const currentPathStatus = await lstat(filePath)
-  const currentResolvedFile = await realpath(filePath)
-  if (!file.isFile() || file.nlink !== 1 || currentPathStatus.dev !== file.dev || currentPathStatus.ino !== file.ino || currentResolvedFile !== resolvedFile || !currentResolvedFile.startsWith(directory)) {
-    await handle.close()
-    sendProblem(response, 400, 'invalid-path', 'The installed asset does not have a safe managed-file identity.')
+  let handle
+  let file
+  try {
+    ({ handle, file } = await verifyOpenedManagedFile(manifest.directory, asset.name))
+  } catch (error) {
+    const message = error?.resourceFailure?.message ?? 'The installed asset is not a managed regular file.'
+    sendProblem(response, 400, 'invalid-path', message)
     return
   }
   const range = parseRange(request.headers.range, file.size)

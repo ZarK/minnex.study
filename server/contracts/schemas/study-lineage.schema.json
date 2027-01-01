@@ -136,6 +136,10 @@
           "type": "array",
           "items": { "$ref": "#/$defs/entityId" }
         },
+        "adoptedParentIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/entityId" }
+        },
         "spouseIds": {
           "type": "array",
           "items": { "$ref": "#/$defs/entityId" }

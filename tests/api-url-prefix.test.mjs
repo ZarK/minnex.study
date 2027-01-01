@@ -7,6 +7,7 @@ import assert from 'node:assert/strict'
 import { readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 
 import { absoluteApiUrl, apiUrl, detectBasePath, normalizeBasePath } from '../src/resources/api-url.ts'
 import { worldAtlasTileTemplate } from '../src/resources/world-atlas-tiles.ts'
@@ -24,7 +25,7 @@ import {
 import { seaTilesFromAnswer } from '../src/components/atlas/world/world-map-ground.ts'
 import { openLibrary } from '../src/splash.ts'
 
-const REPO_ROOT = new URL('../', import.meta.url).pathname
+const REPO_ROOT = fileURLToPath(new URL('../', import.meta.url))
 
 async function withMockBrowserAsync(options, fn) {
   const prevDocument = globalThis.document

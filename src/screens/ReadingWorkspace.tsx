@@ -6,6 +6,7 @@ import { ApplicationShell } from '../components/layout'
 import { useShell } from '../components/layout/shell-context'
 import { useScaledMinWidth } from '../components/layout/text-scale'
 import { showToast } from '../components/layout/toast-channel'
+import { EmptyViewPackPrompt } from '../components/library/EmptyViewPackPrompt'
 import { mergeClassNames } from '../components/merge-class-names'
 import { passageItem } from '../components/notes/capture'
 import { publishNoteTargets } from '../components/notes/note-action'
@@ -1653,7 +1654,12 @@ export function ReadingWorkspace({ route, onNavigate }: WorkspaceProperties) {
       />
     )
   } else if (!corpus && installedCorpora.length === 0) {
-    mainContent = <FirstUseEmptyState onOpenLibrary={() => shell.navigate('library')} />
+    mainContent = (
+      <FirstUseEmptyState
+        onInstalled={() => void corporaState.reload()}
+        onOpenLibrary={(item) => shell.openRoute(item ? { view: 'library', libraryItem: item } : { view: 'library', libraryTab: 'get' })}
+      />
+    )
   } else if (passageProblem) {
     mainContent = (
       <div role="alert" className="grid min-h-64 place-items-center px-6 text-center">
@@ -1867,19 +1873,21 @@ export function ReadingWorkspace({ route, onNavigate }: WorkspaceProperties) {
   )
 }
 
-function FirstUseEmptyState({ onOpenLibrary }: { onOpenLibrary: () => void }) {
+function FirstUseEmptyState({ onInstalled, onOpenLibrary }: { onInstalled: () => void; onOpenLibrary: (item?: string) => void }) {
   return (
-    <section className="grid min-h-full place-items-center px-6 py-12 text-center">
-      <div className="grid w-full max-w-md justify-items-center gap-4">
-        <BookOpenIcon aria-hidden="true" className="size-9 fill-study-dim" />
-        <p className="text-pretty text-style-body text-study-muted">
-          No books on this device yet. Download books from Library to read offline.
-        </p>
-        <Button tone="primary" onClick={onOpenLibrary}>
-          Browse Library
-        </Button>
-      </div>
-    </section>
+    <EmptyViewPackPrompt
+      icon={<BookOpenIcon aria-hidden="true" className="size-9 fill-current" />}
+      heading="No books downloaded yet"
+      explanation="No books on this device yet. Download books from Library to read offline."
+      libraryLabel="Browse Library"
+      suggestedPacks={[
+        { id: 'arrian-anabasis-of-alexander', note: 'Arrian — Alexander’s campaign, with indexed people, places, and routes' },
+        { id: 'odyssey-editions', note: 'Homer — Greek original and two English translations side by side' },
+        { id: 'three-musketeers', note: 'Alexandre Dumas — complete English text with indexed people and places' },
+      ]}
+      onInstalled={onInstalled}
+      onOpenLibrary={onOpenLibrary}
+    />
   )
 }
 

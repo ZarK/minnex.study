@@ -58,7 +58,7 @@ test('publish-study-packs release plan verifies every pinned map-packs, texts, a
   const mapPlan = plans.find((p) => p.group === 'map-packs')
   assert.ok(mapPlan.assets.some((a) => a.name === 'settlement-claims-2026-08-24.json'))
   assert.ok(mapPlan.assets.some((a) => a.name === 'wikidata-realms-2026-12-31.json'))
-  assert.ok(mapPlan.assets.some((a) => a.name === 'wikidata-lineage-2026-12-31.json.gz'))
+  assert.ok(mapPlan.assets.some((a) => a.name === 'wikidata-lineage-2027-01-01.json.gz'))
 
   const textsPlan = plans.find((p) => p.group === 'texts')
   assert.equal(textsPlan.tag, 'texts-2026-12-15')

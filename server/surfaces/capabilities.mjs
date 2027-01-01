@@ -62,6 +62,7 @@ export function createStudyRegistry(backend = null) {
             id: resource.id, title: resource.title, kind: resource.kind, summary: resource.summary,
             source: resource.sourceName, sourceUrl: resource.sourceUrl, rights: resource.rights,
             attribution: resource.attribution, status: state.status, activeVersion: state.activeVersion,
+            failure: state.failure ?? null,
             tierGroup: resource.tierGroup ?? null, tier: resource.tier ?? null,
             trustTier: resource.trustTier ?? 'official',
             estimatedDownloadBytes: resource.estimatedDownloadBytes, requiredDiskBytes: resource.requiredDiskBytes,
@@ -80,27 +81,66 @@ export function createStudyRegistry(backend = null) {
       title: 'Read a resource',
       description: 'Reads a resource: its source, rights, installation progress and failure details. Poll it after study.resources.install until the status is installed.',
       input: z.object({ id }),
-      output: loose({ resource: loose(), state: loose() }),
-      handler: (input) => get(`/api/resources/${segment(input.id, 'id')}`),
+      output: loose({ resource: loose(), state: loose(), logFile: z.string().nullable().optional() }),
+      handler: async (input) => {
+        const entry = await get(`/api/resources/${segment(input.id, 'id')}`)
+        const logFile = api().logFile?.() ?? null
+        return logFile ? { ...entry, logFile } : entry
+      },
     }),
     defineWrite({
       id: 'study.resources.install',
       title: 'Install a resource',
-      description: 'Installs or resumes a resource found with study.corpora.list. It may download from the reviewed publisher and never accepts changed publisher pins. Needs Study to run (minnex-study open, or an open minnex-study mcp session). Poll study.resources.get until it is installed. dryRun reports the resource and its state.',
-      input: z.object({ id }),
-      output: writeResult({ resource: loose(), state: loose() }),
+      description: 'Installs or resumes a resource found with study.corpora.list. Pass wait: true to wait for download and verification to finish (works even when the Study app is closed) and return the final state or full error details. dryRun reports the resource and its state.',
+      input: z.object({
+        id,
+        wait: z.boolean().optional().describe('Wait until installation finishes or fails before returning.'),
+      }),
+      output: writeResult({ resource: loose(), state: loose(), logFile: z.string().nullable().optional() }),
       annotations: { idempotent: true },
       handler: async (input) => {
-        const current = await get(`/api/resources/${segment(input.id, 'id')}`)
+        const resourceSegment = segment(input.id, 'id')
+        const current = await get(`/api/resources/${resourceSegment}`)
+        const logFile = api().logFile?.() ?? null
         if (input.dryRun) {
-          return { changeId: null, summary: `${current.resource?.title ?? input.id} is ${current.state?.status ?? 'unknown'}; installing would ${current.state?.status === 'installed' ? 'change nothing' : 'start or resume its download'}.`, ...current }
+          return {
+            changeId: null,
+            summary: `${current.resource?.title ?? input.id} is ${current.state?.status ?? 'unknown'}; installing would ${current.state?.status === 'installed' ? 'change nothing' : 'start or resume its download'}.`,
+            ...current,
+            ...(logFile ? { logFile } : {}),
+          }
         }
-        if (!api().installAllowed()) {
-          throw new SurfaceError('unavailable', 'A resource is installed by the running Study app, which keeps the download going.', { hint: 'Start Study with minnex-study open, or install from an open minnex-study mcp session.' })
+        const waitForCompletion = input.wait === true
+        if (!waitForCompletion && !api().installAllowed()) {
+          throw new SurfaceError('unavailable', 'A resource is installed by the running Study app, which keeps the download going.', {
+            hint: 'Pass wait: true to wait for the install to complete, start Study with minnex-study open, or install from an open minnex-study mcp session.',
+          })
         }
         return api().idempotent('study.resources.install', input.idempotencyKey, async () => {
-          const state = await api().post(`/api/resources/${segment(input.id, 'id')}/acquire`, {})
-          return { changeId: state?.attemptId ?? null, summary: `${current.resource?.title ?? input.id} is ${state?.status ?? 'queued'}. Poll study.resources.get until it is installed.`, resource: current.resource, state }
+          const action = ['error', 'paused'].includes(current.state?.status) ? 'retry' : 'acquire'
+          let state = await api().post(`/api/resources/${resourceSegment}/${action}`, {})
+          if (waitForCompletion) {
+            const active = new Set(['queued', 'downloading', 'verifying', 'activating', 'indexing'])
+            const deadline = Date.now() + 15 * 60_000
+            while (active.has(state?.status) && Date.now() < deadline) {
+              await new Promise((resolveWait) => setTimeout(resolveWait, 200))
+              const latest = await get(`/api/resources/${resourceSegment}`)
+              state = latest?.state ?? state
+            }
+          }
+          const title = current.resource?.title ?? input.id
+          const summary = state?.status === 'installed'
+            ? `${title} is installed (${state.activeVersion ?? 'ready'}).`
+            : state?.status === 'error'
+              ? `${title} failed (${state.failure?.code ?? 'error'}): ${state.failure?.message ?? 'Unknown error'}.${logFile ? ` See ${logFile}.` : ''}`
+              : `${title} is ${state?.status ?? 'queued'}. Poll study.resources.get until it is installed.`
+          return {
+            changeId: state?.attemptId ?? state?.activeVersion ?? null,
+            summary,
+            resource: current.resource,
+            state,
+            ...(logFile ? { logFile } : {}),
+          }
         })
       },
     }),

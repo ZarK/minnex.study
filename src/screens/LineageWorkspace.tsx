@@ -540,10 +540,28 @@ function LineageHome({ onOpen, worldSwitcher }: { onOpen: (office: LineageOffice
   const titles = useWorkTitles()
   // While the pack is on its way this page says so, and reads the lines when it lands.
   const library = useResourceLibrary()
-  const packStatus = library.entries.find((entry) => entry.resource.id === 'lineage')?.state.status
+  const lineageEntry = library.entries.find((entry) => entry.resource.id === 'lineage')
+  const packStatus = lineageEntry?.state.status
   // A pack that has landed is still on its way here until the lines have been read again.
   const landed = packStatus === 'installed' || packStatus === 'update-available'
   const adding = isEarth && packStatus !== undefined && (PACK_ON_ITS_WAY.has(packStatus) || (landed && state.status === 'ready' && !state.installed))
+  const [downloadProblem, setDownloadProblem] = useState<string | null>(null)
+  const [startingDownload, setStartingDownload] = useState(false)
+  const packSizeLabel = lineageEntry?.resource.estimatedDownloadBytes
+    ? `${(lineageEntry.resource.estimatedDownloadBytes / 1_000_000).toFixed(1)} MB`
+    : '4.5 MB'
+  const handleStartLineageDownload = useCallback(() => {
+    setDownloadProblem(null)
+    setStartingDownload(true)
+    const action = packStatus === 'error' || packStatus === 'paused' ? 'retry' : 'acquire'
+    void library.runAction('lineage', action)
+      .catch((error: unknown) => {
+        setDownloadProblem(error instanceof Error ? error.message : 'Could not start the Rulers and families download.')
+      })
+      .finally(() => {
+        setStartingDownload(false)
+      })
+  }, [library, packStatus])
   const lastStatus = useRef(packStatus)
   useEffect(() => {
     if (lastStatus.current !== undefined && lastStatus.current !== packStatus) setAttempt((value) => value + 1)
@@ -605,15 +623,33 @@ function LineageHome({ onOpen, worldSwitcher }: { onOpen: (office: LineageOffice
   )
 
   if (completelyEmpty) {
+    const lineageError = downloadProblem ?? (packStatus === 'error' ? (lineageEntry?.state.failure?.message ?? 'The previous download did not finish.') : null)
+    const busy = startingDownload || library.busyResource === 'lineage'
     return (
       <ApplicationShell header={header} inspector={null}>
         <section className="grid min-h-full place-items-center px-6 py-12 text-center">
           <div className="grid max-w-md justify-items-center gap-4">
             <h2 className="font-serif text-balance text-xl font-medium text-study-ink">No rulers or families yet</h2>
             <p className="text-pretty text-style-body text-study-muted">
-              Download books with indexed names or the Rulers and families pack from Library.
+              Lineage shows historical successions and family trees once ruler data or books with indexed names are downloaded.
             </p>
-            <Button tone="primary" onClick={() => shell.navigate('library')}>Browse Library</Button>
+            <div className="flex flex-wrap items-center justify-center gap-2.5">
+              {isEarth ? (
+                <Button tone="primary" disabled={busy} onClick={handleStartLineageDownload}>
+                  {busy
+                    ? 'Starting download…'
+                    : packStatus === 'error' || packStatus === 'paused'
+                      ? `Resume Rulers and families · ${packSizeLabel}`
+                      : `Download Rulers and families · ${packSizeLabel}`}
+                </Button>
+              ) : null}
+              <Button tone={isEarth ? 'secondary' : 'primary'} onClick={() => shell.navigate('library')}>
+                Browse Library
+              </Button>
+            </div>
+            {lineageError ? (
+              <p role="alert" className="text-pretty text-style-meta text-study-danger-text">{lineageError}</p>
+            ) : null}
           </div>
         </section>
       </ApplicationShell>
@@ -2430,10 +2466,18 @@ function WikidataPersonPanel({
   )
 }
 
-function PersonLink({ person, onSelect }: { person: { id: string; label: string }; onSelect: (id: string) => void }) {
+function PersonLink({ person, onSelect }: { person: { id: string; label: string; adopted?: boolean; disputed?: boolean }; onSelect: (id: string) => void }) {
   return (
-    <button type="button" onClick={() => onSelect(person.id)} className="rounded-sm text-left text-style-body text-study-text underline decoration-study-ink/30 underline-offset-4 hover:decoration-study-ink/70 focus-visible:outline-2 focus-visible:outline-study-accent">
-      {person.label}
-    </button>
+    <span className="inline-flex flex-wrap items-baseline gap-1.5">
+      <button type="button" onClick={() => onSelect(person.id)} className="rounded-sm text-left text-style-body text-study-text underline decoration-study-ink/30 underline-offset-4 hover:decoration-study-ink/70 focus-visible:outline-2 focus-visible:outline-study-accent">
+        {person.label}
+      </button>
+      {person.adopted ? (
+        <span className="inline-flex items-center rounded-full border border-study-ink/14 bg-study-surface/80 px-1.5 py-0 text-[10px] font-medium leading-4 text-study-muted">
+          adopted
+        </span>
+      ) : null}
+      {person.disputed ? <span className="text-style-meta text-study-muted">(debated)</span> : null}
+    </span>
   )
 }

@@ -168,6 +168,7 @@ export interface HourglassEdge {
   to: string
   kind: 'couple' | 'ancestor-descent' | 'descendant-descent' | 'partner-rail' | 'sibling-rail'
   debated: boolean
+  adopted?: boolean
   viaLabel?: string
   secondaryPartner?: boolean
   channelY?: number
@@ -340,6 +341,10 @@ function buildKinIndex(records: ReadonlyMap<string, TreeRecord>): KinIndex {
 
 function isDebated(records: ReadonlyMap<string, TreeRecord>, one: string, other: string): boolean {
   return Boolean(records.get(one)?.disputed?.includes(other) || records.get(other)?.disputed?.includes(one))
+}
+
+function isAdoptedParent(records: ReadonlyMap<string, TreeRecord>, parentId: string, childId: string): boolean {
+  return Boolean(records.get(childId)?.adoptedParents?.includes(parentId))
 }
 
 function birthSortKey(record: TreeRecord | undefined): number {
@@ -894,20 +899,29 @@ export function buildHourglassLayout(
     }
 
     // Pick the primary adjacent couple to join with an inline marriage ring:
-    // - First prefer an adjacent pair explicitly recorded in `partners`.
-    // - Otherwise, ONLY when there are exactly 2 parents of opposite recorded sex (male + female),
-    //   join them as a couple; same-sex or unknown-sex unpartnered parents connect cleanly on their own.
+    // - Never mix a biological parent with an adoptive parent in one couple union.
+    // - First prefer an adjacent biological pair explicitly recorded in `partners` (else an
+    //   adoptive partner pair when no biological pair exists).
+    // - Otherwise, ONLY when there are exactly 2 biological parents of opposite recorded sex,
+    //   join them as a couple; same-sex or unknown-sex unpartnered parents connect on their own.
+    const sameAdoptionStatus = (aIdx: number, bIdx: number) => (
+      isAdoptedParent(records, parentNodes[aIdx].personId, childNode.personId)
+      === isAdoptedParent(records, parentNodes[bIdx].personId, childNode.personId)
+    )
     let couplePairIndices: readonly [number, number] | null = null
     for (let idx = 0; idx < parentNodes.length - 1; idx += 1) {
+      if (!sameAdoptionStatus(idx, idx + 1)) continue
       const leftPartners = kin.partners.get(parentNodes[idx].personId) ?? []
       if (leftPartners.includes(parentNodes[idx + 1].personId)) {
         couplePairIndices = [idx, idx + 1]
-        break
+        if (!isAdoptedParent(records, parentNodes[idx].personId, childNode.personId)) break
       }
     }
     if (
       !couplePairIndices
       && parentNodes.length === 2
+      && !isAdoptedParent(records, parentNodes[0].personId, childNode.personId)
+      && !isAdoptedParent(records, parentNodes[1].personId, childNode.personId)
       && areOppositeRecordedSex(parentNodes[0].record.sex, parentNodes[1].record.sex)
     ) {
       couplePairIndices = [0, 1]
@@ -955,6 +969,8 @@ export function buildHourglassLayout(
       )
 
       const channelY = leftParent.y + leftParent.height + (childNode.y - (leftParent.y + leftParent.height)) * 0.5
+      const unionAdopted = isAdoptedParent(records, leftParent.personId, childNode.personId)
+        && isAdoptedParent(records, rightParent.personId, childNode.personId)
       edges.push({
         id: `e:ad:${unionId}->${childNode.id}`,
         from: unionId,
@@ -962,6 +978,7 @@ export function buildHourglassLayout(
         kind: 'ancestor-descent',
         debated: isDebated(records, leftParent.personId, childNode.personId)
           || isDebated(records, rightParent.personId, childNode.personId),
+        ...(unionAdopted ? { adopted: true } : {}),
         channelY,
       })
     }
@@ -969,12 +986,14 @@ export function buildHourglassLayout(
     parentNodes.forEach((parentNode, idx) => {
       if (joinedSet.has(idx)) return
       const channelY = parentNode.y + parentNode.height + (childNode.y - (parentNode.y + parentNode.height)) * 0.5
+      const adopted = isAdoptedParent(records, parentNode.personId, childNode.personId)
       edges.push({
         id: `e:ad:${parentNode.id}->${childNode.id}`,
         from: parentNode.id,
         to: childNode.id,
         kind: 'ancestor-descent',
         debated: isDebated(records, parentNode.personId, childNode.personId),
+        ...(adopted ? { adopted: true } : {}),
         channelY,
       })
     })
@@ -1073,13 +1092,16 @@ export function buildHourglassLayout(
 
     for (const childNode of childNodes) {
       drawnParentChildPairs.add(`${parentNode.personId}${SEPARATOR}${childNode.personId}`)
-      const secondaryPartner = Boolean(childNode.viaPartner)
+      const adopted = isAdoptedParent(records, parentNode.personId, childNode.personId)
+      const secondaryPartner = !adopted && Boolean(childNode.viaPartner)
+      const sourceId = adopted ? parentNode.id : trunkSourceId
       edges.push({
-        id: `e:dd:${trunkSourceId}->${childNode.id}`,
-        from: trunkSourceId,
+        id: `e:dd:${sourceId}->${childNode.id}`,
+        from: sourceId,
         to: childNode.id,
         kind: 'descendant-descent',
         debated: isDebated(records, parentNode.personId, childNode.personId),
+        ...(adopted ? { adopted: true } : {}),
         ...(secondaryPartner && childNode.viaPartner
           ? { secondaryPartner: true, viaLabel: `via ${childNode.viaPartner.label}` }
           : {}),

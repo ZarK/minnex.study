@@ -5,8 +5,8 @@
 
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
-import { resolve } from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 
 import { listZipEntries, readZipEntry } from '../server/archive.mjs'
 import { parsePerseusEdition } from '../server/corpus/perseus.mjs'
@@ -14,9 +14,20 @@ import * as odysseyAdapter from '../server/corpus/odyssey-adapter.mjs'
 import { emptyGraph, normalizeEntityLabel } from '../server/graph/corpus-graph.mjs'
 import { parseAllBookEntities, parseAllBookPlaces } from '../server/graph/odyssey-entities.mjs'
 import { buildOdysseyGraph, odysseyReadingEntityEntries } from '../server/graph/odyssey-graph.mjs'
+import { register } from 'node:module'
 
-const FIXTURE_ZIP = resolve(new URL('./fixtures/ancient-geographies.zip', import.meta.url).pathname)
-const INSPECTOR_PATH = resolve(new URL('../src/components/study/ReadingInspector.tsx', import.meta.url).pathname)
+const resolveTsLoader = `
+export async function resolve(specifier, context, nextResolve) {
+  if ((specifier.startsWith('./') || specifier.startsWith('../')) && !specifier.slice(specifier.lastIndexOf('/') + 1).includes('.')) {
+    try { return await nextResolve(specifier + '.ts', context) } catch {}
+  }
+  return nextResolve(specifier, context)
+}`
+register('data:text/javascript,' + encodeURIComponent(resolveTsLoader), import.meta.url)
+const { splitGreekLeadingDiacritics } = await import('../src/components/reading/greek-typography.ts')
+
+const FIXTURE_ZIP = fileURLToPath(new URL('./fixtures/ancient-geographies.zip', import.meta.url))
+const INSPECTOR_PATH = fileURLToPath(new URL('../src/components/study/ReadingInspector.tsx', import.meta.url))
 
 const GREEK_EDITION = 'urn:cts:greekLit:tlg0012.tlg002.perseus-grc2'
 const MURRAY_EDITION = 'urn:cts:greekLit:tlg0012.tlg002.perseus-eng3'
@@ -554,4 +565,46 @@ test('ReadingInspector exposes optional missingEvidence prop on both panels and 
   assert.match(source, /No people or places are marked in this chapter\./)
   assert.match(source, /Install people & places/)
   assert.match(source, /Installing…/)
+})
+
+// ---------------------------------------------------------------------------
+// 7. Odyssey Book 1 lines 1-20 exact Greek spacing & Literata negative-LSB guard
+// ---------------------------------------------------------------------------
+
+test('Odyssey Book 1.1-20 preserves exact Greek word spacing around linked names (βοῦς Ὑπερίονος Ἠελίοιο) and compensates Literata negative-LSB capitals with zero extra characters', async () => {
+  const graph = await odysseyGraph()
+  const validIds = new Set(graph.nodes.map((node) => node.id))
+  const { resolveOdysseyEntityId, odysseyEntityLookup } = makeLookups(graph)
+
+  const greekBook1 = (await loadGreekBookUnits(1)).slice(0, 20)
+  const decorated = await odysseyAdapter.decorateOdysseyUnits(greekBook1, resolveOdysseyEntityId, odysseyEntityLookup, GREEK_EDITION)
+  assert.equal(decorated.length, 20)
+  for (const unit of decorated) assertValidSpans(unit, validIds)
+
+  const line8 = decorated.find((unit) => unit.displayAddress === '8')
+  assert.ok(line8, 'Odyssey 1.8 must be present')
+  assert.equal(line8.text, 'νήπιοι, οἳ κατὰ βοῦς Ὑπερίονος Ἠελίοιο')
+  assert.equal(line8.entities.length, 1)
+  assert.equal(line8.entities[0].label, 'Ὑπερίονος Ἠελίοιο')
+  assert.equal(line8.text[line8.entities[0].start - 1], ' ', 'space before Ὑπερίονος must remain intact')
+  assert.equal(line8.entities[0].label.includes(' Ἠελίοιο'), true, 'space before Ἠελίοιο must remain intact')
+
+  // splitGreekLeadingDiacritics tags left-overhanging polytonic/monotonic capitals without adding characters.
+  const runs = splitGreekLeadingDiacritics(line8.entities[0].label)
+  assert.equal(runs.map((r) => r.text).join(''), line8.entities[0].label, 'zero characters added or lost')
+  assert.deepEqual(
+    runs.filter((r) => r.overhang).map((r) => [r.text, r.overhang]),
+    [['Ὑ', 'narrow'], ['Ἠ', 'narrow']],
+  )
+
+  // Double-diacritic capitals (e.g. Ἤρη, Ἔνθ', Ὄλυμπος) receive wide overhang compensation.
+  const doubleRuns = splitGreekLeadingDiacritics('καὶ Ἤρη καὶ Ὄλυμπος καὶ Ἄτλαντος')
+  assert.equal(doubleRuns.map((r) => r.text).join(''), 'καὶ Ἤρη καὶ Ὄλυμπος καὶ Ἄτλαντος')
+  assert.deepEqual(
+    doubleRuns.filter((r) => r.overhang).map((r) => [r.text, r.overhang]),
+    [['Ἤ', 'wide'], ['Ὄ', 'wide'], ['Ἄ', 'narrow']],
+  )
+
+  // Plain ASCII/Latin text passes through untouched in a single run.
+  assert.deepEqual(splitGreekLeadingDiacritics('Helios Hyperion'), [{ text: 'Helios Hyperion' }])
 })

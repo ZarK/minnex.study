@@ -572,19 +572,34 @@ export function normalizeStudyLineagePack(doc, { calendar = null } = {}) {
   }
 
   const edges = []
-  const seenEdges = new Set()
-  const addEdge = (kind, subject, object) => {
+  const seenEdges = new Map()
+  const addEdge = (kind, subject, object, extra = null) => {
     if (!Object.hasOwn(people, subject) || !Object.hasOwn(people, object) || subject === object) return
     const [a, b] = kind === 'parent-of' ? [subject, object] : (subject < object ? [subject, object] : [object, subject])
     const key = `${kind}|${a}|${b}`
-    if (seenEdges.has(key)) return
-    seenEdges.add(key)
-    edges.push({ kind, subject: a, object: b })
+    const existing = seenEdges.get(key)
+    if (existing) {
+      if (extra?.adopted) existing.adopted = true
+      return
+    }
+    const edge = { kind, subject: a, object: b, ...(extra?.adopted ? { adopted: true } : {}) }
+    seenEdges.set(key, edge)
+    edges.push(edge)
   }
 
   for (const person of doc.people) {
     const id = person.personId ?? person.id
-    for (const parentId of person.parentIds ?? person.parents ?? []) addEdge('parent-of', parentId, id)
+    const adoptedSet = new Set(Array.isArray(person.adoptedParentIds) ? person.adoptedParentIds : [])
+    for (const parentId of person.parentIds ?? person.parents ?? []) {
+      addEdge('parent-of', parentId, id, adoptedSet.has(parentId) ? { adopted: true } : null)
+    }
+    for (const adoptedParentId of adoptedSet) {
+      addEdge('parent-of', adoptedParentId, id, { adopted: true })
+    }
+    if (adoptedSet.size > 0) {
+      const validAdopted = [...adoptedSet].filter((pid) => Object.hasOwn(people, pid) && pid !== id).sort()
+      if (validAdopted.length > 0) people[id].adoptedParentIds = validAdopted
+    }
     for (const childId of person.children ?? person.childIds ?? []) addEdge('parent-of', id, childId)
     for (const partnerId of person.spouseIds ?? person.partners ?? person.partnerIds ?? []) addEdge('partner-of', id, partnerId)
     for (const siblingId of person.siblings ?? person.siblingIds ?? []) addEdge('sibling-of', id, siblingId)
@@ -1251,6 +1266,8 @@ export function lineagePerson(pack, personId) {
   const birthplace = resolvePlace(pack, person.birthplace)
   const deathplace = resolvePlace(pack, person.deathplace)
   const sex = normalizeLineageSex(person.sex)
+  const { adopted } = familyIndex(pack)
+  const isAdopted = (parentId, childId) => Boolean(adopted.get(childId)?.has(parentId))
   return {
     id: personId,
     label: person.label,
@@ -1273,8 +1290,12 @@ export function lineagePerson(pack, personId) {
       ...(tenure.start ? { start: tenure.start } : {}),
       ...(tenure.end ? { end: tenure.end } : {}),
     })),
-    parents: edges.filter((edge) => edge.kind === 'parent-of' && edge.object === personId).map((edge) => name(edge.subject)),
-    children: edges.filter((edge) => edge.kind === 'parent-of' && edge.subject === personId).map((edge) => name(edge.object)),
+    parents: edges
+      .filter((edge) => edge.kind === 'parent-of' && edge.object === personId)
+      .map((edge) => ({ ...name(edge.subject), ...(isAdopted(edge.subject, personId) ? { adopted: true } : {}) })),
+    children: edges
+      .filter((edge) => edge.kind === 'parent-of' && edge.subject === personId)
+      .map((edge) => ({ ...name(edge.object), ...(isAdopted(personId, edge.object) ? { adopted: true } : {}) })),
     partners: edges.filter((edge) => edge.kind === 'partner-of').map((edge) => name(edge.subject === personId ? edge.object : edge.subject)),
   }
 }
@@ -2624,10 +2645,17 @@ function familyIndex(pack) {
   const siblings = new Map()
   // Ties the source calls debated, each way round.
   const disputed = new Map()
+  // Adoptive parents keyed by child id -> Set<parentId> (read from both edge.adopted and person.adoptedParentIds).
+  const adopted = new Map()
+  const addAdopted = (childId, parentId) => {
+    if (!adopted.has(childId)) adopted.set(childId, new Set())
+    adopted.get(childId).add(parentId)
+  }
   for (const edge of pack.edges) {
     if (edge.kind === 'parent-of') {
       add(children, edge.subject, edge.object)
       add(parents, edge.object, edge.subject)
+      if (edge.adopted) addAdopted(edge.object, edge.subject)
     } else if (edge.kind === 'partner-of') {
       add(partners, edge.subject, edge.object)
       add(partners, edge.object, edge.subject)
@@ -2640,7 +2668,14 @@ function familyIndex(pack) {
       add(disputed, edge.object, edge.subject)
     }
   }
-  const index = { parents, children, partners, siblings, disputed }
+  for (const [personId, person] of Object.entries(pack.people ?? {})) {
+    if (!Array.isArray(person?.adoptedParentIds)) continue
+    const knownParents = new Set(parents.get(personId) ?? [])
+    for (const parentId of person.adoptedParentIds) {
+      if (knownParents.has(parentId)) addAdopted(personId, parentId)
+    }
+  }
+  const index = { parents, children, partners, siblings, disputed, adopted }
   familyIndexes.set(pack, index)
   return index
 }
@@ -2660,11 +2695,17 @@ function familyRecord(pack, id, ruling) {
 function familyGraph(pack, ids, ruling) {
   const shown = [...ids].slice(0, FAMILY_LIMIT)
   const kept = new Set(shown)
+  const { adopted } = familyIndex(pack)
   return {
     people: shown.map((id) => familyRecord(pack, id, ruling)),
     edges: pack.edges
       .filter((edge) => (edge.kind === 'parent-of' || edge.kind === 'partner-of') && kept.has(edge.subject) && kept.has(edge.object))
-      .map(({ kind, subject, object }) => ({ kind, subject, object })),
+      .map(({ kind, subject, object, adopted: edgeAdopted }) => ({
+        kind,
+        subject,
+        object,
+        ...(kind === 'parent-of' && (edgeAdopted || adopted.get(object)?.has(subject)) ? { adopted: true } : {}),
+      })),
     truncated: ids.size > FAMILY_LIMIT,
   }
 }
@@ -2748,10 +2789,13 @@ function rulers(pack) {
  */
 export function treeRecord(pack, id) {
   const person = pack.people[id]
-  const { parents, children, partners, siblings, disputed } = familyIndex(pack)
+  const { parents, children, partners, siblings, disputed, adopted } = familyIndex(pack)
   const impossible = isImpossibleLife(person.born, person.died)
   const primaryHouse = primaryHouseOf(pack, id)
   const sex = normalizeLineageSex(person.sex)
+  const orderedParents = inBirthOrder(pack, parents.get(id) ?? [])
+  const adoptedSet = adopted.get(id)
+  const adoptedParents = adoptedSet ? orderedParents.filter((parentId) => adoptedSet.has(parentId)) : []
   return {
     id,
     label: person.label,
@@ -2766,7 +2810,8 @@ export function treeRecord(pack, id) {
     houses: (person.houses ?? []).map((house) => ({ id: house, label: pack.houses[house].label })),
     ...(primaryHouse ? { primaryHouse } : {}),
     ruled: rulers(pack).has(id),
-    parents: inBirthOrder(pack, parents.get(id) ?? []),
+    parents: orderedParents,
+    ...(adoptedParents.length > 0 ? { adoptedParents } : {}),
     children: inBirthOrder(pack, children.get(id) ?? []),
     partners: inBirthOrder(pack, partners.get(id) ?? []),
     siblings: inBirthOrder(pack, siblings.get(id) ?? []),
