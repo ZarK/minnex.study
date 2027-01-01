@@ -17,7 +17,7 @@
     "typecheck": "node --check src/main.mjs && node --check src/smoke.mjs && node --check src/application-home.mjs && node --check src/packaged-layout.mjs && node --check src/ready-line.mjs && node --check scripts/launch.mjs && node --check minnex-desktop.config.mjs && node --check ../scripts/release/release-version.mjs && node --check ../scripts/release/runner-profiles.mjs && node --check ../scripts/release/merge-checksums.mjs && node --check ../scripts/release/generate-pkgbuilds.mjs && node --check ../scripts/release/run-test-shard.mjs"
   },
   "devDependencies": {
-    "electron": "45.6.1",
+    "electron": "45.8.2",
     "electron-builder": "26.18.1"
   },
   "dependencies": {
