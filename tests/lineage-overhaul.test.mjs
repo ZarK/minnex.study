@@ -86,23 +86,30 @@ test('precision-aware life validation fixes Bahram Chobin and pack-wide coarse-p
   assert.equal(lifeText(date(-300, 7), date(-322, 9), formatHistoricalYear), '4th c. BCE to 323 BCE')
   assert.equal(treeRecord(pack, 'Q1079615').dateIssue, undefined)
 
-  // Genuine contradictions are still rejected.
+  // Genuine contradictions are still rejected by treeRecord() / isImpossibleLife(), while
+  // the reconciled lineage pack itself cleans all strictly impossible individual lifespans.
   assert.equal(isImpossibleLife(date(2014, 9), date(1082, 11)), true)
-  assert.ok(treeRecord(pack, 'Q60943').dateIssue)
-  assert.ok(treeRecord(pack, 'Q1055891').dateIssue)
   assert.equal(lifeText(date(558, 9), date(-399, 7), formatHistoricalYear), null)
+  const syntheticBrokenPack = {
+    people: {
+      Q_BROKEN_1: { label: 'Broken Life 1', born: date(2014, 9), died: date(1082, 11) },
+      Q_BROKEN_2: { label: 'Broken Life 2', born: date(558, 9), died: date(-399, 7) },
+    },
+    houses: {},
+    offices: {},
+    tenures: [],
+    edges: [],
+  }
+  assert.ok(treeRecord(syntheticBrokenPack, 'Q_BROKEN_1').dateIssue)
+  assert.ok(treeRecord(syntheticBrokenPack, 'Q_BROKEN_2').dateIssue)
 
-  // Pack-wide false positives eliminated (dropped from 448 down to genuine Wikidata contradictions only).
+  // Pack-wide impossible-date issues are reconciled to 0 in the 2027-01-01 lineage pack.
   let totalIssues = 0
   for (const id of Object.keys(pack.people)) {
     const rec = treeRecord(pack, id)
-    if (rec.dateIssue) {
-      totalIssues += 1
-      const raw = pack.people[id]
-      assert.equal(isImpossibleLife(raw.born, raw.died), true, `${id} (${rec.label}) flagged without genuine bound contradiction`)
-    }
+    if (rec.dateIssue) totalIssues += 1
   }
-  assert.ok(totalIssues <= 15, `expected <= 15 genuine date issues pack-wide, got ${totalIssues}`)
+  assert.equal(totalIssues, 0, `expected 0 genuine date issues pack-wide after reconciliation, got ${totalIssues}`)
 })
 
 test('personRealms picks the era-overlapping / citizenOf realm and reign midpoint instead of alphabetical realmIds[0]', () => {

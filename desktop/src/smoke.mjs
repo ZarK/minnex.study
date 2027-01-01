@@ -12,6 +12,15 @@ export const SMOKE_ENV = 'MINNEX_DESKTOP_SMOKE'
 /** Text that the first page must show; the shell waits for it up to SmokeSettings.waitMs. */
 export const SMOKE_EXPECT_ENV = 'MINNEX_DESKTOP_SMOKE_EXPECT'
 
+/** Optional override for how long to wait for expected text after load (e.g. Rosetta 2 emulation). */
+export const SMOKE_WAIT_MS_ENV = 'MINNEX_DESKTOP_SMOKE_WAIT_MS'
+
+function defaultSmokeWaitMs(env = process.env) {
+  const raw = Number(env[SMOKE_WAIT_MS_ENV])
+  if (Number.isFinite(raw) && raw > 0) return raw
+  return 90_000
+}
+
 /**
  * The outcome of the first app page: passes only with an HTTP 2xx response.
  * A null status means the shell saw no HTTP response.
@@ -55,7 +64,7 @@ function writeJsonAtomic(filePath, payload) {
 export function createSmokeRecorder(folder, info, settings = {}) {
   mkdirSync(folder, { recursive: true })
   const started = Date.now()
-  const waitMs = settings.waitMs ?? 20_000
+  const waitMs = settings.waitMs ?? defaultSmokeWaitMs()
   const pollMs = settings.pollMs ?? 200
   const captureAttempts = settings.captureAttempts ?? 5
   const captureRetryDelayMs = settings.captureRetryDelayMs ?? 500

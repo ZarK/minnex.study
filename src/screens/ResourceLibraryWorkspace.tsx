@@ -43,6 +43,7 @@ import {
   UPDATES_FILTER,
   buildLibraryGroups,
   buildVersionDetailRows,
+  collapseTierGroupItems,
   companionBookId,
   companionWorkStatus,
   countOnDevice,
@@ -52,6 +53,7 @@ import {
   formatBytes,
   formatDownloadAndDiskSize,
   formatFailureMessage,
+  groupMapShelfItems,
   hasLargerDiskSize,
   isCompanionEvidence,
   isLocalPack,
@@ -64,6 +66,7 @@ import {
   languagePreview,
   libraryAtlasLayer,
   libraryBadge,
+  libraryMapPurpose,
   libraryMetaLine,
   libraryReadTarget,
   librarySubjectOptions,
@@ -76,6 +79,7 @@ import {
   novelFilterOptions,
   novelShelfLine,
   matchesLibraryText,
+  remainingStarterEntries,
   removalConsequenceIn,
   resourceContentsLine,
   resourceEditionList,
@@ -85,10 +89,12 @@ import {
   tierGroupSiblings,
   workContentsLine,
   workUpdateCount,
+  type CollapsedLibraryItem,
   type LibraryBadge,
   type LibraryBucket,
   type LibraryEditionItem,
   type LibraryFilter,
+  type LibraryTierGroupItem,
   type NovelFilterOption,
   type LibraryTab,
   type LibraryWorkItem,
@@ -96,6 +102,7 @@ import {
 import { Toggle } from '../components/primitives/Toggle'
 import {
   fetchPreferences,
+  orderStarterQueue,
   readCachedStudyPreferences,
   savePreferences,
   subscribeStudyPreferences,
@@ -145,6 +152,8 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
   const [acceptingLicense, setAcceptingLicense] = useState(false)
   // Long works the reader unfolded (see LONG_WORK_EDITIONS).
   const [unfoldedWorks, setUnfoldedWorks] = useState<ReadonlySet<string>>(() => new Set())
+  // Selected quality/size variant per collapsed multi-tier row (e.g. terrain-relief, ohm-offline).
+  const [selectedTierByGroup, setSelectedTierByGroup] = useState<Record<string, string>>({})
   const [confirmingRemoval, setConfirmingRemoval] = useState<string | null>(null)
   // Resources being removed right now: their rows stay where they are and say so until the
   // removal finishes.
@@ -166,6 +175,13 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
 
   // --- what each row does ----------------------------------------------------------------
 
+  const worldHistoryMapEntry = useMemo(
+    () => library.entries.find((entry) => entry.resource.id === 'world-history-atlas') ?? null,
+    [library.entries],
+  )
+  const worldHistoryMapInstalled = worldHistoryMapEntry !== null && isOnDevice(worldHistoryMapEntry)
+  const worldHistoryMapSize = formatBytes(worldHistoryMapEntry?.resource.estimatedDownloadBytes ?? null)
+
   // Read opens the book in Reading at its remembered place, with this edition as the first
   // column; Open shows the people and places of that book; Open lineage opens Rulers and
   // families directly in Lineage; Show on atlas opens the map as the reader left it with this
@@ -178,6 +194,13 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
     }
     if (use.kind === 'atlas') {
       const layer = libraryAtlasLayer(entry.resource)
+      if (entry.resource.id === 'open-historical-map' && !worldHistoryMapInstalled && worldHistoryMapEntry && online && !offlineOnly) {
+        const baseStatus = worldHistoryMapEntry.state.status
+        if (baseStatus === 'available' || baseStatus === 'paused' || baseStatus === 'error') {
+          const action = baseStatus === 'available' ? 'acquire' : 'retry'
+          void library.runAction('world-history-atlas', action).catch(() => undefined)
+        }
+      }
       shell.openRoute(layer ? { view: 'atlas', layer } : { view: 'atlas' })
       return
     }
@@ -662,11 +685,16 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
   }
 
   // The first shelf a new reader can take in one press: a few books and the world map.
+  // Failed or paused starter packs stay in the remaining set so a pack error never shrinks
+  // the banner's download/disk total, and clicking Download starter set retries them too.
   // Companion evidence packs are fetched automatically alongside their books, never listed as separate starter items.
-  const starterEntries = library.entries.filter((entry) => entry.resource.starter && entry.state.status === 'available')
+  const starterEntries = remainingStarterEntries(library.entries)
   const visibleStarterEntries = starterEntries.filter((entry) => !isCompanionEvidence(entry))
   const addStarterSet = () => {
-    for (const entry of starterEntries) void library.runAction(entry.resource.id, 'acquire').catch(() => undefined)
+    for (const entry of orderStarterQueue(starterEntries)) {
+      const action = entry.state.status === 'error' || entry.state.status === 'paused' ? 'retry' : 'acquire'
+      void library.runAction(entry.resource.id, action).catch(() => undefined)
+    }
     openTab('get')
   }
   // A series goes in as one press, a book at a time, so a failure stays on the screen. The button
@@ -869,6 +897,8 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
       busyResource={library.busyResource}
       offlineOnly={offlineOnly}
       online={online}
+      worldHistoryMapInstalled={worldHistoryMapInstalled}
+      worldHistoryMapSize={worldHistoryMapSize}
       removing={removingIds.has(inspected.resource.id)}
       removalConsequence={removalConsequenceIn(inspected, library.entries)}
       confirmingRemoval={confirmingRemoval === inspected.resource.id}
@@ -889,18 +919,21 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
   // --- the shelf ----------------------------------------------------------------------------
   const textFiltered = text.trim().length > 0
   const filtered = filter !== ALL_SUBJECTS || textFiltered
-  const renderRow = (entry: ResourceEntry, headingLevel: HeadingLevel, nested = false) => {
+  const renderRow = (entry: ResourceEntry, headingLevel: HeadingLevel, nested = false, tierGroupVariants?: readonly ResourceEntry[]) => {
     const siblings = tierGroupSiblings(entry, library.entries)
     const installedSibling = installedTierSibling(entry, library.entries)
     return (
       <LibraryRow
-        key={entry.resource.id}
+        key={tierGroupVariants ? `tier-group:${entry.resource.tierGroup ?? entry.resource.id}` : entry.resource.id}
         entry={entry}
         tab={tab}
         headingLevel={headingLevel}
         nested={nested}
         tierSiblings={siblings}
+        tierVariants={tierGroupVariants}
         installedTierSibling={installedSibling}
+        worldHistoryMapInstalled={worldHistoryMapInstalled}
+        worldHistoryMapSize={worldHistoryMapSize}
         busy={library.busyResource === entry.resource.id}
         busyResource={library.busyResource}
         inspected={inspected?.resource.id === entry.resource.id}
@@ -911,12 +944,49 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
         onUse={() => openResource(entry)}
         onReadEdition={readEdition}
         onAct={() => act(entry)}
+        onSelectTierVariant={(variant) => {
+          if (variant.resource.tierGroup) {
+            setSelectedTierByGroup((current) => ({ ...current, [variant.resource.tierGroup!]: variant.resource.id }))
+          }
+          if (inspectedId && tierGroupVariants?.some((candidate) => candidate.resource.id === inspectedId)) {
+            setInspectedId(variant.resource.id)
+          }
+        }}
         onSwitchTier={(target) => act(target)}
         onCopyFromDownloads={() => copyFromDownloads(entry)}
         onExtractLocal={isLocalPack(entry.resource) && entry.resource.kind === 'corpus'
           ? () => setExtractingEntryId(entry.resource.id)
           : undefined}
         onAskLocalRemoval={isLocalPack(entry.resource) ? () => askLocalRemoval(entry) : undefined}
+      />
+    )
+  }
+  const renderCollapsedItem = (item: CollapsedLibraryItem, level: HeadingLevel) => {
+    if (item.kind === 'resource') return renderRow(item.entry, level)
+    if (item.kind === 'tier-group') {
+      const chosenId = selectedTierByGroup[item.tierGroup]
+      const chosen = item.variants.find((variant) => variant.resource.id === chosenId) ?? item.primary
+      return renderRow(chosen, level, false, item.variants)
+    }
+    // A long work starts folded unless the reader unfolded it (opening one of
+    // its editions unfolds it too), is filtering by words or Updates, or has an
+    // active download/indexing job inside it.
+    const hasActiveEntry = item.editionBuckets.some((bucket) => bucket.entries.some((entry) => ACTIVE_STATUSES.has(entry.state.status)))
+    const foldable = isWorkFoldable(item, { textFiltered, filter, hasActiveEntry })
+    return (
+      <LibraryWork
+        key={item.id}
+        item={item}
+        busyResource={library.busyResource}
+        offlineOnly={offlineOnly}
+        online={online}
+        headingLevel={level}
+        foldable={foldable}
+        folded={foldable && !unfoldedWorks.has(item.id)}
+        onAct={act}
+        onCopyFromDownloads={copyFromDownloads}
+        onToggle={() => toggleWork(item)}
+        renderRow={(rowEntry, rowLevel, rowNested) => renderRow(rowEntry, rowLevel, rowNested)}
       />
     )
   }
@@ -942,48 +1012,43 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
           <section key={group.id} aria-labelledby={`library-group-${group.id}`} className="grid gap-2">
             <h2 id={`library-group-${group.id}`} className="text-balance text-xl font-medium text-study-ink">{group.label}</h2>
             <p className="max-w-[72ch] text-pretty text-style-body text-study-muted">{group.description}</p>
-            {group.sections.map((section, sectionIndex) => (
-              <div key={section.id} className={section.online && sectionIndex > 0 ? 'mt-4 grid gap-1.5 border-t panel-divider pt-5' : 'grid gap-1 pt-2'}>
-                {section.label ? (
-                  <div className="grid gap-0.5">
-                    <div className="flex min-h-9 flex-wrap items-center justify-between gap-x-3 gap-y-1">
-                      <h3 id={`library-section-${section.id}`} tabIndex={-1} className="text-style-label focus:outline-none">{section.label}</h3>
-                      {section.series ? <AddSeriesButton entries={library.entries} seriesId={section.id} title={section.label} online={online} onAdd={(entries) => void addSeries(entries, document.getElementById(`library-section-${section.id}`))} /> : null}
-                    </div>
-                    {section.online ? (
-                      <p className="text-pretty text-style-meta text-study-muted">Used over an internet connection — nothing is downloaded to this device.</p>
-                    ) : null}
+            {group.sections.map((section, sectionIndex) => {
+              const collapsedItems = collapseTierGroupItems(section.items)
+              const showMapSubgroups = group.id === 'maps' && !section.online && !textFiltered
+              if (showMapSubgroups) {
+                const mapSubgroups = groupMapShelfItems(collapsedItems)
+                return (
+                  <div key={section.id} className="grid gap-6 pt-2">
+                    {mapSubgroups.map((subgroup) => (
+                      <div key={subgroup.id} className="grid gap-1.5">
+                        <h3 id={`library-map-subgroup-${subgroup.id}`} className="text-style-label text-study-muted">{subgroup.label}</h3>
+                        <ul role="list" aria-labelledby={`library-map-subgroup-${subgroup.id}`} className="divide-y divide-study-ink/8 border-y panel-divider">
+                          {subgroup.items.map((item) => renderCollapsedItem(item, 4))}
+                        </ul>
+                      </div>
+                    ))}
                   </div>
-                ) : null}
-                <ul role="list" className="divide-y divide-study-ink/8 border-y panel-divider">
-                  {section.items.map((item) => {
-                    const level: HeadingLevel = section.label ? 4 : 3
-                    if (item.kind === 'resource') return renderRow(item.entry, level)
-                    // A long work starts folded unless the reader unfolded it (opening one of
-                    // its editions unfolds it too), is filtering by words or Updates, or has an
-                    // active download/indexing job inside it.
-                    const hasActiveEntry = item.editionBuckets.some((bucket) => bucket.entries.some((entry) => ACTIVE_STATUSES.has(entry.state.status)))
-                    const foldable = isWorkFoldable(item, { textFiltered, filter, hasActiveEntry })
-                    return (
-                      <LibraryWork
-                        key={item.id}
-                        item={item}
-                        busyResource={library.busyResource}
-                        offlineOnly={offlineOnly}
-                        online={online}
-                        headingLevel={level}
-                        foldable={foldable}
-                        folded={foldable && !unfoldedWorks.has(item.id)}
-                        onAct={act}
-                        onCopyFromDownloads={copyFromDownloads}
-                        onToggle={() => toggleWork(item)}
-                        renderRow={renderRow}
-                      />
-                    )
-                  })}
-                </ul>
-              </div>
-            ))}
+                )
+              }
+              return (
+                <div key={section.id} className={section.online && sectionIndex > 0 ? 'mt-4 grid gap-1.5 border-t panel-divider pt-5' : 'grid gap-1 pt-2'}>
+                  {section.label ? (
+                    <div className="grid gap-0.5">
+                      <div className="flex min-h-9 flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                        <h3 id={`library-section-${section.id}`} tabIndex={-1} className="text-style-label focus:outline-none">{section.label}</h3>
+                        {section.series ? <AddSeriesButton entries={library.entries} seriesId={section.id} title={section.label} online={online} onAdd={(entries) => void addSeries(entries, document.getElementById(`library-section-${section.id}`))} /> : null}
+                      </div>
+                      {section.online ? (
+                        <p className="text-pretty text-style-meta text-study-muted">Used over an internet connection — nothing is downloaded to this device.</p>
+                      ) : null}
+                    </div>
+                  ) : null}
+                  <ul role="list" className="divide-y divide-study-ink/8 border-y panel-divider">
+                    {collapsedItems.map((item) => renderCollapsedItem(item, section.label ? 4 : 3))}
+                  </ul>
+                </div>
+              )
+            })}
           </section>
         ))}
       </div>
@@ -1270,6 +1335,7 @@ interface LibraryRowProperties {
   onExtractLocal?: () => void
   onInspect: () => void
   onReadEdition: (item: LibraryEditionItem) => void
+  onSelectTierVariant?: (variant: ResourceEntry) => void
   onSwitchTier: (target: ResourceEntry) => void
   onUse: () => void
   online: boolean
@@ -1277,6 +1343,9 @@ interface LibraryRowProperties {
   removing: boolean
   tab: LibraryTab
   tierSiblings: readonly ResourceEntry[]
+  tierVariants?: readonly ResourceEntry[]
+  worldHistoryMapInstalled: boolean
+  worldHistoryMapSize: string | null
 }
 
 // The editions a book on this device opens one by one, each with its own Read: a resource
@@ -1340,18 +1409,33 @@ function AddSeriesButton({ entries, onAdd, online, seriesId, title }: { entries:
   )
 }
 
-function LibraryRow({ busy, busyResource, entry, headingLevel, inspected, installedTierSibling: installedSibling, nested, offlineOnly, onAct, onAskLocalRemoval, onCopyFromDownloads, onExtractLocal, onInspect, onReadEdition, onSwitchTier, onUse, online, removing, tab, tierSiblings }: LibraryRowProperties) {
+function shortTierOptionLabel(entry: ResourceEntry): string {
+  const label = entry.resource.tierLabel?.trim()
+  if (label) {
+    if (/compact|low/iu.test(label) && entry.resource.tierGroup === 'terrain-relief') return 'Compact'
+    if (/default/iu.test(label) && entry.resource.tierGroup === 'terrain-relief') return 'Default (sharp)'
+    if (/full historical map/iu.test(label)) return 'Full map'
+    if (/dated borders/iu.test(label)) return 'Dated borders'
+    return label
+  }
+  return entry.resource.tier === 'low' ? 'Compact' : entry.resource.title
+}
+
+function LibraryRow({ busy, busyResource, entry, headingLevel, inspected, installedTierSibling: installedSibling, nested, offlineOnly, onAct, onAskLocalRemoval, onCopyFromDownloads, onExtractLocal, onInspect, onReadEdition, onSelectTierVariant, onSwitchTier, onUse, online, removing, tab, tierSiblings, tierVariants, worldHistoryMapInstalled, worldHistoryMapSize }: LibraryRowProperties) {
   const badge = rowBadge(entry, online, removing, offlineOnly)
   const recovery = fileRecovery(entry)
   const contents = nested ? null : resourceContentsLine(entry.resource)
   const editionList = readableEditions(entry, tab)
   const namesLabel = resourceNamesBadge(entry.resource.names)
+  const mapPurpose = libraryMapPurpose(entry.resource)
+  const isOhmOverlayMissingBase = entry.resource.id === 'open-historical-map' && !worldHistoryMapInstalled
+  const hasTierSelector = Boolean(tierVariants && tierVariants.length > 1 && onSelectTierVariant)
   const switchCandidate = isOnDevice(entry) ? tierSiblings.find((sibling) => !isOnDevice(sibling)) ?? null : null
   const switchBlockedReason = switchCandidate && resourceActionNeedsNetwork(switchCandidate)
     ? (offlineOnly ? OFFLINE_ONLY_REASON : !online ? OFFLINE_ADD_REASON : undefined)
     : undefined
   return (
-    <li className={inspected ? 'bg-study-ink/3' : undefined}>
+    <li className={inspected ? 'bg-study-ink/3' : undefined} data-library-tier-group={hasTierSelector ? entry.resource.tierGroup : undefined}>
       <article className={nested ? 'grid min-w-0 gap-3 py-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start' : 'grid min-w-0 gap-3 py-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start'}>
         <div className="grid min-w-0 gap-1">
           <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
@@ -1363,20 +1447,55 @@ function LibraryRow({ busy, busyResource, entry, headingLevel, inspected, instal
                 onClick={onInspect}
                 className="inline-flex min-h-11 items-center rounded-sm py-1 text-left underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-study-accent"
               >
-                {entry.resource.title}
+                {hasTierSelector && entry.resource.tierGroup === 'terrain-relief' ? 'World terrain relief' : entry.resource.title}
               </button>
             </Heading>
+            {mapPurpose ? (
+              <Badge tone={entry.resource.id === 'lineage' || entry.resource.id === 'world-history-atlas' ? 'accent' : 'neutral'}>
+                {mapPurpose.badge}
+              </Badge>
+            ) : null}
             {isLocalPack(entry.resource) ? <Badge tone="neutral">Local</Badge> : null}
             {isPublisherPack(entry.resource) ? (
               <Badge tone="neutral">{entry.resource.catalogSourceTitle || 'Publisher'}</Badge>
             ) : null}
-            {entry.resource.tierLabel ? <Badge tone="neutral">{entry.resource.tierLabel}</Badge> : null}
+            {entry.resource.tierLabel && !hasTierSelector ? <Badge tone="neutral">{entry.resource.tierLabel}</Badge> : null}
             {badge ? <LibraryBadgeView badge={badge} /> : null}
             {entry.resource.nonCommercial && !isLocalPack(entry.resource) ? <Badge tone="neutral">Non-commercial</Badge> : null}
           </div>
           {contents ? <p className="text-style-meta tabular-nums">{contents}</p> : null}
           {entry.resource.shelf ? <p className="text-style-meta text-pretty">{novelShelfLine(entry.resource.shelf)}</p> : null}
           <p className="line-clamp-2 max-w-[72ch] text-pretty text-style-body text-study-muted">{entry.resource.summary}</p>
+          {isOhmOverlayMissingBase ? (
+            <p className="text-pretty text-style-meta text-study-muted">
+              Overlay on World history map{worldHistoryMapSize ? ` (${worldHistoryMapSize})` : ''}. Download the base map first to view online historical roads and towns.
+            </p>
+          ) : null}
+          {hasTierSelector && tierVariants ? (
+            <div role="group" aria-label={`Download size options for ${entry.resource.title}`} className="flex flex-wrap items-center gap-1.5 pt-1">
+              {tierVariants.map((variant) => {
+                const selectedVariant = variant.resource.id === entry.resource.id
+                const size = formatBytes(variant.resource.estimatedDownloadBytes)
+                const optionLabel = shortTierOptionLabel(variant)
+                return (
+                  <button
+                    key={variant.resource.id}
+                    type="button"
+                    aria-pressed={selectedVariant}
+                    onClick={() => onSelectTierVariant?.(variant)}
+                    className={mergeClassNames(
+                      'min-h-7 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                      selectedVariant
+                        ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                        : 'bg-study-elevated text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                    )}
+                  >
+                    {size ? `${optionLabel} · ${size}` : optionLabel}
+                  </button>
+                )
+              })}
+            </div>
+          ) : null}
           <div className="flex min-w-0 flex-wrap items-center gap-x-2.5 gap-y-1 text-style-meta text-study-muted">
             <span className="tabular-nums">{libraryMetaLine(entry.resource)}</span>
             {namesLabel ? (
@@ -1422,7 +1541,7 @@ function LibraryRow({ busy, busyResource, entry, headingLevel, inspected, instal
             <p className={`pt-1 text-pretty text-style-body ${failureTone(entry)}`}>{failureAction(entry)}</p>
           ) : null}
         </div>
-        {recovery ? null : <RowActions entry={entry} tab={tab} busy={busy} hasInstalledTierSibling={installedSibling !== null} offlineOnly={offlineOnly} online={online} removing={removing} readsByEdition={editionList !== null} onAct={onAct} onAskLocalRemoval={onAskLocalRemoval} onExtractLocal={onExtractLocal} onInspect={onInspect} onUse={onUse} />}
+        {recovery ? null : <RowActions entry={entry} tab={tab} busy={busy} hasInstalledTierSibling={installedSibling !== null} isOhmOverlayMissingBase={isOhmOverlayMissingBase} offlineOnly={offlineOnly} online={online} removing={removing} readsByEdition={editionList !== null} onAct={onAct} onAskLocalRemoval={onAskLocalRemoval} onExtractLocal={onExtractLocal} onInspect={onInspect} onUse={onUse} />}
         {editionList ? (
           <EditionReadList heading={editionList.heading} items={editionList.items} resourceTitle={entry.resource.title} disabled={removing || entry.state.status === 'removing'} onRead={onReadEdition} />
         ) : null}
@@ -1431,10 +1550,11 @@ function LibraryRow({ busy, busyResource, entry, headingLevel, inspected, instal
   )
 }
 
-function RowActions({ busy, entry, hasInstalledTierSibling, offlineOnly, onAct, onAskLocalRemoval, onExtractLocal, onInspect, onUse, online, readsByEdition, removing }: {
+function RowActions({ busy, entry, hasInstalledTierSibling, isOhmOverlayMissingBase = false, offlineOnly, onAct, onAskLocalRemoval, onExtractLocal, onInspect, onUse, online, readsByEdition, removing }: {
   busy: boolean
   entry: ResourceEntry
   hasInstalledTierSibling: boolean
+  isOhmOverlayMissingBase?: boolean
   offlineOnly: boolean
   onAct: () => void
   onAskLocalRemoval?: () => void
@@ -1460,10 +1580,11 @@ function RowActions({ busy, entry, hasInstalledTierSibling, offlineOnly, onAct, 
   } else if ((live || onDevice) && !readsByEdition && status !== 'indexing') {
     const use = libraryUse(entry.resource)
     const liveBlockedReason = live ? (offlineOnly ? OFFLINE_ONLY_REASON : !online ? OFFLINE_MAP_REASON : undefined) : undefined
+    const useLabel = isOhmOverlayMissingBase ? 'Download base map & show' : use.label
     buttons.push(
-      <ReasonedButton key="use" accessibleLabel={`${use.label} ${entry.resource.title}`} disabled={(live && (!online || offlineOnly)) || status === 'removing' || removing} reason={liveBlockedReason} onClick={onUse}>
+      <ReasonedButton key="use" accessibleLabel={`${useLabel} ${entry.resource.title}`} disabled={(live && (!online || offlineOnly)) || status === 'removing' || removing} reason={liveBlockedReason} onClick={onUse}>
         <UseIcon kind={use.kind} />
-        {use.label}
+        {useLabel}
       </ReasonedButton>,
     )
     if (onExtractLocal && isLocalPack(entry.resource)) {
@@ -1639,12 +1760,14 @@ interface LibraryPanelProperties {
   removalConsequence: string
   removing: boolean
   tierSiblings: readonly ResourceEntry[]
+  worldHistoryMapInstalled: boolean
+  worldHistoryMapSize: string | null
 }
 
 // What one book or map is: its summary, the shelf it sits on, the editions it holds when it
 // holds several, where it comes from, its rights (always shown), its size, the one action,
 // any update waiting, Technical details folded away, and Remove….
-function LibraryPanel({ busy, busyResource, confirmingRemoval, entry, offlineOnly, onAct, onAskRemoval, onCancelRemoval, onCopyFromDownloads, onExtractLocal, onReadEdition, onRemove, onSwitchTier, onUse, online, removalConsequence, removing, tierSiblings }: LibraryPanelProperties) {
+function LibraryPanel({ busy, busyResource, confirmingRemoval, entry, offlineOnly, onAct, onAskRemoval, onCancelRemoval, onCopyFromDownloads, onExtractLocal, onReadEdition, onRemove, onSwitchTier, onUse, online, removalConsequence, removing, tierSiblings, worldHistoryMapInstalled, worldHistoryMapSize }: LibraryPanelProperties) {
   const { resource, state } = entry
   const live = resource.delivery === 'live'
   const installed = state.activeVersion !== null && state.status !== 'indexing'
@@ -1652,6 +1775,8 @@ function LibraryPanel({ busy, busyResource, confirmingRemoval, entry, offlineOnl
   const badge = rowBadge(entry, online, removing, offlineOnly)
   const unreachable = !offlineOnly && liveServiceUnreachable(entry, online)
   const use = libraryUse(resource)
+  const isOhmOverlayMissingBase = resource.id === 'open-historical-map' && !worldHistoryMapInstalled
+  const panelUseLabel = isOhmOverlayMissingBase ? 'Download base map & show' : use.label
   const recovery = fileRecovery(entry)
   const integrity = integrityEvidence(state)
   const storedBytes = integrity.size > 0 ? [...integrity.values()].reduce((sum, row) => sum + (row.bytes ?? 0), 0) : null
@@ -1690,7 +1815,7 @@ function LibraryPanel({ busy, busyResource, confirmingRemoval, entry, offlineOnl
         {readsByEdition || unreachable ? null : (
           <ReasonedButton tone="primary" disabled={(live && (!online || offlineOnly)) || state.status === 'removing' || removing} reason={liveBlockedReason} onClick={onUse}>
             <UseIcon kind={use.kind} />
-            {use.label}
+            {panelUseLabel}
           </ReasonedButton>
         )}
         {onExtractLocal && isLocalPack(resource) ? (
@@ -1734,6 +1859,11 @@ function LibraryPanel({ busy, busyResource, confirmingRemoval, entry, offlineOnl
       <div className="divide-y divide-study-ink/8">
         <div className="grid gap-4 p-4">
           <p className="text-pretty text-style-body text-study-text">{resource.summary}</p>
+          {isOhmOverlayMissingBase ? (
+            <p className="text-pretty text-style-meta text-study-muted">
+              OpenHistoricalMap overlays online historical roads, rivers, and towns on top of the offline World history map{worldHistoryMapSize ? ` (${worldHistoryMapSize})` : ''}.
+            </p>
+          ) : null}
           <dl className="grid gap-3 text-style-body">
             <div>
               <dt className="font-medium text-study-text">Shelf</dt>
@@ -1966,11 +2096,23 @@ function TechnicalDetails({ entry, integrity }: { entry: ResourceEntry; integrit
   const { resource, state } = entry
   const live = resource.delivery === 'live'
   const comparison = state.updateComparison
+  const failureDetailParts: string[] = []
+  if (state.failure) {
+    failureDetailParts.push(`${state.failure.code}: ${state.failure.message}`)
+    const details = state.failure.details
+    if (details && typeof details === 'object') {
+      if (typeof details.host === 'string') failureDetailParts.push(`host=${details.host}`)
+      if (Array.isArray(details.addresses) && details.addresses.length > 0) failureDetailParts.push(`addresses=${details.addresses.join(', ')}`)
+      if (typeof details.location === 'string') failureDetailParts.push(`redirect=${details.location}`)
+      if (typeof details.proxyHost === 'string') failureDetailParts.push(`proxy=${details.proxyHost}`)
+    }
+  }
   const versionRows = [
     ...buildVersionDetailRows(entry),
     ...(state.installedAt ? [{ label: 'Downloaded', value: formatDate(state.installedAt) }] : []),
     ...(live && state.updatedAt ? [{ label: 'Last checked', value: formatDate(state.updatedAt) }] : []),
-    ...(state.failure ? [{ label: live ? 'Last check said' : 'Diagnostic detail', value: state.failure.message }] : []),
+    ...(state.failure ? [{ label: live ? 'Last check said' : 'Diagnostic detail', value: failureDetailParts.join(' · ') }] : []),
+    ...(state.failure ? [{ label: 'Diagnostic log', value: 'logs/study.log inside your Study data folder' }] : []),
     ...(!live && comparison?.checkedAt ? [{ label: 'Publisher checked', value: formatDate(comparison.checkedAt) }] : []),
     ...(!live ? [{ label: 'Disk needed', value: formatBytes(resource.requiredDiskBytes) ?? 'Unknown' }] : []),
     { label: 'Contents', value: resource.scope },

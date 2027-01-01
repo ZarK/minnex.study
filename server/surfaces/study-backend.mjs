@@ -32,7 +32,7 @@ async function readBounded(response, maximumBytes) {
  * server may start downloads (not a server started only for one CLI call). idempotencyFile: where the first
  * results of writes with an idempotencyKey are kept, in the state folder.
  */
-export function createStudyBackend({ base, cookie, installAllowed = () => true, idempotencyFile }) {
+export function createStudyBackend({ base, cookie, installAllowed = () => true, idempotencyFile, logFile = () => null }) {
   const origin = () => new URL(base()).origin
   async function request(method, path, { query, body, maximumBytes = 16 * 1024 * 1024 } = {}) {
     const url = new URL(path, base())
@@ -83,6 +83,7 @@ export function createStudyBackend({ base, cookie, installAllowed = () => true, 
       return url.href
     },
     installAllowed,
+    logFile,
     // A repeat of the same capability with the same key returns the first result and changes nothing. Writes run
     // one at a time.
     idempotent(capability, key, run) {

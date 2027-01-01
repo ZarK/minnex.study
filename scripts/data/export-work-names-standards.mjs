@@ -92,25 +92,46 @@ export function lpfValidator(standards) {
  */
 export async function validateTei(standards, documents) {
   if (documents.length === 0) return new Map()
-  // Partition documents into size-balanced buckets and validate them in parallel worker threads so
-  // validating 250+ TEI standOff documents stays well within xmllint-wasm linear memory and completes quickly.
+  // Partition documents into cost-balanced buckets and validate them in parallel worker threads so
+  // validating 250+ TEI standOff documents stays well within xmllint-wasm linear memory and keeps
+  // every worker busy without an idle tail wave. libxml2 RELAX NG validation scales superlinearly
+  // on very large <listPerson>/<listPlace> files, so weight each document quadratically in MB
+  // plus a linear term and align bucketCount to a multiple of maxWorkers.
   const maxWorkers = Math.max(1, Math.min(8, availableParallelism(), documents.length))
   const totalBytes = documents.reduce((sum, doc) => sum + doc.xml.length, 0)
-  const bucketCount = Math.max(
+  const rawBuckets = Math.max(
     documents.length <= 16 ? 1 : maxWorkers,
     Math.ceil(totalBytes / (32 * 1024 * 1024)),
   )
-  const buckets = Array.from({ length: Math.min(bucketCount, documents.length) }, () => ({ bytes: 0, docs: [] }))
+  const alignedBuckets = documents.length <= 16
+    ? rawBuckets
+    : rawBuckets > maxWorkers
+      ? Math.ceil(rawBuckets / maxWorkers) * maxWorkers
+      : rawBuckets
+  const bucketCount = Math.min(alignedBuckets, documents.length)
+  const docCost = (doc) => {
+    const mb = doc.xml.length / (1024 * 1024)
+    return 0.11 * (mb ** 4) + 0.5 * mb
+  }
+  const maxBucketBytes = 32 * 1024 * 1024
+  const buckets = Array.from({ length: bucketCount }, () => ({ cost: 0, bytes: 0, docs: [] }))
   const sortedBySize = [...documents].sort((a, b) => b.xml.length - a.xml.length)
   for (const doc of sortedBySize) {
-    let smallest = buckets[0]
-    for (let i = 1; i < buckets.length; i += 1) {
-      if (buckets[i].bytes < smallest.bytes) smallest = buckets[i]
+    let lightest = null
+    for (let i = 0; i < buckets.length; i += 1) {
+      const candidate = buckets[i]
+      if (candidate.docs.length > 0 && candidate.bytes + doc.xml.length > maxBucketBytes) continue
+      if (!lightest || candidate.cost < lightest.cost) lightest = candidate
     }
-    smallest.docs.push(doc)
-    smallest.bytes += doc.xml.length
+    if (!lightest) {
+      lightest = buckets.reduce((best, candidate) => (candidate.bytes < best.bytes ? candidate : best), buckets[0])
+    }
+    lightest.docs.push(doc)
+    lightest.cost += docCost(doc)
+    lightest.bytes += doc.xml.length
   }
   const nonEmptyBuckets = buckets.filter((bucket) => bucket.docs.length > 0)
+  nonEmptyBuckets.sort((a, b) => b.cost - a.cost)
   const problems = new Map()
   let nextIndex = 0
   const runWorker = async () => {

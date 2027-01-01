@@ -2,9 +2,8 @@ import { createHash, randomUUID } from 'node:crypto'
 import { constants as fileConstants, createReadStream, createWriteStream } from 'node:fs'
 import { homedir } from 'node:os'
 import { lookup } from 'node:dns/promises'
-import { request as httpsRequest } from 'node:https'
-import { isIP } from 'node:net'
 import {
+  chmod,
   copyFile,
   mkdir,
   lstat,
@@ -34,6 +33,15 @@ import { NAME_PACK_ASSET_ID, NAME_PACK_LISTS, namesStatus } from './corpus/work-
 import { PACK_DIRECTORY_PREFIX, LOCAL_PACK_DIRECTORY_PREFIX, packManifest, publishResourcePack, removeResourcePack, restoreResourcePack } from './resource-packs.mjs'
 import { publicLicenseInfo } from './catalog/catalog-registry.mjs'
 import { isSafePackRelativePath } from './contracts/validate-study-artifact.mjs'
+import {
+  STUDY_USER_AGENT,
+  assertApprovedHttpsUrl,
+  pinnedHttpsFetch,
+  proxiedHttpsFetch,
+  resolveProxyUrl,
+  resolveReviewedNetworkTarget,
+} from './network-transport.mjs'
+import { NOOP_STUDY_LOGGER, createStudyLogger, redactProxyUrl } from './study-logger.mjs'
 
 const resourceStatuses = new Set(['available', 'queued', 'downloading', 'paused', 'verifying', 'activating', 'indexing', 'installed', 'update-available', 'removing', 'error', 'unchecked', 'checking', 'online', 'unavailable'])
 const resourcePhases = new Set(['idle', 'queued', 'downloading', 'preparing', 'indexing', 'ready', 'paused', 'removing', 'checking', 'error'])
@@ -286,7 +294,7 @@ export function classifyInstalledAssetContract(resource, manifestAssets, sourceV
 async function removeRetiredManagedAssets(resource, sourceVersion, directory, { requireReviewedIntegrity = true } = {}) {
   const retiredAssets = retiredAssetsFor(resource, sourceVersion)
   if (retiredAssets.length === 0) return
-  const managedDirectory = resolve(directory)
+  const managedDirectory = await realpath(directory)
   const managedPrefix = `${managedDirectory}${sep}`
   for (const asset of retiredAssets) {
     const assetPath = resolve(managedDirectory, asset.name)
@@ -331,8 +339,11 @@ export class ResourceStore {
   constructor(rootDirectory, {
     catalogRegistry = null,
     downloadRequestTimeoutMs = 15 * 60_000,
+    env = process.env,
     fetchImplementation = fetch,
     liveRequestTimeoutMs = 15_000,
+    logFile = null,
+    logger = null,
     lookupImplementation = null,
     maxConcurrentAcquisitions = 2,
     packStoreRoot = null,
@@ -343,10 +354,12 @@ export class ResourceStore {
     this.catalogRegistry = catalogRegistry
     // The shared Memex pack store. A store without one keeps its packs beside its own state.
     this.packStoreRoot = packStoreRoot ?? join(rootDirectory, 'packs')
+    this.env = env
     this.fetch = fetchImplementation
     this.usesPinnedTransport = fetchImplementation === fetch
     this.downloadRequestTimeoutMs = downloadRequestTimeoutMs
     this.liveRequestTimeoutMs = liveRequestTimeoutMs
+    this.logger = logger ?? (logFile ? createStudyLogger({ logFile }) : NOOP_STUDY_LOGGER)
     this.lookup = lookupImplementation ?? (fetchImplementation === fetch
       ? lookup
       : async () => [{ address: '93.184.216.34', family: 4 }])
@@ -473,6 +486,13 @@ export class ResourceStore {
       if (this.lifecycleHandler) await this.lifecycleHandler({ action, resource })
     } catch (error) {
       const failure = normalizeFailure(error)
+      this.logger.error('resource-store', 'processing-failed', {
+        resourceId: resource.id,
+        action,
+        code: 'processing-failed',
+        message: failure.message,
+        details: failure.details,
+      })
       return this.writeState(resource.id, {
         ...await this.readState(resource.id),
         status: 'error',
@@ -1446,6 +1466,13 @@ export class ResourceStore {
         return await this.activate(effective, staged.attemptId, attemptDirectory, validation)
       } catch (error) {
         const failure = normalizeFailure(error)
+        this.logger.error('resource-store', 'acquisition-failed', {
+          resourceId: resource.id,
+          ...(currentAsset ? { assetId: currentAsset.id, url: currentAsset.url } : {}),
+          code: failure.code,
+          message: failure.message,
+          details: failure.details,
+        })
         if (['corrupt', 'incomplete', 'incompatible'].includes(failure.code)) {
           // The staged bytes failed their own recorded contract — discard them and drop
           // the staged proposal so the review flow starts from a fresh download.
@@ -1588,25 +1615,8 @@ export class ResourceStore {
     await this.requireServableState(resource)
     const manifest = await this.readActiveManifest(resourceId)
     if (!manifest) throw acquisitionError('not-installed', `${resource.title} has no active installed version.`)
-    const directory = resolve(manifest.directory) + sep
-    const filePath = resolve(manifest.directory, asset.name)
-    if (!filePath.startsWith(directory)) throw acquisitionError('incompatible', 'The installed asset path escapes managed storage.')
-    const pathStatus = await lstat(filePath)
-    const resolvedFile = await realpath(filePath)
-    if (!pathStatus.isFile() || pathStatus.isSymbolicLink() || !resolvedFile.startsWith(directory)) {
-      throw acquisitionError('incompatible', 'The installed asset is not a managed regular file.')
-    }
-    const handle = await open(filePath, fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0))
+    const { handle, file } = await verifyOpenedManagedFile(manifest.directory, asset.name)
     try {
-      const file = await handle.stat()
-      const currentPathStatus = await lstat(filePath)
-      const currentResolvedFile = await realpath(filePath)
-      // Compare the opened descriptor's device/inode identity to the freshly re-lstat'd path
-      // (as the HTTP asset route does), not just the realpath string, so a directory swapped
-      // between the pre-open check and open() to a different underlying file is rejected.
-      if (!file.isFile() || file.nlink !== 1 || currentPathStatus.dev !== file.dev || currentPathStatus.ino !== file.ino || currentResolvedFile !== resolvedFile || !currentResolvedFile.startsWith(directory)) {
-        throw acquisitionError('incompatible', 'The installed asset does not have a safe managed-file identity.')
-      }
       if (file.size > maxBytes) throw acquisitionError('incompatible', `The installed asset ${asset.name} exceeds the bounded read size.`)
       return { bytes: await handle.readFile(), assetName: asset.name, sourceVersion: manifest.sourceVersion }
     } finally {
@@ -1628,22 +1638,8 @@ export class ResourceStore {
     await this.requireServableState(resource)
     const manifest = await this.readActiveManifest(resourceId)
     if (!manifest) throw acquisitionError('not-installed', `${resource.title} has no active installed version.`)
-    const directory = resolve(manifest.directory) + sep
-    const filePath = resolve(manifest.directory, asset.name)
-    if (!filePath.startsWith(directory)) throw acquisitionError('incompatible', 'The installed asset path escapes managed storage.')
-    const pathStatus = await lstat(filePath)
-    const resolvedFile = await realpath(filePath)
-    if (!pathStatus.isFile() || pathStatus.isSymbolicLink() || !resolvedFile.startsWith(directory)) {
-      throw acquisitionError('incompatible', 'The installed asset is not a managed regular file.')
-    }
-    const handle = await open(filePath, fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0))
+    const { handle, file, resolvedFile } = await verifyOpenedManagedFile(manifest.directory, asset.name)
     try {
-      const file = await handle.stat()
-      const currentPathStatus = await lstat(filePath)
-      const currentResolvedFile = await realpath(filePath)
-      if (!file.isFile() || file.nlink !== 1 || currentPathStatus.dev !== file.dev || currentPathStatus.ino !== file.ino || currentResolvedFile !== resolvedFile || !currentResolvedFile.startsWith(directory)) {
-        throw acquisitionError('incompatible', 'The installed asset does not have a safe managed-file identity.')
-      }
       if (file.size > (asset.transferBytes ?? 512 * 1024 * 1024)) throw acquisitionError('incompatible', `The installed asset ${asset.name} exceeds the bounded stream size.`)
       return { handle, path: resolvedFile, size: file.size, assetName: asset.name, sourceVersion: manifest.sourceVersion }
     } catch (error) {
@@ -1673,6 +1669,8 @@ export class ResourceStore {
     }
     const { currentAssets, installedAssets: downloadAssets, retiredAssets, usedRetiredContract, predecessorMatch = false } = contract
     if (integrityByAsset.size !== downloadAssets.length) throw acquisitionError('incomplete', 'The active resource manifest integrity set is incomplete.')
+    const realManifestDirectory = await realpath(manifest.directory)
+    const realManifestPrefix = `${realManifestDirectory}${sep}`
     const assetPaths = new Map()
     for (const manifestAsset of downloadAssets) {
       const catalogAsset = resource.assets.find((asset) => asset.id === manifestAsset.id)
@@ -1687,8 +1685,8 @@ export class ResourceStore {
         throw acquisitionError('corrupt', `The active ${manifestAsset.id} integrity evidence no longer matches the reviewed catalog.`)
       }
 
-      const assetPath = resolve(manifest.directory, manifestAsset.name)
-      if (!assetPath.startsWith(`${manifest.directory}${sep}`)) {
+      const assetPath = resolve(realManifestDirectory, manifestAsset.name)
+      if (!assetPath.startsWith(realManifestPrefix)) {
         throw acquisitionError('incompatible', 'The active resource manifest contains an invalid asset path.')
       }
       const assetStatus = await lstat(assetPath)
@@ -1696,7 +1694,7 @@ export class ResourceStore {
         throw acquisitionError('incompatible', `The active ${manifestAsset.id} artifact is not a managed regular file.`)
       }
       const resolvedAsset = await realpath(assetPath)
-      if (!resolvedAsset.startsWith(`${manifest.directory}${sep}`) || assetStatus.size !== integrity.bytes) {
+      if (!resolvedAsset.startsWith(realManifestPrefix) || assetStatus.size !== integrity.bytes) {
         throw acquisitionError('incomplete', `The active ${manifestAsset.id} artifact is missing or has an unexpected size.`)
       }
       assetPaths.set(manifestAsset.id, resolvedAsset)
@@ -1843,6 +1841,7 @@ export class ResourceStore {
         updatedAt: new Date().toISOString(),
       })
 
+      let currentAsset = null
       try {
         const activeManifest = await this.readActiveManifest(resource.id).catch(() => null)
         const preferReviewedSource = previous.activeVersion !== null
@@ -1850,10 +1849,12 @@ export class ResourceStore {
           && isLocalCatalogUpdate(resource, activeManifest)
         const assetPaths = new Map()
         for (const asset of resource.assets) {
+          currentAsset = asset
           const assetPath = join(attemptDirectory, asset.name)
           assetPaths.set(asset.id, assetPath)
           await this.acquireDownload(resource, asset, assetPath, abortController.signal, { activeManifest, preferReviewedSource })
         }
+        currentAsset = null
 
         state = await this.writeState(resource.id, {
           ...await this.readState(resource.id),
@@ -1890,6 +1891,13 @@ export class ResourceStore {
           })
         }
         const failure = normalizeFailure(error)
+        this.logger.error('resource-store', 'acquisition-failed', {
+          resourceId: resource.id,
+          ...(currentAsset ? { assetId: currentAsset.id, url: currentAsset.url } : {}),
+          code: failure.code,
+          message: failure.message,
+          details: failure.details,
+        })
         if (['corrupt', 'incomplete', 'incompatible'].includes(failure.code)) {
           await rm(attemptDirectory, { recursive: true, force: true })
           return this.writeState(resource.id, {
@@ -1980,6 +1988,9 @@ export class ResourceStore {
     await mkdir(dirname(assetPath), { recursive: true })
     await assertManagedAssetPath(this.rootDirectory, 'attempts', assetPath)
     await copyFile(sourcePath, assetPath)
+    // Installed packages (e.g. .deb / AppImage) may ship read-only files under reviewed-sources/;
+    // ensure the staged copy is user-writable in managed storage.
+    await chmod(assetPath, 0o600).catch(() => undefined)
     if (await fileSize(assetPath) !== asset.bytes) {
       throw acquisitionError('incomplete', `${asset.name} local reviewed copy did not finish writing.`, {
         expected: asset.bytes,
@@ -2008,8 +2019,14 @@ export class ResourceStore {
     if (!manifest?.assets.some((installed) => installed.id === asset.id && installed.name === asset.name)) return false
     const recordedIntegrity = manifest.validation?.integrity?.find((row) => row.assetId === asset.id)
     if (recordedIntegrity && (recordedIntegrity.bytes !== asset.bytes || recordedIntegrity.sha256 !== asset.sha256)) return false
-    const directory = `${manifest.directory}${sep}`
-    const sourcePath = resolve(manifest.directory, asset.name)
+    let realDirectory
+    try {
+      realDirectory = await realpath(manifest.directory)
+    } catch {
+      return false
+    }
+    const directory = `${realDirectory}${sep}`
+    const sourcePath = resolve(realDirectory, asset.name)
     if (!sourcePath.startsWith(directory)) return false
     try {
       const status = await lstat(sourcePath)
@@ -2228,12 +2245,29 @@ export class ResourceStore {
     } catch (error) {
       if (signal.aborted || error?.message === 'PAUSED_BY_USER') throw error
       const failure = normalizeFailure(error)
-      if (
-        canFallbackToReviewedAlternative(failure)
-        && await this.copyReviewedSourceIfAvailable(resource, asset, assetPath)
-      ) {
-        return
+      // Any shipped local reviewedSource copy is verified byte-for-byte against asset.bytes
+      // and asset.sha256, so it is always a safe fallback when the network transfer fails
+      // (including proxy/DNS/redirect/incompatible network failures).
+      if (asset.reviewedSource && this.reviewedSourceRoot) {
+        if (await this.copyReviewedSourceIfAvailable(resource, asset, assetPath)) {
+          this.logger.warn('resource-store', 'fallback-to-reviewed-source', {
+            resourceId: resource.id,
+            assetId: asset.id,
+            url: asset.url,
+            code: failure.code,
+            message: failure.message,
+          })
+          return
+        }
       }
+      this.logger.error('resource-store', 'asset-download-failed', {
+        resourceId: resource.id,
+        assetId: asset.id,
+        url: asset.url,
+        code: failure.code,
+        message: failure.message,
+        details: failure.details,
+      })
       throw error
     }
   }
@@ -2604,18 +2638,29 @@ export class ResourceStore {
   }
 
   async fetchNetworkResponse(url, options = {}) {
-    const target = await resolveReviewedNetworkTarget(url, this.lookup, options.signal)
     // A descriptive User-Agent: several reviewed publishers (Wikimedia in
     // particular) rate-limit anonymous default agents far more aggressively,
     // which turned multi-asset acquisitions into avoidable mid-install errors.
     const withAgent = {
       ...options,
-      headers: { 'user-agent': 'Minnex.Study/0.8 (local-first study application; pinned resource acquisition)', ...options.headers },
+      headers: { 'user-agent': STUDY_USER_AGENT, ...options.headers },
       redirect: 'manual',
     }
-    return this.usesPinnedTransport
-      ? pinnedHttpsFetch(url, withAgent, target)
-      : this.fetch(url, withAgent)
+    if (this.usesPinnedTransport) {
+      const parsedUrl = assertApprovedHttpsUrl(url)
+      const proxyUrl = resolveProxyUrl(parsedUrl, this.env)
+      if (proxyUrl) {
+        this.logger.info('resource-store', 'using-proxy-tunnel', {
+          host: parsedUrl.hostname,
+          proxy: redactProxyUrl(proxyUrl.href),
+        })
+        return proxiedHttpsFetch(parsedUrl, withAgent, proxyUrl)
+      }
+      const target = await resolveReviewedNetworkTarget(parsedUrl, this.lookup, options.signal)
+      return pinnedHttpsFetch(parsedUrl, withAgent, target)
+    }
+    await resolveReviewedNetworkTarget(url, this.lookup, options.signal)
+    return this.fetch(url, withAgent)
   }
 
   async verifyLiveService(resource) {
@@ -2900,6 +2945,7 @@ export class ResourceStore {
   }
 
   async fail(resourceId, code, message, details = {}) {
+    this.logger.error('resource-store', 'resource-failed', { resourceId, code, message, details })
     return this.updateState(resourceId, (state) => ({
       ...state,
       status: 'error',
@@ -2909,6 +2955,7 @@ export class ResourceStore {
   }
 
   async markUnavailable(resourceId, code, message, details = {}) {
+    this.logger.warn('resource-store', 'live-service-unavailable', { resourceId, code, message, details })
     return this.updateState(resourceId, (state) => ({
       ...state,
       status: 'unavailable',
@@ -3074,16 +3121,18 @@ export class ResourceStore {
     return actualDirectory
   }
 
-  managedVersionDirectory(resourceId, directory) {
+  managedVersionDirectory(resourceId, directory, actualVersionsRoot = null) {
     if (typeof directory !== 'string') {
       throw acquisitionError('incompatible', 'The active resource manifest has no managed version directory.')
     }
-    const versionsRoot = resolve(this.rootDirectory, 'versions')
+    const versionsRoot = actualVersionsRoot ?? resolve(this.rootDirectory, 'versions')
     const expectedPrefix = `${safeSegment(resourceId)}-`
     const resolvedDirectory = basename(directory) === directory
       ? resolve(versionsRoot, directory)
       : resolve(directory)
-    if (!resolvedDirectory.startsWith(`${versionsRoot}${sep}`) || !basename(resolvedDirectory).startsWith(expectedPrefix)) {
+    const matchesVersionsRoot = resolvedDirectory.startsWith(`${versionsRoot}${sep}`)
+      || resolvedDirectory.startsWith(`${resolve(this.rootDirectory, 'versions')}${sep}`)
+    if (!matchesVersionsRoot || !basename(resolvedDirectory).startsWith(expectedPrefix)) {
       throw acquisitionError('incompatible', 'The active resource manifest points outside the managed versions directory.')
     }
     return resolvedDirectory
@@ -3110,8 +3159,8 @@ export class ResourceStore {
 
   async verifiedVersionDirectory(resourceId, directory) {
     if (typeof directory === 'string' && directory.startsWith(PACK_DIRECTORY_PREFIX)) return this.verifiedPackDirectory(resourceId, directory)
-    const resolvedDirectory = this.managedVersionDirectory(resourceId, directory)
     const versionsDirectory = await this.managedDirectory('versions')
+    const resolvedDirectory = this.managedVersionDirectory(resourceId, directory, versionsDirectory)
     const directoryStatus = await lstat(resolvedDirectory)
     if (!directoryStatus.isDirectory() || directoryStatus.isSymbolicLink()) {
       throw acquisitionError('incompatible', 'The active resource directory is not a managed regular directory.')
@@ -3656,6 +3705,58 @@ async function fileSize(filePath) {
   }
 }
 
+// Opens a managed regular file inside `directoryPath` with O_NOFOLLOW and verifies both
+// symlinked-ancestor containment (via realpath on both directory and file) and TOCTOU
+// inode identity (by comparing two fstat() calls on O_NOFOLLOW descriptors rather than
+// lstat().dev vs fstat().dev, which legitimately differ on Linux OverlayFS!).
+export async function verifyOpenedManagedFile(directoryPath, relativeName, fsImpl = {}) {
+  const lstatFn = fsImpl.lstat ?? lstat
+  const realpathFn = fsImpl.realpath ?? realpath
+  const openFn = fsImpl.open ?? open
+
+  const realDirectory = await realpathFn(directoryPath)
+  const realPrefix = `${realDirectory}${sep}`
+  const lexicalDirectory = `${resolve(directoryPath)}${sep}`
+  const filePath = resolve(directoryPath, relativeName)
+  if (!filePath.startsWith(lexicalDirectory) && !filePath.startsWith(realPrefix)) {
+    throw acquisitionError('incompatible', 'The installed asset path escapes managed storage.')
+  }
+  const pathStatus = await lstatFn(filePath)
+  const resolvedFile = await realpathFn(filePath)
+  if (!pathStatus.isFile() || pathStatus.isSymbolicLink() || !resolvedFile.startsWith(realPrefix)) {
+    throw acquisitionError('incompatible', 'The installed asset is not a managed regular file.')
+  }
+  const flags = fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0)
+  const handle = await openFn(filePath, flags)
+  try {
+    const file = await handle.stat()
+    const currentResolvedFile = await realpathFn(filePath)
+    let recheckHandle = null
+    let recheckFile = null
+    try {
+      recheckHandle = await openFn(filePath, flags)
+      recheckFile = await recheckHandle.stat()
+    } finally {
+      await recheckHandle?.close()
+    }
+    if (
+      !file.isFile()
+      || file.nlink !== 1
+      || !recheckFile.isFile()
+      || recheckFile.dev !== file.dev
+      || recheckFile.ino !== file.ino
+      || currentResolvedFile !== resolvedFile
+      || !currentResolvedFile.startsWith(realPrefix)
+    ) {
+      throw acquisitionError('incompatible', 'The installed asset does not have a safe managed-file identity.')
+    }
+    return { handle, file, resolvedFile }
+  } catch (error) {
+    await handle.close()
+    throw error
+  }
+}
+
 async function assertManagedAssetPath(rootDirectory, managedRootName, assetPath) {
   const actualRoot = await realpath(rootDirectory)
   const managedRoot = await realpath(join(rootDirectory, managedRootName))
@@ -3678,33 +3779,6 @@ async function assertManagedAssetPath(rootDirectory, managedRootName, assetPath)
   }
 }
 
-async function resolveReviewedNetworkTarget(value, lookupImplementation, signal) {
-  const url = new URL(value)
-  if (url.protocol !== 'https:' || url.username || url.password || url.hash || (url.port && url.port !== '443') || isIP(url.hostname)) {
-    throw acquisitionError('incompatible', 'The reviewed source URL is not an approved HTTPS hostname.', { url: value })
-  }
-  let addresses
-  try {
-    const resolution = lookupImplementation(url.hostname, { all: true, verbatim: true })
-    addresses = signal
-      ? await Promise.race([
-          resolution,
-          new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason ?? new Error('DNS resolution aborted.')), { once: true })),
-        ])
-      : await resolution
-  } catch (error) {
-    throw acquisitionError('source-unreachable', 'The reviewed source hostname could not be resolved.', { host: url.hostname, cause: String(error) })
-  }
-  const results = Array.isArray(addresses) ? addresses : [addresses]
-  if (results.length === 0 || results.some(({ address }) => !isPublicAddress(address))) {
-    throw acquisitionError('incompatible', 'The reviewed source resolved to a non-public network address.', {
-      host: url.hostname,
-      addresses: results.map(({ address }) => address),
-    })
-  }
-  return { address: results[0].address, family: results[0].family ?? isIP(results[0].address) }
-}
-
 function redirectHostApproved(hostname, allowedRedirectHosts) {
   if (!Array.isArray(allowedRedirectHosts)) return false
   return allowedRedirectHosts.some((allowedHost) => {
@@ -3712,118 +3786,6 @@ function redirectHostApproved(hostname, allowedRedirectHosts) {
     if (!allowedHost.startsWith('*.')) return hostname === allowedHost
     const suffix = allowedHost.slice(2)
     return suffix.length > 0 && hostname.endsWith(`.${suffix}`)
-  })
-}
-
-function isPublicAddress(address) {
-  if (isIP(address) === 4) {
-    const [first, second, third] = address.split('.').map(Number)
-    if (first === 0 || first === 10 || first === 127 || first >= 224) return false
-    if (first === 100 && second >= 64 && second <= 127) return false
-    if (first === 169 && second === 254) return false
-    if (first === 172 && second >= 16 && second <= 31) return false
-    if (first === 192 && (second === 0 || second === 168 || second === 88 && third === 99)) return false
-    if (first === 198 && (second === 18 || second === 19)) return false
-    if (first === 198 && second === 51 && third === 100) return false
-    if (first === 203 && second === 0 && third === 113) return false
-    return true
-  }
-  if (isIP(address) === 6) {
-    const normalized = canonicalIpv6(address)
-    // Classify by the embedded IPv4 for every form that can carry one to a private or
-    // loopback destination: IPv4-mapped (::ffff:), IPv4-compatible (::a.b.c.d, deprecated),
-    // and the NAT64 well-known prefix (64:ff9b::/96). Otherwise a hostname resolving to,
-    // e.g., ::ffff:7f00:1 or 64:ff9b::7f00:1 would slip through as "public".
-    const embedded = embeddedIpv4Address(address)
-    if (embedded) return isPublicAddress(embedded)
-    if (normalized === '::' || normalized === '::1' || normalized.startsWith('fc') || normalized.startsWith('fd') || /^fe[89ab]/.test(normalized) || normalized.startsWith('ff')) return false
-    if (normalized.startsWith('100:') || normalized.startsWith('2001:2:') || normalized.startsWith('2001:db8:')) return false
-    return true
-  }
-  return false
-}
-
-function canonicalIpv6(address) {
-  try {
-    return new URL(`http://[${address}]/`).hostname.slice(1, -1).toLowerCase()
-  } catch {
-    return address.toLowerCase()
-  }
-}
-
-function ipv6ToBytes(address) {
-  const normalized = canonicalIpv6(address)
-  if (isIP(normalized) !== 6) return null
-  let core = normalized
-  const dotted = core.match(/(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})$/)
-  if (dotted) {
-    const quad = dotted[1].split('.').map(Number)
-    if (quad.some((part) => part > 255)) return null
-    core = `${core.slice(0, dotted.index)}${((quad[0] << 8) | quad[1]).toString(16)}:${((quad[2] << 8) | quad[3]).toString(16)}`
-  }
-  const compressed = core.includes('::')
-  const [head, tail = ''] = compressed ? core.split('::') : [core, '']
-  const headGroups = head ? head.split(':') : []
-  const tailGroups = tail ? tail.split(':') : []
-  const missing = 8 - headGroups.length - tailGroups.length
-  if (compressed ? missing < 0 : missing !== 0) return null
-  const groups = [...headGroups, ...Array(compressed ? missing : 0).fill('0'), ...tailGroups]
-  if (groups.length !== 8) return null
-  const bytes = []
-  for (const group of groups) {
-    const value = Number.parseInt(group || '0', 16)
-    if (!Number.isInteger(value) || value < 0 || value > 0xffff) return null
-    bytes.push(value >> 8, value & 0xff)
-  }
-  return bytes
-}
-
-function embeddedIpv4Address(address) {
-  const bytes = ipv6ToBytes(address)
-  if (!bytes) return null
-  const dottedQuad = () => `${bytes[12]}.${bytes[13]}.${bytes[14]}.${bytes[15]}`
-  const highZero = bytes.slice(0, 10).every((byte) => byte === 0)
-  if (highZero && bytes[10] === 0xff && bytes[11] === 0xff) return dottedQuad()
-  if (bytes.slice(0, 12).every((byte) => byte === 0)) {
-    const quad = dottedQuad()
-    return quad === '0.0.0.0' || quad === '0.0.0.1' ? null : quad
-  }
-  if (bytes[0] === 0x00 && bytes[1] === 0x64 && bytes[2] === 0xff && bytes[3] === 0x9b && bytes.slice(4, 12).every((byte) => byte === 0)) return dottedQuad()
-  return null
-}
-
-async function pinnedHttpsFetch(value, options, target) {
-  const url = new URL(value)
-  const requestHeaders = new Headers(options.headers)
-  if (!requestHeaders.has('user-agent')) requestHeaders.set('user-agent', 'Minnex.Study/0.8')
-  return new Promise((resolveRequest, rejectRequest) => {
-    const request = httpsRequest(url, {
-      method: options.method ?? 'GET',
-      headers: Object.fromEntries(requestHeaders),
-      signal: options.signal,
-      servername: url.hostname,
-      lookup: (_hostname, lookupOptions, callback) => {
-        if (lookupOptions?.all) callback(null, [target])
-        else callback(null, target.address, target.family)
-      },
-    }, (incoming) => {
-      const headers = new Headers()
-      for (const [name, headerValue] of Object.entries(incoming.headers)) {
-        for (const entry of Array.isArray(headerValue) ? headerValue : [headerValue]) {
-          if (entry !== undefined) headers.append(name, entry)
-        }
-      }
-      const body = options.method === 'HEAD' ? null : Readable.toWeb(incoming)
-      const response = new Response(body, {
-        status: incoming.statusCode ?? 500,
-        statusText: incoming.statusMessage,
-        headers,
-      })
-      Object.defineProperty(response, 'url', { value: url.href })
-      resolveRequest(response)
-    })
-    request.once('error', rejectRequest)
-    request.end()
   })
 }
 
