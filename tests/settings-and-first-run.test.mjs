@@ -11,6 +11,7 @@ import {
   SETUP_COMPLETED_STORAGE_KEY,
   STARTER_COLLECTIONS,
   STARTER_LICENSE_SUMMARY,
+  applyStarterAtlasOptions,
   clearTileCache,
   countOfflineResources,
   deriveAtlasHeroProgress,
@@ -743,4 +744,39 @@ test('deriveAtlasHeroProgress shows unified starter-batch progress and active st
   assert.ok(unpacking)
   assert.equal(unpacking.heading, 'Opening World History Atlas')
   assert.match(unpacking.stepSubtitle, /about a second/i)
+})
+
+test('applyStarterAtlasOptions offers a lightweight ~160 MB Core Atlas & Books option and optional Terrain / City art toggles', () => {
+  const catalogEntries = releaseResourceCatalog.map((resource) => ({
+    resource: { ...resource, delivery: resource.delivery ?? 'download' },
+    state: { resourceId: resource.id, status: 'available', activeVersion: null, progress: null, failure: null, updateComparison: null },
+  }))
+  const readerDef = STARTER_COLLECTIONS[0]
+
+  const core = summarizeStarterCollection(
+    applyStarterAtlasOptions(readerDef, { scope: 'core', terrainTier: 'off', includeSettlementArt: false }),
+    catalogEntries,
+  )
+  assert.ok(core.entries.some((entry) => entry.resource.id === 'world-history-atlas'))
+  assert.ok(core.entries.some((entry) => entry.resource.id === 'lineage'))
+  assert.ok(core.entries.some((entry) => entry.resource.id === 'world-atlas-index'))
+  assert.ok(core.entries.some((entry) => entry.resource.id === 'arrian-anabasis-of-alexander'))
+  assert.equal(core.entries.some((entry) => entry.resource.id === 'world-terrain-relief'), false)
+  assert.equal(core.entries.some((entry) => entry.resource.id === 'world-settlement-art'), false)
+  assert.ok(core.downloadBytes > 140_000_000 && core.downloadBytes < 190_000_000, `expected ~160 MB core download, got ${core.downloadBytes}`)
+
+  const coreWithCompactTerrain = summarizeStarterCollection(
+    applyStarterAtlasOptions(readerDef, { scope: 'core', terrainTier: 'low', includeSettlementArt: false }),
+    catalogEntries,
+  )
+  assert.ok(coreWithCompactTerrain.entries.some((entry) => entry.resource.id === 'world-terrain-relief-low'))
+  assert.ok(coreWithCompactTerrain.downloadBytes > core.downloadBytes + 75_000_000)
+
+  const fullWithoutHeavyVisuals = summarizeStarterCollection(
+    applyStarterAtlasOptions(readerDef, { scope: 'full', terrainTier: 'off', includeSettlementArt: false }),
+    catalogEntries,
+  )
+  assert.equal(fullWithoutHeavyVisuals.entries.some((entry) => entry.resource.id === 'world-terrain-relief'), false)
+  assert.equal(fullWithoutHeavyVisuals.entries.some((entry) => entry.resource.id === 'world-settlement-art'), false)
+  assert.ok(fullWithoutHeavyVisuals.downloadBytes < 600_000_000)
 })

@@ -13,7 +13,12 @@ import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { gunzipSync } from 'node:zlib'
 
-import { compactSexFromP21, digest } from '../scripts/data/build-lineage-pack.mjs'
+import {
+  compactSexFromP21,
+  digest,
+  isStrictImpossibleLife,
+  parentChildChronologyViolations,
+} from '../scripts/data/build-lineage-pack.mjs'
 import {
   buildRealmContinuityIndex,
   buildRealmContinuityRelated,
@@ -39,7 +44,7 @@ import { placeGraph } from '../src/domain/lineage-graph.ts'
 import { buildHourglassLayout } from '../src/domain/lineage-hourglass.ts'
 
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const LINEAGE_PACK_PATH = join(REPO_ROOT, 'reviewed-sources', 'lineage', 'wikidata-lineage-2026-12-31.json.gz')
+const LINEAGE_PACK_PATH = join(REPO_ROOT, 'reviewed-sources', 'lineage', 'wikidata-lineage-2027-01-01.json.gz')
 const REALMS_PACK_PATH = join(REPO_ROOT, 'reviewed-sources', 'realms', 'wikidata-realms-2026-12-31.json')
 const BIBLE_NAMES_PATH = join(REPO_ROOT, 'reviewed-sources', 'bible-names.json')
 
@@ -47,7 +52,7 @@ const lineageBytes = readFileSync(LINEAGE_PACK_PATH)
 const lineagePack = JSON.parse(gunzipSync(lineageBytes).toString('utf8'))
 const realmsFacts = JSON.parse(readFileSync(REALMS_PACK_PATH, 'utf8'))
 
-test('wikidata-lineage-2026-12-31 passes integrity checks, removes Æthelstan->Haakon fosterage, and attaches factual P21 sex', () => {
+test('wikidata-lineage-2027-01-01 passes integrity checks, removes Æthelstan->Haakon fosterage, and attaches factual P21 sex', () => {
   assert.deepEqual(lineagePackProblems(lineagePack), [])
 
   // Æthelstan (Q170017) is NOT a biological parent of Haakon the Good (Q314477); he fostered him.
@@ -319,4 +324,116 @@ test('Ferdinand II of Aragon (Q12860) titles, jure uxoris Castile realm, and Spa
   const aragon = officeSuccession(lineagePack, 'Q58631963')
   assert.equal(aragon.continuedBy?.[0]?.officeId, 'Q3847454')
   assert.equal(aragon.continuedBy?.[0]?.startYear, 1474)
+})
+
+test('adoptive parentage is explicitly tagged for Augustus and Roman/world dynasties and stays separated from biological couples in layouts', () => {
+  // Augustus (Q1405): biological parents Gaius Octavius & Atia; adoptive father Julius Caesar.
+  // Biological child Julia the Elder; adoptive sons Tiberius, Gaius Caesar, Lucius Caesar, Agrippa Postumus.
+  const augustus = lineagePerson(lineagePack, 'Q1405')
+  assert.ok(augustus)
+  const parentById = new Map(augustus.parents.map((p) => [p.id, p]))
+  assert.equal(parentById.get('Q1048')?.adopted, true, 'Julius Caesar is marked adopted')
+  assert.equal(parentById.get('Q363084')?.adopted, undefined, 'Gaius Octavius is biological')
+  assert.equal(parentById.get('Q231696')?.adopted, undefined, 'Atia is biological')
+
+  const childById = new Map(augustus.children.map((c) => [c.id, c]))
+  assert.equal(childById.get('Q2259')?.adopted, undefined, 'Julia the Elder is biological')
+  assert.equal(childById.get('Q1407')?.adopted, true, 'Tiberius is marked adopted')
+  assert.equal(childById.get('Q298162')?.adopted, true, 'Gaius Caesar is marked adopted')
+  assert.equal(childById.get('Q313735')?.adopted, true, 'Lucius Caesar is marked adopted')
+  assert.equal(childById.get('Q325906')?.adopted, true, 'Agrippa Postumus is marked adopted')
+
+  // Additional canonical Roman dynastic adoptions.
+  for (const [parentId, childId, desc] of [
+    ['Q1407', 'Q191039', 'Tiberius -> Germanicus'],
+    ['Q1411', 'Q1413', 'Claudius -> Nero'],
+    ['Q1425', 'Q1427', 'Trajan -> Hadrian'],
+    ['Q1427', 'Q1429', 'Hadrian -> Antoninus Pius'],
+    ['Q1429', 'Q1430', 'Antoninus Pius -> Marcus Aurelius'],
+  ]) {
+    const child = lineagePerson(lineagePack, childId)
+    assert.equal(child.parents.find((p) => p.id === parentId)?.adopted, true, desc)
+    assert.ok(lineagePack.people[childId].adoptedParentIds?.includes(parentId), `${desc} in adoptedParentIds`)
+  }
+
+  // Family graph & Hourglass separate adoptive father Augustus from biological mother Livia for Tiberius,
+  // and render adoptive descent edges with adopted: true.
+  const start = treeStart(lineagePack, 'Q1405')
+  const records = new Map(start.people.map((person) => [person.id, person]))
+  assert.deepEqual(records.get('Q1405')?.adoptedParents, ['Q1048'])
+  assert.ok(records.get('Q1407')?.adoptedParents?.includes('Q1405'))
+
+  const placed = placeGraph(records)
+  const augToTib = placed.links.find((l) => l.kind === 'descent' && l.from === 'Q1405' && l.to === 'Q1407')
+  assert.ok(augToTib, 'direct descent link from Augustus to Tiberius')
+  assert.equal(augToTib.adopted, true, 'Augustus -> Tiberius descent link is marked adopted')
+  const caesarToAug = placed.links.find((l) => l.kind === 'descent' && l.from === 'Q1048' && l.to === 'Q1405')
+  assert.ok(caesarToAug, 'direct descent link from Julius Caesar to Augustus')
+  assert.equal(caesarToAug.adopted, true, 'Julius Caesar -> Augustus descent link is marked adopted')
+  const augToJulia = placed.links.find((l) => l.kind === 'descent' && l.to === 'Q2259')
+  assert.ok(augToJulia)
+  assert.equal(augToJulia.adopted, undefined, 'Julia the Elder descent link is biological (not adopted)')
+
+  const hg = buildHourglassLayout(records, { focalId: 'Q1405', showAllPartners: true })
+  const hgNodeById = new Map(hg.nodes.map((n) => [n.id, n]))
+  const hgTibEdge = hg.edges.find((e) => e.kind === 'descendant-descent' && hgNodeById.get(e.to)?.personId === 'Q1407')
+  assert.ok(hgTibEdge, 'Hourglass has descendant edge to Tiberius')
+  assert.equal(hgTibEdge.adopted, true, 'Hourglass marks Augustus -> Tiberius adopted')
+  assert.equal(hgNodeById.get(hgTibEdge.from)?.personId, 'Q1405', 'Hourglass connects adopted Tiberius directly from Augustus, not focal marriage union')
+  const hgCaesarEdge = hg.edges.find((e) => e.kind === 'ancestor-descent' && hgNodeById.get(e.from)?.personId === 'Q1048' && hgNodeById.get(e.to)?.personId === 'Q1405')
+  assert.ok(hgCaesarEdge, 'Hourglass has ancestor edge from Julius Caesar to Augustus')
+  assert.equal(hgCaesarEdge.adopted, true, 'Hourglass marks Julius Caesar -> Augustus adopted')
+  const hgJuliaEdge = hg.edges.find((e) => e.kind === 'descendant-descent' && hgNodeById.get(e.to)?.personId === 'Q2259')
+  assert.ok(hgJuliaEdge)
+  assert.equal(hgJuliaEdge.adopted, undefined, 'Hourglass keeps Julia the Elder biological (not adopted)')
+
+  // digest() extracts adoptive qualifiers & prefers preferred-rank birth dates.
+  const digested = digest({
+    lastrevid: 456,
+    labels: { en: { value: 'Augustus' } },
+    claims: {
+      P31: [{ rank: 'normal', mainsnak: { datavalue: { value: { id: 'Q5' } } } }],
+      P21: [{ rank: 'normal', mainsnak: { datavalue: { value: { id: 'Q6581097' } } } }],
+      P569: [
+        { rank: 'normal', mainsnak: { datavalue: { value: { time: '-0063-00-00T00:00:00Z', precision: 9 } } } },
+        { rank: 'preferred', mainsnak: { datavalue: { value: { time: '-0063-09-23T00:00:00Z', precision: 11 } } } },
+      ],
+      P22: [
+        { rank: 'preferred', mainsnak: { datavalue: { value: { id: 'Q363084' } } } },
+        {
+          rank: 'normal',
+          mainsnak: { datavalue: { value: { id: 'Q1048' } } },
+          qualifiers: { P1039: [{ datavalue: { value: { id: 'Q61740757' } } }] },
+        },
+      ],
+    },
+  })
+  assert.equal(digested.born?.precision, 11)
+  assert.deepEqual(digested.fathers, ['Q363084', 'Q1048'])
+  assert.deepEqual(digested.adoptedFathers, ['Q1048'])
+})
+
+test('global biological parent-child chronological plausibility holds with 0 anomalies across all 65,759 people (incl. Julia Minor)', () => {
+  // Julia Minor (Q241143) no longer carries the implausible ~125 BCE century placeholder against father ~130 BCE / mother 119 BCE.
+  const juliaMinor = lineagePerson(lineagePack, 'Q241143')
+  assert.ok(juliaMinor)
+  assert.equal(juliaMinor.born, undefined)
+  assert.equal(lineagePack.people.Q314710?.born?.year, -129)
+  assert.equal(lineagePack.people.Q232725?.born?.year, -118)
+
+  // Every non-adopted parent-child edge across the entire 65k pack must be biologically plausible.
+  const bioAnomalies = []
+  for (const edge of lineagePack.edges) {
+    if (edge.kind !== 'parent-of' || edge.adopted) continue
+    const violations = parentChildChronologyViolations(lineagePack.people[edge.subject], lineagePack.people[edge.object])
+    if (violations.length > 0) bioAnomalies.push(`${edge.subject}->${edge.object}:${violations.join(',')}`)
+  }
+  assert.deepEqual(bioAnomalies, [], `found ${bioAnomalies.length} biological parent-child anomalies`)
+
+  // Zero strictly impossible individual lifespans (born > died beyond precision bounds or >200y BCE/CE sign flips).
+  const impossibleLives = []
+  for (const [id, person] of Object.entries(lineagePack.people)) {
+    if (isStrictImpossibleLife(person.born, person.died)) impossibleLives.push(id)
+  }
+  assert.deepEqual(impossibleLives, [], `found ${impossibleLives.length} strictly impossible lifespans`)
 })

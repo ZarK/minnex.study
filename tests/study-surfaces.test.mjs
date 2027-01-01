@@ -77,7 +77,8 @@ test('Study keeps the reader\'s data in ~/Minnex/Study and what it can make agai
   assert.match(readFileSync(join(folders.cache, 'CACHEDIR.TAG'), 'utf8'), /^Signature: 8a477f597d28d172789f06886806bc55/)
   assert.ok(existsSync(join(folders.resources, 'state')))
   assert.ok(existsSync(folders.tiles))
-  assert.deepEqual((await readdir(folders.data)).sort(), ['library', 'map-areas'])
+  assert.deepEqual((await readdir(folders.data)).sort(), ['library', 'logs', 'map-areas'])
+  assert.ok(existsSync(join(folders.data, 'logs', 'study.log')))
   // ~/Minnex gets its README; the lock and the token live in the machine-local state folder.
   assert.match(readFileSync(join(env.MINNEX_HOME, 'README.txt'), 'utf8'), /minnex-readme/)
   assert.ok(existsSync(join(folders.state, 'token')))

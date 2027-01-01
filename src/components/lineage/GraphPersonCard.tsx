@@ -131,6 +131,7 @@ export interface CardRelativeItem {
   years: string | null
   loaded: boolean
   debated: boolean
+  adopted: boolean
   viaParentId?: string
 }
 
@@ -175,7 +176,15 @@ export function buildCardFamilyGroups(
     }
   }
 
+  const factRefsByRelation: Record<Relation, Map<string, LineagePersonRef>> = {
+    parents: new Map((facts?.parents ?? []).map((ref) => [ref.id, ref])),
+    partners: new Map((facts?.partners ?? []).map((ref) => [ref.id, ref])),
+    children: new Map((facts?.children ?? []).map((ref) => [ref.id, ref])),
+    siblings: new Map((facts?.siblings ?? []).map((ref) => [ref.id, ref])),
+  }
+
   const buildItems = (
+    relation: Relation,
     ids: readonly string[],
     viaParentById?: ReadonlyMap<string, string>,
   ): CardRelativeItem[] => {
@@ -185,16 +194,22 @@ export function buildCardFamilyGroups(
       if (!id || seen.has(id)) continue
       seen.add(id)
       const loadedRecord = records?.get(id)
-      const factRef = factRefs.get(id)
+      const factRef = factRefsByRelation[relation].get(id) ?? factRefs.get(id)
       const label = loadedRecord?.label ?? factRef?.label
       if (!label) continue
       const viaParentId = viaParentById?.get(id)
+      const adopted = relation === 'parents'
+        ? Boolean(factRef?.adopted || record.adoptedParents?.includes(id))
+        : relation === 'children'
+          ? Boolean(factRef?.adopted || loadedRecord?.adoptedParents?.includes(record.id))
+          : false
       items.push({
         id,
         label,
         years: loadedRecord ? compactRecordYears(loadedRecord, formatYear) : null,
         loaded: Boolean(loadedRecord),
         debated: Boolean(factRef?.disputed || record.disputed?.includes(id) || loadedRecord?.disputed?.includes(record.id)),
+        adopted,
         ...(viaParentId ? { viaParentId } : {}),
       })
     }
@@ -258,7 +273,7 @@ export function buildCardFamilyGroups(
     .map((group) => ({
       relation: group.relation,
       heading: group.heading,
-      items: buildItems(group.ids, group.viaParentById),
+      items: buildItems(group.relation, group.ids, group.viaParentById),
     }))
     .filter((group) => group.items.length > 0)
 }
@@ -599,6 +614,11 @@ export function GraphPersonCard({
                         >
                           <span className="min-w-0 truncate">
                             {item.label}
+                            {item.adopted ? (
+                              <span className="ml-1.5 inline-flex items-center rounded-full border border-study-ink/14 bg-study-surface/80 px-1.5 py-0 align-baseline text-[10px] font-medium leading-4 text-study-muted">
+                                adopted
+                              </span>
+                            ) : null}
                             {item.debated ? <span className="ml-1 text-style-meta text-study-muted">(debated)</span> : null}
                           </span>
                           <span className="shrink-0 text-style-meta tabular-nums text-study-muted">

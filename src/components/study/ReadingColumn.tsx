@@ -7,6 +7,7 @@ import type { CorpusHighlight } from '../../domain/notes'
 import { editionTextLanguage } from '../../domain/text-direction'
 import { mergeClassNames } from '../merge-class-names'
 import { useReadingAnnotations } from '../notes/ReadingAnnotations'
+import { splitGreekLeadingDiacritics } from '../reading/greek-typography'
 import { attachNamePunctuation, noteBadgeLabel } from '../reading/reading-selection'
 import { splitEditionProvenance } from './edition-chip-label'
 
@@ -106,12 +107,24 @@ export interface ReadingColumnProperties {
   verseBar?: { afterAddress: string; content: ReactNode } | null
 }
 
+// Wraps Greek uppercase letters whose Literata Variable glyphs carry a negative left sidebearing
+// in zero-text-change margin spans so breathing/accent marks never crush the preceding space.
+function greekSafeText(text: string): ReactNode {
+  const runs = splitGreekLeadingDiacritics(text)
+  if (runs.length <= 1 && !runs[0]?.overhang) return text
+  return runs.map((run, index) => (
+    run.overhang
+      ? <span key={index} className={run.overhang === 'wide' ? 'grc-leading-mark-wide' : 'grc-leading-mark'}>{run.text}</span>
+      : <Fragment key={index}>{run.text}</Fragment>
+  ))
+}
+
 // Bellows prints a gap in the middle of each line of verse as " | ". It stays in the text, so
 // offsets hold, and reads as a pause rather than a character.
 function printedText(text: string): ReactNode {
-  if (!text.includes(' | ')) return text
+  if (!text.includes(' | ')) return greekSafeText(text)
   return text.split(' | ').map((part, index) => (
-    <Fragment key={index}>{index > 0 ? <> <span aria-hidden="true" className="px-1 text-study-paper-ink/25">|</span> </> : null}{part}</Fragment>
+    <Fragment key={index}>{index > 0 ? <> <span aria-hidden="true" className="px-1 text-study-paper-ink/25">|</span> </> : null}{greekSafeText(part)}</Fragment>
   ))
 }
 
@@ -289,7 +302,7 @@ export function ReadingColumn({
                         }}
                         className="rounded-sm underline decoration-study-muted decoration-dotted underline-offset-3 hover:bg-study-accent-soft/60 hover:decoration-study-accent focus-visible:outline-2 focus-visible:-outline-offset-1 focus-visible:outline-study-accent"
                       >
-                        {segment.text}
+                        {greekSafeText(segment.text)}
                       </button>
                     ) : printedText(segment.text)
                     // A name keeps its opening quote and the punctuation after it on its line.

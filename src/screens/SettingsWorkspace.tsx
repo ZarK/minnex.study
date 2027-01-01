@@ -82,7 +82,7 @@ const PANEL_SIDE_OPTIONS: readonly { label: string; value: PanelSide }[] = [
 
 const DEFAULT_ABOUT: AboutInfo = {
   name: 'Minnex Study',
-  version: '0.9.0',
+  version: '0.9.1',
   license: 'AGPL-3.0-or-later',
   notices: '',
 }
