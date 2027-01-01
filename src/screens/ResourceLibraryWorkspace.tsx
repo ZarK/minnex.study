@@ -45,6 +45,7 @@ import {
   buildVersionDetailRows,
   collapseTierGroupItems,
   companionBookId,
+  companionResourcesToAcquire,
   companionWorkStatus,
   countOnDevice,
   deviceCountLine,
@@ -199,6 +200,9 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
         if (baseStatus === 'available' || baseStatus === 'paused' || baseStatus === 'error') {
           const action = baseStatus === 'available' ? 'acquire' : 'retry'
           void library.runAction('world-history-atlas', action).catch(() => undefined)
+          for (const companion of companionResourcesToAcquire(worldHistoryMapEntry, library.entries)) {
+            void library.runAction(companion.resource.id, 'acquire').catch(() => undefined)
+          }
         }
       }
       shell.openRoute(layer ? { view: 'atlas', layer } : { view: 'atlas' })
@@ -506,27 +510,22 @@ export function ResourceLibraryWorkspace({ route, onNavigate }: WorkspacePropert
     let companionStarted = false
     if (
       (action === 'acquire' || action === 'retry')
-      && entry.resource.kind === 'corpus'
-      && entry.resource.work
       && result.response.ok
       && !offlineOnly
       && online
     ) {
-      const missingCompanions = library.entries.filter(
-        (candidate) =>
-          candidate.resource.kind === 'evidence'
-          && candidate.resource.delivery === 'download'
-          && candidate.resource.work?.id === entry.resource.work?.id
-          && candidate.state.status === 'available',
-      )
+      const missingCompanions = companionResourcesToAcquire(entry, library.entries)
       for (const companion of missingCompanions) {
         companionStarted = true
         void library.runAction(companion.resource.id, 'acquire').catch(() => undefined)
       }
     }
+    const companionSuffix = entry.resource.id === 'world-history-atlas'
+      ? 'with coastlines and land'
+      : 'with people and places'
     setAnnouncement(['queued', 'downloading'].includes(result.payload.status ?? '')
       ? companionStarted
-        ? `Downloading ${title} with people and places.`
+        ? `Downloading ${title} ${companionSuffix}.`
         : `Downloading ${title}.`
       : `${title} is ${statusWords(result.payload.status ?? entry.state.status)}.`)
   }

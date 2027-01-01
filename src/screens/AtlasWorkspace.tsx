@@ -247,7 +247,7 @@ import {
   type AtlasRouteSelection,
   type MapPadding,
 } from './atlas-map-context'
-import { formatBytes, formatDownloadAndDiskSize, formatFailureMessage } from './library-shelf'
+import { companionResourcesToAcquire, formatBytes, formatDownloadAndDiskSize, formatFailureMessage } from './library-shelf'
 import { readViewState, writeViewState } from './view-state'
 import type { WorkspaceProperties } from './workspace-contract'
 
@@ -5511,6 +5511,11 @@ function AtlasEmptyState({ onInstalled, onOpenLibrary, requestedLiveOverlay = fa
     try {
       const action = status === 'paused' || status === 'error' ? 'retry' : 'acquire'
       const result = await library.runAction('world-history-atlas', action)
+      if (result.response.ok) {
+        for (const companion of companionResourcesToAcquire(entry, library.entries)) {
+          void library.runAction(companion.resource.id, 'acquire').catch(() => undefined)
+        }
+      }
       if (result.payload.failure) {
         setDownloadProblem(formatFailureMessage({ ...entry, state: { ...entry.state, failure: result.payload.failure } }, false))
       }
