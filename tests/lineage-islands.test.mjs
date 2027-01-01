@@ -51,7 +51,7 @@ const {
   resolveZoomTier,
 } = await import('../src/domain/lineage-islands.ts')
 
-const PACK_URL = new URL('../reviewed-sources/lineage/wikidata-lineage-2026-12-31.json.gz', import.meta.url)
+const PACK_URL = new URL('../reviewed-sources/lineage/wikidata-lineage-2027-01-01.json.gz', import.meta.url)
 const packBytes = readFileSync(PACK_URL)
 const pack = JSON.parse(gunzipSync(packBytes).toString('utf8'))
 
