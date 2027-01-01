@@ -687,12 +687,19 @@ async function cachedTile(path, source) {
 
 async function cachedTileEvidence(path, source) {
   let handle
+  let recheckHandle
   try {
     const before = await lstat(path)
     if (!before.isFile() || before.isSymbolicLink() || before.size <= 0 || before.size > MAX_TILE_BYTES) return null
-    handle = await open(path, fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0))
+    const flags = fileConstants.O_RDONLY | (fileConstants.O_NOFOLLOW ?? 0)
+    handle = await open(path, flags)
     const file = await handle.stat()
-    if (!file.isFile() || file.dev !== before.dev || file.ino !== before.ino || file.size !== before.size) return null
+    // Compare two O_NOFOLLOW fstat() descriptors rather than lstat().dev vs fstat().dev,
+    // because Linux OverlayFS assigns an overlay pseudo-device to lstat() and the upperdir
+    // device to fstat().
+    recheckHandle = await open(path, flags)
+    const recheck = await recheckHandle.stat()
+    if (!file.isFile() || !recheck.isFile() || file.dev !== recheck.dev || file.ino !== recheck.ino || file.size <= 0 || file.size > MAX_TILE_BYTES) return null
     const head = Buffer.alloc(Math.min(12, file.size))
     await handle.read(head, 0, head.length, 0)
     const tail = Buffer.alloc(Math.min(2, file.size))
@@ -708,6 +715,7 @@ async function cachedTileEvidence(path, source) {
     if (error.code === 'ENOENT' || error.code === 'ELOOP') return null
     throw error
   } finally {
+    await recheckHandle?.close()
     await handle?.close()
   }
 }

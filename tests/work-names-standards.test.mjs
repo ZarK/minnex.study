@@ -4,18 +4,20 @@
 // files carry the pack's licence and the credit of its data sources.
 
 import assert from 'node:assert/strict'
-import { createHash } from 'node:crypto'
 import { copyFileSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { NAME_PACK_LISTS } from '../server/corpus/work-names.mjs'
-import { WORK_NAMES_RELEASE, WORK_NAME_PINS } from '../server/corpus/work-name-pins.mjs'
+import { WORK_NAME_PINS } from '../server/corpus/work-name-pins.mjs'
+
 import {
-  LPF_CONTEXT, LPF_FILE, PLACE_TYPE, SETTING_LABEL, TEI_FILE, editionOf, entryUri, exportWorkNamesStandards, keyOfXmlId,
-  lpfOf, lpfText, lpfValidator, readPinnedPack, readStandards, teiOf, validateTei, xmlIdOf,
+  LPF_CONTEXT, LPF_FILE, PLACE_TYPE, SETTING_LABEL, TEI_FILE, entryUri, keyOfXmlId,
+  lpfOf, lpfText, lpfValidator, readStandards, teiOf, validateTei, xmlIdOf,
 } from '../scripts/data/export-work-names-standards.mjs'
+import {
+  STANDARDS_SHARD_COUNT, partitionWorkNamePins, verifyWorkNamesStandardsShard,
+} from './helpers/work-names-standards-shard.mjs'
 
 const standards = readStandards()
 const validateLpf = lpfValidator(standards)
@@ -190,83 +192,19 @@ test('a schema file that is not the pinned file stops the export', () => {
   assert.throws(() => readStandards(folder), /lpf_v2.0.jsonld is not the pinned file/u)
 })
 
-test('every released pack exports to a TEI file and an LPF file valid against the pinned schemas, the same bytes each time', async () => {
-  const out = scratch()
-  const results = await exportWorkNamesStandards({ out })
-  assert.deepEqual(results.map((result) => result.workId), Object.keys(WORK_NAME_PINS).sort())
-  assert.match(WORK_NAMES_RELEASE, /^names-\d{4}-\d{2}-\d{2}$/u)
-  for (const { workId, files } of results) {
-    const { pack, pin } = readPinnedPack(workId)
-    const edition = editionOf(workId, pack.editionId, pin)
-    const teiBytes = readFileSync(join(out, TEI_FILE(workId)))
-    const lpfBytes = readFileSync(join(out, LPF_FILE(workId)))
-    assert.deepEqual(files.map((file) => file.name), [TEI_FILE(workId), LPF_FILE(workId)])
-    assert.notEqual(teiBytes[0], 0xef, 'no byte order mark')
-    assert.notEqual(lpfBytes[0], 0xef, 'no byte order mark')
-    const tei = teiBytes.toString('utf8')
-    assert.equal(tei, teiOf(pack, pin, edition, WORK_NAMES_RELEASE), `${workId}: the same pack gives the same TEI bytes`)
-    assert.equal(lpfBytes.toString('utf8'), lpfText(lpfOf(pack, pin, edition, WORK_NAMES_RELEASE)), `${workId}: the same pack gives the same LPF bytes`)
-
-    // Every entry, form, identity, point and unit of the pack is in the TEI file.
-    const ids = [...tei.matchAll(/xml:id="([^"]+)"/gu)].map((match) => match[1])
-    assert.equal(new Set(ids).size, ids.length, `${workId}: xml:id values are unique`)
-    const elements = { people: ['person', 'persName'], places: ['place', 'placeName'], events: ['event', 'eventName'], groups: ['org', 'orgName'] }
-    let units = 0
-    for (const list of Object.keys(NAME_PACK_LISTS)) {
-      for (const entry of pack[list]) {
-        const block = entryBlock(tei, elements[list][0], entry.key)
-        for (const form of entry.matchNames) assert.ok(block.includes(`<${elements[list][1]} type="printed" xml:lang="${edition.language}">${escaped(form)}</${elements[list][1]}>`), `${workId} ${entry.key}: ${form}`)
-        if (entry.identity) assert.ok(block.includes(`>http://www.wikidata.org/entity/${entry.identity.qid}</idno>`), `${workId} ${entry.key}: identity`)
-        if (entry.point) assert.ok(block.includes(`<geo>${entry.point.lat} ${entry.point.lon}</geo>`), `${workId} ${entry.key}: point`)
-        const pointers = [...block.matchAll(/<ptr cRef="([^"]+)"\/>/gu)].map((match) => match[1])
-        assert.deepEqual(pointers, entry.units, `${workId} ${entry.key}: units`)
-        units += pointers.length
-      }
-    }
-    assert.equal([...tei.matchAll(/<ptr /gu)].length, units, `${workId}: no pointer that is not a unit of the pack`)
-    // Every @source and @corresp resolves: to a bibl of the file, or through the wikidata prefix.
-    for (const [, source] of tei.matchAll(/ source="#([^"]+)"/gu)) assert.ok(ids.includes(source), `${workId}: #${source} resolves`)
-    for (const [, corresp] of tei.matchAll(/ corresp="([^"]+)"/gu)) assert.match(corresp, /^wikidata:Q\d+$/u)
-    // The standOff holds names, identities, locations, rules and pointers only: no text of the book.
-    const standOff = tei.slice(tei.indexOf('<standOff>'))
-    const used = new Set([...standOff.matchAll(/<([A-Za-z]+)[\s>/]/gu)].map((match) => match[1]))
-    assert.deepEqual([...used].filter((name) => !['standOff', 'listPerson', 'listPlace', 'listEvent', 'listOrg', 'person', 'place', 'event', 'org', 'persName', 'placeName', 'eventName', 'orgName', 'idno', 'location', 'geo', 'note', 'listRef', 'ptr'].includes(name)), [])
-    // Licence and credit: the pack's licence, its rights and attribution, the credit of every data source.
-    assert.ok(tei.includes('<licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>'))
-    assert.ok(tei.includes(`<p>${escaped(pin.rights)}</p>`) && tei.includes(`<p>${escaped(pin.attribution)}</p>`))
-    for (const source of pack.data) assert.ok(tei.includes(`<note type="attribution">${escaped(source.attribution)}</note>`))
-
-    // Every place is in the LPF file, with its point and certainty, and its feature is the TEI entry.
-    const collection = JSON.parse(lpfBytes.toString('utf8'))
-    assert.deepEqual(validateLpf(collection), [])
-    assert.equal(collection.license, pin.license)
-    assert.equal(collection.features.length, pack.places.length)
-    for (const [index, place] of pack.places.entries()) {
-      const feature = collection.features[index]
-      assert.equal(feature['@id'], entryUri(WORK_NAMES_RELEASE, workId, place.key))
-      assert.ok(ids.includes(xmlIdOf(place.key)))
-      assert.deepEqual(feature.names.map((name) => name.toponym), place.matchNames)
-      if (place.point) {
-        assert.deepEqual(feature.geometry.coordinates, [place.point.lon, place.point.lat])
-        assert.equal(feature.geometry.certainty, place.confidence === 'high' ? 'certain' : 'less-certain')
-        assert.ok(feature.geometry.citations.length > 0)
-      } else assert.equal(feature.geometry, null)
-    }
-  }
-})
-
-test('every released pack has its TEI and LPF file committed next to it, equal to a fresh export byte for byte, and pinned', async () => {
+test('every released pack has its TEI and LPF file committed next to it and all 4 standards shards cover 100% of pinned packs', () => {
   const folder = new URL('../reviewed-sources/work-names/', import.meta.url)
-  const out = scratch()
-  await exportWorkNamesStandards({ out })
   const files = readdirSync(folder).filter((name) => /\.(names\.tei\.xml|places\.lpf\.json)$/u.test(name)).sort()
   const expected = Object.keys(WORK_NAME_PINS).flatMap((workId) => [TEI_FILE(workId), LPF_FILE(workId)]).sort()
   assert.deepEqual(files, expected, 'no pack lacks a file and no file lacks a pack')
-  for (const [workId, pin] of Object.entries(WORK_NAME_PINS)) {
-    for (const [kind, name] of [['tei', TEI_FILE(workId)], ['lpf', LPF_FILE(workId)]]) {
-      const committed = readFileSync(new URL(name, folder))
-      assert.ok(committed.equals(readFileSync(join(out, name))), `${name} equals a fresh export`)
-      assert.deepEqual(pin[kind], { bytes: committed.length, sha256: createHash('sha256').update(committed).digest('hex') }, `${name} matches its pin`)
-    }
-  }
+
+  const shards = partitionWorkNamePins(STANDARDS_SHARD_COUNT)
+  assert.equal(shards.length, STANDARDS_SHARD_COUNT)
+  const union = shards.flatMap((bucket) => bucket.workIds)
+  assert.equal(new Set(union).size, union.length, 'standards shards must be pairwise disjoint')
+  assert.deepEqual(union.sort(), Object.keys(WORK_NAME_PINS).sort(), 'standards shards must cover 100% of WORK_NAME_PINS')
+})
+
+test('released packs (standards shard 1/4) export to valid deterministic TEI/LPF files equal to committed pins', async () => {
+  await verifyWorkNamesStandardsShard(1, STANDARDS_SHARD_COUNT)
 })

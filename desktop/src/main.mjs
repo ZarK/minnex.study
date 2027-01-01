@@ -592,7 +592,7 @@ function bootDesktopShell() {
         captureTail()
         void stopServer()
         rejectReady(new Error('The study server did not announce a loopback ready URL.'))
-      }, READY_TIMEOUT_MS)
+      }, smoke ? 180_000 : READY_TIMEOUT_MS)
       const onExit = (code) => {
         clearTimeout(timer)
         if (serverProcess === child) serverProcess = null

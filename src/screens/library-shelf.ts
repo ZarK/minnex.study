@@ -13,7 +13,7 @@
 // reach other modules.
 
 import type { Corpus } from '../domain/corpus'
-import type { ResourceCatalogItem, ResourceCategory, ResourceEntry, ResourceState } from '../resources/resource-api'
+import type { ResourceCatalogItem, ResourceCategory, ResourceEntry, ResourceState, ResourceStatus } from '../resources/resource-api'
 import type { AtlasLayerRequest } from './app-routes'
 
 export type LibraryTab = 'device' | 'get'
@@ -288,7 +288,168 @@ export interface LibraryResourceItem {
   kind: 'resource'
 }
 
+export interface LibraryTierGroupItem {
+  id: string
+  kind: 'tier-group'
+  primary: ResourceEntry
+  tierGroup: string
+  variants: ResourceEntry[]
+}
+
 export type LibraryItem = LibraryWorkItem | LibraryResourceItem
+export type CollapsedLibraryItem = LibraryWorkItem | LibraryResourceItem | LibraryTierGroupItem
+
+const TIER_ACTIVE_STATUSES = new Set<ResourceStatus>([
+  'queued',
+  'downloading',
+  'verifying',
+  'activating',
+  'indexing',
+  'paused',
+  'error',
+])
+
+// Collapses multiple rows that share the same quality tierGroup (e.g. World terrain relief
+// Default 278 MB vs Compact 82 MB, or OpenHistoricalMap offline Full vs Dated borders) into
+// one clean row with a tier selector, while preserving single items and works untouched.
+export function collapseTierGroupItems(items: readonly LibraryItem[]): CollapsedLibraryItem[] {
+  const byGroup = new Map<string, ResourceEntry[]>()
+  for (const item of items) {
+    if (item.kind !== 'resource') continue
+    const group = item.entry.resource.tierGroup
+    if (!group) continue
+    byGroup.set(group, [...(byGroup.get(group) ?? []), item.entry])
+  }
+
+  const emittedGroups = new Set<string>()
+  const result: CollapsedLibraryItem[] = []
+  for (const item of items) {
+    if (item.kind !== 'resource') {
+      result.push(item)
+      continue
+    }
+    const group = item.entry.resource.tierGroup
+    const members = group ? byGroup.get(group) : undefined
+    if (!group || !members || members.length < 2) {
+      result.push(item)
+      continue
+    }
+    if (emittedGroups.has(group)) continue
+    emittedGroups.add(group)
+    const variants = [...members].sort((left, right) => {
+      const leftOrder = TIER_ORDER[left.resource.tier ?? ''] ?? 9
+      const rightOrder = TIER_ORDER[right.resource.tier ?? ''] ?? 9
+      if (leftOrder !== rightOrder) return leftOrder - rightOrder
+      return left.resource.title.localeCompare(right.resource.title, 'en')
+    })
+    const primary =
+      variants.find((entry) => TIER_ACTIVE_STATUSES.has(entry.state.status))
+      ?? variants.find(isOnDevice)
+      ?? variants.find((entry) => entry.resource.tier === 'default')
+      ?? variants[0]
+    result.push({
+      kind: 'tier-group',
+      id: `tier:${group}`,
+      tierGroup: group,
+      primary,
+      variants,
+    })
+  }
+  return result
+}
+
+export type MapPurposeGroupId = 'core' | 'places' | 'visuals' | 'detail' | 'online' | 'other'
+
+export interface LibraryMapPurpose {
+  badge: string
+  group: MapPurposeGroupId
+  groupLabel: string
+  order: number
+}
+
+const MAP_PURPOSE_BY_ID: Readonly<Record<string, LibraryMapPurpose>> = {
+  'world-history-atlas': { group: 'core', groupLabel: 'Core atlas & rulers', badge: 'Core map', order: 0 },
+  lineage: { group: 'core', groupLabel: 'Core atlas & rulers', badge: 'Rulers & Lineage', order: 1 },
+  'wikidata-realms': { group: 'core', groupLabel: 'Core atlas & rulers', badge: 'Core map', order: 2 },
+  'world-atlas-index': { group: 'core', groupLabel: 'Core atlas & rulers', badge: 'Core map', order: 3 },
+  'world-settlements': { group: 'places', groupLabel: 'Places & cities', badge: 'Places & cities', order: 10 },
+  'world-landmarks': { group: 'places', groupLabel: 'Places & cities', badge: 'Places & cities', order: 11 },
+  'historical-map': { group: 'places', groupLabel: 'Places & cities', badge: 'Places & cities', order: 12 },
+  'world-terrain-relief': { group: 'visuals', groupLabel: 'Terrain & illustrations', badge: 'Terrain shading', order: 20 },
+  'world-terrain-relief-low': { group: 'visuals', groupLabel: 'Terrain & illustrations', badge: 'Terrain shading', order: 21 },
+  'world-settlement-art': { group: 'visuals', groupLabel: 'Terrain & illustrations', badge: 'City illustrations', order: 22 },
+  'world-map-art': { group: 'visuals', groupLabel: 'Terrain & illustrations', badge: 'Map art', order: 23 },
+  'ohm-offline': { group: 'detail', groupLabel: 'Detailed offline maps', badge: 'Offline detail', order: 30 },
+  'ohm-boundaries': { group: 'detail', groupLabel: 'Detailed offline maps', badge: 'Offline detail', order: 31 },
+  'open-historical-map': { group: 'online', groupLabel: 'Online maps', badge: 'Online overlay', order: 40 },
+}
+
+const MAP_PURPOSE_GROUP_ORDER: readonly { id: MapPurposeGroupId; label: string }[] = [
+  { id: 'core', label: 'Core atlas & rulers' },
+  { id: 'places', label: 'Places & cities' },
+  { id: 'visuals', label: 'Terrain & illustrations' },
+  { id: 'detail', label: 'Detailed offline maps' },
+  { id: 'other', label: 'Other map & data packs' },
+]
+
+export function libraryMapPurpose(resource: Pick<ResourceCatalogItem, 'id' | 'kind' | 'delivery'>): LibraryMapPurpose | null {
+  const known = MAP_PURPOSE_BY_ID[resource.id]
+  if (known) return known
+  if (resource.delivery === 'live') {
+    return { group: 'online', groupLabel: 'Online maps', badge: 'Online overlay', order: 45 }
+  }
+  if (resource.kind === 'map' || resource.kind === 'service') {
+    return { group: 'other', groupLabel: 'Other map & data packs', badge: 'Map data', order: 50 }
+  }
+  return null
+}
+
+export interface LibraryMapSubgroup {
+  id: MapPurposeGroupId
+  items: CollapsedLibraryItem[]
+  label: string
+}
+
+export function groupMapShelfItems(items: readonly CollapsedLibraryItem[]): LibraryMapSubgroup[] {
+  const buckets = new Map<MapPurposeGroupId, { item: CollapsedLibraryItem; order: number; title: string }[]>()
+  for (const item of items) {
+    const entry = item.kind === 'tier-group' ? item.primary : item.kind === 'resource' ? item.entry : null
+    const purpose = entry ? libraryMapPurpose(entry.resource) : null
+    const groupId: MapPurposeGroupId = purpose && purpose.group !== 'online' ? purpose.group : 'other'
+    const order = purpose?.order ?? 99
+    const title = entry ? entry.resource.title : item.kind === 'work' ? item.title : ''
+    buckets.set(groupId, [...(buckets.get(groupId) ?? []), { item, order, title }])
+  }
+  return MAP_PURPOSE_GROUP_ORDER
+    .map(({ id, label }) => {
+      const bucket = buckets.get(id)
+      if (!bucket || bucket.length === 0) return null
+      bucket.sort((left, right) => (left.order !== right.order ? left.order - right.order : left.title.localeCompare(right.title, 'en')))
+      return { id, label, items: bucket.map((entry) => entry.item) }
+    })
+    .filter((group): group is LibraryMapSubgroup => group !== null)
+}
+
+// Starter packs that still need downloading: never drops failed (`error`) or `paused` packs
+// so a single pack failure never shrinks the starter banner's remaining size or count.
+const STARTER_IN_FLIGHT_STATUSES = new Set<ResourceStatus>([
+  'queued',
+  'downloading',
+  'verifying',
+  'activating',
+  'indexing',
+  'removing',
+])
+
+export function remainingStarterEntries(entries: readonly ResourceEntry[]): ResourceEntry[] {
+  return entries.filter(
+    (entry) =>
+      entry.resource.starter
+      && entry.resource.delivery !== 'live'
+      && !isOnDevice(entry)
+      && !STARTER_IN_FLIGHT_STATUSES.has(entry.state.status),
+  )
+}
 
 export interface LibrarySection {
   id: string
@@ -868,7 +1029,7 @@ export function sanitizeLibraryError(message: string | null | undefined, fallbac
 // Plain, calm failure guidance for a resource row and inspector. Raw diagnostic text stays
 // tucked inside "Verification & details" instead of leaking path errors into the UI.
 export function formatFailureMessage(entry: ResourceEntry, isLocalFile: boolean): string {
-  const { code, message } = entry.state.failure ?? { code: '', message: '' }
+  const { code, message, details } = entry.state.failure ?? { code: '', message: '', details: undefined }
   const updateCheckOnly = entry.state.status === 'installed' && entry.state.activeVersion !== null
   if (updateCheckOnly) {
     return 'Could not check for updates right now. Your downloaded copy still works offline.'
@@ -876,13 +1037,35 @@ export function formatFailureMessage(entry: ResourceEntry, isLocalFile: boolean)
   if (isLocalFile && ['corrupt', 'incomplete', 'incompatible'].includes(code)) {
     return 'That file did not match the expected pack. Put the exact reviewed file in Downloads, then choose Copy from Downloads.'
   }
+  if (code === 'source-unreachable') {
+    if (typeof details?.proxyHost === 'string' || /proxy refused|network proxy/iu.test(message)) {
+      return 'Your network proxy blocked the download connection. Check proxy settings and logs/study.log, then try again.'
+    }
+    return 'Could not reach the download source. Check your connection (or proxy settings) and try again.'
+  }
+  if (code === 'incompatible') {
+    if (details?.reason === 'non-public-dns' || /non-public network address/iu.test(message)) {
+      return 'The download host resolved to a private or blocked network address. If you use a VPN or proxy, check your network settings and logs/study.log.'
+    }
+    if (typeof details?.location === 'string' || /unapproved redirect/iu.test(message)) {
+      return 'The download source redirected to an unexpected address and was stopped for safety. Check logs/study.log for details or try again later.'
+    }
+    if (/exceed(?:s|ed) its reviewed (?:transfer )?size/iu.test(message)) {
+      return 'The file offered by the source is larger than expected and was stopped. Try again later or check logs/study.log.'
+    }
+    if (/resume range/iu.test(message)) {
+      return 'Saved download progress did not match the source. Try downloading this pack again.'
+    }
+    if (/application-data|managed (?:storage|regular|versions|file)|escapes|regular (?:file|directory)|pack folder|safe managed/iu.test(message)) {
+      return 'A local folder check could not be verified on this device. Make sure your Study data folder is a regular writable folder and check logs/study.log.'
+    }
+    return 'This pack could not be verified from its source. Check logs/study.log for details or try again later.'
+  }
   const byCode: Readonly<Record<string, string>> = {
-    'source-unreachable': 'Could not reach the download source. Check your connection and try again.',
     'publisher-human-check': 'Download the needed files in your browser, save them to Downloads, then choose Copy from Downloads.',
     'local-file-required': 'Put the exact reviewed file in Downloads, then choose Copy from Downloads.',
-    corrupt: 'The downloaded file did not pass verification. Try downloading it again.',
-    incomplete: 'The download finished incomplete. Try downloading it again.',
-    incompatible: 'This pack could not be verified from its source. Try again later.',
+    corrupt: 'The downloaded file did not pass checksum verification. Try downloading it again, or check logs/study.log.',
+    incomplete: 'The download finished incomplete before all bytes arrived. Try downloading it again.',
     'insufficient-storage': 'There is not enough free disk space on this device. Free some space and try again.',
     'permission-denied': 'Could not write to the app data folder. Check folder permissions and try again.',
     interrupted: 'The download was interrupted. Choose Resume to pick up where it left off.',

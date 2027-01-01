@@ -14,7 +14,8 @@ export const ASSETS = PINNED_FILES.map(([id, url, bytes, sha256, immutableRevisi
   sha256,
   immutableRevision,
   reviewedSource: "reviewed-sources/produced-texts/kransen/kransen.txt",
-  allowedRedirectHosts: ['objects.githubusercontent.com', 'release-assets.githubusercontent.com'],
+  preferReviewedSource: true,
+  allowedRedirectHosts: ['objects.githubusercontent.com', 'release-assets.githubusercontent.com', '*.githubusercontent.com'],
 }))
 
 export const DOWNLOAD_BYTES = ASSETS.reduce((total, asset) => total + asset.bytes, 0)

@@ -491,6 +491,11 @@ function Kin({ record, records, canExpand, busy, onSelect, onExpand }: { record:
       {named.map((relative, index) => (
         <Fragment key={relative.id}>
           <button type="button" onClick={() => onSelect(relative.id)} className={LIST_NAME_CLASS}>{relative.label}</button>
+          {relative.adopted ? (
+            <span className="inline-flex items-center rounded-full border border-study-ink/14 bg-study-surface/80 px-1.5 py-0 text-[10px] font-medium leading-4 text-study-muted">
+              adopted
+            </span>
+          ) : null}
           {relative.debated ? <span className="text-study-muted">(debated)</span> : null}
           {index < named.length - 1 || unnamed > 0 ? <span aria-hidden="true" className="-ml-1 text-study-muted">,</span> : null}
         </Fragment>

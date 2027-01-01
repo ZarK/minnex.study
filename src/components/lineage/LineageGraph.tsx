@@ -1619,18 +1619,22 @@ function TimelineGraphCanvas({
       data: { channelY: link.channelY, routePoints: link.routePoints },
       selectable: false,
       focusable: false,
-      // A tie the source calls debated is dashed and says so.
-      ...(link.debated
+      // Debated and adoptive ties are dashed with an understated micro-label.
+      ...(link.debated || link.adopted
         ? {
-            label: 'debated',
-            labelStyle: { fontSize: 11, fill: 'var(--color-study-muted)' },
-            labelBgStyle: { fill: 'var(--color-study-elevated)' },
+            label: link.debated && link.adopted ? 'adopted · debated' : link.adopted ? 'adopted' : 'debated',
+            labelStyle: { fontSize: 10, fill: 'var(--color-study-muted)' },
+            labelBgStyle: { fill: 'var(--color-study-elevated)', fillOpacity: 0.92 },
+            labelBgPadding: [4, 2] as [number, number],
+            labelBgBorderRadius: 4,
           }
         : {}),
       style: {
         stroke,
         strokeWidth: sharedMark !== null ? 1.75 : link.kind === 'descent' ? 1.5 : 1.25,
-        ...(link.debated || sibling ? { strokeDasharray: link.debated ? '5 4' : '2 3' } : {}),
+        ...(link.debated || link.adopted || sibling
+          ? { strokeDasharray: link.adopted ? '6 4' : link.debated ? '5 4' : '2 3' }
+          : {}),
         opacity: branchDim || houseDim ? 0.14 : 1,
       },
     }

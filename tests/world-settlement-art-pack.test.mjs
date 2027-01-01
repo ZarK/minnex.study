@@ -149,7 +149,7 @@ test('the catalog pins the reviewed pack as a hosted starter map pack on Minnexa
     id: 'settlement-art',
     name: 'world-settlement-art.sqlite',
     url: 'https://github.com/minnexapp/study-packs/releases/download/map-packs-2026-12-29/world-settlement-art.sqlite',
-    allowedRedirectHosts: ['objects.githubusercontent.com', 'release-assets.githubusercontent.com'],
+    allowedRedirectHosts: ['objects.githubusercontent.com', 'release-assets.githubusercontent.com', '*.githubusercontent.com'],
     acquisition: undefined,
     bytes: 300_269_568,
     sha256: '54769c8204590ab70776e87d5045d6b05577f59bc4900153af6c823f6b5dcc8d',

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
+import { randomUUID } from 'node:crypto'
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { createServer as createHttpServer, request as httpRequest } from 'node:http'
 import { createServer as createNetServer } from 'node:net'
@@ -27,6 +28,14 @@ import {
 import { studyCookie, studyEnv, studyFolders } from './helpers/study-env.mjs'
 
 const repositoryRoot = resolve('.')
+
+function testIpcSocketPath(dir, filename) {
+  if (process.platform === 'win32') {
+    const slug = filename.replace(/[^a-z0-9._-]+/giu, '-')
+    return `\\\\.\\pipe\\minnex-study-test-${slug}-${randomUUID()}`
+  }
+  return join(dir, filename)
+}
 
 function mockResponse() {
   const headers = new Map()
@@ -846,8 +855,8 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
   assert.equal(offlinePair.status, 503)
   assert.equal((await offlinePair.json()).error.code, 'node-unavailable')
 
-  // Start mock Minnex.Node on a scratch Unix socket and register <apps>/node.json.
-  const nodeSocket = join(scratchRoot, 'node.sock')
+  // Start mock Minnex.Node on a scratch Unix socket (or Windows named pipe) and register <apps>/node.json.
+  const nodeSocket = testIpcSocketPath(scratchRoot, 'node.sock')
   const mockNode = await startMockMinnexNode(nodeSocket)
   context.after(() => mockNode.close())
   await writeAppRecord({
@@ -1095,11 +1104,15 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
 
 test('NodeNetworkService supports MINNEX_NODE_SOCKET override and InstalledAppsService blocks non-loopback endpoints', async (context) => {
   const scratchRoot = await mkdtemp(join(tmpdir(), 'minnex-service-unit-'))
-  context.after(() => rm(scratchRoot, { recursive: true, force: true }))
-
-  const socketPath = join(scratchRoot, 'override-node.sock')
+  const socketPath = testIpcSocketPath(scratchRoot, 'override-node.sock')
   const mockNode = await startMockMinnexNode(socketPath)
-  context.after(() => mockNode.close())
+  context.after(async () => {
+    try {
+      await mockNode.close()
+    } finally {
+      await rm(scratchRoot, { recursive: true, force: true })
+    }
+  })
 
   const nodeService = new NodeNetworkService({
     appsDir: join(scratchRoot, 'empty-apps'),

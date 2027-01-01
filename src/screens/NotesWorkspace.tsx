@@ -23,6 +23,7 @@ import {
   hasTag,
   noteHasPlaceOnMap,
   noteMatchesFilter,
+  notesCountLabel,
   originLines,
   sameShelf,
   shelfFromRoute,
@@ -581,7 +582,8 @@ export function NotesWorkspace({ route, onNavigate }: WorkspaceProperties) {
     )
   }
 
-  const draftRow = draft && openNote?.id === draft.id ? (
+  const hasVisibleDraft = Boolean(draft && openNote?.id === draft.id && filter.trim().length === 0 && !tagFilter)
+  const draftRow = hasVisibleDraft && openNote ? (
     <li>
       <button
         type="button"
@@ -589,8 +591,8 @@ export function NotesWorkspace({ route, onNavigate }: WorkspaceProperties) {
         onClick={() => document.querySelector<HTMLTextAreaElement>('textarea[aria-label="Note title"]')?.focus()}
         className="grid w-full gap-1 border-b border-l-2 border-l-study-accent panel-divider bg-study-elevated px-4 py-3 text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-study-accent"
       >
-        <span className="truncate text-reading text-base font-medium text-study-ink">Untitled note</span>
-        <span className="text-style-meta">Draft</span>
+        <span className="truncate text-reading text-base font-medium text-study-ink">{noteTitle(openNote)}</span>
+        <span className="text-style-meta">Draft · not saved yet</span>
       </button>
     </li>
   ) : null
@@ -601,7 +603,7 @@ export function NotesWorkspace({ route, onNavigate }: WorkspaceProperties) {
         {listSwitch('notes')}
         <SearchField label="Filter notes" name="notes-filter" placeholder="Filter notes" value={filter} onChange={setFilter} />
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="min-w-0 truncate text-style-meta">{notes === null ? '' : `${rows.length.toLocaleString('en-US')} note${rows.length === 1 ? '' : 's'}`}</p>
+          <p className="min-w-0 truncate text-style-meta">{notes === null ? '' : notesCountLabel(rows.length, hasVisibleDraft)}</p>
           <label className="sr-only" htmlFor="notes-sort">Order notes by</label>
           <select
             id="notes-sort"

@@ -6,19 +6,21 @@ import { mergeClassNames } from '../components/merge-class-names'
 import { Badge, Button } from '../components/primitives'
 import type { useResourceLibrary } from '../resources/resource-api'
 import {
+  SETTLEMENT_ART_RESOURCE_ID,
   STARTER_COLLECTIONS,
   STARTER_LICENSE_SUMMARY,
   TERRAIN_RELIEF_TIER_IDS,
+  applyStarterAtlasOptions,
   fetchStorageInfo,
   formatStorageBytes,
   orderStarterQueue,
   savePreferences,
-  starterCollectionWithTerrainTier,
   summarizeStarterCollection,
   writeSetupCompletedFastPath,
+  type StarterAtlasScope,
   type StarterCollectionId,
+  type StarterTerrainOption,
   type StorageInfo,
-  type TerrainReliefTier,
 } from '../resources/settings-api'
 import type { AppRoute } from './app-routes'
 import type { WorkspaceProperties } from './workspace-contract'
@@ -30,7 +32,9 @@ export interface FirstRunSetupWorkspaceProperties extends WorkspaceProperties {
 
 export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWorkspaceProperties) {
   const [selected, setSelected] = useState<StarterCollectionId>('reader-and-atlas')
-  const [terrainTier, setTerrainTier] = useState<TerrainReliefTier>('default')
+  const [atlasScope, setAtlasScope] = useState<StarterAtlasScope>('full')
+  const [terrainTier, setTerrainTier] = useState<StarterTerrainOption>('default')
+  const [includeSettlementArt, setIncludeSettlementArt] = useState(true)
   const [storage, setStorage] = useState<StorageInfo | null>(null)
   const [storageLoading, setStorageLoading] = useState(true)
   const [storageError, setStorageError] = useState<string | null>(null)
@@ -57,16 +61,35 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
 
   const summaries = useMemo(
     () => STARTER_COLLECTIONS.map((definition) => (
-      summarizeStarterCollection(starterCollectionWithTerrainTier(definition, terrainTier), library.entries)
+      summarizeStarterCollection(
+        applyStarterAtlasOptions(definition, { scope: atlasScope, terrainTier, includeSettlementArt }),
+        library.entries,
+      )
     )),
-    [library.entries, terrainTier],
+    [atlasScope, includeSettlementArt, library.entries, terrainTier],
   )
 
-  const terrainTierSizes = useMemo(() => {
+  const optionalSizes = useMemo(() => {
     const byId = new Map(library.entries.map((entry) => [entry.resource.id, entry.resource.estimatedDownloadBytes]))
+    const readerDef = STARTER_COLLECTIONS.find((item) => item.id === 'reader-and-atlas')
+    const coreSummary = readerDef
+      ? summarizeStarterCollection(
+          applyStarterAtlasOptions(readerDef, { scope: 'core', terrainTier: 'off', includeSettlementArt: false }),
+          library.entries,
+        )
+      : null
+    const fullSummary = readerDef
+      ? summarizeStarterCollection(
+          applyStarterAtlasOptions(readerDef, { scope: 'full', terrainTier: 'default', includeSettlementArt: true }),
+          library.entries,
+        )
+      : null
     return {
-      default: byId.get(TERRAIN_RELIEF_TIER_IDS.default) ?? null,
-      low: byId.get(TERRAIN_RELIEF_TIER_IDS.low) ?? null,
+      terrainDefault: byId.get(TERRAIN_RELIEF_TIER_IDS.default) ?? null,
+      terrainLow: byId.get(TERRAIN_RELIEF_TIER_IDS.low) ?? null,
+      settlementArt: byId.get(SETTLEMENT_ART_RESOURCE_ID) ?? null,
+      coreBytes: coreSummary && coreSummary.downloadBytes > 0 ? coreSummary.downloadBytes : null,
+      fullBytes: fullSummary && fullSummary.downloadBytes > 0 ? fullSummary.downloadBytes : null,
     }
   }, [library.entries])
 
@@ -171,7 +194,7 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
       className="fixed inset-0 flex flex-col overflow-y-auto overscroll-contain bg-study-base text-study-ink"
     >
       <MinnexAppSwitcher placement="setup" hideSharingLink />
-      <main className="mx-auto flex min-h-full w-full max-w-[52rem] flex-col justify-center gap-3.5 px-5 pt-14 pb-3 sm:px-8 md:py-4">
+      <main className="mx-auto flex min-h-full w-full max-w-[52rem] flex-col justify-center gap-2.5 px-5 pt-12 pb-2.5 sm:px-8 md:py-3">
         <header className="flex flex-col gap-1.5">
           <p className="text-reading flex items-baseline text-[1rem] leading-none font-medium tracking-[-0.01em] text-study-ink select-none">
             <span>minnex</span>
@@ -332,33 +355,89 @@ export function FirstRunSetupWorkspace({ library, onComplete }: FirstRunSetupWor
                   {showTerrainToggle ? (
                     <div
                       role="group"
-                      aria-label="Offline terrain relief detail"
-                      className="flex flex-wrap items-center justify-between gap-2 border-t border-study-ink/8 bg-study-elevated/70 px-3.5 py-1.5 sm:pl-10"
+                      aria-label="Customize starter atlas and optional packs"
+                      className="grid gap-1.5 border-t border-study-ink/8 bg-study-elevated/70 px-3.5 py-2 sm:pl-10"
                     >
-                      <span className="text-style-meta font-medium text-study-text">Terrain relief detail</span>
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        {([
-                          { id: 'default' as const, label: 'Default (sharp)', bytes: terrainTierSizes.default },
-                          { id: 'low' as const, label: 'Compact', bytes: terrainTierSizes.low },
-                        ]).map((option) => {
-                          const active = terrainTier === option.id
-                          return (
-                            <button
-                              key={option.id}
-                              type="button"
-                              aria-pressed={active}
-                              onClick={() => setTerrainTier(option.id)}
-                              className={mergeClassNames(
-                                'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
-                                active
-                                  ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
-                                  : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
-                              )}
-                            >
-                              {option.bytes ? `${option.label} · ${formatStorageBytes(option.bytes)}` : option.label}
-                            </button>
-                          )
-                        })}
+                      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span className="text-style-meta font-medium text-study-text">Size</span>
+                          <button
+                            type="button"
+                            aria-pressed={atlasScope === 'full'}
+                            onClick={() => {
+                              setAtlasScope('full')
+                              setTerrainTier('default')
+                              setIncludeSettlementArt(true)
+                            }}
+                            className={mergeClassNames(
+                              'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                              atlasScope === 'full'
+                                ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                            )}
+                          >
+                            {optionalSizes.fullBytes ? `Complete · ${formatStorageBytes(optionalSizes.fullBytes)}` : 'Complete'}
+                          </button>
+                          <button
+                            type="button"
+                            aria-pressed={atlasScope === 'core'}
+                            onClick={() => {
+                              setAtlasScope('core')
+                              setTerrainTier('off')
+                              setIncludeSettlementArt(false)
+                            }}
+                            className={mergeClassNames(
+                              'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                              atlasScope === 'core'
+                                ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                            )}
+                          >
+                            {optionalSizes.coreBytes ? `Core Atlas & Books · ${formatStorageBytes(optionalSizes.coreBytes)}` : 'Core Atlas & Books'}
+                          </button>
+                        </div>
+                        <button
+                          type="button"
+                          aria-pressed={includeSettlementArt}
+                          onClick={() => setIncludeSettlementArt((current) => !current)}
+                          className={mergeClassNames(
+                            'inline-flex min-h-6 items-center gap-1 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                            includeSettlementArt
+                              ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                              : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                          )}
+                        >
+                          {includeSettlementArt ? <CheckIcon aria-hidden="true" className="size-3 fill-current" /> : null}
+                          {optionalSizes.settlementArt ? `City illustrations · ${formatStorageBytes(optionalSizes.settlementArt)}` : 'City illustrations'}
+                        </button>
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="text-style-meta font-medium text-study-text">Terrain relief</span>
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {([
+                            { id: 'default' as const, label: 'Sharp', bytes: optionalSizes.terrainDefault },
+                            { id: 'low' as const, label: 'Compact', bytes: optionalSizes.terrainLow },
+                            { id: 'off' as const, label: 'Off', bytes: null },
+                          ]).map((option) => {
+                            const active = terrainTier === option.id
+                            return (
+                              <button
+                                key={option.id}
+                                type="button"
+                                aria-pressed={active}
+                                onClick={() => setTerrainTier(option.id)}
+                                className={mergeClassNames(
+                                  'min-h-6 rounded-full px-2.5 py-0.5 text-style-meta tabular-nums transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                                  active
+                                    ? 'bg-study-accent-soft font-medium text-study-accent-text inset-ring inset-ring-study-accent/30'
+                                    : 'bg-study-surface text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                                )}
+                              >
+                                {option.bytes ? `${option.label} · ${formatStorageBytes(option.bytes)}` : option.label}
+                              </button>
+                            )
+                          })}
+                        </div>
                       </div>
                     </div>
                   ) : null}
