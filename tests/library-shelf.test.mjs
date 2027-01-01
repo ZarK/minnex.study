@@ -27,6 +27,7 @@ const {
   buildVersionDetailRows,
   collapseTierGroupItems,
   companionBookId,
+  companionResourcesToAcquire,
   companionWorkStatus,
   corpusForResource,
   countLibraryItems,
@@ -645,7 +646,7 @@ test('ResourceLibraryWorkspace hides companion fetch rows, renders inline work c
   assert.match(source, /buildLibraryGroups\(visibleEntries, filter !== UPDATES_FILTER \? \{ companionPool: library\.entries \} : undefined\)/)
   assert.doesNotMatch(source, /COMPANION_BUCKET_LABEL/, 'LibraryWork must never render companions as standalone fetch rows')
   assert.match(source, /<CompanionStatusNote/)
-  assert.match(source, /candidate\.resource\.kind === 'evidence'[\s\S]*?candidate\.resource\.work\?\.id === entry\.resource\.work\?\.id/)
+  assert.match(source, /companionResourcesToAcquire\(entry,\s*library\.entries\)/)
   assert.match(source, /visibleStarterEntries = starterEntries\.filter\(\(entry\) => !isCompanionEvidence\(entry\)\)/)
   assert.match(source, /if \(checkingUpdates \|\| checkingUpdatesRef\.current\) return/)
   assert.match(source, /Could not update \$\{failures\[0\]\.title\}: \$\{failures\[0\]\.reason\}/)
@@ -743,4 +744,48 @@ test('formatFailureMessage gives clear, distinct explanations for DNS, redirects
     failure: { code: 'corrupt', message: 'Checksum mismatch' },
   })
   assert.match(formatFailureMessage(corrupt, false), /checksum verification/i)
+})
+
+test('acquiring world-history-atlas automatically pairs historical-map while available so continents always render beneath realms', async () => {
+  const worldAtlas = available('world-history-atlas')
+  const historicalMapAvailable = available('historical-map')
+  const odyssey = available('odyssey-editions')
+  const odysseyNotes = available('odyssey-annotations')
+
+  // Acquiring world-history-atlas while historical-map is still available pulls historical-map alongside it.
+  assert.deepEqual(
+    companionResourcesToAcquire(worldAtlas, [worldAtlas, historicalMapAvailable, odyssey, odysseyNotes]).map((entry) => entry.resource.id),
+    ['historical-map'],
+  )
+
+  // Already installed, downloading, queued, paused, or errored historical-map is not re-acquired.
+  for (const existing of [
+    installed('historical-map'),
+    available('historical-map', { status: 'downloading' }),
+    available('historical-map', { status: 'queued' }),
+    available('historical-map', { status: 'paused' }),
+    available('historical-map', { status: 'error' }),
+  ]) {
+    assert.deepEqual(
+      companionResourcesToAcquire(worldAtlas, [worldAtlas, existing]).map((entry) => entry.resource.id),
+      [],
+    )
+  }
+
+  // Book acquisition continues to pull its companion evidence pack when available.
+  assert.deepEqual(
+    companionResourcesToAcquire(odyssey, [worldAtlas, historicalMapAvailable, odyssey, odysseyNotes]).map((entry) => entry.resource.id),
+    ['odyssey-annotations'],
+  )
+  assert.deepEqual(
+    companionResourcesToAcquire(historicalMapAvailable, [worldAtlas, historicalMapAvailable]).map((entry) => entry.resource.id),
+    [],
+  )
+
+  // Both ResourceLibraryWorkspace and AtlasWorkspace empty-state download wire companionResourcesToAcquire.
+  const librarySource = await readFile(new URL('../src/screens/ResourceLibraryWorkspace.tsx', import.meta.url), 'utf8')
+  const atlasSource = await readFile(new URL('../src/screens/AtlasWorkspace.tsx', import.meta.url), 'utf8')
+  assert.match(librarySource, /companionResourcesToAcquire\(entry,\s*library\.entries\)/)
+  assert.match(librarySource, /companionResourcesToAcquire\(worldHistoryMapEntry,\s*library\.entries\)/)
+  assert.match(atlasSource, /companionResourcesToAcquire\(entry,\s*library\.entries\)/)
 })

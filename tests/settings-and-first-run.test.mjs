@@ -271,13 +271,13 @@ test('starter collections match live catalog resources and compute both download
   assert.deepEqual(
     readerAndAtlas.entries.map((entry) => entry.resource.id),
     [
+      'historical-map',
       'world-history-atlas',
       'wikidata-realms',
       'world-settlements',
       'lineage',
       'world-landmarks',
       'world-atlas-index',
-      'historical-map',
       'world-terrain-relief',
       'world-settlement-art',
       'ebible-engbsb',
@@ -690,13 +690,13 @@ test('orderStarterQueue schedules lightweight core atlas & ruler packs before he
   ]
   const orderedIds = orderStarterQueue(unordered).map((entry) => entry.resource.id)
   assert.deepEqual(orderedIds, [
+    'historical-map',
     'world-history-atlas',
     'wikidata-realms',
     'world-settlements',
     'lineage',
     'world-landmarks',
     'world-atlas-index',
-    'historical-map',
     'mhudi',
     'world-terrain-relief',
     'world-settlement-art',

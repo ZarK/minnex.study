@@ -200,32 +200,36 @@ export const CORE_STARTER_BOOK_PACK_IDS = [
   'three-musketeers',
 ] as const
 
-// Ordered so lightweight core historical border, realm, settlement, ruler, landmark,
-// and pre-built index packs finish FIRST (enabling the globe in seconds) before heavy
-// shaded terrain relief (278 MB) and city & settlement art (300 MB) download quietly in the background.
+// Ordered so the physical land/coastlines base (historical-map) and lightweight core
+// historical border, realm, settlement, ruler, landmark, and pre-built index packs finish
+// FIRST (ensuring continents and coastlines are always present beneath political borders)
+// before heavy shaded terrain relief (278 MB) and city & settlement art (300 MB) download
+// quietly in the background.
 export const DEFAULT_ATLAS_PACK_IDS = [
+  'historical-map',
   'world-history-atlas',
   'wikidata-realms',
   'world-settlements',
   'lineage',
   'world-landmarks',
   'world-atlas-index',
-  'historical-map',
   'world-terrain-relief',
   'world-settlement-art',
 ] as const
 
-// Explicit install-queue priority for first-run starter downloads: lightweight core
-// atlas & ruler packs + prebuilt index + coastlines first, starter books next, and
-// heavy multi-hundred-MB terrain/art/OHM archives strictly last.
+// Explicit install-queue priority for first-run starter downloads: physical land & coastlines
+// (historical-map) first at priority 0 ahead of historical borders (world-history-atlas) so
+// realms never render floating over ocean water without continents; core atlas & ruler packs +
+// prebuilt index next, starter books after, and heavy multi-hundred-MB terrain/art/OHM archives
+// strictly last.
 const STARTER_QUEUE_PRIORITY: Readonly<Record<string, number>> = {
-  'world-history-atlas': 0,
-  'wikidata-realms': 1,
-  'world-settlements': 2,
-  lineage: 3,
-  'world-landmarks': 4,
-  'world-atlas-index': 5,
-  'historical-map': 6,
+  'historical-map': 0,
+  'world-history-atlas': 1,
+  'wikidata-realms': 2,
+  'world-settlements': 3,
+  lineage: 4,
+  'world-landmarks': 5,
+  'world-atlas-index': 6,
   'world-terrain-relief-low': 90,
   'world-terrain-relief': 91,
   'world-settlement-art': 92,
