@@ -6,68 +6,48 @@
 // (`minnex.updates/2`), enforces Offline-only mode, and reads rollback/pending-migration state.
 
 import { randomUUID } from 'node:crypto'
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { existsSync } from 'node:fs'
 import path from 'node:path'
 
 import { readActiveRollbackJournal, readPendingMigrationUpdateFile } from './storage-migration.mjs'
+
+const desktopBuildEntry = import.meta.resolve('@tjalve/minnex-desktop/build')
+const {
+  readUpdateStateFile: readCoreUpdateStateFile,
+  writeUpdateStateFile: writeCoreUpdateStateFile,
+} = await import(new URL('./updates.js', desktopBuildEntry).href)
+const {
+  UPDATE_SETTINGS_SCHEMA_V1,
+  UPDATE_SETTINGS_SCHEMA_V2,
+  defaultUpdateSettingsV2,
+} = await import(new URL('./update-schemas.js', desktopBuildEntry).href)
 
 export const STUDY_UPDATES_FEED_URL = 'https://minnex.app/updates/study'
 export const STUDY_UPDATES_MANIFEST_URL = 'https://minnex.app/updates/study/minnex-update.json'
 export const STUDY_REVOCATIONS_URL = 'https://minnex.app/updates/revocations.json'
 export const STUDY_DOWNLOAD_URL = 'https://minnex.app/download'
-export const UPDATE_SETTINGS_V2_SCHEMA = 'minnex.updates/2'
-export const UPDATE_SETTINGS_V1_SCHEMA = 'minnex.updates/1'
-
-function defaultChannelForVersion(version) {
-  return /^\d+\.\d+\.\d+-[0-9A-Za-z]/.test(String(version ?? '')) ? 'beta' : 'latest'
-}
+export const UPDATE_SETTINGS_V2_SCHEMA = UPDATE_SETTINGS_SCHEMA_V2
+export const UPDATE_SETTINGS_V1_SCHEMA = UPDATE_SETTINGS_SCHEMA_V1
 
 export function defaultUpdateStateV2(version) {
-  return {
-    schema: UPDATE_SETTINGS_V2_SCHEMA,
-    enabled: true,
-    channel: defaultChannelForVersion(version),
-    lastCheckedAt: null,
-    lastFeedSequence: 0,
-    lastRevocationSequence: 0,
-    initialCheckSent: false,
-    rolledBackVersions: {},
-    pausedSurfaces: [],
-  }
+  return defaultUpdateSettingsV2(String(version ?? '0.9.2'))
 }
 
+/**
+ * Reads `<state>/updates.json` via `@tjalve/minnex-desktop` preserving all `minnex.updates/2`
+ * security fields (`cachedRevokedKeyIds`, `cachedRevocationsVerifiedAt`, `lastFeedSha256`,
+ * `lastRevocationSha256`, `lastTimestampSequence`, `lastTimestampSha256`, `pausedSurfaces`,
+ * and `rolledBackVersions`).
+ */
 export function readStudyUpdateSettingsFile(filePath, version) {
-  const defaults = defaultUpdateStateV2(version)
-  if (!existsSync(filePath)) return defaults
-  try {
-    const raw = JSON.parse(readFileSync(filePath, 'utf8'))
-    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return defaults
-    if (raw.schema !== UPDATE_SETTINGS_V1_SCHEMA && raw.schema !== UPDATE_SETTINGS_V2_SCHEMA) {
-      return defaults
-    }
-    return {
-      schema: UPDATE_SETTINGS_V2_SCHEMA,
-      enabled: typeof raw.enabled === 'boolean' ? raw.enabled : defaults.enabled,
-      channel: raw.channel === 'beta' || raw.channel === 'latest' ? raw.channel : defaults.channel,
-      lastCheckedAt: typeof raw.lastCheckedAt === 'string' ? raw.lastCheckedAt : null,
-      lastFeedSequence: Number.isSafeInteger(raw.lastFeedSequence) && raw.lastFeedSequence >= 0 ? raw.lastFeedSequence : 0,
-      lastRevocationSequence: Number.isSafeInteger(raw.lastRevocationSequence) && raw.lastRevocationSequence >= 0 ? raw.lastRevocationSequence : 0,
-      initialCheckSent: raw.initialCheckSent === true,
-      rolledBackVersions: raw.rolledBackVersions && typeof raw.rolledBackVersions === 'object' && !Array.isArray(raw.rolledBackVersions)
-        ? raw.rolledBackVersions
-        : {},
-      pausedSurfaces: Array.isArray(raw.pausedSurfaces) ? raw.pausedSurfaces : [],
-    }
-  } catch {
-    return defaults
-  }
+  return readCoreUpdateStateFile(filePath, String(version ?? '0.9.2'))
 }
 
 export function writeStudyUpdateSettingsFile(filePath, nextState) {
-  mkdirSync(path.dirname(filePath), { recursive: true })
-  const tmp = `${filePath}.${process.pid}.${randomUUID()}.tmp`
-  writeFileSync(tmp, `${JSON.stringify({ ...nextState, schema: UPDATE_SETTINGS_V2_SCHEMA }, null, 2)}\n`, 'utf8')
-  renameSync(tmp, filePath)
+  writeCoreUpdateStateFile(filePath, {
+    ...nextState,
+    schema: UPDATE_SETTINGS_V2_SCHEMA,
+  })
 }
 
 export function recordRolledBackVersion(stateDir, version, { fromVersion, reason, now = new Date() }) {
@@ -260,19 +240,20 @@ export class AppUpdatesService {
       return this.getStatus()
     }
 
-    const current = readStudyUpdateSettingsFile(this.settingsFile, this.currentVersion)
-    writeStudyUpdateSettingsFile(this.settingsFile, {
-      ...current,
-      ...nextPatch,
-    })
-
     if (this.hasDesktopBridge()) {
+      // Delegate directly to desktop UpdateController so server-side writes never race or clobber updates.json.
       const snapshot = await this.#callDesktop('set-settings', nextPatch)
       if (snapshot) {
         this.lastDesktopSnapshot = snapshot
         return snapshot
       }
     }
+
+    const current = readStudyUpdateSettingsFile(this.settingsFile, this.currentVersion)
+    writeStudyUpdateSettingsFile(this.settingsFile, {
+      ...current,
+      ...nextPatch,
+    })
     return this.getStatus()
   }
 

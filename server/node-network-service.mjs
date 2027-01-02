@@ -1,14 +1,23 @@
-// Local proxy to Minnex.Node's network gateway & SPAKE2 pairing endpoints
-// (minnex.node NetworkEndpoints.cs: /v1/network/status, /settings, /computer-name, /pair, /devices).
-// Discovers a running Minnex.Node via MINNEX_NODE_SOCKET or <apps>/node.json (never auto-spawning Node).
+// Local proxy to Minnex.Node's zero-trust security policy, network gateway, and scoped pairing
+// endpoints (M-zero-trust-capabilities-and-lifecycle Findings 1–3):
+//   - GET/PUT /v1/network/policy (with scoped shareApps["study"] fallback to PUT /v1/network/settings)
+//   - GET /v1/network/status, PUT /v1/network/computer-name
+//   - GET/POST/DELETE /v1/network/pair, POST /v1/network/pair/{inviteId}/close
+//   - GET/PATCH/DELETE /v1/network/devices
+// Discovers a running Minnex.Node via MINNEX_NODE_SOCKET or <apps>/node.json (never auto-spawning Node,
+// never emitting unreachable fallback QR codes, never downgrading to plaintext HTTP).
 import { request as httpRequest } from 'node:http'
 import { hostname as osHostname } from 'node:os'
+import { isWildcardBindAddress } from '@tjalve/minnex-desktop/server'
 import { processCanHaveWritten } from '@tjalve/minnex-storage'
 import { readAppRecord, readTokenFile } from '@tjalve/minnex-surfaces'
 
 export const NODE_UNAVAILABLE_MESSAGE = 'Minnex Node is not running on this computer.'
 
 const DEVICE_ID_RE = /^[A-Za-z0-9._-]{1,128}$/u
+const INVITE_ID_RE = /^[A-Za-z0-9._-]{1,128}$/u
+const SECRET_QUERY_PARAMS = new Set(['code', 'token', 'secret', 'pairingcode', 'pairing_code'])
+const VALID_USAGE_MODES = new Set(['single_use', 'multi_device_window'])
 
 /** Validates a strict loopback HTTP URL (127.0.0.1 or localhost with an explicit port). */
 export function normalizeLoopbackHttpOrigin(rawUrl) {
@@ -29,39 +38,105 @@ export function normalizeLoopbackHttpOrigin(rawUrl) {
   return `${parsed.protocol}//${parsed.host}`
 }
 
-/** Appends app=study to a pairing URL so scanning or copying lands directly on Study. */
+/**
+ * Normalizes a pairing URL for Study:
+ * - Enforces HTTPS exclusively (plaintext HTTP pairing links are retired).
+ * - Places `app=study` in query parameters before `invite=...`.
+ * - Preserves `#code=...` strictly in the RFC 3986 URL fragment (relocating any legacy `?code=`
+ *   query secret into `#code=...` and stripping secret query parameters so zero `?code=` secrets
+ *   ever appear in URLs, HTTP requests, or server logs).
+ */
 export function appendStudyAppParam(rawUrl) {
+  if (typeof rawUrl !== 'string' || !rawUrl.trim()) return null
+  let parsed
+  try {
+    parsed = new URL(rawUrl.trim())
+  } catch {
+    return null
+  }
+  if (parsed.protocol !== 'https:') return null
+
+  const existingHash = parsed.hash.startsWith('#') ? parsed.hash.slice(1) : parsed.hash
+  const hashParams = new URLSearchParams(existingHash)
+  let relocatedCode = null
+  const keysToDelete = []
+  for (const [key, value] of parsed.searchParams.entries()) {
+    const lower = key.toLowerCase()
+    if (SECRET_QUERY_PARAMS.has(lower)) {
+      if (lower === 'code' && !relocatedCode && value.trim()) {
+        relocatedCode = value.trim()
+      }
+      keysToDelete.push(key)
+    }
+  }
+  for (const key of keysToDelete) {
+    parsed.searchParams.delete(key)
+  }
+
+  const preservedParams = []
+  for (const [key, value] of parsed.searchParams.entries()) {
+    if (key === 'app') continue
+    preservedParams.push([key, value])
+  }
+  parsed.search = ''
+  parsed.searchParams.set('app', 'study')
+  for (const [key, value] of preservedParams) {
+    parsed.searchParams.append(key, value)
+  }
+
+  if (relocatedCode && !hashParams.get('code')) {
+    hashParams.set('code', relocatedCode)
+  }
+  const nextHash = hashParams.toString()
+  parsed.hash = nextHash ? `#${nextHash}` : ''
+  return parsed.toString()
+}
+
+function sanitizeHttpsUrl(rawUrl) {
   if (typeof rawUrl !== 'string' || !rawUrl.trim()) return null
   try {
     const parsed = new URL(rawUrl.trim())
-    parsed.searchParams.set('app', 'study')
-    return parsed.toString()
+    return parsed.protocol === 'https:' ? parsed.toString() : null
   } catch {
-    const sep = rawUrl.includes('?') ? '&' : '?'
-    return `${rawUrl}${sep}app=study`
+    return null
   }
 }
 
 export function enrichAddressOption(option) {
   if (!option || typeof option !== 'object') return option
-  const studyPairUrl = appendStudyAppParam(option.pairUrl)
-  const studyViewerPairUrl = option.viewerPairUrl ? appendStudyAppParam(option.viewerPairUrl) : null
+  const {
+    viewerUrl: _retiredViewerUrl,
+    viewerPairUrl: _retiredViewerPairUrl,
+    viewerQrSvg: _retiredViewerQrSvg,
+    httpPort: _retiredHttpPort,
+    ...rest
+  } = option
+  const safePairUrl = appendStudyAppParam(option.pairUrl)
+  const safeGatewayUrl = sanitizeHttpsUrl(option.gatewayUrl)
   return {
-    ...option,
-    ...(studyPairUrl ? { studyPairUrl } : {}),
-    ...(studyViewerPairUrl ? { studyViewerPairUrl } : {}),
+    ...rest,
+    ...(safeGatewayUrl ? { gatewayUrl: safeGatewayUrl } : {}),
+    ...(safePairUrl ? { pairUrl: safePairUrl, studyPairUrl: safePairUrl } : {}),
   }
 }
 
 export function enrichPairingSession(session) {
   if (!session || typeof session !== 'object') return session
+  const {
+    httpPort: _retiredHttpPort,
+    requireHttps: _rawRequireHttps,
+    ...rest
+  } = session
   const studyPairUrl = appendStudyAppParam(session.pairUrl)
+  const safeGatewayUrl = sanitizeHttpsUrl(session.gatewayUrl)
   const addresses = Array.isArray(session.addresses)
     ? session.addresses.map(enrichAddressOption)
     : undefined
   return {
-    ...session,
-    ...(studyPairUrl ? { studyPairUrl } : {}),
+    ...rest,
+    requireHttps: true,
+    ...(safeGatewayUrl ? { gatewayUrl: safeGatewayUrl } : {}),
+    ...(studyPairUrl ? { pairUrl: studyPairUrl, studyPairUrl } : {}),
     ...(addresses !== undefined ? { addresses } : {}),
   }
 }
@@ -155,6 +230,54 @@ function isTransportFailure(error) {
   ].includes(code)
 }
 
+function extractStudyShareEntry(policyDoc, statusDoc) {
+  const fromPolicy = policyDoc?.capabilities?.shareApps?.study
+  if (fromPolicy && typeof fromPolicy === 'object') {
+    return {
+      present: true,
+      enabled: fromPolicy.enabled === true,
+      allowEdits: fromPolicy.allowEdits === true,
+      shareGeneration: Number.isInteger(fromPolicy.shareGeneration) && fromPolicy.shareGeneration >= 1
+        ? fromPolicy.shareGeneration
+        : 1,
+    }
+  }
+  const fromStatusPolicy = statusDoc?.securityPolicy?.capabilities?.shareApps?.study
+    ?? statusDoc?.capabilities?.shareApps?.study
+    ?? statusDoc?.shareApps?.study
+  if (fromStatusPolicy && typeof fromStatusPolicy === 'object') {
+    return {
+      present: true,
+      enabled: fromStatusPolicy.enabled === true,
+      allowEdits: fromStatusPolicy.allowEdits === true,
+      shareGeneration: Number.isInteger(fromStatusPolicy.shareGeneration) && fromStatusPolicy.shareGeneration >= 1
+        ? fromStatusPolicy.shareGeneration
+        : 1,
+    }
+  }
+  // If Node explicitly returned a `minnex.security-policy/1` document without a `study` entry in `shareApps`,
+  // Study sharing is explicitly OFF!
+  if (policyDoc?.capabilities && typeof policyDoc.capabilities.shareApps === 'object' && policyDoc.capabilities.shareApps !== null) {
+    return {
+      present: true,
+      enabled: false,
+      allowEdits: false,
+      shareGeneration: 1,
+    }
+  }
+  return { present: false, enabled: false, allowEdits: false, shareGeneration: 1 }
+}
+
+function normalizeExplicitBindAddress(value) {
+  if (value === undefined || value === null) return null
+  if (typeof value !== 'string') {
+    throw problem(400, 'invalid-shape', 'bindAddress must be a string or null.')
+  }
+  const trimmed = value.trim()
+  if (!trimmed) return null
+  return trimmed
+}
+
 export class NodeNetworkService {
   constructor({
     appsDir,
@@ -163,6 +286,9 @@ export class NodeNetworkService {
     isProcessAlive = processCanHaveWritten,
     hostname = osHostname,
     env = process.env,
+    getPersistedShareState = null,
+    savePersistedShareState = null,
+    log = () => {},
   } = {}) {
     this.appsDir = appsDir
     this.socketPath = socketPath
@@ -170,6 +296,124 @@ export class NodeNetworkService {
     this.isProcessAlive = isProcessAlive
     this.hostname = hostname
     this.env = env
+    this.getPersistedShareState = getPersistedShareState
+    this.savePersistedShareState = savePersistedShareState
+    this.log = log
+    this.localShareState = {
+      enabled: false,
+      allowEdits: false,
+      shareGeneration: 1,
+    }
+    this.hydrated = false
+    this.liveShareInFlight = null
+  }
+
+  async hydrateShareState() {
+    if (this.hydrated) return { ...this.localShareState }
+    this.hydrated = true
+    if (typeof this.getPersistedShareState === 'function') {
+      try {
+        const persisted = await this.getPersistedShareState()
+        if (persisted && typeof persisted === 'object') {
+          this.localShareState = {
+            enabled: persisted.enabled === true,
+            allowEdits: persisted.allowEdits === true,
+            shareGeneration: Number.isInteger(persisted.shareGeneration) && persisted.shareGeneration >= 1
+              ? persisted.shareGeneration
+              : 1,
+          }
+        }
+      } catch {
+        // Keep fail-closed defaults on read error.
+      }
+    }
+    return { ...this.localShareState }
+  }
+
+  async #syncLocalShareState(next, { persist = true } = {}) {
+    const normalized = {
+      enabled: next.enabled === true,
+      allowEdits: next.allowEdits === true,
+      shareGeneration: Number.isInteger(next.shareGeneration) && next.shareGeneration >= 1
+        ? next.shareGeneration
+        : this.localShareState.shareGeneration,
+    }
+    this.localShareState = normalized
+    this.hydrated = true
+    if (persist && typeof this.savePersistedShareState === 'function') {
+      try {
+        await this.savePersistedShareState(normalized)
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error)
+        this.log(`Failed to persist Study share state: ${message}`)
+        throw problem(500, 'share-state-persist-failed', `Could not save Study sharing state: ${message}`)
+      }
+    }
+    return normalized
+  }
+
+  getCachedStudyShareState() {
+    return { ...this.localShareState }
+  }
+
+  /**
+   * Resolves the authoritative LIVE Study sharing state for app-boundary request enforcement.
+   * Fails closed (`enabled: false`) whenever Minnex.Node is unreachable, Node reports
+   * `shareApps["study"].enabled === false`, or Study sharing is turned off.
+   */
+  async getLiveStudyShareState() {
+    if (this.liveShareInFlight) return this.liveShareInFlight
+    const task = (async () => {
+      await this.hydrateShareState()
+      const endpoint = await this.resolveEndpoint()
+      if (!endpoint) {
+        return {
+          enabled: false,
+          allowEdits: false,
+          shareGeneration: this.localShareState.shareGeneration,
+        }
+      }
+
+      try {
+        const policyRes = await sendNodeRequest(endpoint, {
+          method: 'GET',
+          path: '/v1/network/policy',
+          timeoutMs: Math.min(this.timeoutMs, 1_500),
+        })
+        if (policyRes.status === 200 && policyRes.data && typeof policyRes.data === 'object') {
+          const entry = extractStudyShareEntry(policyRes.data, null)
+          if (entry.present) {
+            return this.#syncLocalShareState(entry, { persist: false })
+          }
+        }
+        if (policyRes.status === 404) {
+          const statusRes = await sendNodeRequest(endpoint, {
+            method: 'GET',
+            path: '/v1/network/status',
+            timeoutMs: Math.min(this.timeoutMs, 1_500),
+          })
+          if (statusRes.status !== 200 || !statusRes.data || typeof statusRes.data !== 'object') {
+            return { enabled: false, allowEdits: false, shareGeneration: this.localShareState.shareGeneration }
+          }
+          const entry = extractStudyShareEntry(null, statusRes.data)
+          if (entry.present) {
+            return this.#syncLocalShareState(entry, { persist: false })
+          }
+          // Legacy Node without shareApps: require BOTH Node listening/enabled AND Study's own sharing toggle.
+          if (statusRes.data.enabled !== true) {
+            return { enabled: false, allowEdits: false, shareGeneration: this.localShareState.shareGeneration }
+          }
+          return { ...this.localShareState }
+        }
+        return { enabled: false, allowEdits: false, shareGeneration: this.localShareState.shareGeneration }
+      } catch {
+        return { enabled: false, allowEdits: false, shareGeneration: this.localShareState.shareGeneration }
+      }
+    })().finally(() => {
+      if (this.liveShareInFlight === task) this.liveShareInFlight = null
+    })
+    this.liveShareInFlight = task
+    return task
   }
 
   /** Resolves the running Minnex.Node endpoint without starting Node on demand. */
@@ -220,6 +464,8 @@ export class NodeNetworkService {
       viaGateway: Boolean(viaGateway),
       computerName: this.hostname(),
       enabled: false,
+      allowEdits: false,
+      shareGeneration: this.localShareState.shareGeneration,
       gatewayUrl: null,
       tlsMode: 'inactive',
       tlsProtocol: null,
@@ -229,7 +475,7 @@ export class NodeNetworkService {
       trustedByDefault: false,
       tailscaleEnabled: false,
       tailscaleOnly: false,
-      requireHttps: false,
+      requireHttps: true,
       activePairing: null,
       addresses: [],
       devices: [],
@@ -252,14 +498,19 @@ export class NodeNetworkService {
   }
 
   async getStatus({ viaGateway = false, remoteViewer = false } = {}) {
+    await this.hydrateShareState()
+
     if (remoteViewer) {
       const computerName = (await this.getComputerName()) ?? this.hostname()
+      const liveShare = await this.getLiveStudyShareState()
       return {
         available: true,
         remoteViewer: true,
         viaGateway: true,
         computerName,
-        enabled: true,
+        enabled: liveShare.enabled,
+        allowEdits: liveShare.allowEdits,
+        shareGeneration: liveShare.shareGeneration,
         gatewayUrl: null,
         tlsMode: null,
         tlsProtocol: null,
@@ -269,7 +520,7 @@ export class NodeNetworkService {
         trustedByDefault: false,
         tailscaleEnabled: false,
         tailscaleOnly: false,
-        requireHttps: false,
+        requireHttps: true,
         activePairing: null,
         addresses: [],
         devices: [],
@@ -280,8 +531,9 @@ export class NodeNetworkService {
     if (!endpoint) return this.unavailableStatus({ viaGateway })
 
     try {
-      const [statusRes, pairRes, devicesRes] = await Promise.all([
+      const [statusRes, policyRes, pairRes, devicesRes] = await Promise.all([
         sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/status', timeoutMs: this.timeoutMs }),
+        sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/policy', timeoutMs: this.timeoutMs }).catch(() => null),
         sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/pair', timeoutMs: this.timeoutMs }).catch(() => null),
         sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/devices', timeoutMs: this.timeoutMs }).catch(() => null),
       ])
@@ -291,6 +543,18 @@ export class NodeNetworkService {
       }
 
       const status = statusRes.data
+      const policyDoc = policyRes?.status === 200 && policyRes.data && typeof policyRes.data === 'object'
+        ? policyRes.data
+        : null
+      const studyShare = extractStudyShareEntry(policyDoc, status)
+      const effectiveShare = studyShare.present
+        ? await this.#syncLocalShareState(studyShare, { persist: false })
+        : {
+            enabled: Boolean(status.enabled && this.localShareState.enabled),
+            allowEdits: this.localShareState.allowEdits,
+            shareGeneration: this.localShareState.shareGeneration,
+          }
+
       const activePairing = pairRes?.status === 200 && pairRes.data?.active && pairRes.data?.session
         ? enrichPairingSession(pairRes.data.session)
         : null
@@ -302,6 +566,9 @@ export class NodeNetworkService {
         ? devicesRes.data.devices
         : (Array.isArray(status.devices) ? status.devices : [])
 
+      const transport = policyDoc?.transport ?? {}
+      const safeGatewayUrl = sanitizeHttpsUrl(status.gatewayUrl)
+
       return {
         available: true,
         remoteViewer: false,
@@ -309,20 +576,21 @@ export class NodeNetworkService {
         computerName: typeof status.computerName === 'string' && status.computerName.trim()
           ? status.computerName
           : this.hostname(),
-        enabled: Boolean(status.enabled),
+        enabled: effectiveShare.enabled,
+        allowEdits: effectiveShare.allowEdits,
+        shareGeneration: effectiveShare.shareGeneration,
         listening: Boolean(status.listening),
         port: status.port ?? null,
-        httpPort: status.httpPort ?? null,
-        gatewayUrl: status.gatewayUrl ?? null,
+        gatewayUrl: safeGatewayUrl,
         tlsMode: status.tlsMode ?? 'inactive',
         tlsProtocol: typeof status.tlsProtocol === 'string' && status.tlsProtocol.trim() ? status.tlsProtocol.trim() : null,
         tlsKeyExchangeGroup: typeof status.tlsKeyExchangeGroup === 'string' && status.tlsKeyExchangeGroup.trim() ? status.tlsKeyExchangeGroup.trim() : null,
         postQuantumTlsActive: Boolean(status.postQuantumTlsActive),
         pairingProtocol: typeof status.pairingProtocol === 'string' && status.pairingProtocol.trim() ? status.pairingProtocol.trim() : null,
         trustedByDefault: Boolean(status.trustedByDefault),
-        tailscaleEnabled: Boolean(status.tailscaleEnabled),
-        tailscaleOnly: Boolean(status.tailscaleOnly),
-        requireHttps: Boolean(status.requireHttps),
+        tailscaleEnabled: Boolean(transport.tailscaleEnabled ?? status.tailscaleEnabled),
+        tailscaleOnly: Boolean(transport.tailscaleOnly ?? status.tailscaleOnly),
+        requireHttps: true,
         activePairing,
         addresses,
         devices,
@@ -358,26 +626,178 @@ export class NodeNetworkService {
     return res.data
   }
 
-  async updateSettings(payload, { viaGateway = false } = {}) {
+  /**
+   * Updates Study's sharing settings strictly scoped to `shareApps["study"]` (and transport options)
+   * so toggling Study sharing NEVER turns off `acceptCompute` or Photos' `shareApps["photos:*"]`.
+   * Always enforces `requireHttps: true` and never sends a default wildcard `bindAddress: "0.0.0.0"`.
+   */
+  async updateSettings(payload = {}, { viaGateway = false } = {}) {
+    await this.hydrateShareState()
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+      throw problem(400, 'invalid-shape', 'Network settings require a JSON object.')
+    }
+    if (payload.requireHttps === false) {
+      throw problem(400, 'https_required', 'HTTPS is required and cannot be disabled.')
+    }
+
+    const endpoint = await this.resolveEndpoint()
+    if (!endpoint) {
+      throw problem(503, 'node-unavailable', NODE_UNAVAILABLE_MESSAGE)
+    }
+
+    const explicitBindAddress = payload.bindAddress !== undefined
+      ? normalizeExplicitBindAddress(payload.bindAddress)
+      : undefined
+
+    // Prefer canonical `minnex.security-policy/1` via GET/PUT `/v1/network/policy`.
+    let policyRes = null
+    try {
+      policyRes = await sendNodeRequest(endpoint, {
+        method: 'GET',
+        path: '/v1/network/policy',
+        timeoutMs: this.timeoutMs,
+      })
+    } catch (error) {
+      if (isTransportFailure(error)) {
+        throw problem(503, 'node-unavailable', NODE_UNAVAILABLE_MESSAGE)
+      }
+      throw problem(502, 'node-error', error instanceof Error ? error.message : String(error))
+    }
+
+    if (policyRes.status === 200 && policyRes.data?.capabilities) {
+      const existing = policyRes.data
+      const existingShareApps = existing.capabilities.shareApps && typeof existing.capabilities.shareApps === 'object'
+        ? { ...existing.capabilities.shareApps }
+        : {}
+      const prevStudy = existingShareApps.study
+      const prevGen = Number.isInteger(prevStudy?.shareGeneration) && prevStudy.shareGeneration >= 1
+        ? prevStudy.shareGeneration
+        : this.localShareState.shareGeneration
+      const nextEnabled = typeof payload.enabled === 'boolean'
+        ? payload.enabled
+        : Boolean(prevStudy?.enabled)
+      const nextAllowEdits = typeof payload.allowEdits === 'boolean'
+        ? payload.allowEdits
+        : Boolean(prevStudy?.allowEdits)
+      const changed = !prevStudy || prevStudy.enabled !== nextEnabled || prevStudy.allowEdits !== nextAllowEdits
+      const nextStudyEntry = {
+        enabled: nextEnabled,
+        app: 'study',
+        libraryId: null,
+        allowEdits: nextAllowEdits,
+        shareGeneration: changed ? prevGen + 1 : Math.max(1, prevGen),
+      }
+      existingShareApps.study = nextStudyEntry
+
+      const prevTransport = existing.transport && typeof existing.transport === 'object' ? existing.transport : {}
+      const nextTailscaleOnly = typeof payload.tailscaleOnly === 'boolean'
+        ? payload.tailscaleOnly
+        : Boolean(prevTransport.tailscaleOnly)
+      const nextTailscaleEnabled = typeof payload.tailscaleEnabled === 'boolean'
+        ? payload.tailscaleEnabled
+        : (nextTailscaleOnly ? true : Boolean(prevTransport.tailscaleEnabled))
+
+      // Never send a default wildcard `0.0.0.0` bindAddress; send `null` unless the user entered an explicit IP.
+      let nextBindAddress
+      if (explicitBindAddress !== undefined) {
+        nextBindAddress = isWildcardBindAddress(explicitBindAddress) ? null : explicitBindAddress
+      } else if (nextTailscaleOnly) {
+        nextBindAddress = prevTransport.bindAddress && !isWildcardBindAddress(prevTransport.bindAddress)
+          ? prevTransport.bindAddress
+          : null
+      } else {
+        nextBindAddress = prevTransport.bindAddress && !isWildcardBindAddress(prevTransport.bindAddress)
+          ? prevTransport.bindAddress
+          : null
+      }
+
+      const updatedPolicy = {
+        ...existing,
+        format: existing.format ?? 'minnex.security-policy/1',
+        policyVersion: existing.policyVersion ?? 1,
+        capabilities: {
+          ...existing.capabilities,
+          shareApps: existingShareApps,
+        },
+        transport: {
+          ...prevTransport,
+          requireHttps: true,
+          tailscaleEnabled: nextTailscaleEnabled,
+          tailscaleOnly: nextTailscaleOnly,
+          bindAddress: nextBindAddress,
+          ...(payload.port !== undefined ? { port: payload.port } : {}),
+        },
+      }
+
+      await this.#forwardMutation({
+        method: 'PUT',
+        path: '/v1/network/policy',
+        body: updatedPolicy,
+      })
+
+      if (typeof payload.computerName === 'string' && payload.computerName.trim()) {
+        await this.setComputerName(payload.computerName)
+      }
+
+      await this.#syncLocalShareState(nextStudyEntry, { persist: true })
+      return this.getStatus({ viaGateway })
+    }
+
+    // Fallback for Node builds using `/v1/network/settings` with `shareApps` map:
+    // Scope strictly to `shareApps["study"]` (never sending top-level `enabled: false` that would stop
+    // `acceptCompute` or other shared apps), enforce `requireHttps: true`, and never send `"0.0.0.0"`.
+    const nextEnabled = typeof payload.enabled === 'boolean'
+      ? payload.enabled
+      : this.localShareState.enabled
+    const nextAllowEdits = typeof payload.allowEdits === 'boolean'
+      ? payload.allowEdits
+      : this.localShareState.allowEdits
+    const changed = nextEnabled !== this.localShareState.enabled || nextAllowEdits !== this.localShareState.allowEdits
+    const nextStudyEntry = {
+      enabled: nextEnabled,
+      app: 'study',
+      libraryId: null,
+      allowEdits: nextAllowEdits,
+      shareGeneration: changed ? this.localShareState.shareGeneration + 1 : this.localShareState.shareGeneration,
+    }
+
+    const sanitizedBind = explicitBindAddress !== undefined
+      ? (isWildcardBindAddress(explicitBindAddress) ? null : explicitBindAddress)
+      : null
+
+    const settingsBody = {
+      shareApps: {
+        study: nextStudyEntry,
+      },
+      requireHttps: true,
+      bindAddress: sanitizedBind,
+      ...(typeof payload.tailscaleEnabled === 'boolean' ? { tailscaleEnabled: payload.tailscaleEnabled } : {}),
+      ...(typeof payload.tailscaleOnly === 'boolean' ? { tailscaleOnly: payload.tailscaleOnly } : {}),
+      ...(payload.port !== undefined ? { port: payload.port } : {}),
+      ...(typeof payload.computerName === 'string' && payload.computerName.trim()
+        ? { computerName: payload.computerName.trim() }
+        : {}),
+    }
+
     const data = await this.#forwardMutation({
       method: 'PUT',
       path: '/v1/network/settings',
-      body: payload ?? {},
+      body: settingsBody,
     })
+
+    await this.#syncLocalShareState(nextStudyEntry, { persist: true })
+
     if (!data || typeof data !== 'object') return this.getStatus({ viaGateway })
     let activePairing = data.activePairing ? enrichPairingSession(data.activePairing) : null
     let addresses = Array.isArray(data.addresses) ? data.addresses.map(enrichAddressOption) : []
-    if (data.enabled && addresses.length === 0) {
-      const endpoint = await this.resolveEndpoint()
-      if (endpoint) {
-        const pairRes = await sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/pair', timeoutMs: this.timeoutMs }).catch(() => null)
-        if (pairRes?.status === 200 && pairRes.data) {
-          if (!activePairing && pairRes.data.active && pairRes.data.session) {
-            activePairing = enrichPairingSession(pairRes.data.session)
-          }
-          if (Array.isArray(pairRes.data.addresses)) {
-            addresses = pairRes.data.addresses.map(enrichAddressOption)
-          }
+    if (nextStudyEntry.enabled && addresses.length === 0) {
+      const pairRes = await sendNodeRequest(endpoint, { method: 'GET', path: '/v1/network/pair', timeoutMs: this.timeoutMs }).catch(() => null)
+      if (pairRes?.status === 200 && pairRes.data) {
+        if (!activePairing && pairRes.data.active && pairRes.data.session) {
+          activePairing = enrichPairingSession(pairRes.data.session)
+        }
+        if (Array.isArray(pairRes.data.addresses)) {
+          addresses = pairRes.data.addresses.map(enrichAddressOption)
         }
       }
     }
@@ -386,11 +806,12 @@ export class NodeNetworkService {
       remoteViewer: false,
       viaGateway: Boolean(viaGateway),
       computerName: typeof data.computerName === 'string' ? data.computerName : this.hostname(),
-      enabled: Boolean(data.enabled),
+      enabled: nextStudyEntry.enabled,
+      allowEdits: nextStudyEntry.allowEdits,
+      shareGeneration: nextStudyEntry.shareGeneration,
       listening: Boolean(data.listening),
       port: data.port ?? null,
-      httpPort: data.httpPort ?? null,
-      gatewayUrl: data.gatewayUrl ?? null,
+      gatewayUrl: sanitizeHttpsUrl(data.gatewayUrl),
       tlsMode: data.tlsMode ?? 'inactive',
       tlsProtocol: typeof data.tlsProtocol === 'string' && data.tlsProtocol.trim() ? data.tlsProtocol.trim() : null,
       tlsKeyExchangeGroup: typeof data.tlsKeyExchangeGroup === 'string' && data.tlsKeyExchangeGroup.trim() ? data.tlsKeyExchangeGroup.trim() : null,
@@ -399,7 +820,7 @@ export class NodeNetworkService {
       trustedByDefault: Boolean(data.trustedByDefault),
       tailscaleEnabled: Boolean(data.tailscaleEnabled),
       tailscaleOnly: Boolean(data.tailscaleOnly),
-      requireHttps: Boolean(data.requireHttps),
+      requireHttps: true,
       activePairing,
       addresses,
       devices: Array.isArray(data.devices) ? data.devices : [],
@@ -417,13 +838,67 @@ export class NodeNetworkService {
     })
   }
 
+  /**
+   * Opens a Study-scoped pairing invite via Minnex.Node (single authority; never generates fallback QR codes).
+   * Mints `app:view` for `study` plus `app:edit` ONLY when Study `allowEdits` is enabled.
+   */
   async openPairing(payload = {}) {
+    await this.hydrateShareState()
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+      throw problem(400, 'invalid-shape', 'Pairing payload must be a JSON object.')
+    }
+
+    const usageMode = payload.usageMode ?? 'single_use'
+    if (typeof usageMode !== 'string' || !VALID_USAGE_MODES.has(usageMode)) {
+      throw problem(400, 'invalid-shape', 'usageMode must be "single_use" or "multi_device_window".')
+    }
+
+    const liveShare = await this.getLiveStudyShareState()
+    const hostAllowsEdits = Boolean(liveShare.allowEdits || this.localShareState.allowEdits)
+    const includeEditGrant = typeof payload.allowEdits === 'boolean'
+      ? (payload.allowEdits && hostAllowsEdits)
+      : hostAllowsEdits
+
+    const approvedGrants = [
+      { type: 'app:view', target: { kind: 'app', app: 'study' } },
+    ]
+    if (includeEditGrant) {
+      approvedGrants.push({ type: 'app:edit', target: { kind: 'app', app: 'study' } })
+    }
+
+    const body = {
+      ...(typeof payload.ttlSeconds === 'number' && Number.isFinite(payload.ttlSeconds)
+        ? { ttlSeconds: payload.ttlSeconds }
+        : {}),
+      app: 'study',
+      usageMode,
+      approvedGrants,
+    }
+
     const session = await this.#forwardMutation({
       method: 'POST',
       path: '/v1/network/pair',
-      body: payload && typeof payload === 'object' ? payload : {},
+      body,
     })
+
+    // Sync local share state if opening a pairing session enabled Study sharing on Node.
+    const refreshed = await this.getLiveStudyShareState()
+    if (refreshed.enabled) {
+      await this.#syncLocalShareState(refreshed, { persist: true })
+    }
+
     return enrichPairingSession(session)
+  }
+
+  async closeInvite(inviteId) {
+    if (typeof inviteId !== 'string' || !INVITE_ID_RE.test(inviteId)) {
+      throw problem(400, 'invalid-shape', 'Invalid pairing invite id.')
+    }
+    return this.#forwardMutation({
+      method: 'POST',
+      path: `/v1/network/pair/${encodeURIComponent(inviteId)}/close`,
+      body: {},
+    })
   }
 
   async closePairing() {

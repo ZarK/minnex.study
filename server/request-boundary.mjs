@@ -1,28 +1,102 @@
 import { timingSafeEqual } from 'node:crypto'
 import { brotliCompressSync, constants as zlibConstants, gzipSync } from 'node:zlib'
+import {
+  authorizeInboundRequest,
+  defaultSecurityPolicy,
+  isHostAdminPath,
+} from '@tjalve/minnex-desktop/server'
 
-// Trust model for Study's own pages and their local API (contracts/surfaces.md). The server binds to loopback
-// only. Every UI route needs the page cookie minnex_study_token, which only the desktop shell (in its window
-// session) and /auth?code= hand out; a code comes from POST /api/v1/auth/code with the launch token, which is in
-// a token file that only this account can read. When mounted behind the local Minnex.Node gateway over loopback
-// with X-Forwarded-Prefix: /study and Authorization: Bearer <launchToken>, gateway-forwarded requests also pass
-// the page boundary while paired remote viewers (X-Minnex-Gateway-Device) remain blocked from host-admin actions.
-// Mutations also need a loopback Host, the matching Origin and an allowed content type, which defeats DNS
-// rebinding and cross-site requests from a page the reader has open.
+// Trust model for Study's own pages and their local API (contracts/surfaces.md &
+// M-zero-trust-capabilities-and-lifecycle §3.5).
+// The server binds to loopback only. Every UI route needs the page cookie minnex_study_token, which only
+// the desktop shell (in its window session) and /auth?code= hand out; a code comes from POST /api/v1/auth/code
+// with the launch token. When mounted behind the local Minnex.Node gateway over loopback with
+// X-Forwarded-Prefix: /study and Authorization: Bearer <launchToken>, gateway-forwarded requests with
+// X-Minnex-Gateway-Device are treated as untrusted remote viewers and must pass dual-boundary zero-trust checks:
+//   1. X-Forwarded-Proto: https (403 https_required otherwise)
+//   2. Live Study sharing enabled (403 app_sharing_disabled otherwise, even though Host is loopback!)
+//   3. Canonicalized host-admin route denial across /, //, .., #fragment, %61, %2561 (403 device_scope_forbidden)
+//   4. Non-safe mutations require X-Minnex-Gateway-Grant-Mode: edit AND live allowEdits === true
+// Host-local desktop sessions (!remoteViewer) stay completely independent (runLocal) even when sharing is off.
 export const PAGE_COOKIE = 'minnex_study_token'
 export const STUDY_GATEWAY_PREFIX = '/study'
+
 export const HOST_ADMIN_FORBIDDEN = Object.freeze({
   status: 403,
-  code: 'device-scope-forbidden',
+  code: 'device_scope_forbidden',
   message: 'Host management settings must be changed on the host computer.',
+})
+export const APP_SHARING_DISABLED = Object.freeze({
+  status: 403,
+  code: 'app_sharing_disabled',
+  message: 'Sharing is turned off for Minnex Study on this computer.',
+})
+export const HTTPS_REQUIRED = Object.freeze({
+  status: 403,
+  code: 'https_required',
+  message: 'HTTPS is required for paired remote access.',
+})
+export const APP_EDIT_DISABLED = Object.freeze({
+  status: 403,
+  code: 'app_edit_disabled',
+  message: 'Editing Minnex Study from paired devices is turned off on this computer.',
+})
+export const EDIT_GRANT_REQUIRED = Object.freeze({
+  status: 403,
+  code: 'edit_grant_required',
+  message: 'This paired device only has view access to Minnex Study.',
 })
 
 const LOOPBACK_ADDRESSES = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1'])
 const INVALID_FORWARDED_HOST_RE = /[\s/\\?#@,\x00-\x1f\x7f]/u
+const CONTROL_OR_BACKSLASH_RE = /[\x00-\x1f\x7f\\]/
+const CONTROL_CHAR_RE = /[\x00-\x1f\x7f]/
+const PERCENT_ESCAPE_RE = /%[0-9a-fA-F]{2}/
+const PERCENT_ESCAPE_RUN_RE = /(?:%[0-9a-fA-F]{2})+/g
+const MALFORMED_PERCENT_RE = /%(?![0-9a-fA-F]{2})/
+const SYNTHETIC_VIEW_GRANT = Object.freeze({
+  grantId: 'grt_0000000000000001',
+  type: 'app:view',
+  target: Object.freeze({ kind: 'app', app: 'study' }),
+  generation: 1,
+  grantedAt: '2027-01-01T00:00:00Z',
+})
+const SYNTHETIC_EDIT_GRANT = Object.freeze({
+  grantId: 'grt_0000000000000002',
+  type: 'app:edit',
+  target: Object.freeze({ kind: 'app', app: 'study' }),
+  generation: 1,
+  grantedAt: '2027-01-01T00:00:00Z',
+})
 
 export function isLoopbackRemoteAddress(address) {
   if (typeof address !== 'string') return false
   return LOOPBACK_ADDRESSES.has(address.trim().toLowerCase())
+}
+
+function readSingleHeader(headers, name) {
+  if (!headers || typeof headers !== 'object') return { present: false, value: '', repeated: false }
+  const target = name.toLowerCase()
+  let count = 0
+  let value = ''
+  for (const [key, raw] of Object.entries(headers)) {
+    if (key.toLowerCase() !== target || raw === undefined) continue
+    if (Array.isArray(raw)) {
+      count += raw.length
+      value = String(raw[0] ?? '')
+    } else {
+      count += 1
+      value = String(raw)
+    }
+  }
+  return { present: count > 0, value: value.trim(), repeated: count > 1 }
+}
+
+function parsePositiveHeaderInt(raw) {
+  if (!raw) return null
+  if (!/^[1-9][0-9]*$/u.test(raw)) return Number.NaN
+  const parsed = Number.parseInt(raw, 10)
+  return Number.isSafeInteger(parsed) && parsed >= 1 ? parsed : Number.NaN
 }
 
 export function validateForwardedPrefix(request, {
@@ -89,6 +163,22 @@ export function stripPrefixPath(pathname, prefix) {
   return pathname
 }
 
+/**
+ * Strips a leading literal gateway prefix (e.g. `/study`) from `request.url` WITHOUT running
+ * `decodeURIComponent` or URL normalization so encoded traversal/bypass sequences (`%61`, `%2561`,
+ * `..`, `//`, `#fragment`, trailing `/`, `\`, `%00`) remain intact for strict canonicalization.
+ */
+export function extractRawSubPath(rawRequestUrl, prefix = '') {
+  const raw = String(rawRequestUrl ?? '/')
+  if (!prefix) return raw || '/'
+  if (raw === prefix) return '/'
+  if (raw.startsWith(`${prefix}/`)) return raw.slice(prefix.length)
+  if (raw.startsWith(`${prefix}?`) || raw.startsWith(`${prefix}#`)) {
+    return `/${raw.slice(prefix.length)}`
+  }
+  return raw || '/'
+}
+
 export function hasBearerToken(authorizationHeader, expectedToken) {
   if (!expectedToken || typeof expectedToken !== 'string') return false
   const match = /^Bearer\s+(\S+)\s*$/i.exec(String(authorizationHeader ?? ''))
@@ -114,10 +204,12 @@ export function resolveForwardedOrigin(request) {
   if (INVALID_FORWARDED_HOST_RE.test(forwardedHost)) {
     return { present: true, origin: null, valid: false }
   }
-  const rawProto = Array.isArray(headers['x-forwarded-proto'])
-    ? String(headers['x-forwarded-proto'][0] ?? '')
-    : String(headers['x-forwarded-proto'] ?? '')
-  const proto = rawProto.trim().toLowerCase() === 'http' ? 'http' : 'https'
+  const protoHeader = readSingleHeader(headers, 'x-forwarded-proto')
+  if (protoHeader.repeated) {
+    return { present: true, origin: null, valid: false }
+  }
+  const protoLower = protoHeader.value.toLowerCase()
+  const proto = protoLower === 'http' ? 'http' : 'https'
   return { present: true, origin: `${proto}://${forwardedHost}`, valid: true }
 }
 
@@ -136,13 +228,28 @@ export function resolveGatewayContext(request, {
     && launchToken
     && hasBearerToken(request.headers?.authorization, launchToken),
   )
-  const rawDevice = request.headers?.['x-minnex-gateway-device']
-  const deviceId = typeof rawDevice === 'string'
-    ? rawDevice.trim()
-    : Array.isArray(rawDevice)
-      ? String(rawDevice[0] ?? '').trim()
-      : ''
+  const deviceHeader = readSingleHeader(request.headers, 'x-minnex-gateway-device')
+  const deviceId = !deviceHeader.repeated ? deviceHeader.value : ''
   const remoteViewer = Boolean(gatewayForwarded && deviceId.length > 0)
+
+  const protoHeader = readSingleHeader(request.headers, 'x-forwarded-proto')
+  const forwardedProto = !protoHeader.repeated ? protoHeader.value.toLowerCase() : ''
+
+  const grantModeHeader = readSingleHeader(request.headers, 'x-minnex-gateway-grant-mode')
+  const grantMode = grantModeHeader.present
+    ? (grantModeHeader.repeated ? '__invalid__' : grantModeHeader.value.toLowerCase())
+    : null
+
+  const shareGenHeader = readSingleHeader(request.headers, 'x-minnex-gateway-share-generation')
+  const shareGeneration = shareGenHeader.present
+    ? (shareGenHeader.repeated ? Number.NaN : parsePositiveHeaderInt(shareGenHeader.value))
+    : null
+
+  const deviceGenHeader = readSingleHeader(request.headers, 'x-minnex-gateway-device-generation')
+  const deviceGeneration = deviceGenHeader.present
+    ? (deviceGenHeader.repeated ? Number.NaN : parsePositiveHeaderInt(deviceGenHeader.value))
+    : null
+
   const forwardedOriginInfo = gatewayForwarded
     ? resolveForwardedOrigin(request)
     : { present: false, origin: null, valid: true }
@@ -155,24 +262,249 @@ export function resolveGatewayContext(request, {
     gatewayForwarded,
     remoteViewer,
     deviceId: remoteViewer ? deviceId : null,
+    forwardedProto,
+    grantMode,
+    shareGeneration,
+    deviceGeneration,
     forwardedOrigin: forwardedOriginInfo.origin,
     forwardedOriginMalformed: forwardedOriginInfo.present && !forwardedOriginInfo.valid,
   }
 }
 
-export function isHostAdminMutation(method, pathname) {
+function canonicalizeStudySubPath(rawSubPath) {
+  if (typeof rawSubPath !== 'string' || CONTROL_CHAR_RE.test(rawSubPath)) return null
+  const trimmed = rawSubPath.trim()
+  const hashIdx = trimmed.indexOf('#')
+  const withoutHash = hashIdx >= 0 ? trimmed.slice(0, hashIdx) : trimmed
+  const queryIdx = withoutHash.indexOf('?')
+  const rawPath = queryIdx >= 0 ? withoutHash.slice(0, queryIdx) : withoutHash
+  if (CONTROL_OR_BACKSLASH_RE.test(rawPath)) return null
+  if (!rawPath) return '/'
+  if (MALFORMED_PERCENT_RE.test(rawPath)) return null
+
+  let decoded = rawPath
+  if (PERCENT_ESCAPE_RE.test(decoded)) {
+    try {
+      decoded = decodeURIComponent(decoded)
+    } catch {
+      return null
+    }
+    if (CONTROL_OR_BACKSLASH_RE.test(decoded)) return null
+  }
+  for (let pass = 1; pass < 3; pass += 1) {
+    if (!PERCENT_ESCAPE_RE.test(decoded)) break
+    let failed = false
+    const next = decoded.replace(PERCENT_ESCAPE_RUN_RE, (run) => {
+      try {
+        return decodeURIComponent(run)
+      } catch {
+        failed = true
+        return run
+      }
+    })
+    if (failed || CONTROL_OR_BACKSLASH_RE.test(next)) return null
+    if (next === decoded) break
+    decoded = next
+  }
+  if (PERCENT_ESCAPE_RE.test(decoded) || CONTROL_OR_BACKSLASH_RE.test(decoded)) return null
+
+  const segments = []
+  for (const segment of decoded.replace(/\/{2,}/g, '/').split('/')) {
+    if (segment === '' || segment === '.') continue
+    if (segment === '..') {
+      segments.pop()
+      continue
+    }
+    segments.push(segment)
+  }
+  return segments.length === 0 ? '/' : `/${segments.join('/')}`
+}
+
+/**
+ * Classifies whether `(method, rawPath)` targets a host-administration or host-local surface route
+ * in Minnex Study that remote viewers must never reach:
+ * - ALL HTTP methods on `/auth`, `/auth/*`, `/api/v1`, `/api/v1/*` (blocks `/api/v1/auth/code` token exfiltration
+ *   and all host-local surface/MCP capabilities).
+ * - Non-safe methods (`POST`, `PUT`, `PATCH`, `DELETE`) on `@tjalve/minnex-desktop/server`'s `isHostAdminPath('study', ...)`
+ *   plus `/api/network/pair/*`, `/api/network/policy`, `/api/settings`, `/api/local-packs*`, `/api/catalogs*`,
+ *   and `/api/resources*` (filesystem/pack/catalog admin mutations).
+ * Fails closed across canonicalized paths (trailing `/`, `//`, `..`, `#fragment`, `%61`, `%2561`, malformed encodings).
+ */
+export function isHostAdminMutation(method, rawPath) {
+  const canonical = canonicalizeStudySubPath(rawPath)
+  if (canonical === null) return true
+  const lower = canonical.toLowerCase()
+  if (lower === '/auth' || lower.startsWith('/auth/')) return true
+  if (lower === '/api/v1' || lower.startsWith('/api/v1/')) return true
+  if (lower === '/api/local-packs/llm-backends' || lower.startsWith('/api/local-packs/llm-backends/')) return true
+  if (isHostAdminPath('study', method, rawPath)) return true
   const upper = String(method ?? 'GET').toUpperCase()
   if (upper === 'GET' || upper === 'HEAD' || upper === 'OPTIONS') return false
-  if (pathname === '/api/network/settings') return true
-  if (pathname === '/api/network/computer-name') return true
-  if (pathname === '/api/network/pair') return true
-  if (pathname.startsWith('/api/network/devices/')) return true
-  if (pathname === '/api/storage/clear-tile-cache') return true
-  if (pathname === '/api/storage/delete-migration-backups') return true
-  if (pathname === '/api/storage/locations') return true
-  if (pathname === '/api/app-updates' || pathname.startsWith('/api/app-updates/')) return true
-  if (/^\/api\/apps\/[^/]+\/open$/u.test(pathname)) return true
+  if (lower === '/api/settings') return true
+  if (lower === '/api/network/policy') return true
+  if (lower === '/api/network/pair' || lower.startsWith('/api/network/pair/')) return true
+  if (lower === '/api/local-packs' || lower.startsWith('/api/local-packs/')) return true
+  if (lower === '/api/catalogs' || lower.startsWith('/api/catalogs/')) return true
+  if (lower === '/api/resources' || lower.startsWith('/api/resources/')) return true
   return false
+}
+
+function mapAuthorizationDenyProblem(decision) {
+  switch (decision.code) {
+    case 'https_required':
+      return HTTPS_REQUIRED
+    case 'app_sharing_disabled':
+    case 'library_sharing_disabled':
+      return APP_SHARING_DISABLED
+    case 'device_scope_forbidden':
+      return HOST_ADMIN_FORBIDDEN
+    case 'app_edit_disabled':
+      return APP_EDIT_DISABLED
+    case 'edit_grant_required':
+      return EDIT_GRANT_REQUIRED
+    case 'invalid_input':
+      return {
+        status: 400,
+        code: 'invalid_input',
+        message: 'The request path is not valid.',
+      }
+    case 'unauthorized':
+      return {
+        status: 401,
+        code: 'unauthorized',
+        message: 'This paired device session is no longer valid.',
+      }
+    default:
+      return {
+        status: decision.status ?? 403,
+        code: decision.code ?? 'grant_missing',
+        message: 'This paired device does not have permission for this request.',
+      }
+  }
+}
+
+/**
+ * Evaluates Minnex Study's app-boundary zero-trust gate using `@tjalve/minnex-desktop/server`'s
+ * `authorizeInboundRequest`.
+ * - Host-local desktop/CLI sessions (`!gateway.remoteViewer`) pass via `runLocal` even when sharing is OFF.
+ * - Remote viewers (`gateway.remoteViewer === true`) must satisfy HTTPS transport, live Study sharing,
+ *   canonicalized host-admin blocks, and `edit` grant + live `allowEdits` on mutations.
+ */
+export function authorizeStudyBoundaryRequest(request, gateway, {
+  shareState = { enabled: false, allowEdits: false, shareGeneration: 1 },
+  hasLocalLaunchCredential = false,
+  rawSubPath = null,
+} = {}) {
+  const method = String(request?.method ?? 'GET').toUpperCase()
+  const subPath = rawSubPath ?? extractRawSubPath(request?.url ?? '/', gateway?.prefix || '')
+
+  const hostPolicy = defaultSecurityPolicy()
+  const liveGeneration = Number.isInteger(shareState?.shareGeneration) && shareState.shareGeneration >= 1
+    ? shareState.shareGeneration
+    : 1
+  hostPolicy.capabilities.shareApps.study = {
+    enabled: Boolean(shareState?.enabled),
+    app: 'study',
+    libraryId: null,
+    allowEdits: Boolean(shareState?.allowEdits),
+    shareGeneration: liveGeneration,
+  }
+
+  if (!gateway?.remoteViewer) {
+    const decision = authorizeInboundRequest(
+      {
+        boundary: 'app',
+        isLoopback: true,
+        hasGatewayDeviceHeader: false,
+        hasValidLocalLaunchCredential: Boolean(hasLocalLaunchCredential),
+        method,
+        app: 'study',
+        subPath,
+      },
+      hostPolicy,
+      null,
+    )
+    if (decision.allowed) return { ok: true, decision }
+    return { ok: false, problem: mapAuthorizationDenyProblem(decision) }
+  }
+
+  // Step 1: Canonicalize subPath strictly BEFORE transport/share/admin/edit checks (400 invalid_input on malformed paths).
+  const canonicalSubPath = canonicalizeStudySubPath(subPath)
+  if (canonicalSubPath === null) {
+    return {
+      ok: false,
+      problem: {
+        status: 400,
+        code: 'invalid_input',
+        message: 'The request path is not valid.',
+      },
+    }
+  }
+
+  // Step 2: Mandatory HTTPS transport check (403 https_required).
+  if ((gateway.forwardedProto ?? '').toLowerCase() !== 'https') {
+    return { ok: false, problem: HTTPS_REQUIRED }
+  }
+
+  // Step 3: Live Study sharing & generation check (403 app_sharing_disabled, 401 on invalid deviceGeneration).
+  if (gateway.deviceGeneration !== null && Number.isNaN(gateway.deviceGeneration)) {
+    return {
+      ok: false,
+      problem: { status: 401, code: 'unauthorized', message: 'Invalid gateway device generation.' },
+    }
+  }
+  if (!hostPolicy.capabilities.shareApps.study.enabled) {
+    return { ok: false, problem: APP_SHARING_DISABLED }
+  }
+  if (gateway.shareGeneration !== null && (Number.isNaN(gateway.shareGeneration) || gateway.shareGeneration < liveGeneration)) {
+    return { ok: false, problem: APP_SHARING_DISABLED }
+  }
+
+  // Step 4: Evaluate ALL Study host-admin and host-local surface paths BEFORE edit-grant checks so view-only
+  // remote viewers hitting host-admin routes always receive 403 device_scope_forbidden (never app_edit_disabled).
+  if (isHostAdminMutation(method, subPath)) {
+    return { ok: false, problem: HOST_ADMIN_FORBIDDEN }
+  }
+
+  let grants
+  if (gateway.grantMode === 'edit') {
+    grants = [SYNTHETIC_VIEW_GRANT, SYNTHETIC_EDIT_GRANT]
+  } else if (gateway.grantMode === 'view' || gateway.grantMode === null) {
+    grants = [SYNTHETIC_VIEW_GRANT]
+  } else {
+    grants = []
+  }
+
+  const device = {
+    id: gateway.deviceId ?? 'dev_0000000000000000',
+    label: 'Remote viewer',
+    kind: 'browser',
+    generation: gateway.deviceGeneration ?? 1,
+    migrationState: 'explicit',
+    grants,
+  }
+
+  const decision = authorizeInboundRequest(
+    {
+      boundary: 'app',
+      isLoopback: true,
+      forwardedProto: gateway.forwardedProto ?? '',
+      hasGatewayDeviceHeader: true,
+      hasValidLocalLaunchCredential: false,
+      expectedDeviceGeneration: gateway.deviceGeneration,
+      method,
+      app: 'study',
+      subPath,
+    },
+    hostPolicy,
+    device,
+  )
+
+  if (!decision.allowed) {
+    return { ok: false, problem: mapAuthorizationDenyProblem(decision) }
+  }
+
+  return { ok: true, decision }
 }
 
 export function injectBasePathHtml(html, basePath) {

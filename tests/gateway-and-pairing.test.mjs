@@ -121,14 +121,37 @@ async function startMockMinnexNode(socketPath) {
     enabled: false,
     listening: false,
     port: 14443,
-    httpPort: 14480,
     gatewayUrl: 'https://library-studio.ts.net:14443',
     tlsMode: 'tailscale',
     trustedByDefault: true,
     tailscaleEnabled: true,
     tailscaleOnly: false,
-    requireHttps: false,
+    requireHttps: true,
     activePairing: null,
+    policy: {
+      format: 'minnex.security-policy/1',
+      policyVersion: 1,
+      capabilities: {
+        runLocal: { enabled: true },
+        sendCompute: { enabled: false, localOnlyCategories: ['health_medical'] },
+        acceptCompute: { enabled: true, allowedApps: ['photos'], allowedDataCategories: ['media_vision'] },
+        shareApps: {
+          'photos:lib_01': { enabled: true, app: 'photos', libraryId: 'lib_01', allowEdits: false, shareGeneration: 1 },
+          study: { enabled: false, app: 'study', libraryId: null, allowEdits: false, shareGeneration: 1 },
+        },
+        allowRemoteAdmin: { enabled: false },
+      },
+      transport: {
+        requireHttps: true,
+        tailscaleEnabled: true,
+        tailscaleOnly: false,
+        bindAddress: null,
+        port: 14443,
+        tlsCertPath: null,
+        tlsKeyPath: null,
+      },
+      outboundPeers: {},
+    },
     devices: [
       {
         id: 'dev_iphone1',
@@ -140,28 +163,26 @@ async function startMockMinnexNode(socketPath) {
     ],
   }
 
-  const buildAddresses = (code) => {
-    const suffix = code ? `?code=${encodeURIComponent(code)}` : ''
+  const buildAddresses = (code, inviteId = 'inv_0123456789abcdef') => {
+    const queryAndFragment = code
+      ? `?invite=${encodeURIComponent(inviteId)}#code=${encodeURIComponent(code)}`
+      : ''
     return [
       {
         address: 'library-studio.local',
         kind: 'lan',
         label: 'Home network',
         gatewayUrl: 'https://library-studio.local:14443',
-        pairUrl: `https://library-studio.local:14443/pair${suffix}`,
+        pairUrl: `https://library-studio.local:14443/pair${queryAndFragment}`,
         qrSvg: '<svg viewBox="0 0 21 21"><rect width="21" height="21" fill="#fff"/><path d="M1 1h5v5H1z" fill="#000"/></svg>',
-        viewerUrl: 'http://library-studio.local:14480',
-        viewerPairUrl: `http://library-studio.local:14480/pair${suffix}`,
       },
       {
         address: 'library-studio.ts.net',
         kind: 'tailscale',
         label: 'Tailscale',
         gatewayUrl: 'https://library-studio.ts.net:14443',
-        pairUrl: `https://library-studio.ts.net:14443/pair${suffix}`,
+        pairUrl: `https://library-studio.ts.net:14443/pair${queryAndFragment}`,
         qrSvg: '<svg viewBox="0 0 21 21"><rect width="21" height="21" fill="#fff"/><path d="M2 2h5v5H2z" fill="#000"/></svg>',
-        viewerUrl: 'https://library-studio.ts.net:14443',
-        viewerPairUrl: `https://library-studio.ts.net:14443/pair${suffix}`,
       },
     ]
   }
@@ -181,6 +202,29 @@ async function startMockMinnexNode(socketPath) {
   const requests = []
   const nodeServer = createHttpServer(async (req, res) => {
     const url = new URL(req.url ?? '/', 'http://localhost')
+
+    if (req.method === 'GET' && url.pathname === '/v1/network/policy') {
+      requests.push({ method: req.method, path: url.pathname })
+      send(res, 200, state.policy)
+      return
+    }
+    if (req.method === 'PUT' && url.pathname === '/v1/network/policy') {
+      const body = await readJson(req)
+      requests.push({ method: req.method, path: url.pathname, body })
+      state.policy = body
+      state.tailscaleEnabled = Boolean(body?.transport?.tailscaleEnabled)
+      state.tailscaleOnly = Boolean(body?.transport?.tailscaleOnly)
+      state.requireHttps = true
+      const studyEntry = body?.capabilities?.shareApps?.study
+      state.enabled = Boolean(studyEntry?.enabled)
+      state.listening = Boolean(
+        body?.capabilities?.acceptCompute?.enabled
+        || Object.values(body?.capabilities?.shareApps ?? {}).some((entry) => entry?.enabled),
+      )
+      if (!studyEntry?.enabled) state.activePairing = null
+      send(res, 200, state.policy)
+      return
+    }
     requests.push({ method: req.method, path: url.pathname })
 
     if (req.method === 'GET' && url.pathname === '/v1/network/status') {
@@ -188,31 +232,31 @@ async function startMockMinnexNode(socketPath) {
         enabled: state.enabled,
         listening: state.listening,
         port: state.port,
-        httpPort: state.httpPort,
         gatewayUrl: state.gatewayUrl,
         computerName: state.computerName,
         tlsMode: state.tlsMode,
         trustedByDefault: state.trustedByDefault,
-        remoteCompute: false,
+        remoteCompute: Boolean(state.policy.capabilities.acceptCompute.enabled),
         pairing: { active: state.activePairing !== null },
         devices: state.devices,
-        mdnsActive: state.enabled,
+        mdnsActive: state.listening,
         tailscaleEnabled: state.tailscaleEnabled,
         tailscaleOnly: state.tailscaleOnly,
-        requireHttps: state.requireHttps,
+        requireHttps: true,
       })
       return
     }
     if (req.method === 'PUT' && url.pathname === '/v1/network/settings') {
       const body = await readJson(req)
-      if (typeof body.enabled === 'boolean') {
-        state.enabled = body.enabled
-        state.listening = body.enabled
-        if (!body.enabled) state.activePairing = null
+      if (body.shareApps?.study) {
+        state.policy.capabilities.shareApps.study = {
+          ...state.policy.capabilities.shareApps.study,
+          ...body.shareApps.study,
+        }
+        state.enabled = Boolean(state.policy.capabilities.shareApps.study.enabled)
       }
       if (typeof body.tailscaleEnabled === 'boolean') state.tailscaleEnabled = body.tailscaleEnabled
       if (typeof body.tailscaleOnly === 'boolean') state.tailscaleOnly = body.tailscaleOnly
-      if (typeof body.requireHttps === 'boolean') state.requireHttps = body.requireHttps
       if (typeof body.computerName === 'string' && body.computerName.trim()) {
         state.computerName = body.computerName.trim()
       }
@@ -220,14 +264,13 @@ async function startMockMinnexNode(socketPath) {
         enabled: state.enabled,
         listening: state.listening,
         port: state.port,
-        httpPort: state.httpPort,
         gatewayUrl: state.gatewayUrl,
         computerName: state.computerName,
         tlsMode: state.tlsMode,
         trustedByDefault: state.trustedByDefault,
         tailscaleEnabled: state.tailscaleEnabled,
         tailscaleOnly: state.tailscaleOnly,
-        requireHttps: state.requireHttps,
+        requireHttps: true,
         devices: state.devices,
       })
       return
@@ -251,27 +294,39 @@ async function startMockMinnexNode(socketPath) {
       return
     }
     if (req.method === 'POST' && url.pathname === '/v1/network/pair') {
-      await readJson(req)
+      const body = await readJson(req)
+      requests[requests.length - 1].body = body
+      state.policy.capabilities.shareApps.study.enabled = true
       state.enabled = true
       state.listening = true
+      const inviteId = 'inv_0123456789abcdef'
       const code = 'ABCD-2345'
-      const addresses = buildAddresses(code)
+      const addresses = buildAddresses(code, inviteId)
       state.activePairing = {
-        windowId: 'win_01',
+        inviteId,
+        windowId: inviteId,
+        usageMode: body.usageMode ?? 'single_use',
+        approvedGrants: body.approvedGrants ?? [],
         code,
         expiresAt: new Date(Date.now() + 600_000).toISOString(),
         remainingAttempts: 5,
         gatewayUrl: state.gatewayUrl,
-        pairUrl: `${state.gatewayUrl}/pair?code=${encodeURIComponent(code)}`,
+        pairUrl: `${state.gatewayUrl}/pair?invite=${encodeURIComponent(inviteId)}#code=${encodeURIComponent(code)}`,
         qrSvg: '<svg viewBox="0 0 21 21"><rect width="21" height="21" fill="#fff"/><path d="M3 3h4v4H3z" fill="#000"/></svg>',
         computerName: state.computerName,
         tlsMode: state.tlsMode,
         trustedByDefault: state.trustedByDefault,
         addresses,
-        httpPort: state.httpPort,
-        requireHttps: state.requireHttps,
+        requireHttps: true,
       }
       send(res, 200, state.activePairing)
+      return
+    }
+    const closeInviteMatch = url.pathname.match(/^\/v1\/network\/pair\/([^/]+)\/close$/u)
+    if (req.method === 'POST' && closeInviteMatch) {
+      await readJson(req)
+      state.activePairing = null
+      send(res, 200, { active: false, closedInviteId: decodeURIComponent(closeInviteMatch[1]) })
       return
     }
     if (req.method === 'DELETE' && url.pathname === '/v1/network/pair') {
@@ -492,7 +547,7 @@ test('request-boundary validates loopback X-Forwarded-Prefix, gateway context, h
     assert.equal(isHostAdminMutation(method, path), false, `${method} ${path} should be allowed`)
   }
   assert.equal(HOST_ADMIN_FORBIDDEN.status, 403)
-  assert.equal(HOST_ADMIN_FORBIDDEN.code, 'device-scope-forbidden')
+  assert.equal(HOST_ADMIN_FORBIDDEN.code, 'device_scope_forbidden')
 
   // CSP base-uri updated to 'self' while keeping strict directives.
   const secHeaders = new Map()
@@ -694,83 +749,22 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
   })
   assert.equal(badBearer.status, 401)
 
-  // --- 2. Forwarded Origin CSRF checks & paired remoteViewer host-admin enforcement ---
+  // --- 2. Zero-trust boundary check before sharing is enabled (fails closed on remoteViewer!) ---
   const remoteViewerHeaders = {
     'x-forwarded-prefix': '/study',
     'x-forwarded-host': 'library-studio.ts.net:14443',
     'x-forwarded-proto': 'https',
     'x-minnex-gateway-device': 'dev_iphone1',
+    'x-minnex-gateway-grant-mode': 'edit',
     authorization: `Bearer ${apiToken}`,
   }
 
-  // Paired remote viewer can read books/resources/atlas/status and save reading state & notes with matching forwarded Origin.
-  assert.equal((await fetch(`${baseUrl}/api/resources`, { headers: remoteViewerHeaders })).status, 200)
-  assert.equal((await fetch(`${baseUrl}/api/atlas/world/status`, { headers: remoteViewerHeaders })).status, 200)
-
-  const remoteNoteCreate = await fetch(`${baseUrl}/study/api/library/notebook/notes`, {
-    method: 'POST',
-    headers: {
-      ...remoteViewerHeaders,
-      origin: 'https://library-studio.ts.net:14443',
-      'content-type': 'application/json',
-    },
-    body: JSON.stringify({ title: 'Remote reading note', body: 'Written from paired phone.' }),
-  })
-  assert.equal(remoteNoteCreate.status, 201)
-
-  // Wrong Origin on gateway mutation fails 403 invalid-origin (even if it matches loopback).
-  const badGatewayOrigin = await fetch(`${baseUrl}/api/library/notebook/notes`, {
-    method: 'POST',
-    headers: {
-      ...remoteViewerHeaders,
-      origin: `http://127.0.0.1:${port}`,
-      'content-type': 'application/json',
-    },
-    body: JSON.stringify({ title: 'Should fail' }),
-  })
-  assert.equal(badGatewayOrigin.status, 403)
-  assert.equal((await badGatewayOrigin.json()).error.code, 'invalid-origin')
-
-  // HTTP forwarded proto also works for LAN viewer origin.
-  const httpViewerNote = await fetch(`${baseUrl}/api/library/notebook/notes`, {
-    method: 'POST',
-    headers: {
-      ...remoteViewerHeaders,
-      'x-forwarded-host': '192.168.1.25:14480',
-      'x-forwarded-proto': 'http',
-      origin: 'http://192.168.1.25:14480',
-      'content-type': 'application/json',
-    },
-    body: JSON.stringify({ title: 'LAN note', body: 'Written over local HTTP.' }),
-  })
-  assert.equal(httpViewerNote.status, 201)
-
-  // Paired remote viewer is blocked with 403 device-scope-forbidden on ALL host-admin mutations.
-  const hostAdminCalls = [
-    ['PUT', '/api/network/settings', { enabled: false }],
-    ['PUT', '/api/network/computer-name', { computerName: 'Hijacked' }],
-    ['POST', '/api/network/pair', {}],
-    ['DELETE', '/api/network/pair', null],
-    ['PATCH', '/api/network/devices/dev_iphone1', { label: 'Renamed' }],
-    ['DELETE', '/api/network/devices/dev_iphone1', null],
-    ['POST', '/api/storage/clear-tile-cache', {}],
-    ['POST', '/api/apps/photos/open', {}],
-  ]
-  for (const [method, path, payload] of hostAdminCalls) {
-    const res = await fetch(`${baseUrl}${path}`, {
-      method,
-      headers: {
-        ...remoteViewerHeaders,
-        origin: 'https://library-studio.ts.net:14443',
-        ...(payload !== null ? { 'content-type': 'application/json' } : {}),
-      },
-      ...(payload !== null ? { body: JSON.stringify(payload) } : {}),
-    })
-    assert.equal(res.status, 403, `${method} ${path} must return 403 for remoteViewer`)
-    const body = await res.json()
-    assert.equal(body.error.code, 'device-scope-forbidden', `${method} ${path}`)
-    assert.equal(body.error.message, 'Host management settings must be changed on the host computer.')
-  }
+  // While Minnex Node is offline / Study sharing is off, remoteViewer fails closed with 403 app_sharing_disabled
+  // while host-local desktop sessions stay 200 OK.
+  const deniedWhileOff = await fetch(`${baseUrl}/api/resources`, { headers: remoteViewerHeaders })
+  assert.equal(deniedWhileOff.status, 403)
+  assert.equal((await deniedWhileOff.json()).error.code, 'app_sharing_disabled')
+  assert.equal((await fetch(`${baseUrl}/api/resources`, { headers: { cookie } })).status, 200)
 
   // --- 3. Live HTTP compression (br, gzip, HEAD, threshold, non-compressible) ---
   const brResources = await rawHttpRequest(port, {
@@ -887,15 +881,100 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
   assert.equal(onlineStatus.addresses.length, 2)
   assert.match(onlineStatus.addresses[0].studyPairUrl, /\?app=study$/u)
 
-  // PUT /api/network/settings
+  // PUT /api/network/settings enables Study sharing (with allowEdits: true) strictly scoped to shareApps["study"].
   const updatedSettings = await (await fetch(`${baseUrl}/api/network/settings`, {
     method: 'PUT',
     headers: { cookie, origin: baseUrl, 'content-type': 'application/json' },
-    body: JSON.stringify({ enabled: true, tailscaleOnly: true }),
+    body: JSON.stringify({ enabled: true, allowEdits: true, tailscaleOnly: true }),
   })).json()
   assert.equal(updatedSettings.available, true)
   assert.equal(updatedSettings.enabled, true)
+  assert.equal(updatedSettings.allowEdits, true)
   assert.equal(updatedSettings.tailscaleOnly, true)
+  assert.equal(updatedSettings.requireHttps, true)
+  assert.equal('httpPort' in updatedSettings, false)
+
+  // Now that Study sharing is ON over HTTPS, verify remoteViewer read/edit/CSRF/HTTPS/host-admin gates!
+  assert.equal((await fetch(`${baseUrl}/api/resources`, { headers: remoteViewerHeaders })).status, 200)
+  assert.equal((await fetch(`${baseUrl}/api/atlas/world/status`, { headers: remoteViewerHeaders })).status, 200)
+
+  // Plain HTTP X-Forwarded-Proto is rejected with 403 https_required.
+  const httpViewerRejected = await fetch(`${baseUrl}/api/resources`, {
+    headers: {
+      ...remoteViewerHeaders,
+      'x-forwarded-host': '192.168.1.25:14480',
+      'x-forwarded-proto': 'http',
+    },
+  })
+  assert.equal(httpViewerRejected.status, 403)
+  assert.equal((await httpViewerRejected.json()).error.code, 'https_required')
+
+  // View-only grant cannot mutate even when allowEdits is true (403 edit_grant_required).
+  const viewOnlyMutation = await fetch(`${baseUrl}/study/api/library/notebook/notes`, {
+    method: 'POST',
+    headers: {
+      ...remoteViewerHeaders,
+      'x-minnex-gateway-grant-mode': 'view',
+      origin: 'https://library-studio.ts.net:14443',
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({ title: 'Should fail view-only' }),
+  })
+  assert.equal(viewOnlyMutation.status, 403)
+  assert.equal((await viewOnlyMutation.json()).error.code, 'edit_grant_required')
+
+  // Edit grant + allowEdits + matching HTTPS forwarded Origin succeeds.
+  const remoteNoteCreate = await fetch(`${baseUrl}/study/api/library/notebook/notes`, {
+    method: 'POST',
+    headers: {
+      ...remoteViewerHeaders,
+      origin: 'https://library-studio.ts.net:14443',
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({ title: 'Remote reading note', body: 'Written from paired phone.' }),
+  })
+  assert.equal(remoteNoteCreate.status, 201)
+
+  // Wrong Origin on gateway mutation fails 403 invalid-origin (even if it matches loopback).
+  const badGatewayOrigin = await fetch(`${baseUrl}/api/library/notebook/notes`, {
+    method: 'POST',
+    headers: {
+      ...remoteViewerHeaders,
+      origin: `http://127.0.0.1:${port}`,
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({ title: 'Should fail' }),
+  })
+  assert.equal(badGatewayOrigin.status, 403)
+  assert.equal((await badGatewayOrigin.json()).error.code, 'invalid-origin')
+
+  // Paired remote viewer is blocked with 403 device_scope_forbidden on ALL host-admin mutations.
+  const hostAdminCalls = [
+    ['PUT', '/api/network/settings', { enabled: false }],
+    ['PUT', '/api/network/computer-name', { computerName: 'Hijacked' }],
+    ['POST', '/api/network/pair', {}],
+    ['POST', '/api/network/pair/inv_0123456789abcdef/close', {}],
+    ['DELETE', '/api/network/pair', null],
+    ['PATCH', '/api/network/devices/dev_iphone1', { label: 'Renamed' }],
+    ['DELETE', '/api/network/devices/dev_iphone1', null],
+    ['POST', '/api/storage/clear-tile-cache', {}],
+    ['POST', '/api/apps/photos/open', {}],
+  ]
+  for (const [method, path, payload] of hostAdminCalls) {
+    const res = await fetch(`${baseUrl}${path}`, {
+      method,
+      headers: {
+        ...remoteViewerHeaders,
+        origin: 'https://library-studio.ts.net:14443',
+        ...(payload !== null ? { 'content-type': 'application/json' } : {}),
+      },
+      ...(payload !== null ? { body: JSON.stringify(payload) } : {}),
+    })
+    assert.equal(res.status, 403, `${method} ${path} must return 403 for remoteViewer`)
+    const body = await res.json()
+    assert.equal(body.error.code, 'device_scope_forbidden', `${method} ${path}`)
+    assert.equal(body.error.message, 'Host management settings must be changed on the host computer.')
+  }
 
   // PUT /api/network/computer-name
   const renamedComputer = await (await fetch(`${baseUrl}/api/network/computer-name`, {
@@ -905,24 +984,26 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
   })).json()
   assert.deepEqual(renamedComputer, { computerName: 'Library Desk Mac' })
 
-  // POST /api/network/pair adds studyPairUrl to session and all address options!
+  // POST /api/network/pair opens a Study-scoped invite with fragment #code=... and zero ?code= query secrets!
   const pairSession = await (await fetch(`${baseUrl}/api/network/pair`, {
     method: 'POST',
     headers: { cookie, origin: baseUrl, 'content-type': 'application/json' },
     body: JSON.stringify({}),
   })).json()
   assert.equal(pairSession.code, 'ABCD-2345')
+  assert.equal(pairSession.inviteId, 'inv_0123456789abcdef')
+  assert.equal(pairSession.usageMode, 'single_use')
   assert.equal(pairSession.computerName, 'Library Desk Mac')
   assert.match(pairSession.qrSvg, /^<svg /u)
-  assert.equal(pairSession.studyPairUrl, 'https://library-studio.ts.net:14443/pair?code=ABCD-2345&app=study')
+  assert.equal(pairSession.studyPairUrl, 'https://library-studio.ts.net:14443/pair?app=study&invite=inv_0123456789abcdef#code=ABCD-2345')
   assert.equal(pairSession.addresses.length, 2)
-  assert.equal(pairSession.addresses[0].studyPairUrl, 'https://library-studio.local:14443/pair?code=ABCD-2345&app=study')
-  assert.equal(pairSession.addresses[1].studyPairUrl, 'https://library-studio.ts.net:14443/pair?code=ABCD-2345&app=study')
+  assert.equal(pairSession.addresses[0].studyPairUrl, 'https://library-studio.local:14443/pair?app=study&invite=inv_0123456789abcdef#code=ABCD-2345')
+  assert.equal(pairSession.addresses[1].studyPairUrl, 'https://library-studio.ts.net:14443/pair?app=study&invite=inv_0123456789abcdef#code=ABCD-2345')
 
   // Host GET /api/network/status sees activePairing; remoteViewer omits sensitive pairing code/QR & devices!
   const hostWhilePairing = await (await fetch(`${baseUrl}/api/network/status`, { headers: { cookie } })).json()
   assert.equal(hostWhilePairing.activePairing.code, 'ABCD-2345')
-  assert.equal(hostWhilePairing.activePairing.studyPairUrl, 'https://library-studio.ts.net:14443/pair?code=ABCD-2345&app=study')
+  assert.equal(hostWhilePairing.activePairing.studyPairUrl, 'https://library-studio.ts.net:14443/pair?app=study&invite=inv_0123456789abcdef#code=ABCD-2345')
 
   const viewerStatus = await (await fetch(`${baseUrl}/api/network/status`, { headers: remoteViewerHeaders })).json()
   assert.equal(viewerStatus.available, true)
@@ -934,7 +1015,15 @@ test('live Study server handles /study/ gateway mounting, CSRF, remoteViewer sco
   assert.deepEqual(viewerStatus.devices, [])
   assert.ok(!JSON.stringify(viewerStatus).includes('ABCD-2345'))
 
-  // DELETE /api/network/pair closes the window.
+  // POST /api/network/pair/:inviteId/close closes the scoped invite.
+  const closedInvite = await (await fetch(`${baseUrl}/api/network/pair/inv_0123456789abcdef/close`, {
+    method: 'POST',
+    headers: { cookie, origin: baseUrl, 'content-type': 'application/json' },
+    body: '{}',
+  })).json()
+  assert.deepEqual(closedInvite, { active: false, closedInviteId: 'inv_0123456789abcdef' })
+
+  // DELETE /api/network/pair also closes cleanly.
   const closedPair = await (await fetch(`${baseUrl}/api/network/pair`, {
     method: 'DELETE',
     headers: { cookie, origin: baseUrl },
