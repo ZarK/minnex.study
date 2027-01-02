@@ -246,14 +246,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.node
-          ref: 238eecaebe4d71d40cf4fa3595ac9bd3e96987de
+          ref: ba3ae8cc56e3c04b62f086f39c5619bf5e711b6d
           path: .minnex-node
           persist-credentials: false
       - name: Checkout minnex.user for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.user
-          ref: 2cd49426239b7c18978812dd36cbbdbb051e35d7
+          ref: 01447b3e48ec8019f4d933f0495da61f1e9dcc4c
           path: .minnex-user
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop and @tjalve/minnex-licenses tools
