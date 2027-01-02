@@ -40,6 +40,35 @@ export function isCompanionEvidence(entry: ResourceEntry): boolean {
   return entry.resource.kind === 'evidence' && Boolean(entry.resource.work)
 }
 
+// Companion downloadable resources that should automatically be acquired alongside a primary pack:
+// - a book (corpus) automatically pulls its companion evidence pack (people and places)
+// - the World history atlas automatically pulls historical-map (Natural Earth land polygons,
+//   coastlines, lakes, rivers, and Pleiades ancient places) while it is still available, so
+//   political realm borders never render floating over ocean water without continents.
+export function companionResourcesToAcquire(
+  entry: ResourceEntry,
+  allEntries: readonly ResourceEntry[],
+): ResourceEntry[] {
+  if (entry.resource.kind === 'corpus' && entry.resource.work) {
+    return allEntries.filter(
+      (candidate) =>
+        candidate.resource.kind === 'evidence'
+        && candidate.resource.delivery === 'download'
+        && candidate.resource.work?.id === entry.resource.work?.id
+        && candidate.state.status === 'available',
+    )
+  }
+  if (entry.resource.id === 'world-history-atlas') {
+    return allEntries.filter(
+      (candidate) =>
+        candidate.resource.id === 'historical-map'
+        && candidate.resource.delivery === 'download'
+        && candidate.state.status === 'available',
+    )
+  }
+  return []
+}
+
 // Deferred showcase / non-Earth world entries are never shown in the Library in 0.9.0.
 export function isDeferredShowcaseOrWorld(entry: ResourceEntry): boolean {
   if (/^showcase-/iu.test(entry.resource.id)) return true

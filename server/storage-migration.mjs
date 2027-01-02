@@ -108,6 +108,8 @@ export async function prepareStudyStorageOnBoot({
   const recovery = await recoverPendingMigrationOnBoot({
     app: STUDY_APP_ID,
     paths,
+    contract,
+    currentAppVersion: version,
     skipAppLock: true,
     autoPruneOnCommit: true,
   })

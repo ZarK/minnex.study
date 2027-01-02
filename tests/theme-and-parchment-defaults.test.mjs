@@ -62,13 +62,13 @@ const { preferences, syncPreferenceValues } = await import('../src/preferences.t
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8')
 
 const EXPECTED_NINE_ATLAS_PACKS = [
+  'historical-map',
   'world-history-atlas',
   'wikidata-realms',
   'world-settlements',
   'lineage',
   'world-landmarks',
   'world-atlas-index',
-  'historical-map',
   'world-terrain-relief',
   'world-settlement-art',
 ]

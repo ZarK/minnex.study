@@ -1,9 +1,9 @@
 import { constants as fileConstants, createReadStream, readFileSync } from 'node:fs'
-import { randomBytes } from 'node:crypto'
-import { access, lstat, open, readFile, realpath, stat } from 'node:fs/promises'
+import { randomBytes, randomUUID } from 'node:crypto'
+import { access, chmod, lstat, mkdir, open, readFile, realpath, rename, stat, unlink, writeFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import { homedir } from 'node:os'
-import { extname, join, normalize, resolve, sep } from 'node:path'
+import { dirname, extname, join, normalize, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { packStoreFolder } from '@tjalve/minnex-packs'
 import { AppLockedError, DataFolderError, acquireAppLock, folderSize, locationWarnings } from '@tjalve/minnex-storage'
@@ -36,6 +36,8 @@ import {
   STUDY_GATEWAY_PREFIX,
   appendVaryHeader,
   applyLocalSecurityHeaders,
+  authorizeStudyBoundaryRequest,
+  extractRawSubPath,
   hasPageCookie,
   injectBasePathHtml,
   isCompressibleContentType,
@@ -413,7 +415,53 @@ const registry = createStudyRegistry(createStudyBackend({
   idempotencyFile: paths.idempotency,
   logFile: () => paths.studyLogFile,
 }))
-const nodeNetworkService = new NodeNetworkService({ appsDir: paths.apps })
+const STUDY_SHARE_STATE_FILE = join(paths.state, 'network-share.json')
+const nodeNetworkService = new NodeNetworkService({
+  appsDir: paths.apps,
+  log: (line) => studyLogger.warn('network', 'node-network', { message: line }),
+  getPersistedShareState: async () => {
+    try {
+      const parsed = JSON.parse(await readFile(STUDY_SHARE_STATE_FILE, 'utf8'))
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        const gen = Number.parseInt(String(parsed.shareGeneration ?? '1'), 10)
+        return {
+          enabled: parsed.enabled === true,
+          allowEdits: parsed.allowEdits === true,
+          shareGeneration: Number.isSafeInteger(gen) && gen >= 1 ? gen : 1,
+        }
+      }
+    } catch {
+      // Missing or unreadable file fails closed to sharing disabled.
+    }
+    return { enabled: false, allowEdits: false, shareGeneration: 1 }
+  },
+  savePersistedShareState: async (state) => {
+    await mkdir(dirname(STUDY_SHARE_STATE_FILE), { recursive: true, mode: 0o700 })
+    const tmp = `${STUDY_SHARE_STATE_FILE}.${process.pid}.${randomUUID()}.tmp`
+    try {
+      await writeFile(
+        tmp,
+        `${JSON.stringify({
+          format: 'minnex.study.network-share/1',
+          enabled: Boolean(state.enabled),
+          allowEdits: Boolean(state.allowEdits),
+          shareGeneration: Math.max(1, Number(state.shareGeneration) || 1),
+        }, null, 2)}\n`,
+        { encoding: 'utf8', mode: 0o600 },
+      )
+      await chmod(tmp, 0o600).catch(() => undefined)
+      await rename(tmp, STUDY_SHARE_STATE_FILE)
+    } catch (error) {
+      await unlink(tmp).catch(() => undefined)
+      studyLogger.warn('network', 'share-state-persist-failed', {
+        file: STUDY_SHARE_STATE_FILE,
+        error: error instanceof Error ? error.message : String(error),
+      })
+      throw error
+    }
+  },
+})
+await nodeNetworkService.hydrateShareState()
 const installedAppsService = new InstalledAppsService({
   appsDir: paths.apps,
   currentAppId: STUDY_APP_ID,
@@ -482,7 +530,32 @@ const server = createServer(async (request, response) => {
       effectiveBasePath = `${STUDY_GATEWAY_PREFIX}/`
     }
 
+    const rawSubPath = extractRawSubPath(
+      request.url ?? '/',
+      gateway.prefix || (rawUrl.pathname === STUDY_GATEWAY_PREFIX || rawUrl.pathname.startsWith(`${STUDY_GATEWAY_PREFIX}/`) ? STUDY_GATEWAY_PREFIX : ''),
+    )
     const url = new URL(`${effectivePathname}${rawUrl.search}`, `http://${request.headers.host ?? 'localhost'}`)
+
+    // Dual-boundary zero-trust gate for gateway-forwarded remote viewers (Finding 1, 2, 3):
+    // Enforces X-Forwarded-Proto: https, LIVE Study sharing state (even on loopback Host!),
+    // canonicalized host-admin blocks across raw un-decoded URLs, and edit grants on mutations.
+    if (gateway.remoteViewer) {
+      const liveShareState = await nodeNetworkService.getLiveStudyShareState()
+      const boundaryDecision = authorizeStudyBoundaryRequest(request, gateway, {
+        shareState: liveShareState,
+        rawSubPath,
+      })
+      if (!boundaryDecision.ok) {
+        sendProblem(
+          response,
+          boundaryDecision.problem.status,
+          boundaryDecision.problem.code,
+          boundaryDecision.problem.message,
+        )
+        return
+      }
+    }
+
     const kind = routeKind(url.pathname)
     if (kind !== 'ui') {
       await handleSurface(request, response, kind, { url, gateway, remoteAddress })
@@ -496,7 +569,7 @@ const server = createServer(async (request, response) => {
       return
     }
 
-    if (gateway.remoteViewer && isHostAdminMutation(method, url.pathname)) {
+    if (gateway.remoteViewer && (isHostAdminMutation(method, rawSubPath) || isHostAdminMutation(method, url.pathname))) {
       sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
       return
     }
@@ -549,6 +622,12 @@ const server = createServer(async (request, response) => {
 async function handleSurface(request, response, kind, { url = new URL(request.url ?? '/', 'http://127.0.0.1'), gateway = null, remoteAddress = request.socket?.remoteAddress } = {}) {
   const method = (request.method ?? 'GET').toUpperCase()
   const send = (status, body) => sendJson(response, status, body)
+  // Defense-in-depth: paired remote viewers can probe GET/HEAD /health when sharing is on,
+  // but must never access host-local /auth or /api/v1/* surface capabilities (including /api/v1/auth/code).
+  if (gateway?.remoteViewer && kind !== 'health') {
+    sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+    return
+  }
   let checkedHeaders = request.headers
   if (
     gateway?.gatewayForwarded
@@ -965,6 +1044,24 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
         const normalized = rawValues && typeof rawValues === 'object' && !Array.isArray(rawValues)
           ? Object.fromEntries(Object.entries(rawValues).map(([key, value]) => [key, typeof value === 'boolean' ? String(value) : value]))
           : rawValues
+        if (gateway.remoteViewer && normalized && typeof normalized === 'object') {
+          const touchesHostOnlyPref = Object.keys(normalized).some((key) => {
+            const lower = key.toLowerCase()
+            return (
+              lower === 'offlineonly'
+              || lower === 'onlinepreviews'
+              || lower === 'onlinemaptiles'
+              || lower === 'autoupdate'
+              || lower === 'automaticupdates'
+              || lower.startsWith('surfaces.')
+              || lower.startsWith('network.')
+            )
+          })
+          if (touchesHostOnlyPref) {
+            sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+            return
+          }
+        }
         const values = Object.keys(normalized ?? {}).length > 0
           ? await preferencesStore.update(normalized)
           : await preferencesStore.read()
@@ -1355,6 +1452,16 @@ async function handleNetworkApi(request, response, url, gateway) {
       return
     }
     sendProblem(response, 405, 'method-not-allowed', 'Pairing accepts POST and DELETE.')
+    return
+  }
+  const closeInviteMatch = url.pathname.match(/^\/api\/network\/pair\/([^/]+)\/close$/u)
+  if (closeInviteMatch) {
+    if (request.method !== 'POST') {
+      sendProblem(response, 405, 'method-not-allowed', 'Closing a pairing invite requires POST.')
+      return
+    }
+    const inviteId = decodeRouteSegment(closeInviteMatch[1])
+    sendJson(response, 200, await nodeNetworkService.closeInvite(inviteId))
     return
   }
   const deviceMatch = url.pathname.match(/^\/api\/network\/devices\/([^/]+)$/u)

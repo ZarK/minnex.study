@@ -21,7 +21,9 @@ export interface PairingAddressOption {
 }
 
 export interface PairingSession {
+  inviteId: string | null
   windowId: string | null
+  usageMode: 'single_use' | 'multi_device_window'
   code: string
   formattedCode: string
   expiresAt: string
@@ -51,6 +53,8 @@ export interface NetworkStatus {
   viaGateway: boolean
   computerName: string
   enabled: boolean
+  allowEdits: boolean
+  shareGeneration: number
   gatewayUrl: string | null
   tlsMode: string
   tlsProtocol: string | null
@@ -70,9 +74,9 @@ export interface NetworkStatus {
 
 export interface NetworkSettingsPatch {
   enabled?: boolean
+  allowEdits?: boolean
   tailscaleEnabled?: boolean
   tailscaleOnly?: boolean
-  requireHttps?: boolean
   computerName?: string
   port?: number | null
   bindAddress?: string | null
@@ -92,19 +96,53 @@ export class NetworkApiError extends Error {
 
 // --- pure helpers -----------------------------------------------------------------------
 
+const SECRET_QUERY_PARAMS = new Set(['code', 'token', 'secret', 'pairingcode', 'pairing_code'])
+
 export function appendStudyAppParam(rawUrl: string): string {
   const trimmed = String(rawUrl ?? '').trim()
   if (!trimmed) return ''
+  let parsed: URL
   try {
-    const parsed = new URL(trimmed)
-    if (!parsed.searchParams.has('app')) {
-      parsed.searchParams.set('app', 'study')
-    }
-    return parsed.toString()
+    parsed = new URL(trimmed)
   } catch {
-    if (/[?&]app=/.test(trimmed)) return trimmed
-    return `${trimmed}${trimmed.includes('?') ? '&' : '?'}app=study`
+    return ''
   }
+  if (parsed.protocol !== 'https:') return ''
+
+  const existingHash = parsed.hash.startsWith('#') ? parsed.hash.slice(1) : parsed.hash
+  const hashParams = new URLSearchParams(existingHash)
+  let relocatedCode: string | null = null
+  const keysToDelete: string[] = []
+  for (const [key, value] of parsed.searchParams.entries()) {
+    const lower = key.toLowerCase()
+    if (SECRET_QUERY_PARAMS.has(lower)) {
+      if (lower === 'code' && !relocatedCode && value.trim()) {
+        relocatedCode = value.trim()
+      }
+      keysToDelete.push(key)
+    }
+  }
+  for (const key of keysToDelete) {
+    parsed.searchParams.delete(key)
+  }
+
+  const preserved: Array<[string, string]> = []
+  for (const [key, value] of parsed.searchParams.entries()) {
+    if (key === 'app') continue
+    preserved.push([key, value])
+  }
+  parsed.search = ''
+  parsed.searchParams.set('app', 'study')
+  for (const [key, value] of preserved) {
+    parsed.searchParams.append(key, value)
+  }
+
+  if (relocatedCode && !hashParams.get('code')) {
+    hashParams.set('code', relocatedCode)
+  }
+  const nextHash = hashParams.toString()
+  parsed.hash = nextHash ? `#${nextHash}` : ''
+  return parsed.toString()
 }
 
 export function formatPairingCode(rawCode: string): string {
@@ -242,11 +280,13 @@ function normalizeAddressOption(raw: unknown, fallbackPairUrl = '', fallbackGate
     address.toLowerCase().endsWith('.ts.net')
   const rawLabel = readString(raw.label).trim()
   const label = rawLabel || (isTailscale ? 'Tailscale' : 'Local Wi-Fi')
-  const gatewayUrl = readString(raw.viewerUrl || raw.gatewayUrl, fallbackGatewayUrl).trim()
-  const pairUrl = readString(raw.viewerPairUrl || raw.pairUrl || raw.pairingUrl, fallbackPairUrl).trim()
-  const explicitStudyUrl = readString(raw.studyViewerPairUrl || raw.studyPairUrl).trim()
-  const studyPairUrl = explicitStudyUrl || appendStudyAppParam(pairUrl)
-  const qrSvg = readString(raw.viewerQrSvg || raw.qrSvg, fallbackQrSvg)
+  const rawGatewayUrl = readString(raw.gatewayUrl, fallbackGatewayUrl).trim()
+  const gatewayUrl = rawGatewayUrl.toLowerCase().startsWith('https://') ? rawGatewayUrl : ''
+  const rawPairUrl = readString(raw.pairUrl || raw.pairingUrl, fallbackPairUrl).trim()
+  const explicitStudyUrl = readString(raw.studyPairUrl).trim()
+  const studyPairUrl = appendStudyAppParam(explicitStudyUrl) || appendStudyAppParam(rawPairUrl)
+  const pairUrl = studyPairUrl || appendStudyAppParam(rawPairUrl)
+  const qrSvg = readString(raw.qrSvg, fallbackQrSvg)
   if (!address && !pairUrl && !gatewayUrl) return null
   return {
     address,
@@ -267,10 +307,12 @@ export function normalizePairingSession(raw: unknown): PairingSession | null {
   const code = readString(source.code).trim()
   const expiresAt = readString(source.expiresAt).trim()
   if (!code || !expiresAt) return null
-  const gatewayUrl = readString(source.gatewayUrl).trim()
-  const pairUrl = readString(source.pairUrl || source.pairingUrl).trim()
+  const rawGatewayUrl = readString(source.gatewayUrl).trim()
+  const gatewayUrl = rawGatewayUrl.toLowerCase().startsWith('https://') ? rawGatewayUrl : ''
+  const rawPairUrl = readString(source.pairUrl || source.pairingUrl).trim()
   const explicitStudyUrl = readString(source.studyPairUrl).trim()
-  const studyPairUrl = explicitStudyUrl || appendStudyAppParam(pairUrl)
+  const studyPairUrl = appendStudyAppParam(explicitStudyUrl) || appendStudyAppParam(rawPairUrl)
+  const pairUrl = studyPairUrl || appendStudyAppParam(rawPairUrl)
   const qrSvg = readString(source.qrSvg)
   const rawAddresses = Array.isArray(source.addresses)
     ? source.addresses
@@ -282,8 +324,11 @@ export function normalizePairingSession(raw: unknown): PairingSession | null {
       .map((item) => normalizeAddressOption(item, pairUrl, gatewayUrl, qrSvg))
       .filter((item): item is PairingAddressOption => item !== null),
   )
+  const usageMode = source.usageMode === 'multi_device_window' ? 'multi_device_window' : 'single_use'
   return {
+    inviteId: readOptionalString(source.inviteId) ?? readOptionalString(source.windowId),
     windowId: readOptionalString(source.windowId),
+    usageMode,
     code,
     formattedCode: readOptionalString(source.formattedCode) ?? formatPairingCode(code),
     expiresAt,
@@ -297,7 +342,7 @@ export function normalizePairingSession(raw: unknown): PairingSession | null {
     computerName: readOptionalString(source.computerName),
     tlsMode: readOptionalString(source.tlsMode),
     trustedByDefault: source.trustedByDefault === true,
-    requireHttps: source.requireHttps === true,
+    requireHttps: true,
     addresses,
   }
 }
@@ -342,12 +387,18 @@ export function normalizeNetworkStatus(raw: unknown): NetworkStatus {
     addresses.some((item) => item.isTailscale) ||
     Boolean(activePairing?.addresses.some((item) => item.isTailscale))
 
+  const shareGeneration = typeof source.shareGeneration === 'number' && Number.isInteger(source.shareGeneration) && source.shareGeneration >= 1
+    ? source.shareGeneration
+    : 1
+
   return {
     available: source.available === true,
     remoteViewer: source.remoteViewer === true,
     viaGateway: source.viaGateway === true,
     computerName: readString(source.computerName).trim(),
     enabled: source.enabled === true || source.allowNetworkAccess === true,
+    allowEdits: source.allowEdits === true,
+    shareGeneration,
     gatewayUrl: readOptionalString(source.gatewayUrl),
     tlsMode,
     tlsProtocol: readOptionalString(source.tlsProtocol),
@@ -358,7 +409,7 @@ export function normalizeNetworkStatus(raw: unknown): NetworkStatus {
     tailscaleEnabled,
     tailscaleOnly,
     tailscaleAvailable,
-    requireHttps: source.requireHttps === true,
+    requireHttps: true,
     activePairing,
     addresses,
     devices,
@@ -458,7 +509,7 @@ export async function updateComputerName(
 }
 
 export async function createPairingSession(
-  input?: { ttlSeconds?: number },
+  input?: { ttlSeconds?: number; usageMode?: 'single_use' | 'multi_device_window'; allowEdits?: boolean },
   options?: NetworkRequestOptions,
 ): Promise<PairingSession> {
   const fetcher = resolveFetch(options)
@@ -476,6 +527,28 @@ export async function createPairingSession(
     return session
   } catch (error) {
     throw friendlyNetworkError(error, 'Could not create pairing code.')
+  }
+}
+
+export async function closePairingInvite(
+  inviteId: string,
+  options?: NetworkRequestOptions,
+): Promise<{ active: boolean }> {
+  const trimmed = inviteId.trim()
+  if (!trimmed) throw new NetworkApiError('Invalid pairing invite id.')
+  const fetcher = resolveFetch(options)
+  try {
+    const response = await fetcher(apiUrl(`/api/network/pair/${encodeURIComponent(trimmed)}/close`), {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: '{}',
+      signal: options?.signal,
+    })
+    if (!response.ok) throw await readApiError(response, 'Could not close pairing invite')
+    const body = (await response.json()) as { active?: unknown }
+    return { active: body?.active === true }
+  } catch (error) {
+    throw friendlyNetworkError(error, 'Could not close pairing invite.')
   }
 }
 
