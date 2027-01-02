@@ -40,21 +40,76 @@ function readPinnedElectronVersion() {
 }
 
 export const DEFAULT_STUDY_UPDATES_FEED_URL = 'https://minnex.app/updates/study'
+const DEFAULT_STUDY_REVOCATIONS_URL = 'https://minnex.app/updates/revocations.json'
+const DEFAULT_STUDY_TIMESTAMP_URL = 'https://minnex.app/updates/study/timestamp.json'
+
+function assertSafeHttpsUpdateUrl(rawUrl, label) {
+  let parsed
+  try {
+    parsed = new URL(rawUrl)
+  } catch {
+    throw new Error(`Invalid ${label} "${String(rawUrl)}": expected an HTTPS URL.`)
+  }
+  if (parsed.protocol !== 'https:') {
+    throw new Error(`Refusing non-HTTPS ${label} "${rawUrl}": update metadata URLs must use https://.`)
+  }
+  if (parsed.username || parsed.password) {
+    throw new Error(`Refusing ${label} with embedded credentials.`)
+  }
+  return parsed
+}
 
 /**
  * Resolves Stage 0 vs. Stage 1 auto-update configuration for @tjalve/minnex-desktop.
  * Stage 0 evaluation builds set `updates: null` (zero background update requests).
  * Stage 1 public releases enable the signed hybrid-PQC feed at `https://minnex.app/updates/study`.
+ * Validates HTTPS scheme, zero credentials, and identical origin across feed, revocations, and timestamp URLs.
  */
 export function resolveDesktopUpdatesConfig(env = process.env) {
   const stage = String(env.MINNEX_RELEASE_STAGE ?? '0').trim()
   const feedUrl = String(env.MINNEX_UPDATE_FEED_URL ?? '').trim()
+  const revocationsUrl = String(env.MINNEX_UPDATE_REVOCATIONS_URL ?? '').trim()
+  const timestampUrl = String(env.MINNEX_UPDATE_TIMESTAMP_URL ?? '').trim()
   if (stage !== '1' && !feedUrl) return null
-  if (feedUrl) return { url: feedUrl }
+  if (feedUrl) {
+    const normalizedFeed = feedUrl.replace(/\/+$/u, '')
+    const parsedFeed = assertSafeHttpsUpdateUrl(normalizedFeed, 'MINNEX_UPDATE_FEED_URL')
+    const derivedTimestamp = normalizedFeed.endsWith('.json')
+      ? `${normalizedFeed.slice(0, normalizedFeed.lastIndexOf('/'))}/timestamp.json`
+      : `${normalizedFeed}/timestamp.json`
+    const parsedRevocations = assertSafeHttpsUpdateUrl(
+      revocationsUrl || DEFAULT_STUDY_REVOCATIONS_URL,
+      'MINNEX_UPDATE_REVOCATIONS_URL',
+    )
+    const parsedTimestamp = assertSafeHttpsUpdateUrl(
+      timestampUrl || derivedTimestamp,
+      'MINNEX_UPDATE_TIMESTAMP_URL',
+    )
+    if (parsedFeed.origin !== parsedRevocations.origin || parsedFeed.origin !== parsedTimestamp.origin) {
+      throw new Error(
+        `Cross-origin update URLs are forbidden (feed=${parsedFeed.origin}, revocations=${parsedRevocations.origin}, timestamp=${parsedTimestamp.origin}).`,
+      )
+    }
+    return { url: normalizedFeed }
+  }
   if (String(env.MINNEX_UPDATE_PROVIDER ?? '').trim().toLowerCase() === 'github') {
     const owner = String(env.MINNEX_UPDATE_REPO_OWNER ?? 'ZarK').trim() || 'ZarK'
     const repo = String(env.MINNEX_UPDATE_REPO_NAME ?? 'minnex.study').trim() || 'minnex.study'
     return { owner, repo }
+  }
+  const parsedFeed = assertSafeHttpsUpdateUrl(DEFAULT_STUDY_UPDATES_FEED_URL, 'feedUrl')
+  const parsedRevocations = assertSafeHttpsUpdateUrl(
+    revocationsUrl || DEFAULT_STUDY_REVOCATIONS_URL,
+    'MINNEX_UPDATE_REVOCATIONS_URL',
+  )
+  const parsedTimestamp = assertSafeHttpsUpdateUrl(
+    timestampUrl || DEFAULT_STUDY_TIMESTAMP_URL,
+    'MINNEX_UPDATE_TIMESTAMP_URL',
+  )
+  if (parsedFeed.origin !== parsedRevocations.origin || parsedFeed.origin !== parsedTimestamp.origin) {
+    throw new Error(
+      `Cross-origin update URLs are forbidden (feed=${parsedFeed.origin}, revocations=${parsedRevocations.origin}, timestamp=${parsedTimestamp.origin}).`,
+    )
   }
   return { url: DEFAULT_STUDY_UPDATES_FEED_URL }
 }

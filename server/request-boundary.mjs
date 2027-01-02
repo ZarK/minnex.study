@@ -321,21 +321,31 @@ function canonicalizeStudySubPath(rawSubPath) {
 }
 
 /**
- * Classifies whether `(method, rawPath)` targets a host-administration route in Minnex Study.
- * Delegates to `@tjalve/minnex-desktop/server`'s `isHostAdminPath('study', ...)` and additionally
- * covers Study-specific pairing invite close (`POST /api/network/pair/:id/close`), `/api/network/policy`,
- * and `PUT /api/settings` across canonicalized paths (trailing `/`, `//`, `..`, `#fragment`, `%61`, `%2561`).
+ * Classifies whether `(method, rawPath)` targets a host-administration or host-local surface route
+ * in Minnex Study that remote viewers must never reach:
+ * - ALL HTTP methods on `/auth`, `/auth/*`, `/api/v1`, `/api/v1/*` (blocks `/api/v1/auth/code` token exfiltration
+ *   and all host-local surface/MCP capabilities).
+ * - Non-safe methods (`POST`, `PUT`, `PATCH`, `DELETE`) on `@tjalve/minnex-desktop/server`'s `isHostAdminPath('study', ...)`
+ *   plus `/api/network/pair/*`, `/api/network/policy`, `/api/settings`, `/api/local-packs*`, `/api/catalogs*`,
+ *   and `/api/resources*` (filesystem/pack/catalog admin mutations).
+ * Fails closed across canonicalized paths (trailing `/`, `//`, `..`, `#fragment`, `%61`, `%2561`, malformed encodings).
  */
 export function isHostAdminMutation(method, rawPath) {
-  if (isHostAdminPath('study', method, rawPath)) return true
-  const upper = String(method ?? 'GET').toUpperCase()
-  if (upper === 'GET' || upper === 'HEAD' || upper === 'OPTIONS') return false
   const canonical = canonicalizeStudySubPath(rawPath)
   if (canonical === null) return true
   const lower = canonical.toLowerCase()
+  if (lower === '/auth' || lower.startsWith('/auth/')) return true
+  if (lower === '/api/v1' || lower.startsWith('/api/v1/')) return true
+  if (lower === '/api/local-packs/llm-backends' || lower.startsWith('/api/local-packs/llm-backends/')) return true
+  if (isHostAdminPath('study', method, rawPath)) return true
+  const upper = String(method ?? 'GET').toUpperCase()
+  if (upper === 'GET' || upper === 'HEAD' || upper === 'OPTIONS') return false
   if (lower === '/api/settings') return true
   if (lower === '/api/network/policy') return true
   if (lower === '/api/network/pair' || lower.startsWith('/api/network/pair/')) return true
+  if (lower === '/api/local-packs' || lower.startsWith('/api/local-packs/')) return true
+  if (lower === '/api/catalogs' || lower.startsWith('/api/catalogs/')) return true
+  if (lower === '/api/resources' || lower.startsWith('/api/resources/')) return true
   return false
 }
 
@@ -418,15 +428,42 @@ export function authorizeStudyBoundaryRequest(request, gateway, {
     return { ok: false, problem: mapAuthorizationDenyProblem(decision) }
   }
 
-  if (gateway.shareGeneration !== null && (Number.isNaN(gateway.shareGeneration) || gateway.shareGeneration < liveGeneration)) {
-    return { ok: false, problem: APP_SHARING_DISABLED }
+  // Step 1: Canonicalize subPath strictly BEFORE transport/share/admin/edit checks (400 invalid_input on malformed paths).
+  const canonicalSubPath = canonicalizeStudySubPath(subPath)
+  if (canonicalSubPath === null) {
+    return {
+      ok: false,
+      problem: {
+        status: 400,
+        code: 'invalid_input',
+        message: 'The request path is not valid.',
+      },
+    }
   }
 
+  // Step 2: Mandatory HTTPS transport check (403 https_required).
+  if ((gateway.forwardedProto ?? '').toLowerCase() !== 'https') {
+    return { ok: false, problem: HTTPS_REQUIRED }
+  }
+
+  // Step 3: Live Study sharing & generation check (403 app_sharing_disabled, 401 on invalid deviceGeneration).
   if (gateway.deviceGeneration !== null && Number.isNaN(gateway.deviceGeneration)) {
     return {
       ok: false,
       problem: { status: 401, code: 'unauthorized', message: 'Invalid gateway device generation.' },
     }
+  }
+  if (!hostPolicy.capabilities.shareApps.study.enabled) {
+    return { ok: false, problem: APP_SHARING_DISABLED }
+  }
+  if (gateway.shareGeneration !== null && (Number.isNaN(gateway.shareGeneration) || gateway.shareGeneration < liveGeneration)) {
+    return { ok: false, problem: APP_SHARING_DISABLED }
+  }
+
+  // Step 4: Evaluate ALL Study host-admin and host-local surface paths BEFORE edit-grant checks so view-only
+  // remote viewers hitting host-admin routes always receive 403 device_scope_forbidden (never app_edit_disabled).
+  if (isHostAdminMutation(method, subPath)) {
+    return { ok: false, problem: HOST_ADMIN_FORBIDDEN }
   }
 
   let grants
@@ -465,10 +502,6 @@ export function authorizeStudyBoundaryRequest(request, gateway, {
 
   if (!decision.allowed) {
     return { ok: false, problem: mapAuthorizationDenyProblem(decision) }
-  }
-
-  if (isHostAdminMutation(method, subPath)) {
-    return { ok: false, problem: HOST_ADMIN_FORBIDDEN }
   }
 
   return { ok: true, decision }

@@ -1,9 +1,9 @@
 import { constants as fileConstants, createReadStream, readFileSync } from 'node:fs'
-import { randomBytes } from 'node:crypto'
-import { access, lstat, open, readFile, realpath, stat } from 'node:fs/promises'
+import { randomBytes, randomUUID } from 'node:crypto'
+import { access, chmod, lstat, mkdir, open, readFile, realpath, rename, stat, unlink, writeFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import { homedir } from 'node:os'
-import { extname, join, normalize, resolve, sep } from 'node:path'
+import { dirname, extname, join, normalize, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { packStoreFolder } from '@tjalve/minnex-packs'
 import { AppLockedError, DataFolderError, acquireAppLock, folderSize, locationWarnings } from '@tjalve/minnex-storage'
@@ -418,6 +418,7 @@ const registry = createStudyRegistry(createStudyBackend({
 const STUDY_SHARE_STATE_FILE = join(paths.state, 'network-share.json')
 const nodeNetworkService = new NodeNetworkService({
   appsDir: paths.apps,
+  log: (line) => studyLogger.warn('network', 'node-network', { message: line }),
   getPersistedShareState: async () => {
     try {
       const parsed = JSON.parse(await readFile(STUDY_SHARE_STATE_FILE, 'utf8'))
@@ -437,17 +438,27 @@ const nodeNetworkService = new NodeNetworkService({
   savePersistedShareState: async (state) => {
     await mkdir(dirname(STUDY_SHARE_STATE_FILE), { recursive: true, mode: 0o700 })
     const tmp = `${STUDY_SHARE_STATE_FILE}.${process.pid}.${randomUUID()}.tmp`
-    await writeFile(
-      tmp,
-      `${JSON.stringify({
-        format: 'minnex.study.network-share/1',
-        enabled: Boolean(state.enabled),
-        allowEdits: Boolean(state.allowEdits),
-        shareGeneration: Math.max(1, Number(state.shareGeneration) || 1),
-      }, null, 2)}\n`,
-      { encoding: 'utf8', mode: 0o600 },
-    )
-    await rename(tmp, STUDY_SHARE_STATE_FILE)
+    try {
+      await writeFile(
+        tmp,
+        `${JSON.stringify({
+          format: 'minnex.study.network-share/1',
+          enabled: Boolean(state.enabled),
+          allowEdits: Boolean(state.allowEdits),
+          shareGeneration: Math.max(1, Number(state.shareGeneration) || 1),
+        }, null, 2)}\n`,
+        { encoding: 'utf8', mode: 0o600 },
+      )
+      await chmod(tmp, 0o600).catch(() => undefined)
+      await rename(tmp, STUDY_SHARE_STATE_FILE)
+    } catch (error) {
+      await unlink(tmp).catch(() => undefined)
+      studyLogger.warn('network', 'share-state-persist-failed', {
+        file: STUDY_SHARE_STATE_FILE,
+        error: error instanceof Error ? error.message : String(error),
+      })
+      throw error
+    }
   },
 })
 await nodeNetworkService.hydrateShareState()
@@ -611,6 +622,12 @@ const server = createServer(async (request, response) => {
 async function handleSurface(request, response, kind, { url = new URL(request.url ?? '/', 'http://127.0.0.1'), gateway = null, remoteAddress = request.socket?.remoteAddress } = {}) {
   const method = (request.method ?? 'GET').toUpperCase()
   const send = (status, body) => sendJson(response, status, body)
+  // Defense-in-depth: paired remote viewers can probe GET/HEAD /health when sharing is on,
+  // but must never access host-local /auth or /api/v1/* surface capabilities (including /api/v1/auth/code).
+  if (gateway?.remoteViewer && kind !== 'health') {
+    sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
+    return
+  }
   let checkedHeaders = request.headers
   if (
     gateway?.gatewayForwarded
@@ -1028,13 +1045,18 @@ async function handleApi(request, response, url, gateway = { viaGateway: false, 
           ? Object.fromEntries(Object.entries(rawValues).map(([key, value]) => [key, typeof value === 'boolean' ? String(value) : value]))
           : rawValues
         if (gateway.remoteViewer && normalized && typeof normalized === 'object') {
-          const touchesHostOnlyPref = Object.keys(normalized).some((key) => (
-            key === 'offlineOnly'
-            || key === 'onlinePreviews'
-            || key === 'onlineMapTiles'
-            || key.startsWith('surfaces.')
-            || key.startsWith('network.')
-          ))
+          const touchesHostOnlyPref = Object.keys(normalized).some((key) => {
+            const lower = key.toLowerCase()
+            return (
+              lower === 'offlineonly'
+              || lower === 'onlinepreviews'
+              || lower === 'onlinemaptiles'
+              || lower === 'autoupdate'
+              || lower === 'automaticupdates'
+              || lower.startsWith('surfaces.')
+              || lower.startsWith('network.')
+            )
+          })
           if (touchesHostOnlyPref) {
             sendProblem(response, HOST_ADMIN_FORBIDDEN.status, HOST_ADMIN_FORBIDDEN.code, HOST_ADMIN_FORBIDDEN.message)
             return

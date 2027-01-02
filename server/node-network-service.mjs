@@ -288,6 +288,7 @@ export class NodeNetworkService {
     env = process.env,
     getPersistedShareState = null,
     savePersistedShareState = null,
+    log = () => {},
   } = {}) {
     this.appsDir = appsDir
     this.socketPath = socketPath
@@ -297,6 +298,7 @@ export class NodeNetworkService {
     this.env = env
     this.getPersistedShareState = getPersistedShareState
     this.savePersistedShareState = savePersistedShareState
+    this.log = log
     this.localShareState = {
       enabled: false,
       allowEdits: false,
@@ -339,7 +341,13 @@ export class NodeNetworkService {
     this.localShareState = normalized
     this.hydrated = true
     if (persist && typeof this.savePersistedShareState === 'function') {
-      await this.savePersistedShareState(normalized).catch(() => undefined)
+      try {
+        await this.savePersistedShareState(normalized)
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error)
+        this.log(`Failed to persist Study share state: ${message}`)
+        throw problem(500, 'share-state-persist-failed', `Could not save Study sharing state: ${message}`)
+      }
     }
     return normalized
   }

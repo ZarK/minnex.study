@@ -262,6 +262,7 @@ export function createDesktopUpdateManager({
   const feed = { provider: 'generic', url: feedBaseUrl }
 
   let isOfflineOnly = Boolean(offlineOnly)
+  let disarmedForUnconfirmedStop = false
   let capabilitiesOverride = {}
   let readOnlyPlan = null
   let readOnlyFeed = null
@@ -591,6 +592,10 @@ export function createDesktopUpdateManager({
   }
 
   function handleBeforeQuit() {
+    if (disarmedForUnconfirmedStop) {
+      if (updater) updater.autoInstallOnAppQuit = false
+      return { allowAutoInstall: false, reason: 'server_stop_unconfirmed' }
+    }
     if (controller) {
       return controller.handleBeforeQuit()
     }
@@ -598,6 +603,7 @@ export function createDesktopUpdateManager({
   }
 
   function disarmAutoInstall() {
+    disarmedForUnconfirmedStop = true
     if (updater) {
       updater.autoInstallOnAppQuit = false
     }
@@ -640,6 +646,7 @@ export function createDesktopUpdateManager({
       return { installed: ok, manual: false }
     } catch (error) {
       if (error?.code === 'server_stop_unconfirmed') {
+        disarmAutoInstall()
         try {
           desktopApi.clearPendingMigrationUpdate(stateDir)
         } catch {

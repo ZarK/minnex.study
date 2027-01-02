@@ -196,9 +196,27 @@ function copyDirectoryFiltered(sourceDir, targetDir, filterFn = null, baseRelati
   }
 }
 
+function assertSafeHttpsUpdateUrl(rawUrl, label) {
+  let parsed
+  try {
+    parsed = new URL(rawUrl)
+  } catch {
+    throw new Error(`Invalid ${label} "${String(rawUrl)}": expected an HTTPS URL.`)
+  }
+  if (parsed.protocol !== 'https:') {
+    throw new Error(`Refusing non-HTTPS ${label} "${rawUrl}": update metadata URLs must use https://.`)
+  }
+  if (parsed.username || parsed.password) {
+    throw new Error(`Refusing ${label} with embedded credentials.`)
+  }
+  return parsed
+}
+
 /**
  * Resolves and validates the build-baked `minnex.update-policy/1` document from build-time env.
  * Defaults strictly to Stage 0 when `MINNEX_RELEASE_STAGE` and `MINNEX_UPDATE_FEED_URL` are unset.
+ * Requires `https://`, zero embedded credentials, and identical origin across feedUrl, revocationsUrl,
+ * and timestampUrl.
  */
 export function buildDesktopUpdatePolicy(env = process.env) {
   const rawStage = String(env?.MINNEX_RELEASE_STAGE ?? '').trim()
@@ -235,13 +253,22 @@ export function buildDesktopUpdatePolicy(env = process.env) {
   }
   const revocationsUrl = rawRevocationsUrl || DEFAULT_REVOCATIONS_URL
 
+  const parsedFeed = assertSafeHttpsUpdateUrl(feedUrl, 'feedUrl')
+  const parsedRevocations = assertSafeHttpsUpdateUrl(revocationsUrl, 'revocationsUrl')
+  const parsedTimestamp = assertSafeHttpsUpdateUrl(timestampUrl, 'timestampUrl')
+  if (parsedFeed.origin !== parsedRevocations.origin || parsedFeed.origin !== parsedTimestamp.origin) {
+    throw new Error(
+      `Cross-origin update policy URLs are forbidden (feed=${parsedFeed.origin}, revocations=${parsedRevocations.origin}, timestamp=${parsedTimestamp.origin}).`,
+    )
+  }
+
   return parseUpdatePolicy({
     format: UPDATE_POLICY_FORMAT,
     app: 'study',
     stage,
-    feedUrl,
-    revocationsUrl,
-    timestampUrl,
+    feedUrl: parsedFeed.href,
+    revocationsUrl: parsedRevocations.href,
+    timestampUrl: parsedTimestamp.href,
   })
 }
 

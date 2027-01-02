@@ -267,6 +267,7 @@ function bootDesktopShell() {
   const serverLifecycle = createServerProcessLifecycle({ log })
   let shuttingDown = false
   let quitReady = false
+  let serverStopUnconfirmedOnQuit = false
   let firstShow = true
   let crashHtml = ''
   let aboutHtml = ''
@@ -429,17 +430,35 @@ function bootDesktopShell() {
       clearTimeout(prevPruneTimer)
       prevPruneTimer = null
     }
-    updateManager?.handleBeforeQuit()
     updateManager?.stop()
-    if (quitReady || !serverLifecycle.hasActiveServer()) return
+    if (quitReady) {
+      if (serverStopUnconfirmedOnQuit) {
+        updateManager?.disarmAutoInstall()
+      } else {
+        updateManager?.handleBeforeQuit()
+      }
+      return
+    }
+    if (!serverLifecycle.hasActiveServer()) {
+      updateManager?.handleBeforeQuit()
+      return
+    }
     event.preventDefault()
     log('Stopping the study server.')
     void stopServer()
       .then((result) => {
         if (!result.stopped) {
+          serverStopUnconfirmedOnQuit = true
           log(`Study server exit remained unconfirmed on quit (${result.code}); disarming auto-install on quit.`)
           updateManager?.disarmAutoInstall()
+        } else {
+          updateManager?.handleBeforeQuit()
         }
+      })
+      .catch((error) => {
+        serverStopUnconfirmedOnQuit = true
+        log(`Study server shutdown failed on quit (${error instanceof Error ? error.message : String(error)}); disarming auto-install on quit.`)
+        updateManager?.disarmAutoInstall()
       })
       .finally(() => {
         quitReady = true

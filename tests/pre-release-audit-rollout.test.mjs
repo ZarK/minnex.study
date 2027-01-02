@@ -8,7 +8,7 @@ import { spawn } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
 import { EventEmitter } from 'node:events'
 import { existsSync } from 'node:fs'
-import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
+import { copyFile, mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import { createServer as createHttpServer, request as httpRequest } from 'node:http'
 import { createServer as createNetServer } from 'node:net'
 import { tmpdir } from 'node:os'
@@ -17,7 +17,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import test from 'node:test'
 
 import { APP_RECORD_FORMAT, writeAppRecord } from '@tjalve/minnex-surfaces'
-import { createDesktopReleaseConfig } from '../desktop/minnex-desktop.config.mjs'
+import {
+  createDesktopReleaseConfig,
+  resolveDesktopUpdatesConfig,
+} from '../desktop/minnex-desktop.config.mjs'
 import {
   createDesktopUpdateManager,
   loadBakedUpdatePolicy,
@@ -30,6 +33,10 @@ import {
   buildDesktopUpdatePolicy,
   stageDesktopUpdatePolicy,
 } from '../scripts/desktop/stage-server-runtime.mjs'
+import {
+  AppUpdatesService,
+  recordRolledBackVersion,
+} from '../server/app-updates-service.mjs'
 import { NodeNetworkService, appendStudyAppParam } from '../server/node-network-service.mjs'
 import {
   authorizeStudyBoundaryRequest,
@@ -768,15 +775,41 @@ test('Track A: stageDesktopUpdatePolicy bakes Stage 0/1 policy and packaged buil
   const scratch = await mkdtemp(join(tmpdir(), 'minnex-study-asar-sim-'))
   context.after(() => rm(scratch, { recursive: true, force: true }))
 
-  // 1. Build-time policy resolution defaults to Stage 0 and switches cleanly to Stage 1 on env.
+  // 1. Build-time policy resolution defaults to Stage 0, switches cleanly to Stage 1 on env,
+  //    and strictly rejects non-HTTPS, credentialed, or cross-origin URL combinations.
   assert.equal(buildDesktopUpdatePolicy({}).stage, 0)
   assert.equal(buildDesktopUpdatePolicy({ MINNEX_RELEASE_STAGE: '0' }).stage, 0)
   assert.equal(buildDesktopUpdatePolicy({ MINNEX_RELEASE_STAGE: '1' }).stage, 1)
-  const customPolicy = buildDesktopUpdatePolicy({ MINNEX_UPDATE_FEED_URL: 'https://updates.example/study' })
+  const customPolicy = buildDesktopUpdatePolicy({
+    MINNEX_UPDATE_FEED_URL: 'https://updates.example/study',
+    MINNEX_UPDATE_REVOCATIONS_URL: 'https://updates.example/revocations.json',
+  })
   assert.equal(customPolicy.stage, 1)
   assert.equal(customPolicy.feedUrl, 'https://updates.example/study/minnex-update.json')
+  assert.equal(customPolicy.revocationsUrl, 'https://updates.example/revocations.json')
   assert.equal(customPolicy.timestampUrl, 'https://updates.example/study/timestamp.json')
+  assert.deepEqual(
+    resolveDesktopUpdatesConfig({
+      MINNEX_UPDATE_FEED_URL: 'https://updates.example/study',
+      MINNEX_UPDATE_REVOCATIONS_URL: 'https://updates.example/revocations.json',
+    }),
+    { url: 'https://updates.example/study' },
+  )
   assert.throws(() => buildDesktopUpdatePolicy({ MINNEX_RELEASE_STAGE: '2' }), /Invalid MINNEX_RELEASE_STAGE/)
+
+  const invalidPolicyEnvs = [
+    { MINNEX_UPDATE_FEED_URL: 'http://minnex.app/updates/study' },
+    { MINNEX_RELEASE_STAGE: '1', MINNEX_UPDATE_REVOCATIONS_URL: 'http://minnex.app/updates/revocations.json' },
+    { MINNEX_RELEASE_STAGE: '1', MINNEX_UPDATE_TIMESTAMP_URL: 'http://minnex.app/updates/study/timestamp.json' },
+    { MINNEX_UPDATE_FEED_URL: 'https://user:pass@minnex.app/updates/study' },
+    { MINNEX_UPDATE_FEED_URL: 'https://evil.example/updates/study' }, // cross-origin against default minnex.app revocations
+    { MINNEX_RELEASE_STAGE: '1', MINNEX_UPDATE_REVOCATIONS_URL: 'https://evil.example/revocations.json' },
+    { MINNEX_RELEASE_STAGE: '1', MINNEX_UPDATE_TIMESTAMP_URL: 'https://evil.example/timestamp.json' },
+  ]
+  for (const badEnv of invalidPolicyEnvs) {
+    assert.throws(() => buildDesktopUpdatePolicy(badEnv), /non-HTTPS|credentials|Cross-origin/i)
+    assert.throws(() => resolveDesktopUpdatesConfig(badEnv), /non-HTTPS|credentials|Cross-origin/i)
+  }
 
   // 2. builder.files AND asar.required MUST both contain src/update-policy.json and src/server-lifecycle.mjs.
   const releaseCfg = createDesktopReleaseConfig({})
@@ -801,6 +834,105 @@ test('Track A: stageDesktopUpdatePolicy bakes Stage 0/1 policy and packaged buil
 
   const lifecycleMod = await import(pathToFileURL(join(simSrcDir, 'server-lifecycle.mjs')).href)
   assert.equal(typeof lifecycleMod.createServerProcessLifecycle, 'function')
+})
+
+test('Track A: AppUpdatesService and recordRolledBackVersion preserve all minnex.updates/2 security fields and avoid clobbering updates.json in desktop bridge mode', async (context) => {
+  const scratch = await mkdtemp(join(tmpdir(), 'minnex-study-updates-v2-'))
+  context.after(() => rm(scratch, { recursive: true, force: true }))
+  const settingsFile = join(scratch, 'updates.json')
+  const seeded = {
+    schema: 'minnex.updates/2',
+    enabled: true,
+    channel: 'latest',
+    lastCheckedAt: '2027-01-02T12:00:00Z',
+    lastFeedSequence: 7,
+    lastFeedSha256: 'b'.repeat(64),
+    lastRevocationSequence: 3,
+    lastRevocationSha256: 'a'.repeat(64),
+    cachedRevokedKeyIds: ['release-2027-v1'],
+    cachedRevocationsVerifiedAt: '2027-01-02T12:00:00Z',
+    lastTimestampSequence: 11,
+    lastTimestampSha256: 'c'.repeat(64),
+    initialCheckSent: true,
+    rolledBackVersions: {},
+    pausedSurfaces: [
+      {
+        scope: 'network',
+        advisoryId: 'MINNEX-SA-2027-001',
+        requiredVersion: '0.9.3',
+        pausedAt: '2027-01-02T12:00:00Z',
+      },
+    ],
+  }
+  await writeFile(settingsFile, `${JSON.stringify(seeded, null, 2)}\n`, 'utf8')
+
+  // 1. recordRolledBackVersion must preserve all 6 anti-rollback/revocation/equivocation fields.
+  recordRolledBackVersion(scratch, '0.9.3', {
+    fromVersion: '0.9.2',
+    reason: 'Simulated rollback',
+    now: new Date('2027-01-02T13:00:00Z'),
+  })
+  const afterRollback = JSON.parse(await readFile(settingsFile, 'utf8'))
+  assert.deepEqual(afterRollback.cachedRevokedKeyIds, ['release-2027-v1'])
+  assert.equal(afterRollback.cachedRevocationsVerifiedAt, '2027-01-02T12:00:00Z')
+  assert.equal(afterRollback.lastRevocationSequence, 3)
+  assert.equal(afterRollback.lastRevocationSha256, 'a'.repeat(64))
+  assert.equal(afterRollback.lastFeedSequence, 7)
+  assert.equal(afterRollback.lastFeedSha256, 'b'.repeat(64))
+  assert.equal(afterRollback.lastTimestampSequence, 11)
+  assert.equal(afterRollback.lastTimestampSha256, 'c'.repeat(64))
+  assert.equal(afterRollback.rolledBackVersions['0.9.3']?.fromVersion, '0.9.2')
+
+  // 2. Standalone AppUpdatesService.updateSettings (no desktop bridge) preserves all security fields.
+  const standalone = new AppUpdatesService({
+    stateDir: scratch,
+    currentVersion: '0.9.2',
+    parentPort: null,
+    isOfflineOnly: async () => false,
+  })
+  await standalone.updateSettings({ enabled: false })
+  const afterStandalone = JSON.parse(await readFile(settingsFile, 'utf8'))
+  assert.equal(afterStandalone.enabled, false)
+  assert.deepEqual(afterStandalone.cachedRevokedKeyIds, ['release-2027-v1'])
+  assert.equal(afterStandalone.cachedRevocationsVerifiedAt, '2027-01-02T12:00:00Z')
+  assert.equal(afterStandalone.lastRevocationSha256, 'a'.repeat(64))
+  assert.equal(afterStandalone.lastFeedSha256, 'b'.repeat(64))
+  assert.equal(afterStandalone.lastTimestampSequence, 11)
+  assert.equal(afterStandalone.lastTimestampSha256, 'c'.repeat(64))
+
+  // 3. Desktop-bridged AppUpdatesService.updateSettings delegates directly to parentPort without clobbering disk first.
+  const bridgePort = new EventEmitter()
+  const bridgeMessages = []
+  bridgePort.postMessage = (msg) => {
+    bridgeMessages.push(msg)
+    if (msg?.type === 'app-updates:request' && msg.action === 'set-settings') {
+      queueMicrotask(() => {
+        bridgePort.emit('message', {
+          data: {
+            type: 'app-updates:response',
+            requestId: msg.requestId,
+            ok: true,
+            result: { settings: { channel: msg.payload.channel, enabled: true }, state: { status: 'idle' } },
+          },
+        })
+      })
+    }
+  }
+  const bridged = new AppUpdatesService({
+    stateDir: scratch,
+    currentVersion: '0.9.2',
+    parentPort: bridgePort,
+    isOfflineOnly: async () => false,
+  })
+  const bridgedSnap = await bridged.updateSettings({ channel: 'beta' })
+  assert.equal(bridgeMessages.length, 1)
+  assert.equal(bridgeMessages[0].action, 'set-settings')
+  assert.deepEqual(bridgeMessages[0].payload, { channel: 'beta' })
+  assert.equal(bridgedSnap.settings.channel, 'beta')
+  // On disk, server did NOT write channel: 'beta' ahead of the desktop controller!
+  const afterBridge = JSON.parse(await readFile(settingsFile, 'utf8'))
+  assert.equal(afterBridge.channel, 'latest')
+  assert.deepEqual(afterBridge.cachedRevokedKeyIds, ['release-2027-v1'])
 })
 
 test('Track A (Finding 5): whole-state rollback preserves pre-existing .restoring files, removes new extraneous paths, and recovers across 0.9.1 -> 0.9.2 -> 0.9.3', async (context) => {
@@ -941,33 +1073,73 @@ test('Track B (Findings 1-3): request-boundary enforces live sharing, HTTPS, edi
   assert.equal(editAllowed.ok, true)
   assert.equal(editAllowed.decision.scope, 'app:edit')
 
-  // 5. Canonicalized host-admin bypass attempts across trailing /, //, .., #fragment, %61, %2561 MUST ALL fail 403!
-  const bypassPaths = [
-    '/study/api/network/settings/',
-    '/study/api//network//settings',
-    '/study/api/library/../network/settings',
-    '/study/api/network/settings#fragment',
-    '/study/%61pi/network/settings',
-    '/study/%2561pi/network/settings',
-    '/study/api/%61pp-updates/settings',
-    '/study/api/%2561pp-updates/settings',
-    '/study/api/network/pair/inv_123/close/',
-    '/study/api/foo/../settings',
-    '/study/api/%2573ettings',
+  // 5. Canonicalized host-admin & surface bypass attempts across trailing /, //, .., #fragment, %61, %2561
+  //    MUST ALL fail 403 device_scope_forbidden for BOTH edit-grant AND view-only remote viewers!
+  const bypassCases = [
+    ['POST', '/study/api/network/settings/'],
+    ['POST', '/study/api//network//settings'],
+    ['POST', '/study/api/library/../network/settings'],
+    ['POST', '/study/api/network/settings#fragment'],
+    ['POST', '/study/%61pi/network/settings'],
+    ['POST', '/study/%2561pi/network/settings'],
+    ['POST', '/study/api/%61pp-updates/settings'],
+    ['POST', '/study/api/%2561pp-updates/settings'],
+    ['POST', '/study/api/network/pair/inv_123/close/'],
+    ['PUT', '/study/api/foo/../settings'],
+    ['PUT', '/study/api/%2573ettings'],
+    ['POST', '/study/api/v1/auth/code'],
+    ['GET', '/study/api/v1'],
+    ['GET', '/study/api/v1/openapi.json'],
+    ['GET', '/study/auth'],
+    ['GET', '/study/auth?code=abc'],
+    ['GET', '/study/api/local-packs/llm-backends?url=http://127.0.0.1:11434'],
+    ['POST', '/study/api/local-packs/import'],
+    ['POST', '/study/api/local-packs/preview'],
+    ['DELETE', '/study/api/local-packs/pack1'],
+    ['POST', '/study/api/catalogs'],
+    ['POST', '/study/api/resources/beowulf/offer-folder'],
+    ['POST', '/study/api/resources/beowulf/acquire'],
   ]
-  for (const rawUrl of bypassPaths) {
+  for (const [method, rawUrl] of bypassCases) {
     const rawSub = extractRawSubPath(rawUrl, '/study')
-    assert.equal(isHostAdminMutation('POST', rawSub), true, `isHostAdminMutation must block ${rawUrl}`)
-    const req = makeReq('POST', rawUrl)
-    const gw = resolveGatewayContext(req, { launchToken })
-    const decision = authorizeStudyBoundaryRequest(req, gw, {
-      shareState: { enabled: true, allowEdits: true, shareGeneration: 1 },
-      rawSubPath: rawSub,
-    })
-    assert.equal(decision.ok, false, `boundary must block ${rawUrl}`)
-    assert.equal(decision.problem.status, 403)
-    assert.equal(decision.problem.code, 'device_scope_forbidden')
+    assert.equal(isHostAdminMutation(method, rawSub), true, `isHostAdminMutation must block ${method} ${rawUrl}`)
+    for (const [grantMode, allowEdits] of [['edit', true], ['view', false]]) {
+      const req = makeReq(method, rawUrl, { 'x-minnex-gateway-grant-mode': grantMode })
+      const gw = resolveGatewayContext(req, { launchToken })
+      const decision = authorizeStudyBoundaryRequest(req, gw, {
+        shareState: { enabled: true, allowEdits, shareGeneration: 1 },
+        rawSubPath: rawSub,
+      })
+      assert.equal(decision.ok, false, `boundary must block ${method} ${rawUrl} (${grantMode})`)
+      assert.equal(decision.problem.status, 403)
+      assert.equal(decision.problem.code, 'device_scope_forbidden')
+    }
   }
+
+  // 6. GET /study/health stays allowed when sharing is ON, and legitimate %25 filenames pass cleanly,
+  //    while malformed percent sequences fail closed with 400 invalid_input.
+  const healthReq = makeReq('GET', '/study/health', { 'x-minnex-gateway-grant-mode': 'view' })
+  const healthDecision = authorizeStudyBoundaryRequest(healthReq, resolveGatewayContext(healthReq, { launchToken }), {
+    shareState: { enabled: true, allowEdits: false, shareGeneration: 1 },
+    rawSubPath: extractRawSubPath('/study/health', '/study'),
+  })
+  assert.equal(healthDecision.ok, true)
+
+  const percentNoteReq = makeReq('GET', '/study/api/notes/100%25-complete.md', { 'x-minnex-gateway-grant-mode': 'view' })
+  const percentDecision = authorizeStudyBoundaryRequest(percentNoteReq, resolveGatewayContext(percentNoteReq, { launchToken }), {
+    shareState: { enabled: true, allowEdits: false, shareGeneration: 1 },
+    rawSubPath: extractRawSubPath('/study/api/notes/100%25-complete.md', '/study'),
+  })
+  assert.equal(percentDecision.ok, true)
+
+  const malformedReq = makeReq('GET', '/study/api/notes/%ZZbad', { 'x-minnex-gateway-grant-mode': 'view' })
+  const malformedDecision = authorizeStudyBoundaryRequest(malformedReq, resolveGatewayContext(malformedReq, { launchToken }), {
+    shareState: { enabled: true, allowEdits: false, shareGeneration: 1 },
+    rawSubPath: extractRawSubPath('/study/api/notes/%ZZbad', '/study'),
+  })
+  assert.equal(malformedDecision.ok, false)
+  assert.equal(malformedDecision.problem.status, 400)
+  assert.equal(malformedDecision.problem.code, 'invalid_input')
 })
 
 test('Track B (Findings 1-3): NodeNetworkService scopes toggles to shareApps.study without disrupting acceptCompute/Photos, scopes invites, supports closeInvite, and preserves fragment #code=', async (context) => {
@@ -1119,6 +1291,22 @@ test('Track B (Findings 1-3): NodeNetworkService scopes toggles to shareApps.stu
   assert.equal(policyState.capabilities.acceptCompute.enabled, true)
   assert.equal(policyState.capabilities.shareApps['photos:lib_01'].enabled, true)
   assert.equal((await svc.getLiveStudyShareState()).enabled, false)
+
+  // Persistence failures must log and surface 500 share-state-persist-failed (never silently succeed).
+  const persistLogs = []
+  const failingPersistSvc = new NodeNetworkService({
+    appsDir: scratch,
+    socketPath,
+    log: (line) => persistLogs.push(line),
+    savePersistedShareState: async () => {
+      throw new Error('ENOSPC simulated disk full')
+    },
+  })
+  await assert.rejects(
+    () => failingPersistSvc.updateSettings({ enabled: true, allowEdits: true }),
+    (err) => err?.requestProblem?.status === 500 && err?.requestProblem?.code === 'share-state-persist-failed',
+  )
+  assert.ok(persistLogs.some((line) => line.includes('ENOSPC simulated disk full')))
 })
 
 test('Track B (Finding 1 live server E2E): disabling shareApps.study on Node immediately blocks loopback remoteViewer while local desktop keeps working', async (context) => {
@@ -1153,10 +1341,37 @@ test('Track B (Finding 1 live server E2E): disabling shareApps.study on Node imm
   const nodeSocket = process.platform === 'win32'
     ? `\\\\.\\pipe\\minnex-study-live-f1-${randomUUID()}`
     : join(scratchRoot, 'node.sock')
-  const mockNode = createHttpServer((req, res) => {
-    const text = JSON.stringify(policy)
-    res.writeHead(200, { 'content-type': 'application/json', 'content-length': Buffer.byteLength(text) })
-    res.end(text)
+  const mockNode = createHttpServer(async (req, res) => {
+    const reqUrl = new URL(req.url ?? '/', 'http://localhost')
+    const chunks = []
+    for await (const chunk of req) chunks.push(chunk)
+    const body = chunks.length ? JSON.parse(Buffer.concat(chunks).toString('utf8')) : null
+    const send = (status, data) => {
+      const text = JSON.stringify(data)
+      res.writeHead(status, { 'content-type': 'application/json', 'content-length': Buffer.byteLength(text) })
+      res.end(text)
+    }
+    if (req.method === 'PUT' && reqUrl.pathname === '/v1/network/policy' && body) {
+      Object.assign(policy, body)
+      return send(200, policy)
+    }
+    if (req.method === 'GET' && reqUrl.pathname === '/v1/network/status') {
+      return send(200, {
+        enabled: policy.capabilities.shareApps.study.enabled,
+        listening: true,
+        port: 14443,
+        gatewayUrl: 'https://desk.ts.net:14443',
+        computerName: 'Desk',
+        tlsMode: 'tailscale',
+        trustedByDefault: true,
+        tailscaleEnabled: false,
+        tailscaleOnly: false,
+        requireHttps: true,
+      })
+    }
+    if (req.method === 'GET' && reqUrl.pathname === '/v1/network/pair') return send(200, { active: false, addresses: [] })
+    if (req.method === 'GET' && reqUrl.pathname === '/v1/network/devices') return send(200, { devices: [] })
+    return send(200, policy)
   })
   await new Promise((r) => mockNode.listen(nodeSocket, r))
 
@@ -1259,9 +1474,12 @@ test('Track B (Finding 1 live server E2E): disabling shareApps.study on Node imm
   assert.equal(rawBypass.status, 403)
   assert.equal(rawBypass.body.error.code, 'device_scope_forbidden')
 
-  // Host-only preferences (offlineOnly, surfaces.*, network.*) cannot be tampered via PUT /api/preferences by remoteViewer!
+  // Host-only preferences (offlineOnly, autoUpdate, automaticUpdates, surfaces.*, network.*)
+  // cannot be tampered via PUT /api/preferences by remoteViewer!
   for (const forbiddenPref of [
     { values: { offlineOnly: true } },
+    { values: { autoUpdate: false } },
+    { values: { automaticUpdates: false } },
     { values: { 'surfaces.mcp.permissions': '["*"]' } },
     { values: { 'network.shareStudyEnabled': 'true' } },
   ]) {
@@ -1279,9 +1497,82 @@ test('Track B (Finding 1 live server E2E): disabling shareApps.study on Node imm
     assert.equal((await prefRes.json()).error.code, 'device_scope_forbidden')
   }
 
-  // Local desktop session stays 200 OK even when Study sharing is OFF again!
+  // Host-local surface & pack/catalog/resource admin routes MUST return 403 device_scope_forbidden
+  // for remoteViewer (both edit and view-only grants), while GET /study/health stays 200 when sharing is ON!
+  const healthOk = await fetch(`${baseUrl}/study/health`, { headers: viewerHeaders })
+  assert.equal(healthOk.status, 200)
+  assert.equal((await healthOk.json()).status, 'ok')
+
+  const editViewerHeaders = {
+    ...viewerHeaders,
+    'x-minnex-gateway-grant-mode': 'edit',
+    origin: 'https://desk.ts.net:14443',
+    'content-type': 'application/json',
+  }
+  const liveForbiddenRequests = [
+    ['POST', '/study/api/v1/auth/code', editViewerHeaders, '{}'],
+    ['GET', '/study/api/v1', viewerHeaders, undefined],
+    ['GET', '/study/auth?code=fake-code', viewerHeaders, undefined],
+    ['GET', '/study/api/local-packs/llm-backends?url=http://127.0.0.1:11434', viewerHeaders, undefined],
+    ['POST', '/study/api/local-packs/import', editViewerHeaders, JSON.stringify({ folderPath: '/tmp' })],
+    ['POST', '/study/api/local-packs/preview', editViewerHeaders, JSON.stringify({ folderPath: '/tmp' })],
+    ['POST', '/study/api/catalogs', editViewerHeaders, JSON.stringify({ url: 'https://example.invalid/catalog.json' })],
+    ['POST', '/study/api/resources/beowulf/offer-folder', editViewerHeaders, JSON.stringify({ folder: '/tmp' })],
+  ]
+  for (const [method, pathUrl, headers, body] of liveForbiddenRequests) {
+    const res = await fetch(`${baseUrl}${pathUrl}`, { method, headers, ...(body !== undefined ? { body } : {}) })
+    assert.equal(res.status, 403, `live server must block remoteViewer ${method} ${pathUrl}`)
+    assert.equal((await res.json()).error.code, 'device_scope_forbidden')
+  }
+
+  // View-only remoteViewer (with allowEdits: false) hitting host-admin routes gets device_scope_forbidden (not app_edit_disabled).
+  policy.capabilities.shareApps.study.allowEdits = false
+  for (const [method, pathUrl, body] of [
+    ['POST', '/study/api/network/pair/inv_123/close', '{}'],
+    ['PUT', '/study/api/settings', JSON.stringify({ values: {} })],
+  ]) {
+    const res = await fetch(`${baseUrl}${pathUrl}`, {
+      method,
+      headers: {
+        ...viewerHeaders,
+        'x-minnex-gateway-grant-mode': 'view',
+        origin: 'https://desk.ts.net:14443',
+        'content-type': 'application/json',
+      },
+      body,
+    })
+    assert.equal(res.status, 403, `view-only remoteViewer must get 403 on ${method} ${pathUrl}`)
+    assert.equal((await res.json()).error.code, 'device_scope_forbidden')
+  }
+
+  // Local desktop PUT /api/network/settings persists <state>/network-share.json with mode 0600 (no silent failure!).
+  const saveSettingsRes = await fetch(`${baseUrl}/api/network/settings`, {
+    method: 'PUT',
+    headers: {
+      cookie,
+      origin: baseUrl,
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({ enabled: true, allowEdits: true }),
+  })
+  assert.equal(saveSettingsRes.status, 200)
+  const shareStatePath = join(folders.state, 'network-share.json')
+  assert.equal(existsSync(shareStatePath), true, 'network-share.json must be persisted on disk')
+  const persistedShareJson = JSON.parse(await readFile(shareStatePath, 'utf8'))
+  assert.equal(persistedShareJson.format, 'minnex.study.network-share/1')
+  assert.equal(persistedShareJson.enabled, true)
+  assert.equal(persistedShareJson.allowEdits, true)
+  if (process.platform !== 'win32') {
+    const shareStat = await stat(shareStatePath)
+    assert.equal(shareStat.mode & 0o777, 0o600, 'network-share.json must have 0600 permissions')
+  }
+
+  // Local desktop session stays 200 OK and GET /study/health is blocked with app_sharing_disabled when Study sharing is OFF!
   policy.capabilities.shareApps.study.enabled = false
   assert.equal((await fetch(`${baseUrl}/api/resources`, { headers: { cookie } })).status, 200)
+  const healthOff = await fetch(`${baseUrl}/study/health`, { headers: viewerHeaders })
+  assert.equal(healthOff.status, 403)
+  assert.equal((await healthOff.json()).error.code, 'app_sharing_disabled')
 })
 
 // =========================================================================================
@@ -1435,4 +1726,125 @@ test('Track B (Finding 9): stale late exit from a superseded child never clears 
   newChild.emit('exit', 2)
   assert.equal(lifecycle.getActiveServer(), null)
   assert.deepEqual(crashes, [{ child: 'new', code: 2 }])
+})
+
+test('Track B (Finding 9 + before-quit & installUpdate disarm latching): unconfirmed server stop permanently disarms autoInstallOnAppQuit across two-pass before-quit and installUpdate', async (context) => {
+  const scratch = await mkdtemp(join(tmpdir(), 'minnex-study-quit-disarm-'))
+  context.after(() => rm(scratch, { recursive: true, force: true }))
+
+  const now = new Date('2027-01-02T12:00:00Z')
+  const stagedPath = join(scratch, 'Minnex.Study-0.9.3-linux-x64.AppImage')
+  const fixture = makeSignedUpdateFixture({ now, targetVersion: '0.9.3', category: 'recommended' })
+  await writeFile(stagedPath, fixture.artifactBytes)
+
+  // Case 1: Two-pass Electron before-quit sequence with a hung server child (mirrors desktop/src/main.mjs).
+  const timers = makeFakeTimerHarness()
+  const lifecycle = createServerProcessLifecycle({
+    graceTimeoutMs: 5_000,
+    killConfirmTimeoutMs: 5_000,
+    setTimer: timers.setTimer,
+    clearTimer: timers.clearTimer,
+  })
+  const hungChild = makeFakeUtilityChild()
+  lifecycle.attach(hungChild)
+
+  const quitUpdater = makeFakeUpdater({ providerVersion: '0.9.3', stagedFilePath: stagedPath })
+  const quitMgr = createDesktopUpdateManager({
+    desktopApi: realDesktopApi,
+    policy: fixture.stage1Policy,
+    updater: quitUpdater,
+    stateDir: join(scratch, 'state-quit'),
+    currentVersion: '0.9.2',
+    packaged: true,
+    platform: 'linux',
+    arch: 'x64',
+    exePath: join(scratch, 'active.AppImage'),
+    env: { APPIMAGE: join(scratch, 'active.AppImage') },
+    trustAnchors: fixture.trustAnchors,
+    fetchImpl: fixture.makeFetch([]),
+    now: () => now,
+  })
+  await quitMgr.checkNow({ userInitiated: true })
+  assert.equal(quitUpdater.autoInstallOnAppQuit, true, 'verified recommended update starts armed before quit')
+
+  let quitReady = false
+  let serverStopUnconfirmedOnQuit = false
+  let secondPassCompleted = false
+  const runBeforeQuit = () => {
+    let prevented = false
+    quitMgr.stop()
+    if (quitReady) {
+      if (serverStopUnconfirmedOnQuit) quitMgr.disarmAutoInstall()
+      else quitMgr.handleBeforeQuit()
+      secondPassCompleted = true
+      return { prevented }
+    }
+    if (!lifecycle.hasActiveServer()) {
+      quitMgr.handleBeforeQuit()
+      return { prevented }
+    }
+    prevented = true
+    const done = lifecycle.stopServer()
+      .then((result) => {
+        if (!result.stopped) {
+          serverStopUnconfirmedOnQuit = true
+          quitMgr.disarmAutoInstall()
+        } else {
+          quitMgr.handleBeforeQuit()
+        }
+      })
+      .finally(() => {
+        quitReady = true
+        runBeforeQuit()
+      })
+    return { prevented, done }
+  }
+
+  const pass1 = runBeforeQuit()
+  assert.equal(pass1.prevented, true)
+  await timers.fireNext() // grace timeout
+  await timers.fireNext() // kill confirmation timeout -> { stopped: false, code: 'server_stop_unconfirmed' }
+  await pass1.done
+  assert.equal(secondPassCompleted, true)
+  assert.equal(serverStopUnconfirmedOnQuit, true)
+  assert.equal(quitUpdater.autoInstallOnAppQuit, false, 'second before-quit pass must never re-arm autoInstallOnAppQuit')
+  // Even a subsequent direct handleBeforeQuit() call MUST stay latched disarmed!
+  const lateReverify = quitMgr.handleBeforeQuit()
+  assert.deepEqual(lateReverify, { allowAutoInstall: false, reason: 'server_stop_unconfirmed' })
+  assert.equal(quitUpdater.autoInstallOnAppQuit, false)
+
+  // Case 2: installUpdate() hitting server_stop_unconfirmed on a verified RECOMMENDED update disarms & latches!
+  const recUpdater = makeFakeUpdater({ providerVersion: '0.9.3', stagedFilePath: stagedPath })
+  const recMgr = createDesktopUpdateManager({
+    desktopApi: realDesktopApi,
+    policy: fixture.stage1Policy,
+    updater: recUpdater,
+    stateDir: join(scratch, 'state-rec'),
+    currentVersion: '0.9.2',
+    packaged: true,
+    platform: 'linux',
+    arch: 'x64',
+    exePath: join(scratch, 'active2.AppImage'),
+    env: { APPIMAGE: join(scratch, 'active2.AppImage') },
+    trustAnchors: fixture.trustAnchors,
+    fetchImpl: fixture.makeFetch([]),
+    beforeInstall: async () => {
+      const err = new Error('Server exit unconfirmed')
+      err.code = SERVER_STOP_UNCONFIRMED_CODE
+      throw err
+    },
+    now: () => now,
+  })
+  await recMgr.checkNow({ userInitiated: true })
+  assert.equal(recUpdater.autoInstallOnAppQuit, true)
+  await assert.rejects(() => recMgr.installUpdate(), (err) => err?.code === SERVER_STOP_UNCONFIRMED_CODE)
+  assert.equal(recUpdater.calls.quitAndInstall, 0)
+  assert.equal(recUpdater.autoInstallOnAppQuit, false, 'failed installUpdate must immediately disarm autoInstallOnAppQuit')
+  assert.deepEqual(recMgr.handleBeforeQuit(), { allowAutoInstall: false, reason: 'server_stop_unconfirmed' })
+  assert.equal(recUpdater.autoInstallOnAppQuit, false)
+
+  // Case 3: Verify desktop/src/main.mjs keeps the two-pass guard intact.
+  const mainSource = await readFile(join(REPO_ROOT, 'desktop', 'src', 'main.mjs'), 'utf8')
+  assert.match(mainSource, /let serverStopUnconfirmedOnQuit = false/)
+  assert.match(mainSource, /if \(quitReady\)\s*\{\s*if \(serverStopUnconfirmedOnQuit\)\s*\{\s*updateManager\?\.disarmAutoInstall\(\)/s)
 })

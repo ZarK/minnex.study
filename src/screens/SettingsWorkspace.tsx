@@ -302,6 +302,7 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
   const [busyAction, setBusyAction] = useState<string | null>(null)
 
   const [computerNameDraft, setComputerNameDraft] = useState('')
+  const [inviteUsageMode, setInviteUsageMode] = useState<'single_use' | 'multi_device_window'>('single_use')
   const [selectedAddress, setSelectedAddress] = useState('')
   const [nowMs, setNowMs] = useState(() => Date.now())
   const [copiedLink, setCopiedLink] = useState(false)
@@ -413,12 +414,13 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
     }
   }
 
-  const handleCreatePairing = async () => {
+  const handleCreatePairing = async (modeOverride?: 'single_use' | 'multi_device_window') => {
     if (busyAction) return
     setBusyAction('pair-create')
     setError(null)
     try {
-      const session = await createPairingSession()
+      const mode = modeOverride ?? inviteUsageMode
+      const session = await createPairingSession({ usageMode: mode })
       setNowMs(Date.now())
       setSelectedAddress(session.addresses[0]?.address ?? '')
       setStatus((current) =>
@@ -731,6 +733,11 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
                     <p className="text-style-body font-medium text-study-ink">Scan QR code or open link</p>
+                    <Badge tone="neutral" data-testid="pairing-usage-mode">
+                      {activePairing.usageMode === 'multi_device_window'
+                        ? 'Multiple devices until closed'
+                        : 'One device'}
+                    </Badge>
                     {pairingOptions.length > 1 ? (
                       <fieldset
                         aria-label="Pairing address"
@@ -801,6 +808,12 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
                   </div>
                 ) : null}
 
+                <p className="text-style-meta text-pretty text-study-muted">
+                  {activePairing.usageMode === 'multi_device_window'
+                    ? 'Multiple devices can join until you close this code.'
+                    : 'Closes automatically after one device joins.'}
+                </p>
+
                 <div className="flex flex-wrap items-center gap-2">
                   <Button
                     tone="secondary"
@@ -808,13 +821,17 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
                     disabled={busyAction !== null}
                     onClick={() => void handleClosePairing()}
                   >
-                    {busyAction === 'pair-close' ? 'Closing\u2026' : 'Close pairing window'}
+                    {busyAction === 'pair-close'
+                      ? 'Closing\u2026'
+                      : activePairing.usageMode === 'multi_device_window'
+                        ? 'Close pairing window'
+                        : 'Close invite'}
                   </Button>
                   <Button
                     tone="ghost"
                     size="compact"
                     disabled={busyAction !== null}
-                    onClick={() => void handleCreatePairing()}
+                    onClick={() => void handleCreatePairing(activePairing.usageMode)}
                   >
                     {busyAction === 'pair-create' ? 'Refreshing\u2026' : 'New code'}
                   </Button>
@@ -822,22 +839,56 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
               </div>
             </div>
           ) : (
-            <div className="flex flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
-              <div className="grid gap-0.5">
-                <p className="text-style-body font-medium text-study-ink">Connect another device</p>
-                <p className="text-style-meta text-pretty">
-                  Create a temporary QR code and 10-minute access link to open Study on a phone, tablet, or browser.
-                </p>
+            <div className="grid gap-3 px-4 py-3.5">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div className="grid gap-0.5">
+                  <p className="text-style-body font-medium text-study-ink">Connect another device</p>
+                  <p className="text-style-meta text-pretty">
+                    Create a temporary HTTPS QR code and 10-minute access link scoped to Minnex Study.
+                  </p>
+                </div>
+                <Button
+                  tone="primary"
+                  size="compact"
+                  className="shrink-0"
+                  disabled={busyAction !== null}
+                  onClick={() => void handleCreatePairing()}
+                >
+                  {busyAction === 'pair-create' ? 'Creating\u2026' : 'Create pairing QR code'}
+                </Button>
               </div>
-              <Button
-                tone="primary"
-                size="compact"
-                className="shrink-0"
-                disabled={busyAction !== null}
-                onClick={() => void handleCreatePairing()}
+              <fieldset
+                aria-label="Invite mode"
+                data-testid="pairing-usage-mode-selector"
+                className="m-0 flex flex-wrap gap-2 border-0 p-0"
               >
-                {busyAction === 'pair-create' ? 'Creating\u2026' : 'Create pairing QR code'}
-              </Button>
+                <button
+                  type="button"
+                  aria-pressed={inviteUsageMode === 'single_use'}
+                  onClick={() => setInviteUsageMode('single_use')}
+                  className={mergeClassNames(
+                    'min-h-8 rounded-lg px-3 py-1 text-style-meta font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                    inviteUsageMode === 'single_use'
+                      ? 'bg-study-accent-soft text-study-accent-text inset-ring inset-ring-study-accent/25'
+                      : 'bg-study-elevated text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                  )}
+                >
+                  One device
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={inviteUsageMode === 'multi_device_window'}
+                  onClick={() => setInviteUsageMode('multi_device_window')}
+                  className={mergeClassNames(
+                    'min-h-8 rounded-lg px-3 py-1 text-style-meta font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-study-accent',
+                    inviteUsageMode === 'multi_device_window'
+                      ? 'bg-study-accent-soft text-study-accent-text inset-ring inset-ring-study-accent/25'
+                      : 'bg-study-elevated text-study-muted inset-ring inset-ring-study-ink/10 hover:text-study-ink',
+                  )}
+                >
+                  Multiple devices until closed
+                </button>
+              </fieldset>
             </div>
           )}
         </div>
