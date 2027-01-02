@@ -85,8 +85,19 @@ test('toSafeSvgDataUrl encodes valid QR SVG and rejects unsafe markup', () => {
 })
 
 test('network helpers format codes, countdowns, studyPairUrl, addresses, and Tailscale support', () => {
-  assert.equal(appendStudyAppParam('https://my-mac.ts.net:34500/pair?code=ABCDEFGH'), 'https://my-mac.ts.net:34500/pair?code=ABCDEFGH&app=study')
-  assert.equal(appendStudyAppParam('https://my-mac.ts.net:34500/pair?code=ABCDEFGH&app=study'), 'https://my-mac.ts.net:34500/pair?code=ABCDEFGH&app=study')
+  assert.equal(
+    appendStudyAppParam('https://my-mac.ts.net:34500/pair?invite=inv_0123456789abcdef#code=ABCDEFGH'),
+    'https://my-mac.ts.net:34500/pair?app=study&invite=inv_0123456789abcdef#code=ABCDEFGH',
+  )
+  assert.equal(
+    appendStudyAppParam('https://my-mac.ts.net:34500/pair?code=ABCDEFGH'),
+    'https://my-mac.ts.net:34500/pair?app=study#code=ABCDEFGH',
+  )
+  assert.equal(
+    appendStudyAppParam('https://my-mac.ts.net:34500/pair?app=study&invite=inv_01#code=ABCDEFGH'),
+    'https://my-mac.ts.net:34500/pair?app=study&invite=inv_01#code=ABCDEFGH',
+  )
+  assert.equal(appendStudyAppParam('http://192.168.1.20:34501/pair?code=ABCDEFGH'), '')
   assert.equal(formatPairingCode('abcdefgh'), 'ABCD-EFGH')
   assert.equal(formatPairingCode('ABCD-EFGH'), 'ABCD-EFGH')
   assert.equal(formatCountdown(599), '9:59')
@@ -180,28 +191,32 @@ test('network-api routes every endpoint through apiUrl under both / and /study/'
         fetch: async (url, init) => {
           calls.push([init.method, url])
           return fakeResponse({
+            inviteId: 'inv_0123456789abcdef',
+            usageMode: 'single_use',
             code: 'ABCDEFGH',
             expiresAt: '2026-12-26T08:00:00Z',
-            pairUrl: 'https://study-desk.ts.net:34500/pair?code=ABCDEFGH',
+            pairUrl: 'https://study-desk.ts.net:34500/pair?invite=inv_0123456789abcdef#code=ABCDEFGH',
             qrSvg: sampleQr,
             addresses: [
               {
                 address: '192.168.1.20',
                 kind: 'lan',
                 label: 'Local Wi-Fi',
-                pairUrl: 'https://192.168.1.20:34500/pair?code=ABCDEFGH',
-                studyPairUrl: 'https://192.168.1.20:34500/pair?code=ABCDEFGH&app=study',
+                pairUrl: 'https://192.168.1.20:34500/pair?invite=inv_0123456789abcdef#code=ABCDEFGH',
+                studyPairUrl: 'https://192.168.1.20:34500/pair?app=study&invite=inv_0123456789abcdef#code=ABCDEFGH',
                 viewerPairUrl: 'http://192.168.1.20:34501/pair?code=ABCDEFGH',
-                studyViewerPairUrl: 'http://192.168.1.20:34501/pair?code=ABCDEFGH&app=study',
-                viewerQrSvg: sampleQr,
+                qrSvg: sampleQr,
               },
             ],
           })
         },
       })
       assert.equal(session.formattedCode, 'ABCD-EFGH')
-      assert.equal(session.studyPairUrl, 'https://study-desk.ts.net:34500/pair?code=ABCDEFGH&app=study')
-      assert.equal(session.addresses[0].studyPairUrl, 'http://192.168.1.20:34501/pair?code=ABCDEFGH&app=study')
+      assert.equal(session.inviteId, 'inv_0123456789abcdef')
+      assert.equal(session.usageMode, 'single_use')
+      assert.equal(session.requireHttps, true)
+      assert.equal(session.studyPairUrl, 'https://study-desk.ts.net:34500/pair?app=study&invite=inv_0123456789abcdef#code=ABCDEFGH')
+      assert.equal(session.addresses[0].studyPairUrl, 'https://192.168.1.20:34500/pair?app=study&invite=inv_0123456789abcdef#code=ABCDEFGH')
 
       await closePairingSession({
         fetch: async (url, init) => {

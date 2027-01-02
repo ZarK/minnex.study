@@ -11,19 +11,25 @@ import {
   DEFAULT_REVOCATIONS_URL,
   FOLDER_PICKER_CHANNEL,
   SHELL_SCHEME,
+  UPDATE_INTERVAL_MS,
+  UPDATE_JITTER_MAX_MS,
   UpdateController,
   aboutPageHtml,
   assertOutsideInstall,
+  authorizeSignedDesktopUpdate,
   clearPendingMigrationUpdate,
   crashPageHtml,
   defaultSignedFeedManifestUrl,
+  defaultTimestampUrl,
   defaultUpdateFeed,
   handlePickFolderRequest,
   isAllowedAppUrl,
   isAllowedExternalUrl,
   macPrevFallbackPath,
+  mergePersistedPausedSurfaces,
   packagedInstallDirectory,
   parseNotices,
+  parseUpdatePolicy,
   prevBinaryPath,
   prunePrevBinary,
   readPendingMigrationUpdate,
@@ -32,8 +38,10 @@ import {
   restorePrevBinary,
   retainPrevBinary,
   updateSupport,
+  verifyDownloadedArtifact,
   verifyFeed,
   verifyRevocationList,
+  verifyUpdateTimestamp,
   writePendingMigrationUpdate,
   writeUpdateStateFile,
 } from '@tjalve/minnex-desktop'
@@ -43,9 +51,10 @@ import {
   uninstallServices,
 } from '@tjalve/minnex-desktop/build'
 
-import { createDesktopUpdateManager } from './app-updates-manager.mjs'
+import { createDesktopUpdateManager, loadBakedUpdatePolicy } from './app-updates-manager.mjs'
 import { buildServerEnvironment, studyElectronPaths, studyFolders } from './application-home.mjs'
 import { createReadyLineReader } from './ready-line.mjs'
+import { SERVER_STOP_UNCONFIRMED_CODE, createServerProcessLifecycle } from './server-lifecycle.mjs'
 import {
   SMOKE_EXPECT_ENV,
   createSmokeEventHandler,
@@ -255,7 +264,7 @@ function bootDesktopShell() {
 
   let mainWindow = null
   let aboutWindow = null
-  let serverProcess = null
+  const serverLifecycle = createServerProcessLifecycle({ log })
   let shuttingDown = false
   let quitReady = false
   let firstShow = true
@@ -269,11 +278,17 @@ function bootDesktopShell() {
   const desktopUpdateApi = {
     COMPILED_COLD_ROOT_KEYS,
     DEFAULT_REVOCATIONS_URL,
+    UPDATE_INTERVAL_MS,
+    UPDATE_JITTER_MAX_MS,
     UpdateController,
+    authorizeSignedDesktopUpdate,
     clearPendingMigrationUpdate,
     defaultSignedFeedManifestUrl,
+    defaultTimestampUrl,
     defaultUpdateFeed,
     macPrevFallbackPath,
+    mergePersistedPausedSurfaces,
+    parseUpdatePolicy,
     prevBinaryPath,
     prunePrevBinary,
     readPendingMigrationUpdate,
@@ -282,8 +297,10 @@ function bootDesktopShell() {
     restorePrevBinary,
     retainPrevBinary,
     updateSupport,
+    verifyDownloadedArtifact,
     verifyFeed,
     verifyRevocationList,
+    verifyUpdateTimestamp,
     writePendingMigrationUpdate,
     writeUpdateStateFile,
   }
@@ -302,6 +319,7 @@ function bootDesktopShell() {
   }
 
   async function initUpdateManager() {
+    const bakedPolicy = loadBakedUpdatePolicy({ desktopApi: desktopUpdateApi })
     let updater = null
     if (app.isPackaged && !smoke) {
       try {
@@ -313,6 +331,7 @@ function bootDesktopShell() {
     }
     updateManager = createDesktopUpdateManager({
       desktopApi: desktopUpdateApi,
+      policy: bakedPolicy,
       updater,
       stateDir: folders.state,
       currentVersion: app.getVersion(),
@@ -324,7 +343,15 @@ function bootDesktopShell() {
       macSigned: detectMacDeveloperIdSigned(),
       beforeInstall: async () => {
         shuttingDown = true
-        await stopServer()
+        const stopResult = await stopServer()
+        if (!stopResult.stopped) {
+          shuttingDown = false
+          const error = new Error(
+            stopResult.message || 'The study server did not stop cleanly. Quit Minnex Study before installing updates.',
+          )
+          error.code = stopResult.code ?? SERVER_STOP_UNCONFIRMED_CODE
+          throw error
+        }
       },
       relaunchPrevious: () => {
         app.relaunch()
@@ -333,7 +360,7 @@ function bootDesktopShell() {
       log: (line) => log(`updates: ${line}`),
       onStateChange: (snapshot) => {
         try {
-          serverProcess?.postMessage({ type: 'app-updates:state', snapshot })
+          serverLifecycle.getActiveServer()?.postMessage({ type: 'app-updates:state', snapshot })
         } catch {
           // Server may not be attached yet.
         }
@@ -402,14 +429,22 @@ function bootDesktopShell() {
       clearTimeout(prevPruneTimer)
       prevPruneTimer = null
     }
+    updateManager?.handleBeforeQuit()
     updateManager?.stop()
-    if (quitReady || !serverProcess) return
+    if (quitReady || !serverLifecycle.hasActiveServer()) return
     event.preventDefault()
     log('Stopping the study server.')
-    void stopServer().finally(() => {
-      quitReady = true
-      app.quit()
-    })
+    void stopServer()
+      .then((result) => {
+        if (!result.stopped) {
+          log(`Study server exit remained unconfirmed on quit (${result.code}); disarming auto-install on quit.`)
+          updateManager?.disarmAutoInstall()
+        }
+      })
+      .finally(() => {
+        quitReady = true
+        app.quit()
+      })
   })
 
   app.on('window-all-closed', () => {
@@ -664,7 +699,13 @@ function bootDesktopShell() {
     restarting = (async () => {
       readyAnnouncement = null
       crashHtml = ''
-      await stopServer()
+      const stopResult = await stopServer()
+      if (!stopResult.stopped) {
+        const reason = stopResult.message
+          || 'The previous study server is still shutting down. Wait a moment or quit and reopen Minnex Study.'
+        await showCrash(reason, null, lastTail)
+        return
+      }
       if (mainWindow && !mainWindow.isDestroyed()) {
         await mainWindow.loadURL(STARTING_URL).catch(() => undefined)
       }
@@ -692,7 +733,7 @@ function bootDesktopShell() {
       stdio: 'pipe',
       env: buildServerEnvironment({ env: process.env }),
     })
-    serverProcess = child
+    let announced = false
     const reader = createReadyLineReader({
       onLine: (line) => {
         log(`server stdout: ${line}`)
@@ -708,20 +749,26 @@ function bootDesktopShell() {
         return lastTail
       }
       const timer = setTimeout(() => {
-        child.off('exit', onExit)
         captureTail()
         void stopServer()
         rejectReady(new Error('The study server did not announce a loopback ready URL.'))
       }, smoke ? 180_000 : READY_TIMEOUT_MS)
-      const onExit = (code) => {
-        clearTimeout(timer)
-        if (serverProcess === child) serverProcess = null
-        captureTail()
-        if (shuttingDown) return
-        const reason = errors.trim() || `The study server exited before it was ready (${code ?? 'unknown'}).`
-        rejectReady(Object.assign(new Error(reason), { exitCode: code }))
-      }
-      child.once('exit', onExit)
+
+      serverLifecycle.attach(child, {
+        onUnexpectedExit: (code) => {
+          clearTimeout(timer)
+          captureTail()
+          if (shuttingDown) return
+          if (!announced) {
+            const reason = errors.trim() || `The study server exited before it was ready (${code ?? 'unknown'}).`
+            rejectReady(Object.assign(new Error(reason), { exitCode: code }))
+            return
+          }
+          if (restarting) return
+          void showCrash(`The ${PRODUCT_NAME} server stopped unexpectedly.`, code, lastTail)
+        },
+      })
+
       child.on('message', (message) => {
         if (!message || typeof message !== 'object') return
         if (message.type === 'page-cookie' && typeof message.name === 'string' && typeof message.value === 'string') {
@@ -758,7 +805,7 @@ function bootDesktopShell() {
                 if (typeof message.payload?.offlineOnly === 'boolean') {
                   updateManager.setOfflineOnly(message.payload.offlineOnly)
                 }
-                return updateManager.checkNow()
+                return updateManager.checkNow({ userInitiated: true })
               case 'install':
                 return updateManager.installUpdate()
               case 'restore-prev':
@@ -769,7 +816,7 @@ function bootDesktopShell() {
           }
           runAction().then(
             (result) => reply({ ok: true, result }),
-            (error) => reply({ ok: false, status: 400, code: 'update-error', error: error instanceof Error ? error.message : String(error) }),
+            (error) => reply({ ok: false, status: 400, code: error?.code ?? 'update-error', error: error instanceof Error ? error.message : String(error) }),
           )
         }
       })
@@ -792,51 +839,16 @@ function bootDesktopShell() {
         if (!app.isPackaged) process.stderr.write(chunk)
       })
       function announce() {
+        if (announced) return
+        announced = true
         clearTimeout(timer)
-        child.off('exit', onExit)
-        child.once('exit', (code) => {
-          if (serverProcess === child) serverProcess = null
-          captureTail()
-          if (shuttingDown || restarting) return
-          void showCrash(`The ${PRODUCT_NAME} server stopped unexpectedly.`, code, lastTail)
-        })
         resolveReady({ ...ready, cookie })
       }
     })
   }
 
   function stopServer() {
-    const child = serverProcess
-    if (!child) return Promise.resolve()
-    serverProcess = null
-    return new Promise((resolveStopped) => {
-      let settled = false
-      const finish = () => {
-        if (settled) return
-        settled = true
-        clearTimeout(timer)
-        resolveStopped()
-      }
-      const timer = setTimeout(() => {
-        try {
-          child.kill()
-        } catch {
-          // Process may have already exited.
-        }
-        finish()
-      }, 5_000)
-      child.once('exit', finish)
-      try {
-        child.postMessage({ type: 'stop' })
-      } catch {
-        try {
-          child.kill()
-        } catch {
-          // Process may have already exited.
-        }
-        finish()
-      }
-    })
+    return serverLifecycle.stopServer()
   }
 
   app.whenReady().then(async () => {

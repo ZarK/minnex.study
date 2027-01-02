@@ -264,6 +264,8 @@ export function createDesktopReleaseConfig(
       maintainer: 'Tjalve Aarflot <tjalve.github@proton.me>',
       files: [
         'src/**/*.mjs',
+        'src/server-lifecycle.mjs',
+        'src/update-policy.json',
         'package.json',
         'icons/icon.ico',
         'icons/icon.png',
@@ -281,6 +283,8 @@ export function createDesktopReleaseConfig(
         'src/app-updates-manager.mjs',
         'src/application-home.mjs',
         'src/ready-line.mjs',
+        'src/server-lifecycle.mjs',
+        'src/update-policy.json',
         'node_modules/@tjalve/minnex-desktop/assets/shell-preload.cjs',
       ],
       forbiddenPrefixes: ['build/', 'release/', 'packaged/', '.cache/'],

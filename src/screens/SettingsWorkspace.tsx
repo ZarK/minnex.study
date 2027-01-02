@@ -13,6 +13,7 @@ import { mergeClassNames } from '../components/merge-class-names'
 import { Badge, Button, Chip, Disclosure, SegmentedControl, Toggle } from '../components/primitives'
 import { useThemePreference, type ThemePreference } from '../components/theme'
 import {
+  closePairingInvite,
   closePairingSession,
   createPairingSession,
   deviceKindLabel,
@@ -398,7 +399,7 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
     }
   }
 
-  const handleToggleSetting = async (patch: { enabled?: boolean; tailscaleOnly?: boolean }) => {
+  const handleToggleSetting = async (patch: { enabled?: boolean; allowEdits?: boolean; tailscaleOnly?: boolean }) => {
     if (!status || busyAction) return
     setBusyAction('settings')
     setError(null)
@@ -442,7 +443,11 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
     setBusyAction('pair-close')
     setError(null)
     try {
-      await closePairingSession()
+      if (activePairing?.inviteId) {
+        await closePairingInvite(activePairing.inviteId)
+      } else {
+        await closePairingSession()
+      }
       setStatus((current) => (current ? { ...current, activePairing: null } : current))
       showToast({ message: 'Pairing window closed' })
     } catch (err) {
@@ -663,12 +668,23 @@ function DevicesSharingPanel({ active }: { active: boolean }) {
             label="Allow access from other devices"
             description={
               status.enabled
-                ? 'Paired phones, tablets, and browsers can open Study over your local network or Tailscale.'
+                ? 'Paired phones, tablets, and browsers can open Study over HTTPS on your local network or Tailscale.'
                 : 'Off by default. No network ports are opened until you turn this on.'
             }
             checked={status.enabled}
             className={busyAction !== null ? 'pointer-events-none opacity-65' : undefined}
             onChange={(checked) => void handleToggleSetting({ enabled: checked })}
+          />
+        </div>
+
+        <div className="px-4 py-2.5">
+          <Toggle
+            name="allowRemoteEdits"
+            label="Allow edits from paired devices"
+            description="Off by default. When enabled, newly paired devices can save reading state and notes."
+            checked={status.allowEdits}
+            className={busyAction !== null ? 'pointer-events-none opacity-65' : undefined}
+            onChange={(checked) => void handleToggleSetting({ allowEdits: checked })}
           />
         </div>
 

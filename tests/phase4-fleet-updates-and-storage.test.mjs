@@ -363,9 +363,25 @@ test('deriveAppUpdateBanner enforces 5-category calm UX rules (silent has zero b
   assert.match(rollbackBanner?.primaryLabel ?? '', /Restore previous version \(0\.9\.1\)/)
 })
 
-test('createDesktopUpdateManager handles .prev binary retention, offline restore, and sticky migration safety', async (context) => {
+test('createDesktopUpdateManager handles .prev binary retention, offline restore, and sticky migration safety using real @tjalve/minnex-desktop primitives', async (context) => {
   const scratch = await mkdtemp(join(tmpdir(), 'minnex-study-prev-'))
   context.after(() => rm(scratch, { recursive: true, force: true }))
+
+  const buildEntry = import.meta.resolve('@tjalve/minnex-desktop/build')
+  const [updatesMod, schemasMod, cryptoMod, keysMod, prevMod] = await Promise.all([
+    import(new URL('./updates.js', buildEntry).href),
+    import(new URL('./update-schemas.js', buildEntry).href),
+    import(new URL('./update-crypto.js', buildEntry).href),
+    import(new URL('./update-keys.js', buildEntry).href),
+    import(new URL('./prev-binary.js', buildEntry).href),
+  ])
+  const realDesktopApi = {
+    ...updatesMod,
+    ...schemasMod,
+    ...cryptoMod,
+    ...keysMod,
+    ...prevMod,
+  }
 
   const stateDir = join(scratch, 'state')
   const binDir = join(scratch, 'bin')
@@ -376,65 +392,33 @@ test('createDesktopUpdateManager handles .prev binary retention, offline restore
   const prevAppImage = `${activeAppImage}.prev`
   await writeFile(prevAppImage, 'v0.9.1-binary')
 
-  const updatesFile = join(stateDir, 'updates.json')
-  let stateRecord = {
-    schema: 'minnex.updates/2',
-    enabled: true,
-    channel: 'latest',
-    lastCheckedAt: null,
-    lastFeedSequence: 0,
-    lastRevocationSequence: 0,
-    initialCheckSent: false,
-    rolledBackVersions: {},
-    pausedSurfaces: [],
-  }
+  realDesktopApi.writePendingMigrationUpdate(stateDir, {
+    app: 'study',
+    fromVersion: '0.9.1',
+    toVersion: '0.9.2',
+    activeBinaryPath: activeAppImage,
+    prevBinaryPath: prevAppImage,
+    installKind: 'appimage',
+    createdAt: '2027-01-01T00:00:00Z',
+  })
+
   let relaunchedPath = null
   let serverStopped = false
-
-  const stubDesktopApi = {
-    COMPILED_COLD_ROOT_KEYS: [],
-    DEFAULT_REVOCATIONS_URL: 'https://minnex.app/updates/revocations.json',
-    defaultUpdateFeed: () => ({ provider: 'generic', url: 'https://minnex.app/updates/study' }),
-    defaultSignedFeedManifestUrl: () => 'https://minnex.app/updates/study/minnex-update.json',
-    updateSupport: () => ({ supported: true, installKind: 'appimage' }),
-    readUpdateStateFile: () => ({ ...stateRecord }),
-    writeUpdateStateFile: (_file, next) => {
-      stateRecord = { ...next }
-      writeStudyUpdateSettingsFile(updatesFile, next)
-    },
-    readPendingMigrationUpdate: () => ({
-      format: 'minnex.pending-migration-update/1',
-      app: 'study',
-      fromVersion: '0.9.1',
-      toVersion: '0.9.2',
-      activeBinaryPath: activeAppImage,
-      prevBinaryPath: prevAppImage,
-      installKind: 'appimage',
-      createdAt: '2027-01-01T00:00:00Z',
-    }),
-    clearPendingMigrationUpdate: () => {},
-    prevBinaryPath: ({ activePath }) => `${activePath}.prev`,
-    macPrevFallbackPath: (_s, activePath) => `${activePath}.fallback`,
-    restorePrevBinary: ({ activePath, prevPath }) => {
-      return { restored: true, activePath, prevPath, elapsedMs: 4 }
-    },
-    UpdateController: class {
-      constructor() {
-        this.state = { status: 'idle' }
-      }
-      start() {}
-      stop() {}
-      setOfflineOnly() {}
-      setEnabled() {}
-      setChannel() {}
-      async checkNow() { return this.state }
-      async installNow() { return true }
-    },
+  const fakeUpdater = {
+    autoDownload: true,
+    autoInstallOnAppQuit: true,
+    allowPrerelease: false,
+    allowDowngrade: false,
+    setFeedURL() {},
+    async checkForUpdates() { return null },
+    async downloadUpdate() { return [] },
+    quitAndInstall() {},
+    on() {},
   }
 
   const manager = createDesktopUpdateManager({
-    desktopApi: stubDesktopApi,
-    updater: { autoInstallOnAppQuit: true },
+    desktopApi: realDesktopApi,
+    updater: fakeUpdater,
     stateDir,
     currentVersion: '0.9.2',
     packaged: true,
@@ -446,9 +430,13 @@ test('createDesktopUpdateManager handles .prev binary retention, offline restore
     relaunchPrevious: (targetPath) => { relaunchedPath = targetPath },
   })
 
+  // Baked Stage 0 policy keeps autoInstallOnAppQuit strictly false and status off.
+  assert.equal(fakeUpdater.autoInstallOnAppQuit, false)
   assert.equal(resolveDesktopTargetRid('darwin', 'arm64'), 'osx-arm64')
   assert.equal(resolveDesktopTargetRid('win32', 'x64'), 'win-x64')
   const snap = manager.getSnapshot()
+  assert.equal(snap.policyStage, 0)
+  assert.equal(snap.state.status, 'off')
   assert.equal(snap.canRestorePreviousVersion, true)
   assert.equal(snap.previousVersion, '0.9.1')
 
@@ -456,7 +444,9 @@ test('createDesktopUpdateManager handles .prev binary retention, offline restore
   assert.equal(restored.restored, true)
   assert.equal(serverStopped, true)
   assert.equal(relaunchedPath, activeAppImage)
-  assert.equal(stateRecord.rolledBackVersions['0.9.2'].fromVersion, '0.9.1')
+  assert.equal(await readFile(activeAppImage, 'utf8'), 'v0.9.1-binary')
+  const updatedState = realDesktopApi.readUpdateStateFile(join(stateDir, 'updates.json'), '0.9.2')
+  assert.equal(updatedState.rolledBackVersions['0.9.2'].fromVersion, '0.9.1')
 })
 
 test('NodeNetworkService and network-api surface TLS 1.3 key-exchange group and minnex-pair-v2 pairing protocol cleanly', () => {

@@ -23,12 +23,25 @@ import {
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+const desktopBuildEntry = import.meta.resolve('@tjalve/minnex-desktop/build')
+const {
+  UPDATE_POLICY_FORMAT,
+  parseUpdatePolicy,
+} = await import(new URL('./update-schemas.js', desktopBuildEntry).href)
+const {
+  DEFAULT_REVOCATIONS_URL,
+  defaultSignedFeedManifestUrl,
+  defaultTimestampUrl,
+} = await import(new URL('./update-keys.js', desktopBuildEntry).href)
+
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url))
 export const DEFAULT_REPO_ROOT = path.resolve(SCRIPT_DIR, '..', '..')
 export const DEFAULT_RUNTIME_OUT = path.join(DEFAULT_REPO_ROOT, 'desktop', 'build', 'server-runtime')
+export const DEFAULT_UPDATE_POLICY_PATH = path.join(DEFAULT_REPO_ROOT, 'desktop', 'src', 'update-policy.json')
 
 /** Direct external runtime packages imported by `server/` and `bin/` (excluding dev-only `vite`). */
 export const SERVER_DIRECT_PACKAGES = Object.freeze([
+  '@tjalve/minnex-desktop',
   '@tjalve/minnex-packs',
   '@tjalve/minnex-storage',
   '@tjalve/minnex-surfaces',
@@ -184,16 +197,91 @@ function copyDirectoryFiltered(sourceDir, targetDir, filterFn = null, baseRelati
 }
 
 /**
+ * Resolves and validates the build-baked `minnex.update-policy/1` document from build-time env.
+ * Defaults strictly to Stage 0 when `MINNEX_RELEASE_STAGE` and `MINNEX_UPDATE_FEED_URL` are unset.
+ */
+export function buildDesktopUpdatePolicy(env = process.env) {
+  const rawStage = String(env?.MINNEX_RELEASE_STAGE ?? '').trim()
+  const rawFeedUrl = String(env?.MINNEX_UPDATE_FEED_URL ?? '').trim()
+  const rawRevocationsUrl = String(env?.MINNEX_UPDATE_REVOCATIONS_URL ?? '').trim()
+  const rawTimestampUrl = String(env?.MINNEX_UPDATE_TIMESTAMP_URL ?? '').trim()
+
+  let stage
+  if (rawStage === '') {
+    stage = rawFeedUrl ? 1 : 0
+  } else if (rawStage === '0') {
+    stage = 0
+  } else if (rawStage === '1') {
+    stage = 1
+  } else {
+    throw new Error(`Invalid MINNEX_RELEASE_STAGE "${rawStage}". Expected "0" or "1".`)
+  }
+
+  let feedUrl = defaultSignedFeedManifestUrl('study')
+  let timestampUrl = defaultTimestampUrl('study')
+  if (rawFeedUrl) {
+    const normalized = rawFeedUrl.replace(/\/+$/u, '')
+    if (normalized.endsWith('.json')) {
+      feedUrl = normalized
+      const base = normalized.slice(0, normalized.lastIndexOf('/'))
+      timestampUrl = `${base}/timestamp.json`
+    } else {
+      feedUrl = `${normalized}/minnex-update.json`
+      timestampUrl = `${normalized}/timestamp.json`
+    }
+  }
+  if (rawTimestampUrl) {
+    timestampUrl = rawTimestampUrl
+  }
+  const revocationsUrl = rawRevocationsUrl || DEFAULT_REVOCATIONS_URL
+
+  return parseUpdatePolicy({
+    format: UPDATE_POLICY_FORMAT,
+    app: 'study',
+    stage,
+    feedUrl,
+    revocationsUrl,
+    timestampUrl,
+  })
+}
+
+/**
+ * Writes the validated build-baked `desktop/src/update-policy.json` before `minnex-desktop pack`.
+ */
+export function stageDesktopUpdatePolicy({
+  repoRoot = DEFAULT_REPO_ROOT,
+  policyPath = path.join(path.resolve(repoRoot), 'desktop', 'src', 'update-policy.json'),
+  env = process.env,
+} = {}) {
+  const policy = buildDesktopUpdatePolicy(env)
+  const serialized = `${JSON.stringify(policy, null, 2)}\n`
+  mkdirSync(path.dirname(policyPath), { recursive: true })
+  const existing = existsSync(policyPath) ? readFileSync(policyPath, 'utf8') : null
+  if (existing !== serialized) {
+    writeFileSync(policyPath, serialized, 'utf8')
+  }
+  return { policyPath, policy }
+}
+
+/**
  * Stages `node_modules/` and runtime `package.json` into `outDir`.
+ * When `writeUpdatePolicy` is true (default), also writes the validated `desktop/src/update-policy.json`.
  */
 export function stageServerRuntime({
   repoRoot = DEFAULT_REPO_ROOT,
   outDir = DEFAULT_RUNTIME_OUT,
   rootPackages = SERVER_DIRECT_PACKAGES,
+  env = process.env,
+  writeUpdatePolicy = true,
+  policyPath = undefined,
 } = {}) {
   const resolvedRepo = path.resolve(repoRoot)
   const resolvedOut = path.resolve(outDir)
   const nodeModulesDir = path.join(resolvedOut, 'node_modules')
+
+  const stagedPolicy = writeUpdatePolicy
+    ? stageDesktopUpdatePolicy({ repoRoot: resolvedRepo, policyPath, env })
+    : null
 
   const { nodes, byName } = collectRuntimeGraph(resolvedRepo, rootPackages)
 
@@ -274,6 +362,7 @@ export function stageServerRuntime({
     nestedPackages: nestedCount.count,
     totalUniquePackages: nodes.size,
     requiredPackages: [...REQUIRED_STAGED_PACKAGES],
+    ...(stagedPolicy ? { updatePolicyPath: stagedPolicy.policyPath, updatePolicy: stagedPolicy.policy } : {}),
   }
 }
 
@@ -292,7 +381,11 @@ export function stageIsolatedServerBundle({
   const resolvedOut = path.resolve(outDir)
   mkdirSync(resolvedOut, { recursive: true })
 
-  const runtime = stageServerRuntime({ repoRoot: resolvedRepo, outDir: resolvedOut })
+  const runtime = stageServerRuntime({
+    repoRoot: resolvedRepo,
+    outDir: resolvedOut,
+    writeUpdatePolicy: false,
+  })
   copyDirectoryFiltered(path.join(resolvedRepo, 'server'), path.join(resolvedOut, 'server'))
   copyDirectoryFiltered(path.join(resolvedRepo, 'bin'), path.join(resolvedOut, 'bin'))
 
