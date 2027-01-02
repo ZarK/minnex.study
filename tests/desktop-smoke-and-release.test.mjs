@@ -369,9 +369,9 @@ test('.github/workflows/release.yml and ci.yml wire six-arch builds, carried ser
     'pnpm run licenses:check',
     'dep-check --repo .',
     'release-check --tag "$RELEASE_TAG"',
-    '1eb062c80fd3bb82d15282fd5804004bd20854c6',
-    '3be2a6bc8a79d287218b6b017f8cb1016978657e',
-    '07135a13349f2f1ad93817e221a9328a496ed00c',
+    '92452cc87c8b1f2b2eb474db57c63a9e1bed96ad',
+    'dab536248850604076e21aca9a26d890cd4bf963',
+    '19d37c5a96669143843a2e251f9f2da9910fe6d9',
     '^(latest|beta|rc)(-mac)?\\.yml$',
     'Minnex.Study-${RELEASE_VERSION}-macos-${TARGET_ARCH}.zip',
     'repos/${REPO_SLUG}/git/tags/${obj_sha}',
@@ -394,14 +394,14 @@ test('.github/workflows/release.yml and ci.yml wire six-arch builds, carried ser
 
   const ciWorkflow = readFileSync(join(REPO_ROOT, '.github', 'workflows', 'ci.yml'), 'utf8')
   assert.ok(
-    ciWorkflow.includes('ZarK/minnex.core/.github/workflows/reusable-ci.yml@1eb062c80fd3bb82d15282fd5804004bd20854c6'),
-    'ci.yml must pin reusable-ci.yml to 1eb062c80fd3bb82d15282fd5804004bd20854c6',
+    ciWorkflow.includes('ZarK/minnex.core/.github/workflows/reusable-ci.yml@92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'),
+    'ci.yml must pin reusable-ci.yml to 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad',
   )
 
   const vendorReadme = readFileSync(join(REPO_ROOT, 'vendor', 'README.md'), 'utf8')
   assert.ok(
-    vendorReadme.includes('1eb062c80fd3bb82d15282fd5804004bd20854c6'),
-    'vendor/README.md must document minnex.core commit 1eb062c80fd3bb82d15282fd5804004bd20854c6',
+    vendorReadme.includes('92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'),
+    'vendor/README.md must document minnex.core commit 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad',
   )
 })
 

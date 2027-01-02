@@ -132,7 +132,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
+          ref: 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad
           path: .minnex-core
           persist-credentials: false
       - name: Install, typecheck, build, and enforce governance & license gates
@@ -239,21 +239,21 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
+          ref: 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad
           path: .minnex-core
           persist-credentials: false
       - name: Checkout minnex.node for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.node
-          ref: 3be2a6bc8a79d287218b6b017f8cb1016978657e
+          ref: dab536248850604076e21aca9a26d890cd4bf963
           path: .minnex-node
           persist-credentials: false
       - name: Checkout minnex.user for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.user
-          ref: 07135a13349f2f1ad93817e221a9328a496ed00c
+          ref: 19d37c5a96669143843a2e251f9f2da9910fe6d9
           path: .minnex-user
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop and @tjalve/minnex-licenses tools
@@ -445,7 +445,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
+          ref: 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad
           path: .minnex-core
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop smoke runner
