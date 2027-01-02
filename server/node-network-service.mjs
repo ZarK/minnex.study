@@ -1,6 +1,6 @@
 // Local proxy to Minnex.Node's zero-trust security policy, network gateway, and scoped pairing
 // endpoints (M-zero-trust-capabilities-and-lifecycle Findings 1–3):
-//   - GET/PUT /v1/network/policy (with scoped shareApps["study"] fallback to PUT /v1/network/settings)
+//   - PATCH/GET/PUT /v1/network/policy (with 409 retry on PUT fallback and scoped shareApps["study"] fallback to PUT /v1/network/settings)
 //   - GET /v1/network/status, PUT /v1/network/computer-name
 //   - GET/POST/DELETE /v1/network/pair, POST /v1/network/pair/{inviteId}/close
 //   - GET/PATCH/DELETE /v1/network/devices
@@ -627,9 +627,13 @@ export class NodeNetworkService {
   }
 
   /**
-   * Updates Study's sharing settings strictly scoped to `shareApps["study"]` (and transport options)
-   * so toggling Study sharing NEVER turns off `acceptCompute` or Photos' `shareApps["photos:*"]`.
-   * Always enforces `requireHttps: true` and never sends a default wildcard `bindAddress: "0.0.0.0"`.
+   * Updates Study's sharing settings via an atomic, strictly scoped `PATCH /v1/network/policy`
+   * mutating only `capabilities.shareApps["study"]` (plus explicit caller-provided transport fields
+   * and optional `computerName`) so concurrent updates in sibling apps (such as Photos disabling
+   * `shareApps["photos"]` or changing `acceptCompute`) are never overwritten by a stale snapshot.
+   * Retains compatibility fallback to `GET`/`PUT /v1/network/policy` (with `409 policy_version_conflict`
+   * retries) when `PATCH` returns `404`/`405`, and to `PUT /v1/network/settings` when `/v1/network/policy`
+   * returns `404`. Always enforces `requireHttps: true` and never sends a wildcard `bindAddress`.
    */
   async updateSettings(payload = {}, { viaGateway = false } = {}) {
     await this.hydrateShareState()
@@ -638,6 +642,18 @@ export class NodeNetworkService {
     }
     if (payload.requireHttps === false) {
       throw problem(400, 'https_required', 'HTTPS is required and cannot be disabled.')
+    }
+    if (payload.enabled !== undefined && typeof payload.enabled !== 'boolean') {
+      throw problem(400, 'invalid-shape', 'enabled must be a boolean.')
+    }
+    if (payload.allowEdits !== undefined && typeof payload.allowEdits !== 'boolean') {
+      throw problem(400, 'invalid-shape', 'allowEdits must be a boolean.')
+    }
+    if (payload.tailscaleEnabled !== undefined && typeof payload.tailscaleEnabled !== 'boolean') {
+      throw problem(400, 'invalid-shape', 'tailscaleEnabled must be a boolean.')
+    }
+    if (payload.tailscaleOnly !== undefined && typeof payload.tailscaleOnly !== 'boolean') {
+      throw problem(400, 'invalid-shape', 'tailscaleOnly must be a boolean.')
     }
 
     const endpoint = await this.resolveEndpoint()
@@ -648,99 +664,234 @@ export class NodeNetworkService {
     const explicitBindAddress = payload.bindAddress !== undefined
       ? normalizeExplicitBindAddress(payload.bindAddress)
       : undefined
+    const trimmedComputerName = typeof payload.computerName === 'string' && payload.computerName.trim()
+      ? payload.computerName.trim()
+      : null
 
-    // Prefer canonical `minnex.security-policy/1` via GET/PUT `/v1/network/policy`.
-    let policyRes = null
-    try {
-      policyRes = await sendNodeRequest(endpoint, {
-        method: 'GET',
-        path: '/v1/network/policy',
-        timeoutMs: this.timeoutMs,
-      })
-    } catch (error) {
-      if (isTransportFailure(error)) {
-        throw problem(503, 'node-unavailable', NODE_UNAVAILABLE_MESSAGE)
+    const sendPolicyCall = async (options) => {
+      try {
+        return await sendNodeRequest(endpoint, { timeoutMs: this.timeoutMs, ...options })
+      } catch (error) {
+        if (isTransportFailure(error)) {
+          throw problem(503, 'node-unavailable', NODE_UNAVAILABLE_MESSAGE)
+        }
+        throw problem(502, 'node-error', error instanceof Error ? error.message : String(error))
       }
-      throw problem(502, 'node-error', error instanceof Error ? error.message : String(error))
     }
 
-    if (policyRes.status === 200 && policyRes.data?.capabilities) {
-      const existing = policyRes.data
-      const existingShareApps = existing.capabilities.shareApps && typeof existing.capabilities.shareApps === 'object'
-        ? { ...existing.capabilities.shareApps }
-        : {}
-      const prevStudy = existingShareApps.study
+    const throwNodeResponseProblem = (res) => {
+      const nodeError = res.data?.error
+      const code = typeof nodeError?.code === 'string' ? nodeError.code : 'node-error'
+      const message = typeof nodeError?.message === 'string' && nodeError.message.trim()
+        ? nodeError.message
+        : `Minnex Node returned HTTP ${res.status}.`
+      throw problem(res.status >= 400 ? res.status : 502, code, message)
+    }
+
+    const computeStudyShareEntry = (prevStudy) => {
+      const baseEnabled = prevStudy ? Boolean(prevStudy.enabled) : this.localShareState.enabled
+      const baseAllowEdits = prevStudy ? Boolean(prevStudy.allowEdits) : this.localShareState.allowEdits
       const prevGen = Number.isInteger(prevStudy?.shareGeneration) && prevStudy.shareGeneration >= 1
         ? prevStudy.shareGeneration
         : this.localShareState.shareGeneration
-      const nextEnabled = typeof payload.enabled === 'boolean'
-        ? payload.enabled
-        : Boolean(prevStudy?.enabled)
-      const nextAllowEdits = typeof payload.allowEdits === 'boolean'
-        ? payload.allowEdits
-        : Boolean(prevStudy?.allowEdits)
-      const changed = !prevStudy || prevStudy.enabled !== nextEnabled || prevStudy.allowEdits !== nextAllowEdits
-      const nextStudyEntry = {
+      const nextEnabled = typeof payload.enabled === 'boolean' ? payload.enabled : baseEnabled
+      const nextAllowEdits = typeof payload.allowEdits === 'boolean' ? payload.allowEdits : baseAllowEdits
+      const changed = !prevStudy
+        ? (nextEnabled !== this.localShareState.enabled || nextAllowEdits !== this.localShareState.allowEdits)
+        : (prevStudy.enabled !== nextEnabled || prevStudy.allowEdits !== nextAllowEdits)
+      return {
         enabled: nextEnabled,
         app: 'study',
         libraryId: null,
         allowEdits: nextAllowEdits,
         shareGeneration: changed ? prevGen + 1 : Math.max(1, prevGen),
       }
-      existingShareApps.study = nextStudyEntry
+    }
 
-      const prevTransport = existing.transport && typeof existing.transport === 'object' ? existing.transport : {}
-      const nextTailscaleOnly = typeof payload.tailscaleOnly === 'boolean'
-        ? payload.tailscaleOnly
-        : Boolean(prevTransport.tailscaleOnly)
-      const nextTailscaleEnabled = typeof payload.tailscaleEnabled === 'boolean'
-        ? payload.tailscaleEnabled
-        : (nextTailscaleOnly ? true : Boolean(prevTransport.tailscaleEnabled))
+    const syncFromReturnedPolicy = async (policyData, requestedStudyEntry) => {
+      const returnedStudy = policyData?.capabilities?.shareApps?.study
+      const returnedGen = Number.isInteger(returnedStudy?.shareGeneration) && returnedStudy.shareGeneration >= 1
+        ? returnedStudy.shareGeneration
+        : 0
+      await this.#syncLocalShareState({
+        enabled: requestedStudyEntry.enabled === true,
+        allowEdits: requestedStudyEntry.allowEdits === true,
+        shareGeneration: Math.max(requestedStudyEntry.shareGeneration, returnedGen),
+      }, { persist: true })
+    }
 
-      // Never send a default wildcard `0.0.0.0` bindAddress; send `null` unless the user entered an explicit IP.
-      let nextBindAddress
-      if (explicitBindAddress !== undefined) {
-        nextBindAddress = isWildcardBindAddress(explicitBindAddress) ? null : explicitBindAddress
-      } else if (nextTailscaleOnly) {
-        nextBindAddress = prevTransport.bindAddress && !isWildcardBindAddress(prevTransport.bindAddress)
-          ? prevTransport.bindAddress
-          : null
+    // Read current Study defaults from GET `/v1/network/policy` ONLY when `enabled` or `allowEdits` is omitted.
+    let prefetchedPolicyRes = null
+    let prevStudyForPatch = null
+    let policyEndpointUnsupported = false
+    if (payload.enabled === undefined || payload.allowEdits === undefined) {
+      prefetchedPolicyRes = await sendPolicyCall({ method: 'GET', path: '/v1/network/policy' })
+      if (prefetchedPolicyRes.status === 200 && prefetchedPolicyRes.data?.capabilities) {
+        const shareApps = prefetchedPolicyRes.data.capabilities.shareApps
+        prevStudyForPatch = shareApps && typeof shareApps === 'object' && shareApps.study && typeof shareApps.study === 'object'
+          ? shareApps.study
+          : { enabled: false, allowEdits: false, shareGeneration: this.localShareState.shareGeneration }
+      } else if (prefetchedPolicyRes.status === 404 || prefetchedPolicyRes.status === 405) {
+        policyEndpointUnsupported = true
+      } else if (prefetchedPolicyRes.status >= 400) {
+        throwNodeResponseProblem(prefetchedPolicyRes)
       } else {
-        nextBindAddress = prevTransport.bindAddress && !isWildcardBindAddress(prevTransport.bindAddress)
-          ? prevTransport.bindAddress
-          : null
+        policyEndpointUnsupported = true
       }
+    }
 
-      const updatedPolicy = {
-        ...existing,
-        format: existing.format ?? 'minnex.security-policy/1',
-        policyVersion: existing.policyVersion ?? 1,
+    if (!policyEndpointUnsupported) {
+      const patchStudyEntry = computeStudyShareEntry(prevStudyForPatch)
+      const hasExplicitTransport =
+        payload.tailscaleEnabled !== undefined
+        || payload.tailscaleOnly !== undefined
+        || payload.bindAddress !== undefined
+        || payload.port !== undefined
+
+      const patchBody = {
         capabilities: {
-          ...existing.capabilities,
-          shareApps: existingShareApps,
-        },
-        transport: {
-          ...prevTransport,
-          requireHttps: true,
-          tailscaleEnabled: nextTailscaleEnabled,
-          tailscaleOnly: nextTailscaleOnly,
-          bindAddress: nextBindAddress,
-          ...(payload.port !== undefined ? { port: payload.port } : {}),
+          shareApps: {
+            study: patchStudyEntry,
+          },
         },
       }
+      if (hasExplicitTransport) {
+        const transportPatch = { requireHttps: true }
+        if (payload.tailscaleOnly !== undefined) {
+          transportPatch.tailscaleOnly = payload.tailscaleOnly
+        }
+        if (payload.tailscaleEnabled !== undefined) {
+          transportPatch.tailscaleEnabled = payload.tailscaleEnabled
+        } else if (payload.tailscaleOnly === true) {
+          transportPatch.tailscaleEnabled = true
+        }
+        if (explicitBindAddress !== undefined) {
+          transportPatch.bindAddress = isWildcardBindAddress(explicitBindAddress) ? null : explicitBindAddress
+        }
+        if (payload.port !== undefined) {
+          transportPatch.port = payload.port
+        }
+        patchBody.transport = transportPatch
+      }
+      if (trimmedComputerName) {
+        patchBody.computerName = trimmedComputerName
+      }
 
-      await this.#forwardMutation({
-        method: 'PUT',
+      const patchRes = await sendPolicyCall({
+        method: 'PATCH',
         path: '/v1/network/policy',
-        body: updatedPolicy,
+        body: patchBody,
       })
 
-      if (typeof payload.computerName === 'string' && payload.computerName.trim()) {
-        await this.setComputerName(payload.computerName)
+      if (patchRes.status >= 200 && patchRes.status < 300) {
+        await syncFromReturnedPolicy(patchRes.data, patchStudyEntry)
+        return this.getStatus({ viaGateway })
       }
 
-      await this.#syncLocalShareState(nextStudyEntry, { persist: true })
-      return this.getStatus({ viaGateway })
+      if (patchRes.status !== 404 && patchRes.status !== 405) {
+        throwNodeResponseProblem(patchRes)
+      }
+
+      // Compatibility fallback when `PATCH /v1/network/policy` returns 404/405:
+      // run `GET /v1/network/policy` -> `PUT /v1/network/policy`, retrying up to 2 times on 409 `policy_version_conflict`.
+      const maxPutRetries = 2
+      for (let attempt = 0; attempt <= maxPutRetries; attempt += 1) {
+        const policyRes = attempt === 0 && prefetchedPolicyRes
+          ? prefetchedPolicyRes
+          : await sendPolicyCall({ method: 'GET', path: '/v1/network/policy' })
+
+        if (policyRes.status === 404 || policyRes.status === 405) {
+          break
+        }
+        if (policyRes.status >= 400) {
+          throwNodeResponseProblem(policyRes)
+        }
+        if (policyRes.status !== 200 || !policyRes.data?.capabilities) {
+          break
+        }
+
+        const existing = policyRes.data
+        const existingShareApps = existing.capabilities.shareApps && typeof existing.capabilities.shareApps === 'object'
+          ? { ...existing.capabilities.shareApps }
+          : {}
+        const prevStudy = existingShareApps.study && typeof existingShareApps.study === 'object'
+          ? existingShareApps.study
+          : null
+        const prevGen = Number.isInteger(prevStudy?.shareGeneration) && prevStudy.shareGeneration >= 1
+          ? prevStudy.shareGeneration
+          : this.localShareState.shareGeneration
+        const nextEnabled = typeof payload.enabled === 'boolean'
+          ? payload.enabled
+          : Boolean(prevStudy?.enabled)
+        const nextAllowEdits = typeof payload.allowEdits === 'boolean'
+          ? payload.allowEdits
+          : Boolean(prevStudy?.allowEdits)
+        const changed = !prevStudy || prevStudy.enabled !== nextEnabled || prevStudy.allowEdits !== nextAllowEdits
+        const nextStudyEntry = {
+          enabled: nextEnabled,
+          app: 'study',
+          libraryId: null,
+          allowEdits: nextAllowEdits,
+          shareGeneration: changed ? prevGen + 1 : Math.max(1, prevGen),
+        }
+        existingShareApps.study = nextStudyEntry
+
+        const prevTransport = existing.transport && typeof existing.transport === 'object' ? existing.transport : {}
+        const nextTailscaleOnly = typeof payload.tailscaleOnly === 'boolean'
+          ? payload.tailscaleOnly
+          : Boolean(prevTransport.tailscaleOnly)
+        const nextTailscaleEnabled = typeof payload.tailscaleEnabled === 'boolean'
+          ? payload.tailscaleEnabled
+          : (nextTailscaleOnly ? true : Boolean(prevTransport.tailscaleEnabled))
+
+        // Never send a default wildcard `0.0.0.0` bindAddress; send `null` unless the user entered an explicit IP.
+        let nextBindAddress
+        if (explicitBindAddress !== undefined) {
+          nextBindAddress = isWildcardBindAddress(explicitBindAddress) ? null : explicitBindAddress
+        } else {
+          nextBindAddress = prevTransport.bindAddress && !isWildcardBindAddress(prevTransport.bindAddress)
+            ? prevTransport.bindAddress
+            : null
+        }
+
+        const updatedPolicy = {
+          ...existing,
+          format: existing.format ?? 'minnex.security-policy/1',
+          policyVersion: existing.policyVersion ?? 1,
+          capabilities: {
+            ...existing.capabilities,
+            shareApps: existingShareApps,
+          },
+          transport: {
+            ...prevTransport,
+            requireHttps: true,
+            tailscaleEnabled: nextTailscaleEnabled,
+            tailscaleOnly: nextTailscaleOnly,
+            bindAddress: nextBindAddress,
+            ...(payload.port !== undefined ? { port: payload.port } : {}),
+          },
+        }
+
+        const putRes = await sendPolicyCall({
+          method: 'PUT',
+          path: '/v1/network/policy',
+          body: updatedPolicy,
+        })
+
+        if (putRes.status >= 200 && putRes.status < 300) {
+          if (trimmedComputerName) {
+            await this.setComputerName(trimmedComputerName)
+          }
+          await syncFromReturnedPolicy(putRes.data, nextStudyEntry)
+          return this.getStatus({ viaGateway })
+        }
+
+        if (putRes.status === 409 && attempt < maxPutRetries) {
+          continue
+        }
+
+        throwNodeResponseProblem(putRes)
+      }
     }
 
     // Fallback for Node builds using `/v1/network/settings` with `shareApps` map:

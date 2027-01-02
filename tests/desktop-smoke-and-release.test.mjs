@@ -22,6 +22,12 @@ import {
   verifyMergedChecksums,
 } from '../scripts/release/merge-checksums.mjs'
 import {
+  isMergeableUpdaterYamlFilename,
+  mergeUpdaterYamlFiles,
+  mergeUpdaterYamls,
+  parseUpdaterYaml,
+} from '../scripts/release/merge-updater-yamls.mjs'
+import {
   parseReleaseVersion,
   readCommittedSeries,
   resolveReleaseVersion,
@@ -349,22 +355,26 @@ test('runner-profiles.mjs, merge-checksums.mjs, and generate-pkgbuilds.mjs cover
   )
 })
 
-test('.github/workflows/release.yml wires six-arch builds, carried services, smoke tests, provenance attestation, SmartScreen note, and website dispatch', () => {
+test('.github/workflows/release.yml and ci.yml wire six-arch builds, carried services, Stage 1 updater YAML merge, annotated-tag dereferencing, and sibling SHA pins', () => {
   const workflow = readFileSync(join(REPO_ROOT, '.github', 'workflows', 'release.yml'), 'utf8')
   for (const needle of [
     'scripts/release/release-version.mjs',
     'scripts/release/runner-profiles.mjs',
     'scripts/release/stage-carried-services.mjs',
     'scripts/release/merge-checksums.mjs',
+    'scripts/release/merge-updater-yamls.mjs',
     'scripts/release/generate-pkgbuilds.mjs',
     'scripts/release/run-test-shard.mjs',
     'scripts/desktop/stage-server-runtime.mjs',
     'pnpm run licenses:check',
     'dep-check --repo .',
     'release-check --tag "$RELEASE_TAG"',
-    'e1542981d521f64f79d110cf7873b1e36208b425',
-    'ba3ae8cc56e3c04b62f086f39c5619bf5e711b6d',
-    '01447b3e48ec8019f4d933f0495da61f1e9dcc4c',
+    '1eb062c80fd3bb82d15282fd5804004bd20854c6',
+    '3be2a6bc8a79d287218b6b017f8cb1016978657e',
+    '07135a13349f2f1ad93817e221a9328a496ed00c',
+    '^(latest|beta|rc)(-mac)?\\.yml$',
+    'Minnex.Study-${RELEASE_VERSION}-macos-${TARGET_ARCH}.zip',
+    'repos/${REPO_SLUG}/git/tags/${obj_sha}',
     'mac-keychain setup',
     'mac-keychain cleanup',
     '--expect "Minnex Study"',
@@ -381,6 +391,171 @@ test('.github/workflows/release.yml wires six-arch builds, carried services, smo
   ]) {
     assert.ok(workflow.includes(needle), `release.yml must include ${needle}`)
   }
+
+  const ciWorkflow = readFileSync(join(REPO_ROOT, '.github', 'workflows', 'ci.yml'), 'utf8')
+  assert.ok(
+    ciWorkflow.includes('ZarK/minnex.core/.github/workflows/reusable-ci.yml@1eb062c80fd3bb82d15282fd5804004bd20854c6'),
+    'ci.yml must pin reusable-ci.yml to 1eb062c80fd3bb82d15282fd5804004bd20854c6',
+  )
+
+  const vendorReadme = readFileSync(join(REPO_ROOT, 'vendor', 'README.md'), 'utf8')
+  assert.ok(
+    vendorReadme.includes('1eb062c80fd3bb82d15282fd5804004bd20854c6'),
+    'vendor/README.md must document minnex.core commit 1eb062c80fd3bb82d15282fd5804004bd20854c6',
+  )
+})
+
+test('merge-updater-yamls.mjs deterministically merges Stage 1 multi-arch latest-mac.yml (.zip primary path) and latest.yml manifests', (context) => {
+  for (const allowed of ['latest.yml', 'latest-mac.yml', 'beta.yml', 'beta-mac.yml', 'rc.yml', 'rc-mac.yml']) {
+    assert.equal(isMergeableUpdaterYamlFilename(allowed), true, `${allowed} should be mergeable`)
+  }
+  for (const disallowed of ['latest-linux.yml', 'latest-linux-arm64.yml', 'SHA256SUMS.txt', 'Minnex.Study-0.9.2-windows-x64.exe']) {
+    assert.equal(isMergeableUpdaterYamlFilename(disallowed), false, `${disallowed} must not be mergeable`)
+  }
+
+  const macArm64Yaml = [
+    'version: 0.9.2',
+    'files:',
+    '  - url: Minnex.Study-0.9.2-macos-arm64.zip',
+    '    sha512: sha512MacArmZip==',
+    '    size: 148001000',
+    '  - url: Minnex.Study-0.9.2-macos-arm64.dmg',
+    '    sha512: sha512MacArmDmg==',
+    '    size: 152002000',
+    '    blockMapSize: 161234',
+    'path: Minnex.Study-0.9.2-macos-arm64.zip',
+    'sha512: sha512MacArmZip==',
+    "releaseDate: '2027-01-02T10:00:00.000Z'",
+    '',
+  ].join('\n')
+
+  const macX64Yaml = [
+    'version: 0.9.2',
+    'files:',
+    '  - url: Minnex.Study-0.9.2-macos-x64.dmg',
+    '    sha512: sha512MacX64Dmg==',
+    '    size: 158004000',
+    '    blockMapSize: 167890',
+    '  - url: Minnex.Study-0.9.2-macos-x64.zip',
+    '    sha512: sha512MacX64Zip==',
+    '    size: 154003000',
+    'path: Minnex.Study-0.9.2-macos-x64.dmg',
+    'sha512: sha512MacX64Dmg==',
+    "releaseDate: '2027-01-02T10:05:00.000Z'",
+    '',
+  ].join('\n')
+
+  const mergedMacForward = mergeUpdaterYamls([macArm64Yaml, macX64Yaml], { expectedVersion: '0.9.2' })
+  const mergedMacReverse = mergeUpdaterYamls([macX64Yaml, macArm64Yaml], { expectedVersion: '0.9.2' })
+  assert.equal(mergedMacForward, mergedMacReverse, 'YAML merge must be order-independent')
+
+  const parsedMac = parseUpdaterYaml(mergedMacForward)
+  assert.equal(parsedMac.version, '0.9.2')
+  assert.equal(parsedMac.releaseDate, '2027-01-02T10:05:00.000Z')
+  assert.deepEqual(
+    parsedMac.files.map((entry) => entry.url),
+    [
+      'Minnex.Study-0.9.2-macos-arm64.dmg',
+      'Minnex.Study-0.9.2-macos-arm64.zip',
+      'Minnex.Study-0.9.2-macos-x64.dmg',
+      'Minnex.Study-0.9.2-macos-x64.zip',
+    ],
+  )
+  // Top-level path: MUST select .zip over .dmg when .zip entries are present!
+  assert.match(mergedMacForward, /^path: Minnex\.Study-0\.9\.2-macos-x64\.zip$/m)
+  assert.match(mergedMacForward, /^sha512: sha512MacX64Zip==$/m)
+
+  // Single-arch arm64 .dmg + .zip merge also selects .zip over .dmg for top-level path.
+  const mergedArmOnly = mergeUpdaterYamls([
+    [
+      'version: 0.9.2',
+      'files:',
+      '  - url: Minnex.Study-0.9.2-macos-arm64.dmg',
+      '    sha512: sha512MacArmDmg==',
+      '  - url: Minnex.Study-0.9.2-macos-arm64.zip',
+      '    sha512: sha512MacArmZip==',
+      'path: Minnex.Study-0.9.2-macos-arm64.dmg',
+      'sha512: sha512MacArmDmg==',
+    ].join('\n'),
+  ])
+  assert.match(mergedArmOnly, /^path: Minnex\.Study-0\.9\.2-macos-arm64\.zip$/m)
+  assert.match(mergedArmOnly, /^sha512: sha512MacArmZip==$/m)
+
+  // Windows win-x64 + win-arm64 latest.yml merge via file helper and CLI.
+  const winX64Yaml = [
+    'version: 0.9.2',
+    'files:',
+    '  - url: Minnex.Study-0.9.2-windows-x64.exe',
+    '    sha512: sha512WinX64Exe==',
+    '    size: 131000000',
+    '    blockMapSize: 138000',
+    'path: Minnex.Study-0.9.2-windows-x64.exe',
+    'sha512: sha512WinX64Exe==',
+    "releaseDate: '2027-01-02T10:01:00.000Z'",
+    '',
+  ].join('\n')
+  const winArm64Yaml = [
+    'version: 0.9.2',
+    'files:',
+    '  - url: Minnex.Study-0.9.2-windows-arm64.exe',
+    '    sha512: sha512WinArm64Exe==',
+    '    size: 129000000',
+    '    blockMapSize: 136000',
+    'path: Minnex.Study-0.9.2-windows-arm64.exe',
+    'sha512: sha512WinArm64Exe==',
+    "releaseDate: '2027-01-02T10:02:00.000Z'",
+    '',
+  ].join('\n')
+
+  const scratch = mkdtempSync(join(tmpdir(), 'minnex-study-updater-yaml-'))
+  context.after(() => rmSync(scratch, { recursive: true, force: true }))
+  const bundleDir = join(scratch, 'bundle')
+  const incomingDir = join(scratch, 'incoming')
+  mkdirSync(bundleDir, { recursive: true })
+  mkdirSync(incomingDir, { recursive: true })
+  const destWinPath = join(bundleDir, 'latest.yml')
+  const srcWinPath = join(incomingDir, 'latest.yml')
+  writeFileSync(destWinPath, winArm64Yaml, 'utf8')
+  writeFileSync(srcWinPath, winX64Yaml, 'utf8')
+
+  const cliMerge = spawnSync(
+    process.execPath,
+    [join(REPO_ROOT, 'scripts', 'release', 'merge-updater-yamls.mjs'), destWinPath, srcWinPath, '--version', '0.9.2'],
+    { encoding: 'utf8' },
+  )
+  assert.equal(cliMerge.status, 0, cliMerge.stderr)
+  const mergedWin = readFileSync(destWinPath, 'utf8')
+  const parsedWin = parseUpdaterYaml(mergedWin)
+  assert.deepEqual(
+    parsedWin.files.map((entry) => entry.url),
+    ['Minnex.Study-0.9.2-windows-arm64.exe', 'Minnex.Study-0.9.2-windows-x64.exe'],
+  )
+  assert.match(mergedWin, /^path: Minnex\.Study-0\.9\.2-windows-x64\.exe$/m)
+  assert.match(mergedWin, /^sha512: sha512WinX64Exe==$/m)
+
+  // Rejects version mismatches, conflicting sha512 digests, path traversal, and non-updater filenames.
+  assert.throws(
+    () => mergeUpdaterYamls([winX64Yaml, winArm64Yaml.replace('version: 0.9.2', 'version: 0.9.3')]),
+    /disagree on version/,
+  )
+  assert.throws(
+    () => mergeUpdaterYamls([winX64Yaml], { expectedVersion: '0.9.3' }),
+    /disagree on version/,
+  )
+  assert.throws(
+    () => mergeUpdaterYamls([winX64Yaml, winX64Yaml.replaceAll('sha512WinX64Exe==', 'differentSha512==')]),
+    /Conflicting sha512 digests/,
+  )
+  assert.throws(
+    () => parseUpdaterYaml('version: 0.9.2\nfiles:\n  - url: ../outside.exe\n    sha512: abc==\n'),
+    /outside the release/,
+  )
+  const badDest = join(bundleDir, 'Minnex.Study-0.9.2-windows-x64.exe')
+  writeFileSync(badDest, 'binary', 'utf8')
+  assert.throws(
+    () => mergeUpdaterYamlFiles(badDest, [srcWinPath]),
+    /Refusing to merge non-updater file/,
+  )
 })
 
 test('public root and contributor docs have zero em-dashes, zero Memex references, valid relative links, and commercial licensing copy', () => {
