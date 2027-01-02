@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path, { dirname, join } from 'node:path'
@@ -392,6 +393,19 @@ test('.github/workflows/release.yml and ci.yml wire six-arch builds, carried ser
     assert.ok(workflow.includes(needle), `release.yml must include ${needle}`)
   }
 
+  const siblingCheckouts = [
+    ...workflow.matchAll(
+      /repository:\s*\$\{\{\s*github\.repository_owner\s*\}\}\/(minnex\.(?:core|node|user))\s+ref:\s*([0-9a-f]{40})/g,
+    ),
+  ].map(([, repo, ref]) => [repo, ref])
+  assert.deepEqual(siblingCheckouts, [
+    ['minnex.core', '92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'],
+    ['minnex.core', '92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'],
+    ['minnex.node', 'dab536248850604076e21aca9a26d890cd4bf963'],
+    ['minnex.user', '19d37c5a96669143843a2e251f9f2da9910fe6d9'],
+    ['minnex.core', '92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'],
+  ])
+
   const ciWorkflow = readFileSync(join(REPO_ROOT, '.github', 'workflows', 'ci.yml'), 'utf8')
   assert.ok(
     ciWorkflow.includes('ZarK/minnex.core/.github/workflows/reusable-ci.yml@92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'),
@@ -403,6 +417,14 @@ test('.github/workflows/release.yml and ci.yml wire six-arch builds, carried ser
     vendorReadme.includes('92452cc87c8b1f2b2eb474db57c63a9e1bed96ad'),
     'vendor/README.md must document minnex.core commit 92452cc87c8b1f2b2eb474db57c63a9e1bed96ad',
   )
+  const vendorRows = [
+    ...vendorReadme.matchAll(/^\|\s*`(tjalve-minnex-[^`]+\.tgz)`\s*\|[^|]+\|[^|]+\|\s*`([0-9a-f]{64})`\s*\|$/gm),
+  ].map(([, file, sha256]) => ({ file, sha256 }))
+  assert.equal(vendorRows.length, 5, 'vendor/README.md must list all 5 vendored tarballs')
+  for (const { file, sha256 } of vendorRows) {
+    const actualSha256 = createHash('sha256').update(readFileSync(join(REPO_ROOT, 'vendor', file))).digest('hex')
+    assert.equal(actualSha256, sha256, `vendor/${file} SHA-256 must match vendor/README.md`)
+  }
 })
 
 test('merge-updater-yamls.mjs deterministically merges Stage 1 multi-arch latest-mac.yml (.zip primary path) and latest.yml manifests', (context) => {

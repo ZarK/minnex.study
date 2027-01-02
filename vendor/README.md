@@ -1,6 +1,6 @@
 # Vendored Minnex libraries
 
-Packed with `pnpm pack` from `ZarK/minnex.core` at commit `92452cc87c8b1f2b2eb474db57c63a9e1bed96ad` (2 January 2027), from built `dist/` outputs in each package. Replace them with the published packages when `minnex.core` publishes them.
+Packed with `pnpm pack` from `ZarK/minnex.core` up to commit `92452cc87c8b1f2b2eb474db57c63a9e1bed96ad` (2 January 2027; `tjalve-minnex-desktop-0.1.0.tgz` refreshed at `92452cc87c8b1f2b2eb474db57c63a9e1bed96ad`, unchanged sibling tarballs retained from earlier `minnex.core` commits), from built `dist/` outputs in each package. Replace them with the published packages when `minnex.core` publishes them.
 
 | File | Package | License | SHA-256 |
 |---|---|---|---|
