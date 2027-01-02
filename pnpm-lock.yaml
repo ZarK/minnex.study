@@ -77,8 +77,8 @@ importers:
         specifier: ^0.12.2
         version: 0.12.2
       geojson-vt:
-        specifier: 4.0.3
-        version: 4.0.3
+        specifier: 5.0.4
+        version: 5.0.4
       maplibre-gl:
         specifier: 5.24.1
         version: 5.24.1
@@ -1242,8 +1242,8 @@ packages:
   function-bind@1.1.2:
     resolution: {integrity: sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==}
 
-  geojson-vt@4.0.3:
-    resolution: {integrity: sha512-jR1MwkLaZGa8Zftct9ZFruyWFrdl9ZyD2OliXNy9Qq5bBPeg5wHVpBQF9p5GjnicSDQqvBVpysxTPKmWdsfWMA==}
+  geojson-vt@5.0.4:
+    resolution: {integrity: sha512-K2tn8Fth4vSx807TgI1sQnQqArmI0QPOJDs2UqOOtDViXigPC5In1kiLb+HWcmLtQcni/6ss5x1QUl4eyv3zlg==}
 
   get-caller-file@2.0.5:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
@@ -3423,7 +3423,9 @@ snapshots:
 
   function-bind@1.1.2: {}
 
-  geojson-vt@4.0.3: {}
+  geojson-vt@5.0.4:
+    dependencies:
+      '@types/geojson': 7946.0.16
 
   get-caller-file@2.0.5: {}
 

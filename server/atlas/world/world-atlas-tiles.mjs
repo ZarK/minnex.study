@@ -67,7 +67,7 @@ export function encodeWorldAtlasTile(layers, tile) {
       const prepared = tileFeature(feature, NAMED_TILE_LAYERS.has(layer.name))
       return prepared ? [prepared] : []
     })
-    const index = geojsonVt({ type: 'FeatureCollection', features }, {
+    const index = new geojsonVt({ type: 'FeatureCollection', features }, {
       buffer: WORLD_ATLAS_TILE_BUFFER,
       extent: WORLD_ATLAS_TILE_EXTENT,
       indexMaxZoom: 0,
