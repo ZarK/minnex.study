@@ -1371,7 +1371,8 @@ test('Track B (Finding 1 live server E2E): disabling shareApps.study on Node imm
     }
     if (req.method === 'GET' && reqUrl.pathname === '/v1/network/pair') return send(200, { active: false, addresses: [] })
     if (req.method === 'GET' && reqUrl.pathname === '/v1/network/devices') return send(200, { devices: [] })
-    return send(200, policy)
+    if (req.method === 'GET' && reqUrl.pathname === '/v1/network/policy') return send(200, policy)
+    return send(404, { error: { code: 'not_found', message: 'not found' } })
   })
   await new Promise((r) => mockNode.listen(nodeSocket, r))
 

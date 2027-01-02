@@ -19,7 +19,7 @@ jobs:
     # The Minnex CI from minnex.core, pinned by commit SHA; its tools come from the same commit.
     # Static checks (gitleaks, license checks, build, typecheck, minnex-surfaces) run here while
     # the full unit test suite runs in parallel across 4 deterministic shards in `test` below.
-    uses: ZarK/minnex.core/.github/workflows/reusable-ci.yml@e1542981d521f64f79d110cf7873b1e36208b425
+    uses: ZarK/minnex.core/.github/workflows/reusable-ci.yml@1eb062c80fd3bb82d15282fd5804004bd20854c6
     permissions:
       contents: read
     with:

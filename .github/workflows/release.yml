@@ -132,7 +132,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: e1542981d521f64f79d110cf7873b1e36208b425
+          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
           path: .minnex-core
           persist-credentials: false
       - name: Install, typecheck, build, and enforce governance & license gates
@@ -239,21 +239,21 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: e1542981d521f64f79d110cf7873b1e36208b425
+          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
           path: .minnex-core
           persist-credentials: false
       - name: Checkout minnex.node for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.node
-          ref: ba3ae8cc56e3c04b62f086f39c5619bf5e711b6d
+          ref: 3be2a6bc8a79d287218b6b017f8cb1016978657e
           path: .minnex-node
           persist-credentials: false
       - name: Checkout minnex.user for carried service (pinned SHA)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.user
-          ref: 01447b3e48ec8019f4d933f0495da61f1e9dcc4c
+          ref: 07135a13349f2f1ad93817e221a9328a496ed00c
           path: .minnex-user
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop and @tjalve/minnex-licenses tools
@@ -380,6 +380,9 @@ jobs:
               ;;
             macos)
               cp "desktop/release/Minnex.Study-${RELEASE_VERSION}-macos-${TARGET_ARCH}.dmg" "$out/"
+              if [ -f "desktop/release/Minnex.Study-${RELEASE_VERSION}-macos-${TARGET_ARCH}.zip" ]; then
+                cp "desktop/release/Minnex.Study-${RELEASE_VERSION}-macos-${TARGET_ARCH}.zip" "$out/"
+              fi
               ;;
             linux)
               cp "desktop/release/Minnex.Study-${RELEASE_VERSION}-linux-${TARGET_ARCH}.AppImage" "$out/"
@@ -442,7 +445,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository_owner }}/minnex.core
-          ref: e1542981d521f64f79d110cf7873b1e36208b425
+          ref: 1eb062c80fd3bb82d15282fd5804004bd20854c6
           path: .minnex-core
           persist-credentials: false
       - name: Build @tjalve/minnex-desktop smoke runner
@@ -654,11 +657,15 @@ jobs:
             base="$(basename "$src")"
             dest="release-bundle/$base"
             if [ -e "$dest" ]; then
+              if [[ "$base" =~ ^(latest|beta|rc)(-mac)?\.yml$ ]]; then
+                node scripts/release/merge-updater-yamls.mjs "$dest" "$src" --version "$RELEASE_VERSION"
+                continue
+              fi
               echo "::error::Artifact filename collision while staging release bundle: $base ($src)"
               exit 1
             fi
             cp "$src" "$dest"
-          done < <(find collected-artifacts -type f ! -name 'SHA256SUMS-*.txt' ! -name 'UPDATE-FILES-*.txt' -print0)
+          done < <(find collected-artifacts -type f ! -name 'SHA256SUMS-*.txt' ! -name 'UPDATE-FILES-*.txt' -print0 | LC_ALL=C sort -z)
           # Strictly require all six-architecture desktop installers before PKGBUILD generation
           node scripts/release/merge-checksums.mjs build release-bundle \
             --version "$RELEASE_VERSION" \
@@ -691,7 +698,20 @@ jobs:
           RELEASE_TAG: v${{ needs.plan.outputs.version }}
         run: |
           set -euo pipefail
-          if existing_sha="$(gh api "repos/${REPO_SLUG}/git/ref/tags/${RELEASE_TAG}" --jq '.object.sha' 2>/dev/null)"; then
+          if ref_info="$(gh api "repos/${REPO_SLUG}/git/ref/tags/${RELEASE_TAG}" --jq '[.object.type, .object.sha] | @tsv' 2>/dev/null)"; then
+            IFS=$'\t' read -r obj_type obj_sha <<< "$ref_info"
+            existing_sha="$obj_sha"
+            hops=0
+            while [ "$obj_type" = "tag" ]; do
+              hops=$((hops + 1))
+              if [ "$hops" -gt 4 ]; then
+                echo "::error::Tag ${RELEASE_TAG} exceeded maximum annotated tag dereference depth."
+                exit 1
+              fi
+              tag_info="$(gh api "repos/${REPO_SLUG}/git/tags/${obj_sha}" --jq '[.object.type, .object.sha] | @tsv')"
+              IFS=$'\t' read -r obj_type obj_sha <<< "$tag_info"
+              existing_sha="$obj_sha"
+            done
             if [ "$existing_sha" != "$TARGET_SHA" ]; then
               echo "::error::Tag ${RELEASE_TAG} already exists at ${existing_sha}, expected ${TARGET_SHA}."
               exit 1
